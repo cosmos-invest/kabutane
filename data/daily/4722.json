@@ -2,12 +2,12 @@
   "code": "4722",
   "ticker": "4722.T",
   "name": "フューチャー",
-  "generated_at": "2026-11-27T20:34:18.122540+00:00",
-  "price_date": "2026-11-26",
+  "generated_at": "2026-12-01T00:49:35.820684+00:00",
+  "price_date": "2026-12-01",
   "record": {
-    "current_price": 2432.0,
-    "change_from_signal_month_pct": -0.53,
-    "return_since_gc_pct": -0.53
+    "current_price": 2443.0,
+    "change_from_signal_month_pct": -0.08,
+    "return_since_gc_pct": -0.08
   },
   "daily": [
     {
@@ -958,22 +958,61 @@
       "sma200": 1982.57,
       "rsi14": 43.89,
       "rsi5": 64.6
+    },
+    {
+      "date": "2026-11-27",
+      "open": 2433.0,
+      "high": 2434.0,
+      "low": 2431.0,
+      "close": 2431.0,
+      "volume": 54800.0,
+      "sma25": 2429.92,
+      "sma75": 2433.47,
+      "sma200": 1985.24,
+      "rsi14": 43.89,
+      "rsi5": 64.6
+    },
+    {
+      "date": "2026-11-30",
+      "open": 2432.0,
+      "high": 2434.0,
+      "low": 2431.0,
+      "close": 2432.0,
+      "volume": 84600.0,
+      "sma25": 2430.08,
+      "sma75": 2433.28,
+      "sma200": 1987.95,
+      "rsi14": 43.89,
+      "rsi5": 64.6
+    },
+    {
+      "date": "2026-12-01",
+      "open": 2432.0,
+      "high": 2443.0,
+      "low": 2432.0,
+      "close": 2443.0,
+      "volume": 84300.0,
+      "sma25": 2430.68,
+      "sma75": 2433.24,
+      "sma200": 1990.72,
+      "rsi14": 43.89,
+      "rsi5": 64.6
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
-    "month": "2026-11",
-    "price_date": "2026-11-26",
-    "monthly_rsi14": 64.52,
-    "monthly_rsi_ma5": 64.74,
-    "spread": -0.22,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "month": "2026-12",
+    "price_date": "2026-12-01",
+    "monthly_rsi14": 64.78,
+    "monthly_rsi_ma5": 64.66,
+    "spread": 0.12,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-07",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-11-27T20:35:01.255736+00:00"
+  "provisional_generated_at": "2026-12-01T00:50:27.774112+00:00"
 }

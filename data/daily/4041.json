@@ -2,12 +2,12 @@
   "code": "4041",
   "ticker": "4041.T",
   "name": "日本曹達",
-  "generated_at": "2026-11-27T20:34:18.122540+00:00",
-  "price_date": "2026-11-26",
+  "generated_at": "2026-12-01T00:49:35.820684+00:00",
+  "price_date": "2026-12-01",
   "record": {
-    "current_price": 3720.0,
-    "change_from_signal_month_pct": -3.0,
-    "return_since_gc_pct": -3.0
+    "current_price": 3870.0,
+    "change_from_signal_month_pct": 0.91,
+    "return_since_gc_pct": 0.91
   },
   "daily": [
     {
@@ -958,22 +958,61 @@
       "sma200": 3729.95,
       "rsi14": 59.57,
       "rsi5": 62.61
+    },
+    {
+      "date": "2026-11-27",
+      "open": 3720.0,
+      "high": 3785.0,
+      "low": 3710.0,
+      "close": 3760.0,
+      "volume": 132100.0,
+      "sma25": 3649.6,
+      "sma75": 3776.33,
+      "sma200": 3730.32,
+      "rsi14": 59.57,
+      "rsi5": 62.61
+    },
+    {
+      "date": "2026-11-30",
+      "open": 3830.0,
+      "high": 3885.0,
+      "low": 3820.0,
+      "close": 3845.0,
+      "volume": 162700.0,
+      "sma25": 3659.2,
+      "sma75": 3776.2,
+      "sma200": 3731.32,
+      "rsi14": 59.57,
+      "rsi5": 62.61
+    },
+    {
+      "date": "2026-12-01",
+      "open": 3850.0,
+      "high": 3875.0,
+      "low": 3835.0,
+      "close": 3870.0,
+      "volume": 15800.0,
+      "sma25": 3670.6,
+      "sma75": 3775.0,
+      "sma200": 3732.1,
+      "rsi14": 59.57,
+      "rsi5": 62.61
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
-    "month": "2026-11",
-    "price_date": "2026-11-26",
-    "monthly_rsi14": 56.61,
-    "monthly_rsi_ma5": 58.71,
-    "spread": -2.09,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "month": "2026-12",
+    "price_date": "2026-12-01",
+    "monthly_rsi14": 59.17,
+    "monthly_rsi_ma5": 58.64,
+    "spread": 0.53,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-07",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-11-27T20:35:01.255736+00:00"
+  "provisional_generated_at": "2026-12-01T00:50:27.774112+00:00"
 }

@@ -2,12 +2,12 @@
   "code": "2910",
   "ticker": "2910.T",
   "name": "ロック・フィールド",
-  "generated_at": "2026-11-27T20:34:18.122540+00:00",
-  "price_date": "2026-11-26",
+  "generated_at": "2026-12-01T00:49:35.820684+00:00",
+  "price_date": "2026-12-01",
   "record": {
-    "current_price": 1415.0,
-    "change_from_signal_month_pct": 3.28,
-    "return_since_gc_pct": 7.69
+    "current_price": 1400.0,
+    "change_from_signal_month_pct": 2.19,
+    "return_since_gc_pct": 6.54
   },
   "daily": [
     {
@@ -958,22 +958,54 @@
       "sma200": 1360.77,
       "rsi14": 38.47,
       "rsi5": 44.28
-    }
-  ],
-  "corporate_events": [
+    },
     {
-      "date": "2026-10-29",
-      "type": "DIVIDEND",
-      "label": "配当",
-      "detail": "1株 9円"
+      "date": "2026-11-27",
+      "open": 1420.0,
+      "high": 1432.0,
+      "low": 1414.0,
+      "close": 1414.0,
+      "volume": 92900.0,
+      "sma25": 1368.32,
+      "sma75": 1385.36,
+      "sma200": 1360.88,
+      "rsi14": 38.47,
+      "rsi5": 44.28
+    },
+    {
+      "date": "2026-11-30",
+      "open": 1425.0,
+      "high": 1425.0,
+      "low": 1410.0,
+      "close": 1414.0,
+      "volume": 56300.0,
+      "sma25": 1370.28,
+      "sma75": 1386.2,
+      "sma200": 1360.99,
+      "rsi14": 38.47,
+      "rsi5": 44.28
+    },
+    {
+      "date": "2026-12-01",
+      "open": 1407.0,
+      "high": 1407.0,
+      "low": 1395.0,
+      "close": 1400.0,
+      "volume": 8000.0,
+      "sma25": 1371.56,
+      "sma75": 1386.64,
+      "sma200": 1361.05,
+      "rsi14": 38.47,
+      "rsi5": 44.28
     }
   ],
+  "corporate_events": [],
   "provisional_signal": {
-    "month": "2026-11",
-    "price_date": "2026-11-26",
-    "monthly_rsi14": 48.91,
-    "monthly_rsi_ma5": 45.93,
-    "spread": 2.98,
+    "month": "2026-12",
+    "price_date": "2026-12-01",
+    "monthly_rsi14": 47.8,
+    "monthly_rsi_ma5": 46.64,
+    "spread": 1.16,
     "active": true,
     "status": "CONTINUE",
     "changed_from_confirmed": false,
@@ -982,5 +1014,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-11-27T20:35:01.255736+00:00"
+  "provisional_generated_at": "2026-12-01T00:50:27.774112+00:00"
 }

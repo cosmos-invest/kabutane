@@ -2,12 +2,12 @@
   "code": "7604",
   "ticker": "7604.T",
   "name": "梅の花グループ",
-  "generated_at": "2026-11-27T20:34:18.122540+00:00",
-  "price_date": "2026-11-26",
+  "generated_at": "2026-12-01T00:49:35.820684+00:00",
+  "price_date": "2026-12-01",
   "record": {
-    "current_price": 889.0,
-    "change_from_signal_month_pct": -0.89,
-    "return_since_gc_pct": 0.91
+    "current_price": 893.0,
+    "change_from_signal_month_pct": -0.45,
+    "return_since_gc_pct": 1.36
   },
   "daily": [
     {
@@ -958,22 +958,54 @@
       "sma200": 884.54,
       "rsi14": 48.7,
       "rsi5": 51.06
-    }
-  ],
-  "corporate_events": [
+    },
     {
-      "date": "2026-10-29",
-      "type": "DIVIDEND",
-      "label": "配当",
-      "detail": "1株 5円"
+      "date": "2026-11-27",
+      "open": 888.0,
+      "high": 894.0,
+      "low": 887.0,
+      "close": 889.0,
+      "volume": 5400.0,
+      "sma25": 897.92,
+      "sma75": 904.21,
+      "sma200": 884.75,
+      "rsi14": 48.7,
+      "rsi5": 51.06
+    },
+    {
+      "date": "2026-11-30",
+      "open": 890.0,
+      "high": 894.0,
+      "low": 889.0,
+      "close": 893.0,
+      "volume": 3500.0,
+      "sma25": 896.76,
+      "sma75": 904.2,
+      "sma200": 884.98,
+      "rsi14": 48.7,
+      "rsi5": 51.06
+    },
+    {
+      "date": "2026-12-01",
+      "open": 893.0,
+      "high": 893.0,
+      "low": 890.0,
+      "close": 893.0,
+      "volume": 400.0,
+      "sma25": 895.48,
+      "sma75": 904.16,
+      "sma200": 885.19,
+      "rsi14": 48.7,
+      "rsi5": 51.06
     }
   ],
+  "corporate_events": [],
   "provisional_signal": {
-    "month": "2026-11",
-    "price_date": "2026-11-26",
-    "monthly_rsi14": 50.6,
-    "monthly_rsi_ma5": 52.18,
-    "spread": -1.58,
+    "month": "2026-12",
+    "price_date": "2026-12-01",
+    "monthly_rsi14": 51.19,
+    "monthly_rsi_ma5": 52.08,
+    "spread": -0.88,
     "active": false,
     "status": "DC",
     "changed_from_confirmed": true,
@@ -982,5 +1014,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-11-27T20:35:01.255736+00:00"
+  "provisional_generated_at": "2026-12-01T00:50:27.774112+00:00"
 }

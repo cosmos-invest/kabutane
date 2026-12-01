@@ -2,12 +2,12 @@
   "code": "4324",
   "ticker": "4324.T",
   "name": "電通グループ",
-  "generated_at": "2026-11-27T20:34:18.122540+00:00",
-  "price_date": "2026-11-26",
+  "generated_at": "2026-12-01T00:49:35.820684+00:00",
+  "price_date": "2026-12-01",
   "record": {
-    "current_price": 3703.0,
-    "change_from_signal_month_pct": 4.46,
-    "return_since_gc_pct": 24.01
+    "current_price": 3573.0,
+    "change_from_signal_month_pct": 0.79,
+    "return_since_gc_pct": 19.66
   },
   "daily": [
     {
@@ -958,22 +958,61 @@
       "sma200": 3286.09,
       "rsi14": 44.37,
       "rsi5": 52.55
+    },
+    {
+      "date": "2026-11-27",
+      "open": 3633.0,
+      "high": 3703.0,
+      "low": 3589.0,
+      "close": 3615.0,
+      "volume": 1356300.0,
+      "sma25": 3809.68,
+      "sma75": 3690.31,
+      "sma200": 3289.2,
+      "rsi14": 44.37,
+      "rsi5": 52.55
+    },
+    {
+      "date": "2026-11-30",
+      "open": 3634.0,
+      "high": 3637.0,
+      "low": 3571.0,
+      "close": 3596.0,
+      "volume": 1030800.0,
+      "sma25": 3801.68,
+      "sma75": 3690.93,
+      "sma200": 3292.34,
+      "rsi14": 44.37,
+      "rsi5": 52.55
+    },
+    {
+      "date": "2026-12-01",
+      "open": 3638.0,
+      "high": 3660.0,
+      "low": 3561.0,
+      "close": 3573.0,
+      "volume": 419400.0,
+      "sma25": 3792.92,
+      "sma75": 3689.84,
+      "sma200": 3295.33,
+      "rsi14": 44.37,
+      "rsi5": 52.55
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
-    "month": "2026-11",
-    "price_date": "2026-11-26",
-    "monthly_rsi14": 54.03,
-    "monthly_rsi_ma5": 53.74,
-    "spread": 0.29,
-    "active": true,
-    "status": "CONTINUE",
-    "changed_from_confirmed": false,
+    "month": "2026-12",
+    "price_date": "2026-12-01",
+    "monthly_rsi14": 51.69,
+    "monthly_rsi_ma5": 53.25,
+    "spread": -1.56,
+    "active": false,
+    "status": "DC",
+    "changed_from_confirmed": true,
     "confirmed_month": "2026-07",
     "confirmed_status": "CONTINUE",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-11-27T20:35:01.255736+00:00"
+  "provisional_generated_at": "2026-12-01T00:50:27.774112+00:00"
 }

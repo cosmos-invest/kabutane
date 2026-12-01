@@ -2,12 +2,12 @@
   "code": "6184",
   "ticker": "6184.T",
   "name": "鎌倉新書",
-  "generated_at": "2026-11-27T20:34:18.122540+00:00",
-  "price_date": "2026-11-26",
+  "generated_at": "2026-12-01T00:49:35.820684+00:00",
+  "price_date": "2026-12-01",
   "record": {
-    "current_price": 596.0,
-    "change_from_signal_month_pct": 11.82,
-    "return_since_gc_pct": 11.82
+    "current_price": 579.0,
+    "change_from_signal_month_pct": 8.63,
+    "return_since_gc_pct": 8.63
   },
   "daily": [
     {
@@ -958,22 +958,61 @@
       "sma200": 532.53,
       "rsi14": 42.07,
       "rsi5": 47.99
+    },
+    {
+      "date": "2026-11-27",
+      "open": 592.0,
+      "high": 604.0,
+      "low": 592.0,
+      "close": 597.0,
+      "volume": 72000.0,
+      "sma25": 591.76,
+      "sma75": 592.29,
+      "sma200": 532.62,
+      "rsi14": 42.07,
+      "rsi5": 47.99
+    },
+    {
+      "date": "2026-11-30",
+      "open": 596.0,
+      "high": 601.0,
+      "low": 582.0,
+      "close": 584.0,
+      "volume": 81500.0,
+      "sma25": 590.56,
+      "sma75": 593.01,
+      "sma200": 532.68,
+      "rsi14": 42.07,
+      "rsi5": 47.99
+    },
+    {
+      "date": "2026-12-01",
+      "open": 584.0,
+      "high": 584.0,
+      "low": 576.0,
+      "close": 579.0,
+      "volume": 12700.0,
+      "sma25": 589.36,
+      "sma75": 593.67,
+      "sma200": 532.74,
+      "rsi14": 42.07,
+      "rsi5": 47.99
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
-    "month": "2026-11",
-    "price_date": "2026-11-26",
-    "monthly_rsi14": 53.8,
-    "monthly_rsi_ma5": 52.55,
-    "spread": 1.25,
-    "active": true,
-    "status": "CONTINUE",
-    "changed_from_confirmed": false,
+    "month": "2026-12",
+    "price_date": "2026-12-01",
+    "monthly_rsi14": 51.86,
+    "monthly_rsi_ma5": 53.11,
+    "spread": -1.25,
+    "active": false,
+    "status": "DC",
+    "changed_from_confirmed": true,
     "confirmed_month": "2026-07",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-11-27T20:35:01.255736+00:00"
+  "provisional_generated_at": "2026-12-01T00:50:27.774112+00:00"
 }

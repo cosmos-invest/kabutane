@@ -2,12 +2,12 @@
   "code": "6788",
   "ticker": "6788.T",
   "name": "日本トリム",
-  "generated_at": "2026-11-27T20:34:18.122540+00:00",
-  "price_date": "2026-11-26",
+  "generated_at": "2026-12-01T00:49:35.820684+00:00",
+  "price_date": "2026-12-01",
   "record": {
-    "current_price": 5190.0,
-    "change_from_signal_month_pct": 8.92,
-    "return_since_gc_pct": 8.92
+    "current_price": 5140.0,
+    "change_from_signal_month_pct": 7.87,
+    "return_since_gc_pct": 7.87
   },
   "daily": [
     {
@@ -958,22 +958,61 @@
       "sma200": 4779.35,
       "rsi14": 54.54,
       "rsi5": 60.49
+    },
+    {
+      "date": "2026-11-27",
+      "open": 5250.0,
+      "high": 5350.0,
+      "low": 5180.0,
+      "close": 5180.0,
+      "volume": 11900.0,
+      "sma25": 5241.2,
+      "sma75": 5133.2,
+      "sma200": 4781.3,
+      "rsi14": 54.54,
+      "rsi5": 60.49
+    },
+    {
+      "date": "2026-11-30",
+      "open": 5130.0,
+      "high": 5210.0,
+      "low": 5010.0,
+      "close": 5010.0,
+      "volume": 7700.0,
+      "sma25": 5226.8,
+      "sma75": 5137.4,
+      "sma200": 4782.82,
+      "rsi14": 54.54,
+      "rsi5": 60.49
+    },
+    {
+      "date": "2026-12-01",
+      "open": 5110.0,
+      "high": 5140.0,
+      "low": 5060.0,
+      "close": 5140.0,
+      "volume": 400.0,
+      "sma25": 5217.2,
+      "sma75": 5143.2,
+      "sma200": 4784.12,
+      "rsi14": 54.54,
+      "rsi5": 60.49
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
-    "month": "2026-11",
-    "price_date": "2026-11-26",
-    "monthly_rsi14": 66.35,
-    "monthly_rsi_ma5": 65.18,
-    "spread": 1.17,
-    "active": true,
-    "status": "CONTINUE",
-    "changed_from_confirmed": false,
+    "month": "2026-12",
+    "price_date": "2026-12-01",
+    "monthly_rsi14": 63.78,
+    "monthly_rsi_ma5": 64.76,
+    "spread": -0.98,
+    "active": false,
+    "status": "DC",
+    "changed_from_confirmed": true,
     "confirmed_month": "2026-07",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-11-27T20:35:01.255736+00:00"
+  "provisional_generated_at": "2026-12-01T00:50:27.774112+00:00"
 }

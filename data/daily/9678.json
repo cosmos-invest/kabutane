@@ -2,12 +2,12 @@
   "code": "9678",
   "ticker": "9678.T",
   "name": "カナモト",
-  "generated_at": "2026-11-27T20:34:18.122540+00:00",
-  "price_date": "2026-11-26",
+  "generated_at": "2026-12-01T00:49:35.820684+00:00",
+  "price_date": "2026-12-01",
   "record": {
-    "current_price": 5500.0,
-    "change_from_signal_month_pct": 4.96,
-    "return_since_gc_pct": 26.15
+    "current_price": 5580.0,
+    "change_from_signal_month_pct": 6.49,
+    "return_since_gc_pct": 27.98
   },
   "daily": [
     {
@@ -958,22 +958,54 @@
       "sma200": 5005.15,
       "rsi14": 78.54,
       "rsi5": 80.11
-    }
-  ],
-  "corporate_events": [
+    },
     {
-      "date": "2026-10-29",
-      "type": "DIVIDEND",
-      "label": "配当",
-      "detail": "1株 55円"
+      "date": "2026-11-27",
+      "open": 5500.0,
+      "high": 5600.0,
+      "low": 5500.0,
+      "close": 5540.0,
+      "volume": 63300.0,
+      "sma25": 5632.0,
+      "sma75": 5501.6,
+      "sma200": 5014.25,
+      "rsi14": 78.54,
+      "rsi5": 80.11
+    },
+    {
+      "date": "2026-11-30",
+      "open": 5570.0,
+      "high": 5630.0,
+      "low": 5570.0,
+      "close": 5590.0,
+      "volume": 148700.0,
+      "sma25": 5632.0,
+      "sma75": 5503.87,
+      "sma200": 5023.55,
+      "rsi14": 78.54,
+      "rsi5": 80.11
+    },
+    {
+      "date": "2026-12-01",
+      "open": 5620.0,
+      "high": 5620.0,
+      "low": 5560.0,
+      "close": 5580.0,
+      "volume": 8100.0,
+      "sma25": 5632.0,
+      "sma75": 5506.27,
+      "sma200": 5032.55,
+      "rsi14": 78.54,
+      "rsi5": 80.11
     }
   ],
+  "corporate_events": [],
   "provisional_signal": {
-    "month": "2026-11",
-    "price_date": "2026-11-26",
-    "monthly_rsi14": 74.12,
-    "monthly_rsi_ma5": 78.33,
-    "spread": -4.21,
+    "month": "2026-12",
+    "price_date": "2026-12-01",
+    "monthly_rsi14": 76.22,
+    "monthly_rsi_ma5": 78.04,
+    "spread": -1.82,
     "active": false,
     "status": "DC",
     "changed_from_confirmed": true,
@@ -982,5 +1014,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-11-27T20:35:01.255736+00:00"
+  "provisional_generated_at": "2026-12-01T00:50:27.774112+00:00"
 }

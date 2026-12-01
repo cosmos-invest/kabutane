@@ -2,12 +2,12 @@
   "code": "8522",
   "ticker": "8522.T",
   "name": "名古屋銀行",
-  "generated_at": "2026-11-27T20:34:18.122540+00:00",
-  "price_date": "2026-11-26",
+  "generated_at": "2026-12-01T00:49:35.820684+00:00",
+  "price_date": "2026-12-01",
   "record": {
-    "current_price": 5540.0,
-    "change_from_signal_month_pct": -14.9,
-    "return_since_gc_pct": -14.9
+    "current_price": 5780.0,
+    "change_from_signal_month_pct": -11.21,
+    "return_since_gc_pct": -11.21
   },
   "daily": [
     {
@@ -958,15 +958,54 @@
       "sma200": 6133.2,
       "rsi14": 84.62,
       "rsi5": 87.01
+    },
+    {
+      "date": "2026-11-27",
+      "open": 5550.0,
+      "high": 5870.0,
+      "low": 5550.0,
+      "close": 5790.0,
+      "volume": 179100.0,
+      "sma25": 5763.2,
+      "sma75": 6543.2,
+      "sma200": 6137.7,
+      "rsi14": 84.62,
+      "rsi5": 87.01
+    },
+    {
+      "date": "2026-11-30",
+      "open": 5890.0,
+      "high": 5900.0,
+      "low": 5740.0,
+      "close": 5780.0,
+      "volume": 146200.0,
+      "sma25": 5757.6,
+      "sma75": 6535.2,
+      "sma200": 6142.65,
+      "rsi14": 84.62,
+      "rsi5": 87.01
+    },
+    {
+      "date": "2026-12-01",
+      "open": 5780.0,
+      "high": 5830.0,
+      "low": 5760.0,
+      "close": 5780.0,
+      "volume": 9200.0,
+      "sma25": 5760.0,
+      "sma75": 6526.27,
+      "sma200": 6146.2,
+      "rsi14": 84.62,
+      "rsi5": 87.01
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
-    "month": "2026-11",
-    "price_date": "2026-11-26",
-    "monthly_rsi14": 59.75,
-    "monthly_rsi_ma5": 78.13,
-    "spread": -18.38,
+    "month": "2026-12",
+    "price_date": "2026-12-01",
+    "monthly_rsi14": 62.57,
+    "monthly_rsi_ma5": 73.83,
+    "spread": -11.26,
     "active": false,
     "status": "DC",
     "changed_from_confirmed": true,
@@ -975,5 +1014,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-11-27T20:35:01.255736+00:00"
+  "provisional_generated_at": "2026-12-01T00:50:27.774112+00:00"
 }

@@ -2,12 +2,12 @@
   "code": "3048",
   "ticker": "3048.T",
   "name": "ビックカメラ",
-  "generated_at": "2026-11-27T20:34:18.122540+00:00",
-  "price_date": "2026-11-26",
+  "generated_at": "2026-12-01T00:49:35.820684+00:00",
+  "price_date": "2026-12-01",
   "record": {
-    "current_price": 1846.0,
-    "change_from_signal_month_pct": 5.85,
-    "return_since_gc_pct": 5.85
+    "current_price": 1750.5,
+    "change_from_signal_month_pct": 0.37,
+    "return_since_gc_pct": 0.37
   },
   "daily": [
     {
@@ -958,22 +958,61 @@
       "sma200": 1731.62,
       "rsi14": 56.65,
       "rsi5": 57.13
+    },
+    {
+      "date": "2026-11-27",
+      "open": 1846.0,
+      "high": 1860.0,
+      "low": 1817.5,
+      "close": 1817.5,
+      "volume": 404500.0,
+      "sma25": 1797.58,
+      "sma75": 1751.39,
+      "sma200": 1732.12,
+      "rsi14": 56.65,
+      "rsi5": 57.13
+    },
+    {
+      "date": "2026-11-30",
+      "open": 1817.5,
+      "high": 1817.5,
+      "low": 1764.5,
+      "close": 1764.5,
+      "volume": 716900.0,
+      "sma25": 1799.82,
+      "sma75": 1752.41,
+      "sma200": 1732.37,
+      "rsi14": 56.65,
+      "rsi5": 57.13
+    },
+    {
+      "date": "2026-12-01",
+      "open": 1758.5,
+      "high": 1762.5,
+      "low": 1742.5,
+      "close": 1750.5,
+      "volume": 92000.0,
+      "sma25": 1801.26,
+      "sma75": 1752.95,
+      "sma200": 1732.41,
+      "rsi14": 56.65,
+      "rsi5": 57.13
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
-    "month": "2026-11",
-    "price_date": "2026-11-26",
-    "monthly_rsi14": 61.68,
-    "monthly_rsi_ma5": 58.74,
-    "spread": 2.94,
-    "active": true,
-    "status": "CONTINUE",
-    "changed_from_confirmed": false,
+    "month": "2026-12",
+    "price_date": "2026-12-01",
+    "monthly_rsi14": 57.8,
+    "monthly_rsi_ma5": 57.83,
+    "spread": -0.03,
+    "active": false,
+    "status": "DC",
+    "changed_from_confirmed": true,
     "confirmed_month": "2026-07",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-11-27T20:35:01.255736+00:00"
+  "provisional_generated_at": "2026-12-01T00:50:27.774112+00:00"
 }

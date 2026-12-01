@@ -2,12 +2,12 @@
   "code": "9903",
   "ticker": "9903.T",
   "name": "カンセキ",
-  "generated_at": "2026-11-27T20:34:18.122540+00:00",
-  "price_date": "2026-11-26",
+  "generated_at": "2026-12-01T00:49:35.820684+00:00",
+  "price_date": "2026-12-01",
   "record": {
-    "current_price": 810.0,
-    "change_from_signal_month_pct": -8.89,
-    "return_since_gc_pct": -5.7
+    "current_price": 804.0,
+    "change_from_signal_month_pct": -9.56,
+    "return_since_gc_pct": -6.4
   },
   "daily": [
     {
@@ -958,15 +958,54 @@
       "sma200": 910.83,
       "rsi14": 41.05,
       "rsi5": 41.54
+    },
+    {
+      "date": "2026-11-27",
+      "open": 810.0,
+      "high": 810.0,
+      "low": 799.0,
+      "close": 800.0,
+      "volume": 2700.0,
+      "sma25": 837.88,
+      "sma75": 873.68,
+      "sma200": 910.43,
+      "rsi14": 41.05,
+      "rsi5": 41.54
+    },
+    {
+      "date": "2026-11-30",
+      "open": 803.0,
+      "high": 810.0,
+      "low": 803.0,
+      "close": 804.0,
+      "volume": 1300.0,
+      "sma25": 835.56,
+      "sma75": 872.41,
+      "sma200": 910.04,
+      "rsi14": 41.05,
+      "rsi5": 41.54
+    },
+    {
+      "date": "2026-12-01",
+      "open": 804.0,
+      "high": 804.0,
+      "low": 804.0,
+      "close": 804.0,
+      "volume": 100.0,
+      "sma25": 833.24,
+      "sma75": 871.16,
+      "sma200": 909.66,
+      "rsi14": 41.05,
+      "rsi5": 41.54
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
-    "month": "2026-11",
-    "price_date": "2026-11-26",
-    "monthly_rsi14": 33.85,
-    "monthly_rsi_ma5": 38.45,
-    "spread": -4.59,
+    "month": "2026-12",
+    "price_date": "2026-12-01",
+    "monthly_rsi14": 33.46,
+    "monthly_rsi_ma5": 37.27,
+    "spread": -3.81,
     "active": false,
     "status": "DC",
     "changed_from_confirmed": true,
@@ -975,5 +1014,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-11-27T20:35:01.255736+00:00"
+  "provisional_generated_at": "2026-12-01T00:50:27.774112+00:00"
 }

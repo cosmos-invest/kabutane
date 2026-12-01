@@ -2,12 +2,12 @@
   "code": "7512",
   "ticker": "7512.T",
   "name": "イオン北海道",
-  "generated_at": "2026-11-27T20:34:18.122540+00:00",
-  "price_date": "2026-11-26",
+  "generated_at": "2026-12-01T00:49:35.820684+00:00",
+  "price_date": "2026-12-01",
   "record": {
-    "current_price": 843.0,
-    "change_from_signal_month_pct": -0.35,
-    "return_since_gc_pct": -0.35
+    "current_price": 817.0,
+    "change_from_signal_month_pct": -3.43,
+    "return_since_gc_pct": -3.43
   },
   "daily": [
     {
@@ -958,22 +958,61 @@
       "sma200": 857.18,
       "rsi14": 42.19,
       "rsi5": 42.42
+    },
+    {
+      "date": "2026-11-27",
+      "open": 844.0,
+      "high": 850.0,
+      "low": 833.0,
+      "close": 833.0,
+      "volume": 133600.0,
+      "sma25": 821.84,
+      "sma75": 840.91,
+      "sma200": 856.66,
+      "rsi14": 42.19,
+      "rsi5": 42.42
+    },
+    {
+      "date": "2026-11-30",
+      "open": 833.0,
+      "high": 834.0,
+      "low": 814.0,
+      "close": 814.0,
+      "volume": 417300.0,
+      "sma25": 821.76,
+      "sma75": 840.87,
+      "sma200": 856.09,
+      "rsi14": 42.19,
+      "rsi5": 42.42
+    },
+    {
+      "date": "2026-12-01",
+      "open": 814.0,
+      "high": 819.0,
+      "low": 811.0,
+      "close": 817.0,
+      "volume": 38600.0,
+      "sma25": 821.64,
+      "sma75": 840.75,
+      "sma200": 855.48,
+      "rsi14": 42.19,
+      "rsi5": 42.42
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
-    "month": "2026-11",
-    "price_date": "2026-11-26",
-    "monthly_rsi14": 46.21,
-    "monthly_rsi_ma5": 45.16,
-    "spread": 1.06,
-    "active": true,
-    "status": "CONTINUE",
-    "changed_from_confirmed": false,
+    "month": "2026-12",
+    "price_date": "2026-12-01",
+    "monthly_rsi14": 41.56,
+    "monthly_rsi_ma5": 43.49,
+    "spread": -1.92,
+    "active": false,
+    "status": "DC",
+    "changed_from_confirmed": true,
     "confirmed_month": "2026-07",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-11-27T20:35:01.255736+00:00"
+  "provisional_generated_at": "2026-12-01T00:50:27.774112+00:00"
 }

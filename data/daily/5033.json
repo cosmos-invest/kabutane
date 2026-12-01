@@ -2,12 +2,12 @@
   "code": "5033",
   "ticker": "5033.T",
   "name": "ヌーラボ",
-  "generated_at": "2026-11-27T20:34:18.122540+00:00",
-  "price_date": "2026-11-26",
+  "generated_at": "2026-12-01T00:49:35.820684+00:00",
+  "price_date": "2026-12-01",
   "record": {
-    "current_price": 1230.0,
-    "change_from_signal_month_pct": 44.88,
-    "return_since_gc_pct": 64.44
+    "current_price": 1180.0,
+    "change_from_signal_month_pct": 38.99,
+    "return_since_gc_pct": 57.75
   },
   "daily": [
     {
@@ -958,22 +958,61 @@
       "sma200": 906.01,
       "rsi14": 46.46,
       "rsi5": 49.84
+    },
+    {
+      "date": "2026-11-27",
+      "open": 1250.0,
+      "high": 1274.0,
+      "low": 1221.0,
+      "close": 1250.0,
+      "volume": 31500.0,
+      "sma25": 1200.6,
+      "sma75": 1132.03,
+      "sma200": 908.6,
+      "rsi14": 46.46,
+      "rsi5": 49.84
+    },
+    {
+      "date": "2026-11-30",
+      "open": 1250.0,
+      "high": 1250.0,
+      "low": 1215.0,
+      "close": 1215.0,
+      "volume": 8000.0,
+      "sma25": 1198.68,
+      "sma75": 1137.24,
+      "sma200": 911.01,
+      "rsi14": 46.46,
+      "rsi5": 49.84
+    },
+    {
+      "date": "2026-12-01",
+      "open": 1237.0,
+      "high": 1237.0,
+      "low": 1164.0,
+      "close": 1180.0,
+      "volume": 18100.0,
+      "sma25": 1195.88,
+      "sma75": 1142.11,
+      "sma200": 913.2,
+      "rsi14": 46.46,
+      "rsi5": 49.84
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
-    "month": "2026-11",
-    "price_date": "2026-11-26",
-    "monthly_rsi14": 63.2,
-    "monthly_rsi_ma5": 59.17,
-    "spread": 4.03,
-    "active": true,
-    "status": "CONTINUE",
-    "changed_from_confirmed": false,
+    "month": "2026-12",
+    "price_date": "2026-12-01",
+    "monthly_rsi14": 60.69,
+    "monthly_rsi_ma5": 61.05,
+    "spread": -0.37,
+    "active": false,
+    "status": "DC",
+    "changed_from_confirmed": true,
     "confirmed_month": "2026-07",
     "confirmed_status": "CONTINUE",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-11-27T20:35:01.255736+00:00"
+  "provisional_generated_at": "2026-12-01T00:50:27.774112+00:00"
 }

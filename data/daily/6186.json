@@ -2,12 +2,12 @@
   "code": "6186",
   "ticker": "6186.T",
   "name": "一蔵",
-  "generated_at": "2026-11-27T20:34:18.122540+00:00",
-  "price_date": "2026-11-26",
+  "generated_at": "2026-12-01T00:49:35.820684+00:00",
+  "price_date": "2026-12-01",
   "record": {
-    "current_price": 365.0,
-    "change_from_signal_month_pct": -4.95,
-    "return_since_gc_pct": -3.44
+    "current_price": 362.0,
+    "change_from_signal_month_pct": -5.73,
+    "return_since_gc_pct": -4.23
   },
   "daily": [
     {
@@ -958,15 +958,54 @@
       "sma200": 377.55,
       "rsi14": 37.12,
       "rsi5": 39.78
+    },
+    {
+      "date": "2026-11-27",
+      "open": 361.0,
+      "high": 367.0,
+      "low": 360.0,
+      "close": 361.0,
+      "volume": 10800.0,
+      "sma25": 371.24,
+      "sma75": 375.51,
+      "sma200": 377.41,
+      "rsi14": 37.12,
+      "rsi5": 39.78
+    },
+    {
+      "date": "2026-11-30",
+      "open": 361.0,
+      "high": 363.0,
+      "low": 360.0,
+      "close": 362.0,
+      "volume": 5500.0,
+      "sma25": 370.76,
+      "sma75": 375.25,
+      "sma200": 377.24,
+      "rsi14": 37.12,
+      "rsi5": 39.78
+    },
+    {
+      "date": "2026-12-01",
+      "open": 362.0,
+      "high": 362.0,
+      "low": 362.0,
+      "close": 362.0,
+      "volume": 200.0,
+      "sma25": 370.36,
+      "sma75": 374.97,
+      "sma200": 377.12,
+      "rsi14": 37.12,
+      "rsi5": 39.78
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
-    "month": "2026-11",
-    "price_date": "2026-11-26",
-    "monthly_rsi14": 32.99,
-    "monthly_rsi_ma5": 35.67,
-    "spread": -2.68,
+    "month": "2026-12",
+    "price_date": "2026-12-01",
+    "monthly_rsi14": 32.28,
+    "monthly_rsi_ma5": 34.43,
+    "spread": -2.15,
     "active": false,
     "status": "DC",
     "changed_from_confirmed": true,
@@ -975,5 +1014,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-11-27T20:35:01.255736+00:00"
+  "provisional_generated_at": "2026-12-01T00:50:27.774112+00:00"
 }

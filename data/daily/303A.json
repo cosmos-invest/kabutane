@@ -2,12 +2,12 @@
   "code": "303A",
   "ticker": "303A.T",
   "name": "ｖｉｓｕｍｏ",
-  "generated_at": "2026-11-27T20:34:18.122540+00:00",
-  "price_date": "2026-11-26",
+  "generated_at": "2026-12-01T00:49:35.820684+00:00",
+  "price_date": "2026-12-01",
   "record": {
-    "current_price": 597.0,
-    "change_from_signal_month_pct": 2.58,
-    "return_since_gc_pct": 2.58
+    "current_price": 553.0,
+    "change_from_signal_month_pct": -4.98,
+    "return_since_gc_pct": -4.98
   },
   "daily": [
     {
@@ -958,22 +958,61 @@
       "sma200": 665.24,
       "rsi14": 8.42,
       "rsi5": 10.15
+    },
+    {
+      "date": "2026-11-27",
+      "open": 587.0,
+      "high": 655.0,
+      "low": 587.0,
+      "close": 650.0,
+      "volume": 63000.0,
+      "sma25": 571.8,
+      "sma75": 590.09,
+      "sma200": 663.92,
+      "rsi14": 8.42,
+      "rsi5": 10.15
+    },
+    {
+      "date": "2026-11-30",
+      "open": 640.0,
+      "high": 750.0,
+      "low": 554.0,
+      "close": 554.0,
+      "volume": 354500.0,
+      "sma25": 570.52,
+      "sma75": 589.13,
+      "sma200": 662.21,
+      "rsi14": 8.42,
+      "rsi5": 10.15
+    },
+    {
+      "date": "2026-12-01",
+      "open": 554.0,
+      "high": 554.0,
+      "low": 543.0,
+      "close": 553.0,
+      "volume": 18100.0,
+      "sma25": 569.12,
+      "sma75": 588.25,
+      "sma200": 660.39,
+      "rsi14": 8.42,
+      "rsi5": 10.15
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
-    "month": "2026-11",
-    "price_date": "2026-11-26",
-    "monthly_rsi14": 12.48,
-    "monthly_rsi_ma5": 11.64,
-    "spread": 0.84,
-    "active": true,
-    "status": "CONTINUE",
-    "changed_from_confirmed": false,
+    "month": "2026-12",
+    "price_date": "2026-12-01",
+    "monthly_rsi14": 11.45,
+    "monthly_rsi_ma5": 11.69,
+    "spread": -0.24,
+    "active": false,
+    "status": "DC",
+    "changed_from_confirmed": true,
     "confirmed_month": "2026-07",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-11-27T20:35:01.255736+00:00"
+  "provisional_generated_at": "2026-12-01T00:50:27.774112+00:00"
 }

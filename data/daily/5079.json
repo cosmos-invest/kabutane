@@ -2,12 +2,12 @@
   "code": "5079",
   "ticker": "5079.T",
   "name": "ノバック",
-  "generated_at": "2026-11-27T20:34:18.122540+00:00",
-  "price_date": "2026-11-26",
+  "generated_at": "2026-12-01T00:49:35.820684+00:00",
+  "price_date": "2026-12-01",
   "record": {
-    "current_price": 2319.0,
-    "change_from_signal_month_pct": -11.32,
-    "return_since_gc_pct": -11.32
+    "current_price": 2283.0,
+    "change_from_signal_month_pct": -12.7,
+    "return_since_gc_pct": -12.7
   },
   "daily": [
     {
@@ -958,22 +958,54 @@
       "sma200": 2614.39,
       "rsi14": 46.27,
       "rsi5": 47.24
-    }
-  ],
-  "corporate_events": [
+    },
     {
-      "date": "2026-10-29",
-      "type": "DIVIDEND",
-      "label": "配当",
-      "detail": "1株 60円"
+      "date": "2026-11-27",
+      "open": 2319.0,
+      "high": 2340.0,
+      "low": 2319.0,
+      "close": 2319.0,
+      "volume": 4000.0,
+      "sma25": 2365.28,
+      "sma75": 2517.55,
+      "sma200": 2611.99,
+      "rsi14": 46.27,
+      "rsi5": 47.24
+    },
+    {
+      "date": "2026-11-30",
+      "open": 2319.0,
+      "high": 2320.0,
+      "low": 2284.0,
+      "close": 2303.0,
+      "volume": 12000.0,
+      "sma25": 2355.0,
+      "sma75": 2514.12,
+      "sma200": 2609.51,
+      "rsi14": 46.27,
+      "rsi5": 47.24
+    },
+    {
+      "date": "2026-12-01",
+      "open": 2285.0,
+      "high": 2285.0,
+      "low": 2283.0,
+      "close": 2283.0,
+      "volume": 400.0,
+      "sma25": 2345.28,
+      "sma75": 2510.31,
+      "sma200": 2606.82,
+      "rsi14": 46.27,
+      "rsi5": 47.24
     }
   ],
+  "corporate_events": [],
   "provisional_signal": {
-    "month": "2026-11",
-    "price_date": "2026-11-26",
-    "monthly_rsi14": 39.85,
-    "monthly_rsi_ma5": 44.29,
-    "spread": -4.44,
+    "month": "2026-12",
+    "price_date": "2026-12-01",
+    "monthly_rsi14": 39.08,
+    "monthly_rsi_ma5": 42.71,
+    "spread": -3.64,
     "active": false,
     "status": "DC",
     "changed_from_confirmed": true,
@@ -982,5 +1014,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-11-27T20:35:01.255736+00:00"
+  "provisional_generated_at": "2026-12-01T00:50:27.774112+00:00"
 }

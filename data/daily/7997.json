@@ -2,12 +2,12 @@
   "code": "7997",
   "ticker": "7997.T",
   "name": "くろがね工作所",
-  "generated_at": "2026-11-27T20:34:18.122540+00:00",
-  "price_date": "2026-11-26",
+  "generated_at": "2026-12-01T00:49:35.820684+00:00",
+  "price_date": "2026-12-01",
   "record": {
-    "current_price": 1175.0,
-    "change_from_signal_month_pct": 11.16,
-    "return_since_gc_pct": 20.64
+    "current_price": 965.0,
+    "change_from_signal_month_pct": -8.7,
+    "return_since_gc_pct": -0.92
   },
   "daily": [
     {
@@ -958,6 +958,45 @@
       "sma200": 1041.09,
       "rsi14": 56.98,
       "rsi5": 60.47
+    },
+    {
+      "date": "2026-11-27",
+      "open": 970.0,
+      "high": 1022.0,
+      "low": 956.0,
+      "close": 985.0,
+      "volume": 105700.0,
+      "sma25": 1186.12,
+      "sma75": 1130.83,
+      "sma200": 1041.28,
+      "rsi14": 56.98,
+      "rsi5": 60.47
+    },
+    {
+      "date": "2026-11-30",
+      "open": 960.0,
+      "high": 999.0,
+      "low": 960.0,
+      "close": 986.0,
+      "volume": 30100.0,
+      "sma25": 1178.64,
+      "sma75": 1130.05,
+      "sma200": 1041.49,
+      "rsi14": 56.98,
+      "rsi5": 60.47
+    },
+    {
+      "date": "2026-12-01",
+      "open": 983.0,
+      "high": 983.0,
+      "low": 965.0,
+      "close": 965.0,
+      "volume": 7200.0,
+      "sma25": 1170.4,
+      "sma75": 1129.04,
+      "sma200": 1041.62,
+      "rsi14": 56.98,
+      "rsi5": 60.47
     }
   ],
   "corporate_events": [
@@ -969,18 +1008,18 @@
     }
   ],
   "provisional_signal": {
-    "month": "2026-11",
-    "price_date": "2026-11-26",
-    "monthly_rsi14": 64.68,
-    "monthly_rsi_ma5": 63.22,
-    "spread": 1.46,
-    "active": true,
-    "status": "CONTINUE",
-    "changed_from_confirmed": false,
+    "month": "2026-12",
+    "price_date": "2026-12-01",
+    "monthly_rsi14": 49.98,
+    "monthly_rsi_ma5": 58.61,
+    "spread": -8.63,
+    "active": false,
+    "status": "DC",
+    "changed_from_confirmed": true,
     "confirmed_month": "2026-07",
     "confirmed_status": "CONTINUE",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-11-27T20:35:01.255736+00:00"
+  "provisional_generated_at": "2026-12-01T00:50:27.774112+00:00"
 }

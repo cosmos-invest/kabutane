@@ -2,12 +2,12 @@
   "code": "1383",
   "ticker": "1383.T",
   "name": "ベルグアース",
-  "generated_at": "2026-11-27T20:34:18.122540+00:00",
-  "price_date": "2026-11-26",
+  "generated_at": "2026-12-01T00:49:35.820684+00:00",
+  "price_date": "2026-11-30",
   "record": {
-    "current_price": 3080.0,
-    "change_from_signal_month_pct": 1.99,
-    "return_since_gc_pct": 1.99
+    "current_price": 3140.0,
+    "change_from_signal_month_pct": 3.97,
+    "return_since_gc_pct": 3.97
   },
   "daily": [
     {
@@ -958,22 +958,41 @@
       "sma200": 3055.45,
       "rsi14": 46.51,
       "rsi5": 48.78
-    }
-  ],
-  "corporate_events": [
+    },
     {
-      "date": "2026-10-29",
-      "type": "DIVIDEND",
-      "label": "配当",
-      "detail": "1株 10円"
+      "date": "2026-11-27",
+      "open": 3080.0,
+      "high": 3130.0,
+      "low": 3080.0,
+      "close": 3120.0,
+      "volume": 1600.0,
+      "sma25": 3063.4,
+      "sma75": 3036.77,
+      "sma200": 3055.02,
+      "rsi14": 46.51,
+      "rsi5": 48.78
+    },
+    {
+      "date": "2026-11-30",
+      "open": 3105.0,
+      "high": 3145.0,
+      "low": 3100.0,
+      "close": 3140.0,
+      "volume": 1900.0,
+      "sma25": 3065.4,
+      "sma75": 3038.37,
+      "sma200": 3054.7,
+      "rsi14": 46.51,
+      "rsi5": 48.78
     }
   ],
+  "corporate_events": [],
   "provisional_signal": {
     "month": "2026-11",
-    "price_date": "2026-11-26",
-    "monthly_rsi14": 51.15,
-    "monthly_rsi_ma5": 48.94,
-    "spread": 2.21,
+    "price_date": "2026-11-30",
+    "monthly_rsi14": 53.67,
+    "monthly_rsi_ma5": 49.45,
+    "spread": 4.22,
     "active": true,
     "status": "CONTINUE",
     "changed_from_confirmed": false,
@@ -982,5 +1001,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-11-27T20:35:01.255736+00:00"
+  "provisional_generated_at": "2026-12-01T00:50:27.774112+00:00"
 }

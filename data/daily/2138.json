@@ -2,12 +2,12 @@
   "code": "2138",
   "ticker": "2138.T",
   "name": "クルーズ",
-  "generated_at": "2026-11-27T20:34:18.122540+00:00",
-  "price_date": "2026-11-26",
+  "generated_at": "2026-12-01T00:49:35.820684+00:00",
+  "price_date": "2026-12-01",
   "record": {
-    "current_price": 430.0,
-    "change_from_signal_month_pct": -6.11,
-    "return_since_gc_pct": -6.11
+    "current_price": 549.0,
+    "change_from_signal_month_pct": 19.87,
+    "return_since_gc_pct": 19.87
   },
   "daily": [
     {
@@ -958,22 +958,61 @@
       "sma200": 481.26,
       "rsi14": 37.24,
       "rsi5": 39.25
+    },
+    {
+      "date": "2026-11-27",
+      "open": 510.0,
+      "high": 510.0,
+      "low": 475.0,
+      "close": 500.0,
+      "volume": 1160500.0,
+      "sma25": 446.24,
+      "sma75": 440.92,
+      "sma200": 480.82,
+      "rsi14": 37.24,
+      "rsi5": 39.25
+    },
+    {
+      "date": "2026-11-30",
+      "open": 496.0,
+      "high": 535.0,
+      "low": 477.0,
+      "close": 535.0,
+      "volume": 439000.0,
+      "sma25": 450.36,
+      "sma75": 442.01,
+      "sma200": 480.53,
+      "rsi14": 37.24,
+      "rsi5": 39.25
+    },
+    {
+      "date": "2026-12-01",
+      "open": 543.0,
+      "high": 573.0,
+      "low": 538.0,
+      "close": 549.0,
+      "volume": 227800.0,
+      "sma25": 454.32,
+      "sma75": 443.27,
+      "sma200": 480.33,
+      "rsi14": 37.24,
+      "rsi5": 39.25
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
-    "month": "2026-11",
-    "price_date": "2026-11-26",
-    "monthly_rsi14": 33.45,
-    "monthly_rsi_ma5": 33.65,
-    "spread": -0.2,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "month": "2026-12",
+    "price_date": "2026-12-01",
+    "monthly_rsi14": 45.32,
+    "monthly_rsi_ma5": 37.96,
+    "spread": 7.36,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-07",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-11-27T20:35:01.255736+00:00"
+  "provisional_generated_at": "2026-12-01T00:50:27.774112+00:00"
 }

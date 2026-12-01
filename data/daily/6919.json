@@ -2,12 +2,12 @@
   "code": "6919",
   "ticker": "6919.T",
   "name": "ケル",
-  "generated_at": "2026-11-27T20:34:18.122540+00:00",
-  "price_date": "2026-11-26",
+  "generated_at": "2026-12-01T00:49:35.820684+00:00",
+  "price_date": "2026-12-01",
   "record": {
-    "current_price": 1412.0,
-    "change_from_signal_month_pct": -0.35,
-    "return_since_gc_pct": -0.35
+    "current_price": 1442.0,
+    "change_from_signal_month_pct": 1.76,
+    "return_since_gc_pct": 1.76
   },
   "daily": [
     {
@@ -958,15 +958,54 @@
       "sma200": 1430.21,
       "rsi14": 45.73,
       "rsi5": 46.82
+    },
+    {
+      "date": "2026-11-27",
+      "open": 1410.0,
+      "high": 1436.0,
+      "low": 1410.0,
+      "close": 1431.0,
+      "volume": 8500.0,
+      "sma25": 1417.32,
+      "sma75": 1420.17,
+      "sma200": 1429.77,
+      "rsi14": 45.73,
+      "rsi5": 46.82
+    },
+    {
+      "date": "2026-11-30",
+      "open": 1432.0,
+      "high": 1445.0,
+      "low": 1432.0,
+      "close": 1440.0,
+      "volume": 2800.0,
+      "sma25": 1418.92,
+      "sma75": 1420.92,
+      "sma200": 1429.33,
+      "rsi14": 45.73,
+      "rsi5": 46.82
+    },
+    {
+      "date": "2026-12-01",
+      "open": 1441.0,
+      "high": 1443.0,
+      "low": 1441.0,
+      "close": 1442.0,
+      "volume": 300.0,
+      "sma25": 1421.08,
+      "sma75": 1421.27,
+      "sma200": 1428.9,
+      "rsi14": 45.73,
+      "rsi5": 46.82
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
-    "month": "2026-11",
-    "price_date": "2026-11-26",
-    "monthly_rsi14": 44.4,
-    "monthly_rsi_ma5": 44.24,
-    "spread": 0.16,
+    "month": "2026-12",
+    "price_date": "2026-12-01",
+    "monthly_rsi14": 46.59,
+    "monthly_rsi_ma5": 45.18,
+    "spread": 1.41,
     "active": true,
     "status": "CONTINUE",
     "changed_from_confirmed": false,
@@ -975,5 +1014,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-11-27T20:35:01.255736+00:00"
+  "provisional_generated_at": "2026-12-01T00:50:27.774112+00:00"
 }

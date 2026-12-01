@@ -2,12 +2,12 @@
   "code": "1795",
   "ticker": "1795.T",
   "name": "マサル",
-  "generated_at": "2026-11-27T20:34:18.122540+00:00",
-  "price_date": "2026-11-26",
+  "generated_at": "2026-12-01T00:49:35.820684+00:00",
+  "price_date": "2026-11-30",
   "record": {
-    "current_price": 5180.0,
-    "change_from_signal_month_pct": -5.82,
-    "return_since_gc_pct": 7.69
+    "current_price": 5200.0,
+    "change_from_signal_month_pct": -5.45,
+    "return_since_gc_pct": 8.11
   },
   "daily": [
     {
@@ -958,15 +958,41 @@
       "sma200": 5087.7,
       "rsi14": 73.27,
       "rsi5": 81.96
+    },
+    {
+      "date": "2026-11-27",
+      "open": 5100.0,
+      "high": 5110.0,
+      "low": 5100.0,
+      "close": 5110.0,
+      "volume": 400.0,
+      "sma25": 5387.2,
+      "sma75": 5522.67,
+      "sma200": 5089.7,
+      "rsi14": 73.27,
+      "rsi5": 81.96
+    },
+    {
+      "date": "2026-11-30",
+      "open": 5110.0,
+      "high": 5210.0,
+      "low": 5110.0,
+      "close": 5200.0,
+      "volume": 600.0,
+      "sma25": 5375.2,
+      "sma75": 5518.0,
+      "sma200": 5092.15,
+      "rsi14": 73.27,
+      "rsi5": 81.96
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-11",
-    "price_date": "2026-11-26",
-    "monthly_rsi14": 65.64,
-    "monthly_rsi_ma5": 76.82,
-    "spread": -11.17,
+    "price_date": "2026-11-30",
+    "monthly_rsi14": 66.31,
+    "monthly_rsi_ma5": 76.95,
+    "spread": -10.64,
     "active": false,
     "status": "DC",
     "changed_from_confirmed": true,
@@ -975,5 +1001,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-11-27T20:35:01.255736+00:00"
+  "provisional_generated_at": "2026-12-01T00:50:27.774112+00:00"
 }

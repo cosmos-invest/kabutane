@@ -2,12 +2,12 @@
   "code": "4912",
   "ticker": "4912.T",
   "name": "ライオン",
-  "generated_at": "2026-11-27T20:34:18.122540+00:00",
-  "price_date": "2026-11-26",
+  "generated_at": "2026-12-01T00:49:35.820684+00:00",
+  "price_date": "2026-12-01",
   "record": {
-    "current_price": 2315.5,
-    "change_from_signal_month_pct": 35.57,
-    "return_since_gc_pct": 35.05
+    "current_price": 2240.0,
+    "change_from_signal_month_pct": 31.15,
+    "return_since_gc_pct": 30.65
   },
   "daily": [
     {
@@ -958,15 +958,54 @@
       "sma200": 1749.94,
       "rsi14": 52.19,
       "rsi5": 54.65
+    },
+    {
+      "date": "2026-11-27",
+      "open": 2315.5,
+      "high": 2332.0,
+      "low": 2256.0,
+      "close": 2259.0,
+      "volume": 2257000.0,
+      "sma25": 2057.62,
+      "sma75": 1894.31,
+      "sma200": 1752.95,
+      "rsi14": 52.19,
+      "rsi5": 54.65
+    },
+    {
+      "date": "2026-11-30",
+      "open": 2270.0,
+      "high": 2275.0,
+      "low": 2230.0,
+      "close": 2245.5,
+      "volume": 2558500.0,
+      "sma25": 2074.2,
+      "sma75": 1901.02,
+      "sma200": 1755.8,
+      "rsi14": 52.19,
+      "rsi5": 54.65
+    },
+    {
+      "date": "2026-12-01",
+      "open": 2211.5,
+      "high": 2251.0,
+      "low": 2195.5,
+      "close": 2240.0,
+      "volume": 250800.0,
+      "sma25": 2090.04,
+      "sma75": 1906.92,
+      "sma200": 1758.59,
+      "rsi14": 52.19,
+      "rsi5": 54.65
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
-    "month": "2026-11",
-    "price_date": "2026-11-26",
-    "monthly_rsi14": 69.15,
-    "monthly_rsi_ma5": 58.67,
-    "spread": 10.48,
+    "month": "2026-12",
+    "price_date": "2026-12-01",
+    "monthly_rsi14": 67.56,
+    "monthly_rsi_ma5": 61.21,
+    "spread": 6.35,
     "active": true,
     "status": "CONTINUE",
     "changed_from_confirmed": false,
@@ -975,5 +1014,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-11-27T20:35:01.255736+00:00"
+  "provisional_generated_at": "2026-12-01T00:50:27.774112+00:00"
 }

@@ -2,12 +2,12 @@
   "code": "3097",
   "ticker": "3097.T",
   "name": "物語コーポレーション",
-  "generated_at": "2026-11-27T20:34:18.122540+00:00",
-  "price_date": "2026-11-26",
+  "generated_at": "2026-12-01T00:49:35.820684+00:00",
+  "price_date": "2026-12-01",
   "record": {
-    "current_price": 6000.0,
-    "change_from_signal_month_pct": 9.49,
-    "return_since_gc_pct": 9.49
+    "current_price": 5720.0,
+    "change_from_signal_month_pct": 4.38,
+    "return_since_gc_pct": 4.38
   },
   "daily": [
     {
@@ -958,22 +958,61 @@
       "sma200": 5134.45,
       "rsi14": 59.21,
       "rsi5": 63.77
+    },
+    {
+      "date": "2026-11-27",
+      "open": 6000.0,
+      "high": 6040.0,
+      "low": 5800.0,
+      "close": 5800.0,
+      "volume": 220600.0,
+      "sma25": 6096.0,
+      "sma75": 5760.53,
+      "sma200": 5142.68,
+      "rsi14": 59.21,
+      "rsi5": 63.77
+    },
+    {
+      "date": "2026-11-30",
+      "open": 5820.0,
+      "high": 5840.0,
+      "low": 5760.0,
+      "close": 5760.0,
+      "volume": 194400.0,
+      "sma25": 6089.2,
+      "sma75": 5764.93,
+      "sma200": 5150.6,
+      "rsi14": 59.21,
+      "rsi5": 63.77
+    },
+    {
+      "date": "2026-12-01",
+      "open": 5760.0,
+      "high": 5780.0,
+      "low": 5680.0,
+      "close": 5720.0,
+      "volume": 63800.0,
+      "sma25": 6077.2,
+      "sma75": 5767.73,
+      "sma200": 5158.3,
+      "rsi14": 59.21,
+      "rsi5": 63.77
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
-    "month": "2026-11",
-    "price_date": "2026-11-26",
-    "monthly_rsi14": 63.21,
-    "monthly_rsi_ma5": 61.93,
-    "spread": 1.28,
-    "active": true,
-    "status": "CONTINUE",
-    "changed_from_confirmed": false,
+    "month": "2026-12",
+    "price_date": "2026-12-01",
+    "monthly_rsi14": 59.85,
+    "monthly_rsi_ma5": 61.18,
+    "spread": -1.33,
+    "active": false,
+    "status": "DC",
+    "changed_from_confirmed": true,
     "confirmed_month": "2026-07",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-11-27T20:35:01.255736+00:00"
+  "provisional_generated_at": "2026-12-01T00:50:27.774112+00:00"
 }

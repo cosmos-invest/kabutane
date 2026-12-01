@@ -2,12 +2,12 @@
   "code": "3092",
   "ticker": "3092.T",
   "name": "ＺＯＺＯ",
-  "generated_at": "2026-11-27T20:34:18.122540+00:00",
-  "price_date": "2026-11-26",
+  "generated_at": "2026-12-01T00:49:35.820684+00:00",
+  "price_date": "2026-12-01",
   "record": {
-    "current_price": 1245.5,
-    "change_from_signal_month_pct": 8.97,
-    "return_since_gc_pct": 8.4
+    "current_price": 1193.5,
+    "change_from_signal_month_pct": 4.42,
+    "return_since_gc_pct": 3.87
   },
   "daily": [
     {
@@ -958,15 +958,54 @@
       "sma200": 1126.8,
       "rsi14": 38.42,
       "rsi5": 43.12
+    },
+    {
+      "date": "2026-11-27",
+      "open": 1245.5,
+      "high": 1262.5,
+      "low": 1234.5,
+      "close": 1236.5,
+      "volume": 2778100.0,
+      "sma25": 1191.48,
+      "sma75": 1157.86,
+      "sma200": 1126.61,
+      "rsi14": 38.42,
+      "rsi5": 43.12
+    },
+    {
+      "date": "2026-11-30",
+      "open": 1236.5,
+      "high": 1240.0,
+      "low": 1204.5,
+      "close": 1210.0,
+      "volume": 2731500.0,
+      "sma25": 1190.74,
+      "sma75": 1158.68,
+      "sma200": 1126.86,
+      "rsi14": 38.42,
+      "rsi5": 43.12
+    },
+    {
+      "date": "2026-12-01",
+      "open": 1201.0,
+      "high": 1201.0,
+      "low": 1188.0,
+      "close": 1193.5,
+      "volume": 598000.0,
+      "sma25": 1188.06,
+      "sma75": 1159.27,
+      "sma200": 1127.14,
+      "rsi14": 38.42,
+      "rsi5": 43.12
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
-    "month": "2026-11",
-    "price_date": "2026-11-26",
-    "monthly_rsi14": 52.19,
-    "monthly_rsi_ma5": 46.65,
-    "spread": 5.54,
+    "month": "2026-12",
+    "price_date": "2026-12-01",
+    "monthly_rsi14": 49.35,
+    "monthly_rsi_ma5": 47.04,
+    "spread": 2.31,
     "active": true,
     "status": "CONTINUE",
     "changed_from_confirmed": false,
@@ -975,5 +1014,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-11-27T20:35:01.255736+00:00"
+  "provisional_generated_at": "2026-12-01T00:50:27.774112+00:00"
 }

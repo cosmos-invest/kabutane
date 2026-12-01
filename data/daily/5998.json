@@ -2,12 +2,12 @@
   "code": "5998",
   "ticker": "5998.T",
   "name": "アドバネクス",
-  "generated_at": "2026-11-27T20:34:18.122540+00:00",
-  "price_date": "2026-11-26",
+  "generated_at": "2026-12-01T00:49:35.820684+00:00",
+  "price_date": "2026-12-01",
   "record": {
-    "current_price": 2751.0,
-    "change_from_signal_month_pct": 4.05,
-    "return_since_gc_pct": -5.72
+    "current_price": 2991.0,
+    "change_from_signal_month_pct": 13.12,
+    "return_since_gc_pct": 2.5
   },
   "daily": [
     {
@@ -958,22 +958,61 @@
       "sma200": 2438.83,
       "rsi14": 63.66,
       "rsi5": 65.09
+    },
+    {
+      "date": "2026-11-27",
+      "open": 2704.0,
+      "high": 2840.0,
+      "low": 2704.0,
+      "close": 2791.0,
+      "volume": 15600.0,
+      "sma25": 2747.84,
+      "sma75": 2740.23,
+      "sma200": 2443.26,
+      "rsi14": 63.66,
+      "rsi5": 65.09
+    },
+    {
+      "date": "2026-11-30",
+      "open": 2826.0,
+      "high": 2998.0,
+      "low": 2826.0,
+      "close": 2991.0,
+      "volume": 9400.0,
+      "sma25": 2758.88,
+      "sma75": 2742.67,
+      "sma200": 2448.59,
+      "rsi14": 63.66,
+      "rsi5": 65.09
+    },
+    {
+      "date": "2026-12-01",
+      "open": 3000.0,
+      "high": 3000.0,
+      "low": 2991.0,
+      "close": 2991.0,
+      "volume": 700.0,
+      "sma25": 2775.8,
+      "sma75": 2744.64,
+      "sma200": 2453.89,
+      "rsi14": 63.66,
+      "rsi5": 65.09
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
-    "month": "2026-11",
-    "price_date": "2026-11-26",
-    "monthly_rsi14": 63.95,
-    "monthly_rsi_ma5": 65.46,
-    "spread": -1.51,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "month": "2026-12",
+    "price_date": "2026-12-01",
+    "monthly_rsi14": 66.46,
+    "monthly_rsi_ma5": 66.2,
+    "spread": 0.27,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-07",
     "confirmed_status": "CONTINUE",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-11-27T20:35:01.255736+00:00"
+  "provisional_generated_at": "2026-12-01T00:50:27.774112+00:00"
 }

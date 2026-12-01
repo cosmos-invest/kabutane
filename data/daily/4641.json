@@ -2,12 +2,12 @@
   "code": "4641",
   "ticker": "4641.T",
   "name": "アルプス技研",
-  "generated_at": "2026-11-27T20:34:18.122540+00:00",
-  "price_date": "2026-11-26",
+  "generated_at": "2026-12-01T00:49:35.820684+00:00",
+  "price_date": "2026-12-01",
   "record": {
-    "current_price": 880.0,
-    "change_from_signal_month_pct": 6.67,
-    "return_since_gc_pct": 6.67
+    "current_price": 861.0,
+    "change_from_signal_month_pct": 4.36,
+    "return_since_gc_pct": 4.36
   },
   "daily": [
     {
@@ -958,22 +958,61 @@
       "sma200": 845.25,
       "rsi14": 43.38,
       "rsi5": 46.11
+    },
+    {
+      "date": "2026-11-27",
+      "open": 880.0,
+      "high": 883.0,
+      "low": 871.0,
+      "close": 871.0,
+      "volume": 94200.0,
+      "sma25": 884.56,
+      "sma75": 869.8,
+      "sma200": 845.23,
+      "rsi14": 43.38,
+      "rsi5": 46.11
+    },
+    {
+      "date": "2026-11-30",
+      "open": 873.0,
+      "high": 876.0,
+      "low": 858.0,
+      "close": 862.0,
+      "volume": 92300.0,
+      "sma25": 883.08,
+      "sma75": 870.57,
+      "sma200": 845.17,
+      "rsi14": 43.38,
+      "rsi5": 46.11
+    },
+    {
+      "date": "2026-12-01",
+      "open": 857.0,
+      "high": 861.0,
+      "low": 851.0,
+      "close": 861.0,
+      "volume": 24000.0,
+      "sma25": 881.48,
+      "sma75": 871.52,
+      "sma200": 845.11,
+      "rsi14": 43.38,
+      "rsi5": 46.11
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
-    "month": "2026-11",
-    "price_date": "2026-11-26",
-    "monthly_rsi14": 51.87,
-    "monthly_rsi_ma5": 50.8,
-    "spread": 1.07,
-    "active": true,
-    "status": "CONTINUE",
-    "changed_from_confirmed": false,
+    "month": "2026-12",
+    "price_date": "2026-12-01",
+    "monthly_rsi14": 49.54,
+    "monthly_rsi_ma5": 51.11,
+    "spread": -1.57,
+    "active": false,
+    "status": "DC",
+    "changed_from_confirmed": true,
     "confirmed_month": "2026-07",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-11-27T20:35:01.255736+00:00"
+  "provisional_generated_at": "2026-12-01T00:50:27.774112+00:00"
 }

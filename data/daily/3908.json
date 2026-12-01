@@ -2,12 +2,12 @@
   "code": "3908",
   "ticker": "3908.T",
   "name": "コラボス",
-  "generated_at": "2026-11-27T20:34:18.122540+00:00",
-  "price_date": "2026-11-26",
+  "generated_at": "2026-12-01T00:49:35.820684+00:00",
+  "price_date": "2026-11-30",
   "record": {
-    "current_price": 345.0,
-    "change_from_signal_month_pct": 0.0,
-    "return_since_gc_pct": 0.0
+    "current_price": 342.0,
+    "change_from_signal_month_pct": -0.87,
+    "return_since_gc_pct": -0.87
   },
   "daily": [
     {
@@ -958,15 +958,41 @@
       "sma200": 353.6,
       "rsi14": 47.67,
       "rsi5": 50.61
+    },
+    {
+      "date": "2026-11-27",
+      "open": 353.0,
+      "high": 353.0,
+      "low": 345.0,
+      "close": 346.0,
+      "volume": 2200.0,
+      "sma25": 362.84,
+      "sma75": 359.75,
+      "sma200": 353.35,
+      "rsi14": 47.67,
+      "rsi5": 50.61
+    },
+    {
+      "date": "2026-11-30",
+      "open": 344.0,
+      "high": 346.0,
+      "low": 342.0,
+      "close": 342.0,
+      "volume": 4000.0,
+      "sma25": 361.44,
+      "sma75": 359.79,
+      "sma200": 353.11,
+      "rsi14": 47.67,
+      "rsi5": 50.61
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-11",
-    "price_date": "2026-11-26",
-    "monthly_rsi14": 50.14,
-    "monthly_rsi_ma5": 52.17,
-    "spread": -2.03,
+    "price_date": "2026-11-30",
+    "monthly_rsi14": 49.71,
+    "monthly_rsi_ma5": 52.08,
+    "spread": -2.37,
     "active": false,
     "status": "DC",
     "changed_from_confirmed": true,
@@ -975,5 +1001,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-11-27T20:35:01.255736+00:00"
+  "provisional_generated_at": "2026-12-01T00:50:27.774112+00:00"
 }

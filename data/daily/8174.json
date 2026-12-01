@@ -2,12 +2,12 @@
   "code": "8174",
   "ticker": "8174.T",
   "name": "日本瓦斯",
-  "generated_at": "2026-11-27T20:34:18.122540+00:00",
-  "price_date": "2026-11-26",
+  "generated_at": "2026-12-01T00:49:35.820684+00:00",
+  "price_date": "2026-12-01",
   "record": {
-    "current_price": 950.3,
-    "change_from_signal_month_pct": -66.67,
-    "return_since_gc_pct": -66.67
+    "current_price": 932.3,
+    "change_from_signal_month_pct": -67.3,
+    "return_since_gc_pct": -67.3
   },
   "daily": [
     {
@@ -958,22 +958,61 @@
       "sma200": 2324.78,
       "rsi14": 57.25,
       "rsi5": 57.46
+    },
+    {
+      "date": "2026-11-27",
+      "open": 961.5,
+      "high": 970.0,
+      "low": 938.0,
+      "close": 938.5,
+      "volume": 1522300.0,
+      "sma25": 913.96,
+      "sma75": 1366.99,
+      "sma200": 2314.81,
+      "rsi14": 57.25,
+      "rsi5": 57.46
+    },
+    {
+      "date": "2026-11-30",
+      "open": 937.5,
+      "high": 938.5,
+      "low": 916.9,
+      "close": 925.7,
+      "volume": 1319100.0,
+      "sma25": 913.65,
+      "sma75": 1342.46,
+      "sma200": 2304.6,
+      "rsi14": 57.25,
+      "rsi5": 57.46
+    },
+    {
+      "date": "2026-12-01",
+      "open": 919.0,
+      "high": 932.4,
+      "low": 915.0,
+      "close": 932.3,
+      "volume": 99100.0,
+      "sma25": 913.26,
+      "sma75": 1317.79,
+      "sma200": 2294.24,
+      "rsi14": 57.25,
+      "rsi5": 57.46
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
-    "month": "2026-11",
-    "price_date": "2026-11-26",
-    "monthly_rsi14": 25.22,
-    "monthly_rsi_ma5": 30.52,
-    "spread": -5.3,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "month": "2026-12",
+    "price_date": "2026-12-01",
+    "monthly_rsi14": 24.74,
+    "monthly_rsi_ma5": 23.93,
+    "spread": 0.81,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-07",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-11-27T20:35:01.255736+00:00"
+  "provisional_generated_at": "2026-12-01T00:50:27.774112+00:00"
 }

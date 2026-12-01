@@ -2,12 +2,12 @@
   "code": "9237",
   "ticker": "9237.T",
   "name": "笑美面",
-  "generated_at": "2026-11-27T20:34:18.122540+00:00",
-  "price_date": "2026-11-26",
+  "generated_at": "2026-12-01T00:49:35.820684+00:00",
+  "price_date": "2026-12-01",
   "record": {
-    "current_price": 839.0,
-    "change_from_signal_month_pct": -0.24,
-    "return_since_gc_pct": 1.82
+    "current_price": 865.0,
+    "change_from_signal_month_pct": 2.85,
+    "return_since_gc_pct": 4.98
   },
   "daily": [
     {
@@ -958,22 +958,61 @@
       "sma200": 795.09,
       "rsi14": 45.91,
       "rsi5": 49.8
+    },
+    {
+      "date": "2026-11-27",
+      "open": 844.0,
+      "high": 851.0,
+      "low": 835.0,
+      "close": 849.0,
+      "volume": 7700.0,
+      "sma25": 775.16,
+      "sma75": 844.93,
+      "sma200": 794.98,
+      "rsi14": 45.91,
+      "rsi5": 49.8
+    },
+    {
+      "date": "2026-11-30",
+      "open": 864.0,
+      "high": 877.0,
+      "low": 853.0,
+      "close": 874.0,
+      "volume": 9100.0,
+      "sma25": 777.64,
+      "sma75": 845.2,
+      "sma200": 794.97,
+      "rsi14": 45.91,
+      "rsi5": 49.8
+    },
+    {
+      "date": "2026-12-01",
+      "open": 889.0,
+      "high": 889.0,
+      "low": 865.0,
+      "close": 865.0,
+      "volume": 1900.0,
+      "sma25": 781.56,
+      "sma75": 845.27,
+      "sma200": 794.91,
+      "rsi14": 45.91,
+      "rsi5": 49.8
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
-    "month": "2026-11",
-    "price_date": "2026-11-26",
-    "monthly_rsi14": 49.75,
-    "monthly_rsi_ma5": 49.89,
-    "spread": -0.14,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "month": "2026-12",
+    "price_date": "2026-12-01",
+    "monthly_rsi14": 50.47,
+    "monthly_rsi_ma5": 50.22,
+    "spread": 0.25,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-07",
     "confirmed_status": "CONTINUE",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-11-27T20:35:01.255736+00:00"
+  "provisional_generated_at": "2026-12-01T00:50:27.774112+00:00"
 }

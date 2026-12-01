@@ -2,12 +2,12 @@
   "code": "6228",
   "ticker": "6228.T",
   "name": "ジェイ・イー・ティ",
-  "generated_at": "2026-11-27T20:34:18.122540+00:00",
-  "price_date": "2026-11-26",
+  "generated_at": "2026-12-01T00:49:35.820684+00:00",
+  "price_date": "2026-12-01",
   "record": {
-    "current_price": 551.0,
-    "change_from_signal_month_pct": -2.48,
-    "return_since_gc_pct": -2.48
+    "current_price": 639.0,
+    "change_from_signal_month_pct": 13.1,
+    "return_since_gc_pct": 13.1
   },
   "daily": [
     {
@@ -958,22 +958,61 @@
       "sma200": 602.26,
       "rsi14": 36.02,
       "rsi5": 36.09
+    },
+    {
+      "date": "2026-11-27",
+      "open": 555.0,
+      "high": 604.0,
+      "low": 555.0,
+      "close": 600.0,
+      "volume": 41700.0,
+      "sma25": 581.48,
+      "sma75": 571.77,
+      "sma200": 601.46,
+      "rsi14": 36.02,
+      "rsi5": 36.09
+    },
+    {
+      "date": "2026-11-30",
+      "open": 610.0,
+      "high": 648.0,
+      "low": 599.0,
+      "close": 614.0,
+      "volume": 71700.0,
+      "sma25": 584.04,
+      "sma75": 573.07,
+      "sma200": 600.55,
+      "rsi14": 36.02,
+      "rsi5": 36.09
+    },
+    {
+      "date": "2026-12-01",
+      "open": 614.0,
+      "high": 645.0,
+      "low": 605.0,
+      "close": 639.0,
+      "volume": 20800.0,
+      "sma25": 587.68,
+      "sma75": 574.65,
+      "sma200": 599.7,
+      "rsi14": 36.02,
+      "rsi5": 36.09
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
-    "month": "2026-11",
-    "price_date": "2026-11-26",
-    "monthly_rsi14": 45.38,
-    "monthly_rsi_ma5": 45.6,
-    "spread": -0.22,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "month": "2026-12",
+    "price_date": "2026-12-01",
+    "monthly_rsi14": 47.72,
+    "monthly_rsi_ma5": 46.52,
+    "spread": 1.2,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-07",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-11-27T20:35:01.255736+00:00"
+  "provisional_generated_at": "2026-12-01T00:50:27.774112+00:00"
 }

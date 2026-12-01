@@ -2,12 +2,12 @@
   "code": "3248",
   "ticker": "3248.T",
   "name": "アールエイジ",
-  "generated_at": "2026-11-27T20:34:18.122540+00:00",
-  "price_date": "2026-11-26",
+  "generated_at": "2026-12-01T00:49:35.820684+00:00",
+  "price_date": "2026-12-01",
   "record": {
-    "current_price": 799.0,
-    "change_from_signal_month_pct": -10.63,
-    "return_since_gc_pct": -10.63
+    "current_price": 794.0,
+    "change_from_signal_month_pct": -11.19,
+    "return_since_gc_pct": -11.19
   },
   "daily": [
     {
@@ -958,22 +958,54 @@
       "sma200": 872.12,
       "rsi14": 55.07,
       "rsi5": 57.62
-    }
-  ],
-  "corporate_events": [
+    },
     {
-      "date": "2026-10-29",
-      "type": "DIVIDEND",
-      "label": "配当",
-      "detail": "1株 21円"
+      "date": "2026-11-27",
+      "open": 800.0,
+      "high": 801.0,
+      "low": 800.0,
+      "close": 801.0,
+      "volume": 1000.0,
+      "sma25": 828.6,
+      "sma75": 867.59,
+      "sma200": 871.85,
+      "rsi14": 55.07,
+      "rsi5": 57.62
+    },
+    {
+      "date": "2026-11-30",
+      "open": 801.0,
+      "high": 802.0,
+      "low": 800.0,
+      "close": 800.0,
+      "volume": 2600.0,
+      "sma25": 825.44,
+      "sma75": 866.51,
+      "sma200": 871.55,
+      "rsi14": 55.07,
+      "rsi5": 57.62
+    },
+    {
+      "date": "2026-12-01",
+      "open": 794.0,
+      "high": 794.0,
+      "low": 794.0,
+      "close": 794.0,
+      "volume": 500.0,
+      "sma25": 822.12,
+      "sma75": 865.29,
+      "sma200": 871.22,
+      "rsi14": 55.07,
+      "rsi5": 57.62
     }
   ],
+  "corporate_events": [],
   "provisional_signal": {
-    "month": "2026-11",
-    "price_date": "2026-11-26",
-    "monthly_rsi14": 44.49,
-    "monthly_rsi_ma5": 52.88,
-    "spread": -8.39,
+    "month": "2026-12",
+    "price_date": "2026-12-01",
+    "monthly_rsi14": 43.89,
+    "monthly_rsi_ma5": 50.19,
+    "spread": -6.3,
     "active": false,
     "status": "DC",
     "changed_from_confirmed": true,
@@ -982,5 +1014,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-11-27T20:35:01.255736+00:00"
+  "provisional_generated_at": "2026-12-01T00:50:27.774112+00:00"
 }

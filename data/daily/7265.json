@@ -2,12 +2,12 @@
   "code": "7265",
   "ticker": "7265.T",
   "name": "エイケン工業",
-  "generated_at": "2026-11-27T20:34:18.122540+00:00",
-  "price_date": "2026-11-26",
+  "generated_at": "2026-12-01T00:49:35.820684+00:00",
+  "price_date": "2026-11-30",
   "record": {
-    "current_price": 2891.0,
-    "change_from_signal_month_pct": -24.22,
-    "return_since_gc_pct": -21.12
+    "current_price": 2889.0,
+    "change_from_signal_month_pct": -24.27,
+    "return_since_gc_pct": -21.17
   },
   "daily": [
     {
@@ -958,22 +958,41 @@
       "sma200": 3589.57,
       "rsi14": 53.69,
       "rsi5": 55.08
-    }
-  ],
-  "corporate_events": [
+    },
     {
-      "date": "2026-10-29",
-      "type": "DIVIDEND",
-      "label": "配当",
-      "detail": "1株 110円"
+      "date": "2026-11-27",
+      "open": 2880.0,
+      "high": 2900.0,
+      "low": 2879.0,
+      "close": 2900.0,
+      "volume": 600.0,
+      "sma25": 2919.92,
+      "sma75": 3408.64,
+      "sma200": 3586.04,
+      "rsi14": 53.69,
+      "rsi5": 55.08
+    },
+    {
+      "date": "2026-11-30",
+      "open": 2889.0,
+      "high": 2900.0,
+      "low": 2888.0,
+      "close": 2889.0,
+      "volume": 600.0,
+      "sma25": 2911.28,
+      "sma75": 3396.03,
+      "sma200": 3582.53,
+      "rsi14": 53.69,
+      "rsi5": 55.08
     }
   ],
+  "corporate_events": [],
   "provisional_signal": {
     "month": "2026-11",
-    "price_date": "2026-11-26",
-    "monthly_rsi14": 41.07,
-    "monthly_rsi_ma5": 49.03,
-    "spread": -7.96,
+    "price_date": "2026-11-30",
+    "monthly_rsi14": 41.04,
+    "monthly_rsi_ma5": 49.02,
+    "spread": -7.98,
     "active": false,
     "status": "DC",
     "changed_from_confirmed": true,
@@ -982,5 +1001,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-11-27T20:35:01.255736+00:00"
+  "provisional_generated_at": "2026-12-01T00:50:27.774112+00:00"
 }

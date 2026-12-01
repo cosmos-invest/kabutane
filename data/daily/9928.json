@@ -2,12 +2,12 @@
   "code": "9928",
   "ticker": "9928.T",
   "name": "ミロク情報サービス",
-  "generated_at": "2026-11-27T20:34:18.122540+00:00",
-  "price_date": "2026-11-26",
+  "generated_at": "2026-12-01T00:49:35.820684+00:00",
+  "price_date": "2026-12-01",
   "record": {
-    "current_price": 2144.0,
-    "change_from_signal_month_pct": 17.61,
-    "return_since_gc_pct": 23.64
+    "current_price": 2046.0,
+    "change_from_signal_month_pct": 12.23,
+    "return_since_gc_pct": 17.99
   },
   "daily": [
     {
@@ -958,22 +958,61 @@
       "sma200": 1892.37,
       "rsi14": 46.21,
       "rsi5": 50.97
+    },
+    {
+      "date": "2026-11-27",
+      "open": 2133.0,
+      "high": 2168.0,
+      "low": 2102.0,
+      "close": 2102.0,
+      "volume": 41200.0,
+      "sma25": 2219.8,
+      "sma75": 2107.25,
+      "sma200": 1893.22,
+      "rsi14": 46.21,
+      "rsi5": 50.97
+    },
+    {
+      "date": "2026-11-30",
+      "open": 2110.0,
+      "high": 2122.0,
+      "low": 2050.0,
+      "close": 2069.0,
+      "volume": 38700.0,
+      "sma25": 2211.0,
+      "sma75": 2110.88,
+      "sma200": 1894.02,
+      "rsi14": 46.21,
+      "rsi5": 50.97
+    },
+    {
+      "date": "2026-12-01",
+      "open": 2069.0,
+      "high": 2069.0,
+      "low": 2030.0,
+      "close": 2046.0,
+      "volume": 2200.0,
+      "sma25": 2200.84,
+      "sma75": 2113.69,
+      "sma200": 1894.52,
+      "rsi14": 46.21,
+      "rsi5": 50.97
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
-    "month": "2026-11",
-    "price_date": "2026-11-26",
-    "monthly_rsi14": 63.6,
-    "monthly_rsi_ma5": 62.53,
-    "spread": 1.07,
-    "active": true,
-    "status": "CONTINUE",
-    "changed_from_confirmed": false,
+    "month": "2026-12",
+    "price_date": "2026-12-01",
+    "monthly_rsi14": 58.45,
+    "monthly_rsi_ma5": 62.76,
+    "spread": -4.31,
+    "active": false,
+    "status": "DC",
+    "changed_from_confirmed": true,
     "confirmed_month": "2026-07",
     "confirmed_status": "CONTINUE",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-11-27T20:35:01.255736+00:00"
+  "provisional_generated_at": "2026-12-01T00:50:27.774112+00:00"
 }
