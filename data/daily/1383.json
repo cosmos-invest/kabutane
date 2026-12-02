@@ -2,12 +2,12 @@
   "code": "1383",
   "ticker": "1383.T",
   "name": "ベルグアース",
-  "generated_at": "2026-12-01T00:49:35.820684+00:00",
-  "price_date": "2026-11-30",
+  "generated_at": "2026-12-02T09:58:32.364286+00:00",
+  "price_date": "2026-12-02",
   "record": {
-    "current_price": 3140.0,
-    "change_from_signal_month_pct": 3.97,
-    "return_since_gc_pct": 3.97
+    "current_price": 3095.0,
+    "change_from_signal_month_pct": 2.48,
+    "return_since_gc_pct": 2.48
   },
   "daily": [
     {
@@ -984,15 +984,41 @@
       "sma200": 3054.7,
       "rsi14": 46.51,
       "rsi5": 48.78
+    },
+    {
+      "date": "2026-12-01",
+      "open": 3140.0,
+      "high": 3140.0,
+      "low": 3125.0,
+      "close": 3135.0,
+      "volume": 600.0,
+      "sma25": 3068.4,
+      "sma75": 3040.17,
+      "sma200": 3054.49,
+      "rsi14": 46.51,
+      "rsi5": 48.78
+    },
+    {
+      "date": "2026-12-02",
+      "open": 3125.0,
+      "high": 3125.0,
+      "low": 3085.0,
+      "close": 3095.0,
+      "volume": 3300.0,
+      "sma25": 3068.6,
+      "sma75": 3041.37,
+      "sma200": 3054.07,
+      "rsi14": 46.51,
+      "rsi5": 48.78
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
-    "month": "2026-11",
-    "price_date": "2026-11-30",
-    "monthly_rsi14": 53.67,
-    "monthly_rsi_ma5": 49.45,
-    "spread": 4.22,
+    "month": "2026-12",
+    "price_date": "2026-12-02",
+    "monthly_rsi14": 51.52,
+    "monthly_rsi_ma5": 50.11,
+    "spread": 1.42,
     "active": true,
     "status": "CONTINUE",
     "changed_from_confirmed": false,
@@ -1001,5 +1027,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-01T00:50:27.774112+00:00"
+  "provisional_generated_at": "2026-12-02T09:59:23.724973+00:00"
 }

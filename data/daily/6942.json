@@ -2,12 +2,12 @@
   "code": "6942",
   "ticker": "6942.T",
   "name": "ソフィアホールディングス",
-  "generated_at": "2026-12-01T00:49:35.820684+00:00",
-  "price_date": "2026-12-01",
+  "generated_at": "2026-12-02T09:58:32.364286+00:00",
+  "price_date": "2026-12-02",
   "record": {
-    "current_price": 1435.0,
-    "change_from_signal_month_pct": 4.36,
-    "return_since_gc_pct": 9.79
+    "current_price": 1444.0,
+    "change_from_signal_month_pct": 5.02,
+    "return_since_gc_pct": 10.48
   },
   "daily": [
     {
@@ -997,22 +997,35 @@
       "sma200": 1357.13,
       "rsi14": 65.3,
       "rsi5": 69.1
+    },
+    {
+      "date": "2026-12-02",
+      "open": 1443.0,
+      "high": 1458.0,
+      "low": 1443.0,
+      "close": 1444.0,
+      "volume": 2300.0,
+      "sma25": 1432.44,
+      "sma75": 1422.48,
+      "sma200": 1358.02,
+      "rsi14": 65.3,
+      "rsi5": 69.1
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-01",
-    "monthly_rsi14": 70.43,
-    "monthly_rsi_ma5": 70.79,
-    "spread": -0.36,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "price_date": "2026-12-02",
+    "monthly_rsi14": 70.92,
+    "monthly_rsi_ma5": 70.89,
+    "spread": 0.03,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-07",
     "confirmed_status": "CONTINUE",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-01T00:50:27.774112+00:00"
+  "provisional_generated_at": "2026-12-02T09:59:23.724973+00:00"
 }

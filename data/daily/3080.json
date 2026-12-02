@@ -2,12 +2,12 @@
   "code": "3080",
   "ticker": "3080.T",
   "name": "ジェーソン",
-  "generated_at": "2026-12-01T00:49:35.820684+00:00",
-  "price_date": "2026-12-01",
+  "generated_at": "2026-12-02T09:58:32.364286+00:00",
+  "price_date": "2026-12-02",
   "record": {
-    "current_price": 834.0,
-    "change_from_signal_month_pct": 7.06,
-    "return_since_gc_pct": 7.06
+    "current_price": 826.0,
+    "change_from_signal_month_pct": 6.03,
+    "return_since_gc_pct": 6.03
   },
   "daily": [
     {
@@ -997,22 +997,35 @@
       "sma200": 789.51,
       "rsi14": 60.33,
       "rsi5": 63.34
+    },
+    {
+      "date": "2026-12-02",
+      "open": 828.0,
+      "high": 833.0,
+      "low": 826.0,
+      "close": 826.0,
+      "volume": 2700.0,
+      "sma25": 834.8,
+      "sma75": 826.16,
+      "sma200": 789.52,
+      "rsi14": 60.33,
+      "rsi5": 63.34
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-01",
-    "monthly_rsi14": 68.22,
-    "monthly_rsi_ma5": 68.08,
-    "spread": 0.14,
-    "active": true,
-    "status": "CONTINUE",
-    "changed_from_confirmed": false,
+    "price_date": "2026-12-02",
+    "monthly_rsi14": 66.53,
+    "monthly_rsi_ma5": 67.74,
+    "spread": -1.22,
+    "active": false,
+    "status": "DC",
+    "changed_from_confirmed": true,
     "confirmed_month": "2026-07",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-01T00:50:27.774112+00:00"
+  "provisional_generated_at": "2026-12-02T09:59:23.724973+00:00"
 }

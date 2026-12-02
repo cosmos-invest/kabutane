@@ -2,12 +2,12 @@
   "code": "7462",
   "ticker": "7462.T",
   "name": "ＣＡＰＩＴＡ",
-  "generated_at": "2026-12-01T00:49:35.820684+00:00",
-  "price_date": "2026-11-30",
+  "generated_at": "2026-12-02T09:58:32.364286+00:00",
+  "price_date": "2026-12-02",
   "record": {
-    "current_price": 381.0,
-    "change_from_signal_month_pct": -5.22,
-    "return_since_gc_pct": 10.43
+    "current_price": 366.0,
+    "change_from_signal_month_pct": -8.96,
+    "return_since_gc_pct": 6.09
   },
   "daily": [
     {
@@ -984,15 +984,41 @@
       "sma200": 343.35,
       "rsi14": 69.07,
       "rsi5": 78.25
+    },
+    {
+      "date": "2026-12-01",
+      "open": 381.0,
+      "high": 400.0,
+      "low": 380.0,
+      "close": 400.0,
+      "volume": 14400.0,
+      "sma25": 362.96,
+      "sma75": 382.31,
+      "sma200": 343.86,
+      "rsi14": 69.07,
+      "rsi5": 78.25
+    },
+    {
+      "date": "2026-12-02",
+      "open": 400.0,
+      "high": 400.0,
+      "low": 362.0,
+      "close": 366.0,
+      "volume": 6000.0,
+      "sma25": 362.64,
+      "sma75": 381.76,
+      "sma200": 344.2,
+      "rsi14": 69.07,
+      "rsi5": 78.25
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
-    "month": "2026-11",
-    "price_date": "2026-11-30",
-    "monthly_rsi14": 71.19,
-    "monthly_rsi_ma5": 73.99,
-    "spread": -2.81,
+    "month": "2026-12",
+    "price_date": "2026-12-02",
+    "monthly_rsi14": 66.79,
+    "monthly_rsi_ma5": 71.6,
+    "spread": -4.81,
     "active": false,
     "status": "DC",
     "changed_from_confirmed": true,
@@ -1001,5 +1027,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-01T00:50:27.774112+00:00"
+  "provisional_generated_at": "2026-12-02T09:59:23.724973+00:00"
 }

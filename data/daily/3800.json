@@ -2,12 +2,12 @@
   "code": "3800",
   "ticker": "3800.T",
   "name": "ユニリタ",
-  "generated_at": "2026-12-01T00:49:35.820684+00:00",
-  "price_date": "2026-12-01",
+  "generated_at": "2026-12-02T09:58:32.364286+00:00",
+  "price_date": "2026-12-02",
   "record": {
-    "current_price": 1979.0,
-    "change_from_signal_month_pct": 0.71,
-    "return_since_gc_pct": 1.38
+    "current_price": 1969.0,
+    "change_from_signal_month_pct": 0.2,
+    "return_since_gc_pct": 0.87
   },
   "daily": [
     {
@@ -997,22 +997,35 @@
       "sma200": 1954.07,
       "rsi14": 50.78,
       "rsi5": 54.73
+    },
+    {
+      "date": "2026-12-02",
+      "open": 1962.0,
+      "high": 1969.0,
+      "low": 1961.0,
+      "close": 1969.0,
+      "volume": 600.0,
+      "sma25": 1961.36,
+      "sma75": 1967.0,
+      "sma200": 1954.02,
+      "rsi14": 50.78,
+      "rsi5": 54.73
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-01",
-    "monthly_rsi14": 57.84,
-    "monthly_rsi_ma5": 56.65,
-    "spread": 1.19,
-    "active": true,
-    "status": "CONTINUE",
-    "changed_from_confirmed": false,
+    "price_date": "2026-12-02",
+    "monthly_rsi14": 55.64,
+    "monthly_rsi_ma5": 56.21,
+    "spread": -0.57,
+    "active": false,
+    "status": "DC",
+    "changed_from_confirmed": true,
     "confirmed_month": "2026-07",
     "confirmed_status": "CONTINUE",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-01T00:50:27.774112+00:00"
+  "provisional_generated_at": "2026-12-02T09:59:23.724973+00:00"
 }

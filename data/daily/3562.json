@@ -2,12 +2,12 @@
   "code": "3562",
   "ticker": "3562.T",
   "name": "Ｎｏ．１",
-  "generated_at": "2026-12-01T00:49:35.820684+00:00",
-  "price_date": "2026-12-01",
+  "generated_at": "2026-12-02T09:58:32.364286+00:00",
+  "price_date": "2026-12-02",
   "record": {
-    "current_price": 1559.0,
-    "change_from_signal_month_pct": -1.14,
-    "return_since_gc_pct": -1.14
+    "current_price": 1581.0,
+    "change_from_signal_month_pct": 0.25,
+    "return_since_gc_pct": 0.25
   },
   "daily": [
     {
@@ -997,22 +997,35 @@
       "sma200": 1598.7,
       "rsi14": 46.16,
       "rsi5": 46.75
+    },
+    {
+      "date": "2026-12-02",
+      "open": 1580.0,
+      "high": 1588.0,
+      "low": 1570.0,
+      "close": 1581.0,
+      "volume": 31000.0,
+      "sma25": 1550.36,
+      "sma75": 1589.73,
+      "sma200": 1597.42,
+      "rsi14": 46.16,
+      "rsi5": 46.75
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-01",
-    "monthly_rsi14": 45.55,
-    "monthly_rsi_ma5": 46.14,
-    "spread": -0.59,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "price_date": "2026-12-02",
+    "monthly_rsi14": 46.35,
+    "monthly_rsi_ma5": 46.3,
+    "spread": 0.05,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-07",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-01T00:50:27.774112+00:00"
+  "provisional_generated_at": "2026-12-02T09:59:23.724973+00:00"
 }

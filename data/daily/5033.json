@@ -2,12 +2,12 @@
   "code": "5033",
   "ticker": "5033.T",
   "name": "ヌーラボ",
-  "generated_at": "2026-12-01T00:49:35.820684+00:00",
-  "price_date": "2026-12-01",
+  "generated_at": "2026-12-02T09:58:32.364286+00:00",
+  "price_date": "2026-12-02",
   "record": {
-    "current_price": 1180.0,
-    "change_from_signal_month_pct": 38.99,
-    "return_since_gc_pct": 57.75
+    "current_price": 1206.0,
+    "change_from_signal_month_pct": 42.05,
+    "return_since_gc_pct": 61.23
   },
   "daily": [
     {
@@ -997,22 +997,35 @@
       "sma200": 913.2,
       "rsi14": 46.46,
       "rsi5": 49.84
+    },
+    {
+      "date": "2026-12-02",
+      "open": 1200.0,
+      "high": 1229.0,
+      "low": 1200.0,
+      "close": 1206.0,
+      "volume": 11100.0,
+      "sma25": 1194.12,
+      "sma75": 1147.0,
+      "sma200": 915.61,
+      "rsi14": 46.46,
+      "rsi5": 49.84
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-01",
-    "monthly_rsi14": 60.69,
-    "monthly_rsi_ma5": 61.05,
-    "spread": -0.37,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "price_date": "2026-12-02",
+    "monthly_rsi14": 62.02,
+    "monthly_rsi_ma5": 61.32,
+    "spread": 0.7,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-07",
     "confirmed_status": "CONTINUE",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-01T00:50:27.774112+00:00"
+  "provisional_generated_at": "2026-12-02T09:59:23.724973+00:00"
 }

@@ -2,12 +2,12 @@
   "code": "196A",
   "ticker": "196A.T",
   "name": "ＭＦＳ",
-  "generated_at": "2026-12-01T00:49:35.820684+00:00",
-  "price_date": "2026-12-01",
+  "generated_at": "2026-12-02T09:58:32.364286+00:00",
+  "price_date": "2026-12-02",
   "record": {
-    "current_price": 253.0,
-    "change_from_signal_month_pct": -9.96,
-    "return_since_gc_pct": -4.89
+    "current_price": 278.0,
+    "change_from_signal_month_pct": -1.07,
+    "return_since_gc_pct": 4.51
   },
   "daily": [
     {
@@ -988,13 +988,26 @@
     {
       "date": "2026-12-01",
       "open": 250.0,
-      "high": 256.0,
+      "high": 275.0,
       "low": 246.0,
-      "close": 253.0,
-      "volume": 17000.0,
-      "sma25": 267.6,
-      "sma75": 309.96,
-      "sma200": 284.12,
+      "close": 275.0,
+      "volume": 71900.0,
+      "sma25": 268.48,
+      "sma75": 310.25,
+      "sma200": 284.24,
+      "rsi14": 43.47,
+      "rsi5": 45.48
+    },
+    {
+      "date": "2026-12-02",
+      "open": 276.0,
+      "high": 288.0,
+      "low": 264.0,
+      "close": 278.0,
+      "volume": 117800.0,
+      "sma25": 267.4,
+      "sma75": 310.05,
+      "sma200": 284.23,
       "rsi14": 43.47,
       "rsi5": 45.48
     }
@@ -1002,10 +1015,10 @@
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-01",
-    "monthly_rsi14": 43.17,
-    "monthly_rsi_ma5": 47.78,
-    "spread": -4.61,
+    "price_date": "2026-12-02",
+    "monthly_rsi14": 46.07,
+    "monthly_rsi_ma5": 48.36,
+    "spread": -2.29,
     "active": false,
     "status": "DC",
     "changed_from_confirmed": true,
@@ -1014,5 +1027,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-01T00:50:27.774112+00:00"
+  "provisional_generated_at": "2026-12-02T09:59:23.724973+00:00"
 }

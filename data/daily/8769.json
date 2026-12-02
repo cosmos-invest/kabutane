@@ -2,12 +2,12 @@
   "code": "8769",
   "ticker": "8769.T",
   "name": "アドバンテッジリスクマネジメント",
-  "generated_at": "2026-12-01T00:49:35.820684+00:00",
-  "price_date": "2026-12-01",
+  "generated_at": "2026-12-02T09:58:32.364286+00:00",
+  "price_date": "2026-12-02",
   "record": {
-    "current_price": 483.0,
-    "change_from_signal_month_pct": -8.17,
-    "return_since_gc_pct": -1.63
+    "current_price": 501.0,
+    "change_from_signal_month_pct": -4.75,
+    "return_since_gc_pct": 2.04
   },
   "daily": [
     {
@@ -997,22 +997,35 @@
       "sma200": 499.56,
       "rsi14": 43.78,
       "rsi5": 47.17
+    },
+    {
+      "date": "2026-12-02",
+      "open": 500.0,
+      "high": 504.0,
+      "low": 492.0,
+      "close": 501.0,
+      "volume": 62600.0,
+      "sma25": 485.32,
+      "sma75": 499.33,
+      "sma200": 498.97,
+      "rsi14": 43.78,
+      "rsi5": 47.17
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-01",
-    "monthly_rsi14": 44.25,
-    "monthly_rsi_ma5": 45.09,
-    "spread": -0.84,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "price_date": "2026-12-02",
+    "monthly_rsi14": 46.43,
+    "monthly_rsi_ma5": 45.53,
+    "spread": 0.9,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-07",
     "confirmed_status": "CONTINUE",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-01T00:50:27.774112+00:00"
+  "provisional_generated_at": "2026-12-02T09:59:23.724973+00:00"
 }

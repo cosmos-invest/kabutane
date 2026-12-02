@@ -2,12 +2,12 @@
   "code": "3733",
   "ticker": "3733.T",
   "name": "ソフトウェア・サービス",
-  "generated_at": "2026-12-01T00:49:35.820684+00:00",
-  "price_date": "2026-12-01",
+  "generated_at": "2026-12-02T09:58:32.364286+00:00",
+  "price_date": "2026-12-02",
   "record": {
-    "current_price": 11760.0,
-    "change_from_signal_month_pct": 6.72,
-    "return_since_gc_pct": 6.72
+    "current_price": 11590.0,
+    "change_from_signal_month_pct": 5.17,
+    "return_since_gc_pct": 5.17
   },
   "daily": [
     {
@@ -997,22 +997,35 @@
       "sma200": 11555.15,
       "rsi14": 42.31,
       "rsi5": 43.45
+    },
+    {
+      "date": "2026-12-02",
+      "open": 11590.0,
+      "high": 11750.0,
+      "low": 11420.0,
+      "close": 11590.0,
+      "volume": 3700.0,
+      "sma25": 11547.6,
+      "sma75": 11811.6,
+      "sma200": 11549.45,
+      "rsi14": 42.31,
+      "rsi5": 43.45
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-01",
-    "monthly_rsi14": 49.16,
-    "monthly_rsi_ma5": 48.96,
-    "spread": 0.19,
-    "active": true,
-    "status": "CONTINUE",
-    "changed_from_confirmed": false,
+    "price_date": "2026-12-02",
+    "monthly_rsi14": 48.16,
+    "monthly_rsi_ma5": 48.76,
+    "spread": -0.61,
+    "active": false,
+    "status": "DC",
+    "changed_from_confirmed": true,
     "confirmed_month": "2026-07",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-01T00:50:27.774112+00:00"
+  "provisional_generated_at": "2026-12-02T09:59:23.724973+00:00"
 }

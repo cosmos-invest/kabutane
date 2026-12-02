@@ -2,12 +2,12 @@
   "code": "4331",
   "ticker": "4331.T",
   "name": "テイクアンドギヴ・ニーズ",
-  "generated_at": "2026-12-01T00:49:35.820684+00:00",
-  "price_date": "2026-12-01",
+  "generated_at": "2026-12-02T09:58:32.364286+00:00",
+  "price_date": "2026-12-02",
   "record": {
-    "current_price": 799.0,
-    "change_from_signal_month_pct": 17.5,
-    "return_since_gc_pct": 17.5
+    "current_price": 806.0,
+    "change_from_signal_month_pct": 18.53,
+    "return_since_gc_pct": 18.53
   },
   "daily": [
     {
@@ -997,22 +997,35 @@
       "sma200": 730.13,
       "rsi14": 32.16,
       "rsi5": 33.78
+    },
+    {
+      "date": "2026-12-02",
+      "open": 796.0,
+      "high": 806.0,
+      "low": 792.0,
+      "close": 806.0,
+      "volume": 88700.0,
+      "sma25": 813.88,
+      "sma75": 787.44,
+      "sma200": 730.18,
+      "rsi14": 32.16,
+      "rsi5": 33.78
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-01",
-    "monthly_rsi14": 46.79,
-    "monthly_rsi_ma5": 47.3,
-    "spread": -0.51,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "price_date": "2026-12-02",
+    "monthly_rsi14": 47.44,
+    "monthly_rsi_ma5": 47.43,
+    "spread": 0.01,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-07",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-01T00:50:27.774112+00:00"
+  "provisional_generated_at": "2026-12-02T09:59:23.724973+00:00"
 }

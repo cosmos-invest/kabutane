@@ -2,12 +2,12 @@
   "code": "2492",
   "ticker": "2492.T",
   "name": "インフォマート",
-  "generated_at": "2026-12-01T00:49:35.820684+00:00",
-  "price_date": "2026-12-01",
+  "generated_at": "2026-12-02T09:58:32.364286+00:00",
+  "price_date": "2026-12-02",
   "record": {
-    "current_price": 799.0,
-    "change_from_signal_month_pct": 40.42,
-    "return_since_gc_pct": 40.42
+    "current_price": 730.0,
+    "change_from_signal_month_pct": 28.3,
+    "return_since_gc_pct": 28.3
   },
   "daily": [
     {
@@ -997,22 +997,35 @@
       "sma200": 532.47,
       "rsi14": 54.06,
       "rsi5": 62.93
+    },
+    {
+      "date": "2026-12-02",
+      "open": 765.0,
+      "high": 780.0,
+      "low": 724.0,
+      "close": 730.0,
+      "volume": 2849400.0,
+      "sma25": 748.56,
+      "sma75": 709.21,
+      "sma200": 534.17,
+      "rsi14": 54.06,
+      "rsi5": 62.93
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-01",
-    "monthly_rsi14": 71.68,
-    "monthly_rsi_ma5": 71.16,
-    "spread": 0.52,
-    "active": true,
-    "status": "CONTINUE",
-    "changed_from_confirmed": false,
+    "price_date": "2026-12-02",
+    "monthly_rsi14": 65.1,
+    "monthly_rsi_ma5": 69.84,
+    "spread": -4.74,
+    "active": false,
+    "status": "DC",
+    "changed_from_confirmed": true,
     "confirmed_month": "2026-07",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-01T00:50:27.774112+00:00"
+  "provisional_generated_at": "2026-12-02T09:59:23.724973+00:00"
 }

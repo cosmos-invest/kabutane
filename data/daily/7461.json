@@ -2,12 +2,12 @@
   "code": "7461",
   "ticker": "7461.T",
   "name": "キムラ",
-  "generated_at": "2026-12-01T00:49:35.820684+00:00",
-  "price_date": "2026-11-30",
+  "generated_at": "2026-12-02T09:58:32.364286+00:00",
+  "price_date": "2026-12-02",
   "record": {
-    "current_price": 465.0,
-    "change_from_signal_month_pct": 0.22,
-    "return_since_gc_pct": 0.22
+    "current_price": 467.0,
+    "change_from_signal_month_pct": 0.65,
+    "return_since_gc_pct": 0.65
   },
   "daily": [
     {
@@ -984,15 +984,41 @@
       "sma200": 473.42,
       "rsi14": 41.57,
       "rsi5": 42.95
+    },
+    {
+      "date": "2026-12-01",
+      "open": 469.0,
+      "high": 469.0,
+      "low": 461.0,
+      "close": 465.0,
+      "volume": 1200.0,
+      "sma25": 464.24,
+      "sma75": 470.95,
+      "sma200": 473.21,
+      "rsi14": 41.57,
+      "rsi5": 42.95
+    },
+    {
+      "date": "2026-12-02",
+      "open": 463.0,
+      "high": 467.0,
+      "low": 463.0,
+      "close": 467.0,
+      "volume": 700.0,
+      "sma25": 464.24,
+      "sma75": 470.77,
+      "sma200": 473.0,
+      "rsi14": 41.57,
+      "rsi5": 42.95
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
-    "month": "2026-11",
-    "price_date": "2026-11-30",
-    "monthly_rsi14": 43.04,
-    "monthly_rsi_ma5": 44.07,
-    "spread": -1.02,
+    "month": "2026-12",
+    "price_date": "2026-12-02",
+    "monthly_rsi14": 43.66,
+    "monthly_rsi_ma5": 44.35,
+    "spread": -0.69,
     "active": false,
     "status": "DC",
     "changed_from_confirmed": true,
@@ -1001,5 +1027,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-01T00:50:27.774112+00:00"
+  "provisional_generated_at": "2026-12-02T09:59:23.724973+00:00"
 }

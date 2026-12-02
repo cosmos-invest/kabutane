@@ -2,12 +2,12 @@
   "code": "7646",
   "ticker": "7646.T",
   "name": "ＰＬＡＮＴ",
-  "generated_at": "2026-12-01T00:49:35.820684+00:00",
-  "price_date": "2026-11-30",
+  "generated_at": "2026-12-02T09:58:32.364286+00:00",
+  "price_date": "2026-12-02",
   "record": {
-    "current_price": 1700.0,
-    "change_from_signal_month_pct": -6.7,
-    "return_since_gc_pct": -6.7
+    "current_price": 1698.0,
+    "change_from_signal_month_pct": -6.81,
+    "return_since_gc_pct": -6.81
   },
   "daily": [
     {
@@ -984,15 +984,41 @@
       "sma200": 1830.31,
       "rsi14": 58.06,
       "rsi5": 59.13
+    },
+    {
+      "date": "2026-12-01",
+      "open": 1697.0,
+      "high": 1700.0,
+      "low": 1696.0,
+      "close": 1700.0,
+      "volume": 3200.0,
+      "sma25": 1728.56,
+      "sma75": 1796.57,
+      "sma200": 1828.7,
+      "rsi14": 58.06,
+      "rsi5": 59.13
+    },
+    {
+      "date": "2026-12-02",
+      "open": 1711.0,
+      "high": 1711.0,
+      "low": 1698.0,
+      "close": 1698.0,
+      "volume": 6200.0,
+      "sma25": 1726.44,
+      "sma75": 1794.81,
+      "sma200": 1827.03,
+      "rsi14": 58.06,
+      "rsi5": 59.13
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
-    "month": "2026-11",
-    "price_date": "2026-11-30",
-    "monthly_rsi14": 54.21,
-    "monthly_rsi_ma5": 59.08,
-    "spread": -4.87,
+    "month": "2026-12",
+    "price_date": "2026-12-02",
+    "monthly_rsi14": 54.11,
+    "monthly_rsi_ma5": 57.48,
+    "spread": -3.37,
     "active": false,
     "status": "DC",
     "changed_from_confirmed": true,
@@ -1001,5 +1027,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-01T00:50:27.774112+00:00"
+  "provisional_generated_at": "2026-12-02T09:59:23.724973+00:00"
 }

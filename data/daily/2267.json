@@ -2,12 +2,12 @@
   "code": "2267",
   "ticker": "2267.T",
   "name": "ヤクルト本社",
-  "generated_at": "2026-12-01T00:49:35.820684+00:00",
-  "price_date": "2026-12-01",
+  "generated_at": "2026-12-02T09:58:32.364286+00:00",
+  "price_date": "2026-12-02",
   "record": {
-    "current_price": 2651.5,
-    "change_from_signal_month_pct": -5.94,
-    "return_since_gc_pct": 8.49
+    "current_price": 2799.5,
+    "change_from_signal_month_pct": -0.69,
+    "return_since_gc_pct": 14.55
   },
   "daily": [
     {
@@ -997,22 +997,35 @@
       "sma200": 2754.54,
       "rsi14": 46.11,
       "rsi5": 49.71
+    },
+    {
+      "date": "2026-12-02",
+      "open": 2656.0,
+      "high": 2814.0,
+      "low": 2651.5,
+      "close": 2799.5,
+      "volume": 2551200.0,
+      "sma25": 2819.66,
+      "sma75": 2827.91,
+      "sma200": 2755.81,
+      "rsi14": 46.11,
+      "rsi5": 49.71
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-01",
-    "monthly_rsi14": 40.92,
-    "monthly_rsi_ma5": 44.02,
-    "spread": -3.1,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "price_date": "2026-12-02",
+    "monthly_rsi14": 47.57,
+    "monthly_rsi_ma5": 45.35,
+    "spread": 2.21,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-07",
     "confirmed_status": "CONTINUE",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-01T00:50:27.774112+00:00"
+  "provisional_generated_at": "2026-12-02T09:59:23.724973+00:00"
 }

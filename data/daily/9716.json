@@ -2,12 +2,12 @@
   "code": "9716",
   "ticker": "9716.T",
   "name": "乃村工藝社",
-  "generated_at": "2026-12-01T00:49:35.820684+00:00",
-  "price_date": "2026-12-01",
+  "generated_at": "2026-12-02T09:58:32.364286+00:00",
+  "price_date": "2026-12-02",
   "record": {
-    "current_price": 1257.0,
-    "change_from_signal_month_pct": 7.25,
-    "return_since_gc_pct": 7.25
+    "current_price": 1282.0,
+    "change_from_signal_month_pct": 9.39,
+    "return_since_gc_pct": 9.39
   },
   "daily": [
     {
@@ -997,22 +997,35 @@
       "sma200": 1233.43,
       "rsi14": 55.63,
       "rsi5": 55.83
+    },
+    {
+      "date": "2026-12-02",
+      "open": 1278.0,
+      "high": 1287.0,
+      "low": 1268.0,
+      "close": 1282.0,
+      "volume": 375600.0,
+      "sma25": 1261.12,
+      "sma75": 1248.28,
+      "sma200": 1232.95,
+      "rsi14": 55.63,
+      "rsi5": 55.83
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-01",
-    "monthly_rsi14": 58.71,
-    "monthly_rsi_ma5": 59.09,
-    "spread": -0.38,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "price_date": "2026-12-02",
+    "monthly_rsi14": 59.89,
+    "monthly_rsi_ma5": 59.32,
+    "spread": 0.57,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-07",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-01T00:50:27.774112+00:00"
+  "provisional_generated_at": "2026-12-02T09:59:23.724973+00:00"
 }

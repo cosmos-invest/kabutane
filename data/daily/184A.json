@@ -2,12 +2,12 @@
   "code": "184A",
   "ticker": "184A.T",
   "name": "学びエイド",
-  "generated_at": "2026-12-01T00:49:35.820684+00:00",
-  "price_date": "2026-12-01",
+  "generated_at": "2026-12-02T09:58:32.364286+00:00",
+  "price_date": "2026-12-02",
   "record": {
-    "current_price": 289.0,
-    "change_from_signal_month_pct": -13.21,
-    "return_since_gc_pct": -13.21
+    "current_price": 315.0,
+    "change_from_signal_month_pct": -5.41,
+    "return_since_gc_pct": -5.41
   },
   "daily": [
     {
@@ -988,13 +988,26 @@
     {
       "date": "2026-12-01",
       "open": 289.0,
-      "high": 289.0,
+      "high": 315.0,
       "low": 289.0,
-      "close": 289.0,
-      "volume": 3400.0,
-      "sma25": 302.76,
-      "sma75": 317.0,
-      "sma200": 334.57,
+      "close": 315.0,
+      "volume": 20500.0,
+      "sma25": 303.8,
+      "sma75": 317.35,
+      "sma200": 334.7,
+      "rsi14": 22.57,
+      "rsi5": 24.6
+    },
+    {
+      "date": "2026-12-02",
+      "open": 320.0,
+      "high": 320.0,
+      "low": 315.0,
+      "close": 315.0,
+      "volume": 1800.0,
+      "sma25": 303.4,
+      "sma75": 317.07,
+      "sma200": 334.33,
       "rsi14": 22.57,
       "rsi5": 24.6
     }
@@ -1002,17 +1015,17 @@
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-01",
-    "monthly_rsi14": 23.36,
-    "monthly_rsi_ma5": 23.69,
-    "spread": -0.33,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "price_date": "2026-12-02",
+    "monthly_rsi14": 26.82,
+    "monthly_rsi_ma5": 24.38,
+    "spread": 2.44,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-07",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-01T00:50:27.774112+00:00"
+  "provisional_generated_at": "2026-12-02T09:59:23.724973+00:00"
 }

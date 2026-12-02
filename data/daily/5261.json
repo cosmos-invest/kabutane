@@ -2,12 +2,12 @@
   "code": "5261",
   "ticker": "5261.T",
   "name": "リソルホールディングス",
-  "generated_at": "2026-12-01T00:49:35.820684+00:00",
-  "price_date": "2026-12-01",
+  "generated_at": "2026-12-02T09:58:32.364286+00:00",
+  "price_date": "2026-12-02",
   "record": {
-    "current_price": 7750.0,
-    "change_from_signal_month_pct": -1.52,
-    "return_since_gc_pct": -1.52
+    "current_price": 7920.0,
+    "change_from_signal_month_pct": 0.64,
+    "return_since_gc_pct": 0.64
   },
   "daily": [
     {
@@ -997,22 +997,35 @@
       "sma200": 7625.9,
       "rsi14": 60.87,
       "rsi5": 64.64
+    },
+    {
+      "date": "2026-12-02",
+      "open": 7800.0,
+      "high": 7930.0,
+      "low": 7770.0,
+      "close": 7920.0,
+      "volume": 7300.0,
+      "sma25": 7672.0,
+      "sma75": 7658.67,
+      "sma200": 7625.95,
+      "rsi14": 60.87,
+      "rsi5": 64.64
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-01",
-    "monthly_rsi14": 62.52,
-    "monthly_rsi_ma5": 62.6,
-    "spread": -0.08,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "price_date": "2026-12-02",
+    "monthly_rsi14": 63.87,
+    "monthly_rsi_ma5": 62.87,
+    "spread": 1.0,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-07",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-01T00:50:27.774112+00:00"
+  "provisional_generated_at": "2026-12-02T09:59:23.724973+00:00"
 }

@@ -2,12 +2,12 @@
   "code": "150A",
   "ticker": "150A.T",
   "name": "ＪＳＨ",
-  "generated_at": "2026-12-01T00:49:35.820684+00:00",
-  "price_date": "2026-12-01",
+  "generated_at": "2026-12-02T09:58:32.364286+00:00",
+  "price_date": "2026-12-02",
   "record": {
-    "current_price": 754.0,
-    "change_from_signal_month_pct": 77.41,
-    "return_since_gc_pct": 77.41
+    "current_price": 810.0,
+    "change_from_signal_month_pct": 90.59,
+    "return_since_gc_pct": 90.59
   },
   "daily": [
     {
@@ -989,12 +989,25 @@
       "date": "2026-12-01",
       "open": 760.0,
       "high": 773.0,
-      "low": 751.0,
-      "close": 754.0,
-      "volume": 9500.0,
-      "sma25": 698.76,
-      "sma75": 724.85,
-      "sma200": 513.82,
+      "low": 740.0,
+      "close": 746.0,
+      "volume": 54300.0,
+      "sma25": 698.44,
+      "sma75": 724.75,
+      "sma200": 513.78,
+      "rsi14": 35.18,
+      "rsi5": 42.2
+    },
+    {
+      "date": "2026-12-02",
+      "open": 744.0,
+      "high": 816.0,
+      "low": 735.0,
+      "close": 810.0,
+      "volume": 94000.0,
+      "sma25": 706.2,
+      "sma75": 728.99,
+      "sma200": 515.78,
       "rsi14": 35.18,
       "rsi5": 42.2
     }
@@ -1002,17 +1015,17 @@
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-01",
-    "monthly_rsi14": 59.48,
-    "monthly_rsi_ma5": 59.73,
-    "spread": -0.25,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "price_date": "2026-12-02",
+    "monthly_rsi14": 61.58,
+    "monthly_rsi_ma5": 60.15,
+    "spread": 1.43,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-07",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-01T00:50:27.774112+00:00"
+  "provisional_generated_at": "2026-12-02T09:59:23.724973+00:00"
 }

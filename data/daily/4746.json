@@ -2,12 +2,12 @@
   "code": "4746",
   "ticker": "4746.T",
   "name": "東計電算",
-  "generated_at": "2026-12-01T00:49:35.820684+00:00",
-  "price_date": "2026-12-01",
+  "generated_at": "2026-12-02T09:58:32.364286+00:00",
+  "price_date": "2026-12-02",
   "record": {
-    "current_price": 1768.0,
-    "change_from_signal_month_pct": -64.78,
-    "return_since_gc_pct": -59.95
+    "current_price": 1859.0,
+    "change_from_signal_month_pct": -62.97,
+    "return_since_gc_pct": -57.89
   },
   "daily": [
     {
@@ -997,22 +997,35 @@
       "sma200": 3808.74,
       "rsi14": 58.61,
       "rsi5": 67.27
+    },
+    {
+      "date": "2026-12-02",
+      "open": 1804.0,
+      "high": 1873.0,
+      "low": 1801.0,
+      "close": 1859.0,
+      "volume": 576100.0,
+      "sma25": 1800.16,
+      "sma75": 2686.15,
+      "sma200": 3796.68,
+      "rsi14": 58.61,
+      "rsi5": 67.27
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-01",
-    "monthly_rsi14": 31.7,
-    "monthly_rsi_ma5": 32.03,
-    "spread": -0.32,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "price_date": "2026-12-02",
+    "monthly_rsi14": 32.95,
+    "monthly_rsi_ma5": 32.27,
+    "spread": 0.67,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-07",
     "confirmed_status": "CONTINUE",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-01T00:50:27.774112+00:00"
+  "provisional_generated_at": "2026-12-02T09:59:23.724973+00:00"
 }

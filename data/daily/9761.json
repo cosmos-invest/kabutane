@@ -2,12 +2,12 @@
   "code": "9761",
   "ticker": "9761.T",
   "name": "東海リース",
-  "generated_at": "2026-12-01T00:49:35.820684+00:00",
-  "price_date": "2026-11-30",
+  "generated_at": "2026-12-02T09:58:32.364286+00:00",
+  "price_date": "2026-12-02",
   "record": {
-    "current_price": 2405.0,
-    "change_from_signal_month_pct": 0.59,
-    "return_since_gc_pct": 0.59
+    "current_price": 2401.0,
+    "change_from_signal_month_pct": 0.42,
+    "return_since_gc_pct": 0.42
   },
   "daily": [
     {
@@ -984,15 +984,41 @@
       "sma200": 2392.3,
       "rsi14": 58.27,
       "rsi5": 59.82
+    },
+    {
+      "date": "2026-12-01",
+      "open": 2390.0,
+      "high": 2390.0,
+      "low": 2381.0,
+      "close": 2381.0,
+      "volume": 200.0,
+      "sma25": 2334.68,
+      "sma75": 2382.59,
+      "sma200": 2391.21,
+      "rsi14": 58.27,
+      "rsi5": 59.82
+    },
+    {
+      "date": "2026-12-02",
+      "open": 2398.0,
+      "high": 2403.0,
+      "low": 2398.0,
+      "close": 2401.0,
+      "volume": 800.0,
+      "sma25": 2337.72,
+      "sma75": 2382.47,
+      "sma200": 2390.22,
+      "rsi14": 58.27,
+      "rsi5": 59.82
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
-    "month": "2026-11",
-    "price_date": "2026-11-30",
-    "monthly_rsi14": 59.58,
-    "monthly_rsi_ma5": 59.9,
-    "spread": -0.32,
+    "month": "2026-12",
+    "price_date": "2026-12-02",
+    "monthly_rsi14": 59.39,
+    "monthly_rsi_ma5": 59.57,
+    "spread": -0.18,
     "active": false,
     "status": "DC",
     "changed_from_confirmed": true,
@@ -1001,5 +1027,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-01T00:50:27.774112+00:00"
+  "provisional_generated_at": "2026-12-02T09:59:23.724973+00:00"
 }

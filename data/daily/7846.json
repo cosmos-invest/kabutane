@@ -2,12 +2,12 @@
   "code": "7846",
   "ticker": "7846.T",
   "name": "パイロットコーポレーション",
-  "generated_at": "2026-12-01T00:49:35.820684+00:00",
-  "price_date": "2026-12-01",
+  "generated_at": "2026-12-02T09:58:32.364286+00:00",
+  "price_date": "2026-12-02",
   "record": {
-    "current_price": 2128.5,
-    "change_from_signal_month_pct": 17.37,
-    "return_since_gc_pct": 28.33
+    "current_price": 2147.5,
+    "change_from_signal_month_pct": 18.42,
+    "return_since_gc_pct": 29.47
   },
   "daily": [
     {
@@ -997,22 +997,35 @@
       "sma200": 1821.52,
       "rsi14": 59.18,
       "rsi5": 67.1
+    },
+    {
+      "date": "2026-12-02",
+      "open": 2142.5,
+      "high": 2159.0,
+      "low": 2122.0,
+      "close": 2147.5,
+      "volume": 485800.0,
+      "sma25": 2152.68,
+      "sma75": 2113.5,
+      "sma200": 1823.98,
+      "rsi14": 59.18,
+      "rsi5": 67.1
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-01",
-    "monthly_rsi14": 74.92,
-    "monthly_rsi_ma5": 75.39,
-    "spread": -0.47,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "price_date": "2026-12-02",
+    "monthly_rsi14": 75.64,
+    "monthly_rsi_ma5": 75.54,
+    "spread": 0.11,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-07",
     "confirmed_status": "CONTINUE",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-01T00:50:27.774112+00:00"
+  "provisional_generated_at": "2026-12-02T09:59:23.724973+00:00"
 }

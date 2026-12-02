@@ -2,12 +2,12 @@
   "code": "4951",
   "ticker": "4951.T",
   "name": "エステー",
-  "generated_at": "2026-12-01T00:49:35.820684+00:00",
-  "price_date": "2026-12-01",
+  "generated_at": "2026-12-02T09:58:32.364286+00:00",
+  "price_date": "2026-12-02",
   "record": {
-    "current_price": 1497.0,
-    "change_from_signal_month_pct": -1.12,
-    "return_since_gc_pct": 0.47
+    "current_price": 1504.0,
+    "change_from_signal_month_pct": -0.66,
+    "return_since_gc_pct": 0.94
   },
   "daily": [
     {
@@ -997,22 +997,35 @@
       "sma200": 1502.23,
       "rsi14": 43.99,
       "rsi5": 48.39
+    },
+    {
+      "date": "2026-12-02",
+      "open": 1497.0,
+      "high": 1504.0,
+      "low": 1489.0,
+      "close": 1504.0,
+      "volume": 26900.0,
+      "sma25": 1504.32,
+      "sma75": 1512.45,
+      "sma200": 1502.04,
+      "rsi14": 43.99,
+      "rsi5": 48.39
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-01",
-    "monthly_rsi14": 47.1,
-    "monthly_rsi_ma5": 47.81,
-    "spread": -0.71,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "price_date": "2026-12-02",
+    "monthly_rsi14": 48.09,
+    "monthly_rsi_ma5": 48.0,
+    "spread": 0.08,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-07",
     "confirmed_status": "CONTINUE",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-01T00:50:27.774112+00:00"
+  "provisional_generated_at": "2026-12-02T09:59:23.724973+00:00"
 }

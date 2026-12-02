@@ -2,12 +2,12 @@
   "code": "228A",
   "ticker": "228A.T",
   "name": "オプロ",
-  "generated_at": "2026-12-01T00:49:35.820684+00:00",
-  "price_date": "2026-11-30",
+  "generated_at": "2026-12-02T09:58:32.364286+00:00",
+  "price_date": "2026-12-02",
   "record": {
-    "current_price": 1504.0,
-    "change_from_signal_month_pct": -5.29,
-    "return_since_gc_pct": -5.82
+    "current_price": 1480.0,
+    "change_from_signal_month_pct": -6.8,
+    "return_since_gc_pct": -7.33
   },
   "daily": [
     {
@@ -984,15 +984,41 @@
       "sma200": 1616.73,
       "rsi14": 49.48,
       "rsi5": 49.92
+    },
+    {
+      "date": "2026-12-01",
+      "open": 1495.0,
+      "high": 1506.0,
+      "low": 1492.0,
+      "close": 1492.0,
+      "volume": 800.0,
+      "sma25": 1566.6,
+      "sma75": 1663.15,
+      "sma200": 1615.41,
+      "rsi14": 49.48,
+      "rsi5": 49.92
+    },
+    {
+      "date": "2026-12-02",
+      "open": 1492.0,
+      "high": 1492.0,
+      "low": 1475.0,
+      "close": 1480.0,
+      "volume": 1700.0,
+      "sma25": 1555.92,
+      "sma75": 1661.41,
+      "sma200": 1614.59,
+      "rsi14": 49.48,
+      "rsi5": 49.92
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
-    "month": "2026-11",
-    "price_date": "2026-11-30",
-    "monthly_rsi14": 47.09,
-    "monthly_rsi_ma5": 50.94,
-    "spread": -3.84,
+    "month": "2026-12",
+    "price_date": "2026-12-02",
+    "monthly_rsi14": 46.45,
+    "monthly_rsi_ma5": 50.24,
+    "spread": -3.79,
     "active": false,
     "status": "DC",
     "changed_from_confirmed": true,
@@ -1001,5 +1027,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-01T00:50:27.774112+00:00"
+  "provisional_generated_at": "2026-12-02T09:59:23.724973+00:00"
 }

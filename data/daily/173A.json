@@ -2,12 +2,12 @@
   "code": "173A",
   "ticker": "173A.T",
   "name": "ハンモック",
-  "generated_at": "2026-12-01T00:49:35.820684+00:00",
-  "price_date": "2026-12-01",
+  "generated_at": "2026-12-02T09:58:32.364286+00:00",
+  "price_date": "2026-12-02",
   "record": {
-    "current_price": 1539.0,
-    "change_from_signal_month_pct": 0.59,
-    "return_since_gc_pct": 0.59
+    "current_price": 1521.0,
+    "change_from_signal_month_pct": -0.59,
+    "return_since_gc_pct": -0.59
   },
   "daily": [
     {
@@ -990,11 +990,24 @@
       "open": 1513.0,
       "high": 1555.0,
       "low": 1513.0,
-      "close": 1539.0,
-      "volume": 2300.0,
-      "sma25": 1607.76,
-      "sma75": 1618.32,
-      "sma200": 1493.17,
+      "close": 1527.0,
+      "volume": 5800.0,
+      "sma25": 1607.28,
+      "sma75": 1618.16,
+      "sma200": 1493.11,
+      "rsi14": 40.99,
+      "rsi5": 48.74
+    },
+    {
+      "date": "2026-12-02",
+      "open": 1521.0,
+      "high": 1550.0,
+      "low": 1520.0,
+      "close": 1521.0,
+      "volume": 17500.0,
+      "sma25": 1595.84,
+      "sma75": 1619.05,
+      "sma200": 1493.13,
       "rsi14": 40.99,
       "rsi5": 48.74
     }
@@ -1002,10 +1015,10 @@
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-01",
-    "monthly_rsi14": 48.88,
-    "monthly_rsi_ma5": 50.81,
-    "spread": -1.94,
+    "price_date": "2026-12-02",
+    "monthly_rsi14": 47.82,
+    "monthly_rsi_ma5": 50.6,
+    "spread": -2.78,
     "active": false,
     "status": "DC",
     "changed_from_confirmed": true,
@@ -1014,5 +1027,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-01T00:50:27.774112+00:00"
+  "provisional_generated_at": "2026-12-02T09:59:23.724973+00:00"
 }
