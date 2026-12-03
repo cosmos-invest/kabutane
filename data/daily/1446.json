@@ -2,12 +2,12 @@
   "code": "1446",
   "ticker": "1446.T",
   "name": "キャンディル",
-  "generated_at": "2026-12-02T09:58:32.364286+00:00",
-  "price_date": "2026-12-02",
+  "generated_at": "2026-12-03T14:20:28.040343+00:00",
+  "price_date": "2026-12-03",
   "record": {
-    "current_price": 540.0,
-    "change_from_signal_month_pct": 0.19,
-    "return_since_gc_pct": 0.19
+    "current_price": 537.0,
+    "change_from_signal_month_pct": -0.37,
+    "return_since_gc_pct": -0.37
   },
   "daily": [
     {
@@ -989,9 +989,9 @@
       "date": "2026-12-01",
       "open": 537.0,
       "high": 538.0,
-      "low": 537.0,
+      "low": 536.0,
       "close": 537.0,
-      "volume": 1000.0,
+      "volume": 2300.0,
       "sma25": 537.68,
       "sma75": 538.85,
       "sma200": 542.3,
@@ -1010,22 +1010,35 @@
       "sma200": 542.12,
       "rsi14": 43.65,
       "rsi5": 46.48
+    },
+    {
+      "date": "2026-12-03",
+      "open": 538.0,
+      "high": 541.0,
+      "low": 537.0,
+      "close": 537.0,
+      "volume": 4600.0,
+      "sma25": 537.52,
+      "sma75": 538.73,
+      "sma200": 541.9,
+      "rsi14": 43.65,
+      "rsi5": 46.48
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-02",
-    "monthly_rsi14": 44.98,
-    "monthly_rsi_ma5": 44.36,
-    "spread": 0.62,
-    "active": true,
-    "status": "CONTINUE",
-    "changed_from_confirmed": false,
+    "price_date": "2026-12-03",
+    "monthly_rsi14": 44.02,
+    "monthly_rsi_ma5": 44.17,
+    "spread": -0.14,
+    "active": false,
+    "status": "DC",
+    "changed_from_confirmed": true,
     "confirmed_month": "2026-07",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-02T09:59:23.724973+00:00"
+  "provisional_generated_at": "2026-12-03T14:21:43.817585+00:00"
 }

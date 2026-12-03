@@ -2,12 +2,12 @@
   "code": "2666",
   "ticker": "2666.T",
   "name": "オートウェーブ",
-  "generated_at": "2026-12-02T09:58:32.364286+00:00",
-  "price_date": "2026-12-02",
+  "generated_at": "2026-12-03T14:20:28.040343+00:00",
+  "price_date": "2026-12-03",
   "record": {
-    "current_price": 169.0,
-    "change_from_signal_month_pct": -12.89,
-    "return_since_gc_pct": 0.0
+    "current_price": 195.0,
+    "change_from_signal_month_pct": 0.52,
+    "return_since_gc_pct": 15.38
   },
   "daily": [
     {
@@ -988,13 +988,13 @@
     {
       "date": "2026-12-01",
       "open": 162.0,
-      "high": 162.0,
+      "high": 163.0,
       "low": 160.0,
-      "close": 161.0,
-      "volume": 3000.0,
-      "sma25": 168.52,
-      "sma75": 179.88,
-      "sma200": 172.66,
+      "close": 163.0,
+      "volume": 13500.0,
+      "sma25": 168.6,
+      "sma75": 179.91,
+      "sma200": 172.67,
       "rsi14": 55.64,
       "rsi5": 64.29
     },
@@ -1005,9 +1005,22 @@
       "low": 162.0,
       "close": 169.0,
       "volume": 73400.0,
-      "sma25": 168.04,
-      "sma75": 179.63,
-      "sma200": 172.63,
+      "sma25": 168.12,
+      "sma75": 179.65,
+      "sma200": 172.65,
+      "rsi14": 55.64,
+      "rsi5": 64.29
+    },
+    {
+      "date": "2026-12-03",
+      "open": 179.0,
+      "high": 198.0,
+      "low": 179.0,
+      "close": 195.0,
+      "volume": 809900.0,
+      "sma25": 168.72,
+      "sma75": 179.89,
+      "sma200": 172.74,
       "rsi14": 55.64,
       "rsi5": 64.29
     }
@@ -1015,17 +1028,17 @@
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-02",
-    "monthly_rsi14": 50.73,
-    "monthly_rsi_ma5": 54.41,
-    "spread": -3.68,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "price_date": "2026-12-03",
+    "monthly_rsi14": 59.03,
+    "monthly_rsi_ma5": 56.07,
+    "spread": 2.96,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-07",
     "confirmed_status": "CONTINUE",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-02T09:59:23.724973+00:00"
+  "provisional_generated_at": "2026-12-03T14:21:43.817585+00:00"
 }

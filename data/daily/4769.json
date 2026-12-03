@@ -2,12 +2,12 @@
   "code": "4769",
   "ticker": "4769.T",
   "name": "ＩＣ",
-  "generated_at": "2026-12-02T09:58:32.364286+00:00",
-  "price_date": "2026-12-01",
+  "generated_at": "2026-12-03T14:20:28.040343+00:00",
+  "price_date": "2026-12-03",
   "record": {
-    "current_price": 1120.0,
-    "change_from_signal_month_pct": 0.9,
-    "return_since_gc_pct": 6.46
+    "current_price": 1130.0,
+    "change_from_signal_month_pct": 1.8,
+    "return_since_gc_pct": 7.41
   },
   "daily": [
     {
@@ -997,22 +997,48 @@
       "sma200": 1084.63,
       "rsi14": 58.9,
       "rsi5": 64.34
+    },
+    {
+      "date": "2026-12-02",
+      "open": 1120.0,
+      "high": 1120.0,
+      "low": 1120.0,
+      "close": 1120.0,
+      "volume": 0.0,
+      "sma25": 1088.04,
+      "sma75": 1117.8,
+      "sma200": 1084.98,
+      "rsi14": 58.9,
+      "rsi5": 64.34
+    },
+    {
+      "date": "2026-12-03",
+      "open": 1128.0,
+      "high": 1133.0,
+      "low": 1128.0,
+      "close": 1130.0,
+      "volume": 600.0,
+      "sma25": 1089.28,
+      "sma75": 1117.81,
+      "sma200": 1085.37,
+      "rsi14": 58.9,
+      "rsi5": 64.34
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-01",
-    "monthly_rsi14": 61.07,
-    "monthly_rsi_ma5": 61.82,
-    "spread": -0.75,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "price_date": "2026-12-03",
+    "monthly_rsi14": 62.07,
+    "monthly_rsi_ma5": 62.02,
+    "spread": 0.06,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-07",
     "confirmed_status": "CONTINUE",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-02T09:59:23.724973+00:00"
+  "provisional_generated_at": "2026-12-03T14:21:43.817585+00:00"
 }

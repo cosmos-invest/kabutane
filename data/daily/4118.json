@@ -2,12 +2,12 @@
   "code": "4118",
   "ticker": "4118.T",
   "name": "カネカ",
-  "generated_at": "2026-12-02T09:58:32.364286+00:00",
-  "price_date": "2026-12-02",
+  "generated_at": "2026-12-03T14:20:28.040343+00:00",
+  "price_date": "2026-12-03",
   "record": {
-    "current_price": 6272.0,
-    "change_from_signal_month_pct": 9.69,
-    "return_since_gc_pct": 13.6
+    "current_price": 6308.0,
+    "change_from_signal_month_pct": 10.32,
+    "return_since_gc_pct": 14.25
   },
   "daily": [
     {
@@ -988,13 +988,13 @@
     {
       "date": "2026-12-01",
       "open": 6292.0,
-      "high": 6299.0,
-      "low": 6233.0,
-      "close": 6268.0,
-      "volume": 28600.0,
-      "sma25": 6212.84,
-      "sma75": 6133.81,
-      "sma200": 5602.04,
+      "high": 6319.0,
+      "low": 6230.0,
+      "close": 6284.0,
+      "volume": 281800.0,
+      "sma25": 6213.48,
+      "sma75": 6134.03,
+      "sma200": 5602.12,
       "rsi14": 67.5,
       "rsi5": 71.78
     },
@@ -1005,9 +1005,22 @@
       "low": 6202.0,
       "close": 6272.0,
       "volume": 129400.0,
-      "sma25": 6220.96,
-      "sma75": 6136.8,
-      "sma200": 5608.89,
+      "sma25": 6221.6,
+      "sma75": 6137.01,
+      "sma200": 5608.97,
+      "rsi14": 67.5,
+      "rsi5": 71.78
+    },
+    {
+      "date": "2026-12-03",
+      "open": 6258.0,
+      "high": 6334.0,
+      "low": 6256.0,
+      "close": 6308.0,
+      "volume": 159600.0,
+      "sma25": 6228.6,
+      "sma75": 6139.8,
+      "sma200": 5615.98,
       "rsi14": 67.5,
       "rsi5": 71.78
     }
@@ -1015,17 +1028,17 @@
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-02",
-    "monthly_rsi14": 73.32,
-    "monthly_rsi_ma5": 73.61,
-    "spread": -0.29,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "price_date": "2026-12-03",
+    "monthly_rsi14": 74.0,
+    "monthly_rsi_ma5": 73.75,
+    "spread": 0.26,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-07",
     "confirmed_status": "CONTINUE",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-02T09:59:23.724973+00:00"
+  "provisional_generated_at": "2026-12-03T14:21:43.817585+00:00"
 }

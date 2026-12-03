@@ -2,12 +2,12 @@
   "code": "7812",
   "ticker": "7812.T",
   "name": "クレステック",
-  "generated_at": "2026-12-02T09:58:32.364286+00:00",
-  "price_date": "2026-12-02",
+  "generated_at": "2026-12-03T14:20:28.040343+00:00",
+  "price_date": "2026-12-03",
   "record": {
-    "current_price": 2105.0,
-    "change_from_signal_month_pct": -2.73,
-    "return_since_gc_pct": 5.25
+    "current_price": 2136.0,
+    "change_from_signal_month_pct": -1.29,
+    "return_since_gc_pct": 6.8
   },
   "daily": [
     {
@@ -988,13 +988,13 @@
     {
       "date": "2026-12-01",
       "open": 2091.0,
-      "high": 2110.0,
-      "low": 2091.0,
-      "close": 2110.0,
-      "volume": 1400.0,
-      "sma25": 2068.36,
-      "sma75": 2093.77,
-      "sma200": 2049.3,
+      "high": 2126.0,
+      "low": 2090.0,
+      "close": 2096.0,
+      "volume": 3000.0,
+      "sma25": 2067.8,
+      "sma75": 2093.59,
+      "sma200": 2049.23,
       "rsi14": 61.21,
       "rsi5": 67.06
     },
@@ -1005,9 +1005,22 @@
       "low": 2096.0,
       "close": 2105.0,
       "volume": 900.0,
-      "sma25": 2068.96,
-      "sma75": 2093.23,
-      "sma200": 2049.83,
+      "sma25": 2068.4,
+      "sma75": 2093.04,
+      "sma200": 2049.76,
+      "rsi14": 61.21,
+      "rsi5": 67.06
+    },
+    {
+      "date": "2026-12-03",
+      "open": 2125.0,
+      "high": 2136.0,
+      "low": 2111.0,
+      "close": 2136.0,
+      "volume": 2100.0,
+      "sma25": 2072.2,
+      "sma75": 2092.77,
+      "sma200": 2050.34,
       "rsi14": 61.21,
       "rsi5": 67.06
     }
@@ -1015,17 +1028,17 @@
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-02",
-    "monthly_rsi14": 58.72,
-    "monthly_rsi_ma5": 59.25,
-    "spread": -0.53,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "price_date": "2026-12-03",
+    "monthly_rsi14": 60.25,
+    "monthly_rsi_ma5": 59.56,
+    "spread": 0.69,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-07",
     "confirmed_status": "CONTINUE",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-02T09:59:23.724973+00:00"
+  "provisional_generated_at": "2026-12-03T14:21:43.817585+00:00"
 }

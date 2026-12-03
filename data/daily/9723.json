@@ -2,12 +2,12 @@
   "code": "9723",
   "ticker": "9723.T",
   "name": "京都ホテル",
-  "generated_at": "2026-12-02T09:58:32.364286+00:00",
-  "price_date": "2026-12-02",
+  "generated_at": "2026-12-03T14:20:28.040343+00:00",
+  "price_date": "2026-12-03",
   "record": {
-    "current_price": 633.0,
-    "change_from_signal_month_pct": -0.94,
-    "return_since_gc_pct": -0.94
+    "current_price": 635.0,
+    "change_from_signal_month_pct": -0.63,
+    "return_since_gc_pct": -0.63
   },
   "daily": [
     {
@@ -988,13 +988,13 @@
     {
       "date": "2026-12-01",
       "open": 634.0,
-      "high": 634.0,
-      "low": 634.0,
-      "close": 634.0,
-      "volume": 700.0,
-      "sma25": 633.64,
-      "sma75": 633.91,
-      "sma200": 640.95,
+      "high": 635.0,
+      "low": 633.0,
+      "close": 633.0,
+      "volume": 3600.0,
+      "sma25": 633.6,
+      "sma75": 633.89,
+      "sma200": 640.94,
       "rsi14": 44.44,
       "rsi5": 45.05
     },
@@ -1005,9 +1005,22 @@
       "low": 632.0,
       "close": 633.0,
       "volume": 2200.0,
+      "sma25": 633.64,
+      "sma75": 633.89,
+      "sma200": 640.94,
+      "rsi14": 44.44,
+      "rsi5": 45.05
+    },
+    {
+      "date": "2026-12-03",
+      "open": 633.0,
+      "high": 635.0,
+      "low": 633.0,
+      "close": 635.0,
+      "volume": 1400.0,
       "sma25": 633.68,
-      "sma75": 633.91,
-      "sma200": 640.95,
+      "sma75": 633.95,
+      "sma200": 640.97,
       "rsi14": 44.44,
       "rsi5": 45.05
     }
@@ -1015,17 +1028,17 @@
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-02",
-    "monthly_rsi14": 42.07,
-    "monthly_rsi_ma5": 42.2,
-    "spread": -0.13,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "price_date": "2026-12-03",
+    "monthly_rsi14": 42.66,
+    "monthly_rsi_ma5": 42.32,
+    "spread": 0.34,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-07",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-02T09:59:23.724973+00:00"
+  "provisional_generated_at": "2026-12-03T14:21:43.817585+00:00"
 }

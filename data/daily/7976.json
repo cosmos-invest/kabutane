@@ -2,12 +2,12 @@
   "code": "7976",
   "ticker": "7976.T",
   "name": "三菱鉛筆",
-  "generated_at": "2026-12-02T09:58:32.364286+00:00",
-  "price_date": "2026-12-02",
+  "generated_at": "2026-12-03T14:20:28.040343+00:00",
+  "price_date": "2026-12-03",
   "record": {
-    "current_price": 3665.0,
-    "change_from_signal_month_pct": 32.26,
-    "return_since_gc_pct": 39.73
+    "current_price": 3530.0,
+    "change_from_signal_month_pct": 27.39,
+    "return_since_gc_pct": 34.58
   },
   "daily": [
     {
@@ -988,13 +988,13 @@
     {
       "date": "2026-12-01",
       "open": 3600.0,
-      "high": 3685.0,
+      "high": 3695.0,
       "low": 3590.0,
-      "close": 3675.0,
-      "volume": 9300.0,
-      "sma25": 3599.0,
-      "sma75": 3375.88,
-      "sma200": 2830.62,
+      "close": 3670.0,
+      "volume": 117400.0,
+      "sma25": 3598.8,
+      "sma75": 3375.81,
+      "sma200": 2830.6,
       "rsi14": 60.67,
       "rsi5": 66.18
     },
@@ -1005,9 +1005,22 @@
       "low": 3645.0,
       "close": 3665.0,
       "volume": 91600.0,
-      "sma25": 3599.2,
-      "sma75": 3385.27,
-      "sma200": 2837.32,
+      "sma25": 3599.0,
+      "sma75": 3385.2,
+      "sma200": 2837.3,
+      "rsi14": 60.67,
+      "rsi5": 66.18
+    },
+    {
+      "date": "2026-12-03",
+      "open": 3655.0,
+      "high": 3680.0,
+      "low": 3530.0,
+      "close": 3530.0,
+      "volume": 111500.0,
+      "sma25": 3595.0,
+      "sma75": 3393.39,
+      "sma200": 2843.29,
       "rsi14": 60.67,
       "rsi5": 66.18
     }
@@ -1015,17 +1028,17 @@
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-02",
-    "monthly_rsi14": 78.74,
-    "monthly_rsi_ma5": 77.2,
-    "spread": 1.53,
-    "active": true,
-    "status": "CONTINUE",
-    "changed_from_confirmed": false,
+    "price_date": "2026-12-03",
+    "monthly_rsi14": 74.55,
+    "monthly_rsi_ma5": 76.37,
+    "spread": -1.82,
+    "active": false,
+    "status": "DC",
+    "changed_from_confirmed": true,
     "confirmed_month": "2026-07",
     "confirmed_status": "CONTINUE",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-02T09:59:23.724973+00:00"
+  "provisional_generated_at": "2026-12-03T14:21:43.817585+00:00"
 }

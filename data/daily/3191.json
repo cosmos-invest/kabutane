@@ -2,12 +2,12 @@
   "code": "3191",
   "ticker": "3191.T",
   "name": "ジョイフル本田",
-  "generated_at": "2026-12-02T09:58:32.364286+00:00",
-  "price_date": "2026-12-02",
+  "generated_at": "2026-12-03T14:20:28.040343+00:00",
+  "price_date": "2026-12-03",
   "record": {
-    "current_price": 2316.0,
-    "change_from_signal_month_pct": -7.1,
-    "return_since_gc_pct": 3.72
+    "current_price": 2286.0,
+    "change_from_signal_month_pct": -8.3,
+    "return_since_gc_pct": 2.37
   },
   "daily": [
     {
@@ -988,13 +988,13 @@
     {
       "date": "2026-12-01",
       "open": 2273.0,
-      "high": 2273.0,
-      "low": 2240.0,
-      "close": 2270.0,
-      "volume": 18800.0,
-      "sma25": 2304.56,
-      "sma75": 2277.35,
-      "sma200": 2223.29,
+      "high": 2292.0,
+      "low": 2242.0,
+      "close": 2292.0,
+      "volume": 122900.0,
+      "sma25": 2305.44,
+      "sma75": 2277.64,
+      "sma200": 2223.4,
       "rsi14": 59.03,
       "rsi5": 68.79
     },
@@ -1005,9 +1005,22 @@
       "low": 2257.0,
       "close": 2316.0,
       "volume": 122200.0,
-      "sma25": 2302.48,
-      "sma75": 2277.51,
-      "sma200": 2224.13,
+      "sma25": 2303.36,
+      "sma75": 2277.8,
+      "sma200": 2224.24,
+      "rsi14": 59.03,
+      "rsi5": 68.79
+    },
+    {
+      "date": "2026-12-03",
+      "open": 2308.0,
+      "high": 2315.0,
+      "low": 2274.0,
+      "close": 2286.0,
+      "volume": 169700.0,
+      "sma25": 2301.76,
+      "sma75": 2278.07,
+      "sma200": 2224.86,
       "rsi14": 59.03,
       "rsi5": 68.79
     }
@@ -1015,17 +1028,17 @@
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-02",
-    "monthly_rsi14": 58.95,
-    "monthly_rsi_ma5": 58.22,
-    "spread": 0.73,
-    "active": true,
-    "status": "CONTINUE",
-    "changed_from_confirmed": false,
+    "price_date": "2026-12-03",
+    "monthly_rsi14": 57.79,
+    "monthly_rsi_ma5": 57.99,
+    "spread": -0.2,
+    "active": false,
+    "status": "DC",
+    "changed_from_confirmed": true,
     "confirmed_month": "2026-07",
     "confirmed_status": "CONTINUE",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-02T09:59:23.724973+00:00"
+  "provisional_generated_at": "2026-12-03T14:21:43.817585+00:00"
 }

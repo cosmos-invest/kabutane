@@ -2,12 +2,12 @@
   "code": "6284",
   "ticker": "6284.T",
   "name": "日精エー・エス・ビー機械",
-  "generated_at": "2026-12-02T09:58:32.364286+00:00",
-  "price_date": "2026-12-02",
+  "generated_at": "2026-12-03T14:20:28.040343+00:00",
+  "price_date": "2026-12-03",
   "record": {
-    "current_price": 8100.0,
-    "change_from_signal_month_pct": -10.69,
-    "return_since_gc_pct": -10.69
+    "current_price": 8550.0,
+    "change_from_signal_month_pct": -5.73,
+    "return_since_gc_pct": -5.73
   },
   "daily": [
     {
@@ -989,9 +989,9 @@
       "date": "2026-12-01",
       "open": 7970.0,
       "high": 7970.0,
-      "low": 7890.0,
+      "low": 7850.0,
       "close": 7890.0,
-      "volume": 2300.0,
+      "volume": 27800.0,
       "sma25": 7934.0,
       "sma75": 8384.8,
       "sma200": 8557.75,
@@ -1010,22 +1010,35 @@
       "sma200": 8566.2,
       "rsi14": 64.04,
       "rsi5": 65.4
+    },
+    {
+      "date": "2026-12-03",
+      "open": 8400.0,
+      "high": 8700.0,
+      "low": 8390.0,
+      "close": 8550.0,
+      "volume": 108900.0,
+      "sma25": 7963.6,
+      "sma75": 8356.4,
+      "sma200": 8576.5,
+      "rsi14": 64.04,
+      "rsi5": 65.4
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-02",
-    "monthly_rsi14": 57.48,
-    "monthly_rsi_ma5": 59.07,
-    "spread": -1.59,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "price_date": "2026-12-03",
+    "monthly_rsi14": 60.12,
+    "monthly_rsi_ma5": 59.6,
+    "spread": 0.53,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-07",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-02T09:59:23.724973+00:00"
+  "provisional_generated_at": "2026-12-03T14:21:43.817585+00:00"
 }

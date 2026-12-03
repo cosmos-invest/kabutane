@@ -2,12 +2,12 @@
   "code": "5958",
   "ticker": "5958.T",
   "name": "三洋工業",
-  "generated_at": "2026-12-02T09:58:32.364286+00:00",
-  "price_date": "2026-12-02",
+  "generated_at": "2026-12-03T14:20:28.040343+00:00",
+  "price_date": "2026-12-03",
   "record": {
-    "current_price": 4540.0,
-    "change_from_signal_month_pct": -3.2,
-    "return_since_gc_pct": -3.2
+    "current_price": 4450.0,
+    "change_from_signal_month_pct": -5.12,
+    "return_since_gc_pct": -5.12
   },
   "daily": [
     {
@@ -988,13 +988,13 @@
     {
       "date": "2026-12-01",
       "open": 4515.0,
-      "high": 4515.0,
-      "low": 4510.0,
-      "close": 4510.0,
-      "volume": 300.0,
-      "sma25": 4479.2,
-      "sma75": 4474.6,
-      "sma200": 4551.0,
+      "high": 4540.0,
+      "low": 4505.0,
+      "close": 4540.0,
+      "volume": 2000.0,
+      "sma25": 4480.4,
+      "sma75": 4475.0,
+      "sma200": 4551.15,
       "rsi14": 60.98,
       "rsi5": 63.6
     },
@@ -1005,9 +1005,22 @@
       "low": 4510.0,
       "close": 4540.0,
       "volume": 1200.0,
-      "sma25": 4484.0,
-      "sma75": 4472.13,
-      "sma200": 4550.27,
+      "sma25": 4485.2,
+      "sma75": 4472.53,
+      "sma200": 4550.43,
+      "rsi14": 60.98,
+      "rsi5": 63.6
+    },
+    {
+      "date": "2026-12-03",
+      "open": 4505.0,
+      "high": 4505.0,
+      "low": 4450.0,
+      "close": 4450.0,
+      "volume": 3700.0,
+      "sma25": 4489.0,
+      "sma75": 4469.53,
+      "sma200": 4549.2,
       "rsi14": 60.98,
       "rsi5": 63.6
     }
@@ -1015,17 +1028,17 @@
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-02",
-    "monthly_rsi14": 60.1,
-    "monthly_rsi_ma5": 59.63,
-    "spread": 0.47,
-    "active": true,
-    "status": "CONTINUE",
-    "changed_from_confirmed": false,
+    "price_date": "2026-12-03",
+    "monthly_rsi14": 58.35,
+    "monthly_rsi_ma5": 59.28,
+    "spread": -0.92,
+    "active": false,
+    "status": "DC",
+    "changed_from_confirmed": true,
     "confirmed_month": "2026-07",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-02T09:59:23.724973+00:00"
+  "provisional_generated_at": "2026-12-03T14:21:43.817585+00:00"
 }

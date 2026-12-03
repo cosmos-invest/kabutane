@@ -2,12 +2,12 @@
   "code": "4301",
   "ticker": "4301.T",
   "name": "アミューズ",
-  "generated_at": "2026-12-02T09:58:32.364286+00:00",
-  "price_date": "2026-12-02",
+  "generated_at": "2026-12-03T14:20:28.040343+00:00",
+  "price_date": "2026-12-03",
   "record": {
-    "current_price": 1854.0,
-    "change_from_signal_month_pct": -5.02,
-    "return_since_gc_pct": -5.02
+    "current_price": 1852.0,
+    "change_from_signal_month_pct": -5.12,
+    "return_since_gc_pct": -5.12
   },
   "daily": [
     {
@@ -988,13 +988,13 @@
     {
       "date": "2026-12-01",
       "open": 1832.0,
-      "high": 1832.0,
-      "low": 1813.0,
-      "close": 1831.0,
-      "volume": 3300.0,
-      "sma25": 1837.08,
-      "sma75": 1863.73,
-      "sma200": 1906.07,
+      "high": 1854.0,
+      "low": 1815.0,
+      "close": 1839.0,
+      "volume": 33400.0,
+      "sma25": 1837.4,
+      "sma75": 1863.84,
+      "sma200": 1906.11,
       "rsi14": 55.67,
       "rsi5": 56.75
     },
@@ -1005,9 +1005,22 @@
       "low": 1824.0,
       "close": 1854.0,
       "volume": 28600.0,
-      "sma25": 1838.36,
-      "sma75": 1863.04,
-      "sma200": 1905.12,
+      "sma25": 1838.68,
+      "sma75": 1863.15,
+      "sma200": 1905.16,
+      "rsi14": 55.67,
+      "rsi5": 56.75
+    },
+    {
+      "date": "2026-12-03",
+      "open": 1855.0,
+      "high": 1866.0,
+      "low": 1844.0,
+      "close": 1852.0,
+      "volume": 19700.0,
+      "sma25": 1839.92,
+      "sma75": 1862.13,
+      "sma200": 1904.07,
       "rsi14": 55.67,
       "rsi5": 56.75
     }
@@ -1015,17 +1028,17 @@
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-02",
-    "monthly_rsi14": 52.75,
-    "monthly_rsi_ma5": 52.74,
-    "spread": 0.01,
-    "active": true,
-    "status": "CONTINUE",
-    "changed_from_confirmed": false,
+    "price_date": "2026-12-03",
+    "monthly_rsi14": 52.64,
+    "monthly_rsi_ma5": 52.72,
+    "spread": -0.07,
+    "active": false,
+    "status": "DC",
+    "changed_from_confirmed": true,
     "confirmed_month": "2026-07",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-02T09:59:23.724973+00:00"
+  "provisional_generated_at": "2026-12-03T14:21:43.817585+00:00"
 }

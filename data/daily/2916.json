@@ -2,12 +2,12 @@
   "code": "2916",
   "ticker": "2916.T",
   "name": "仙波糖化工業",
-  "generated_at": "2026-12-02T09:58:32.364286+00:00",
-  "price_date": "2026-12-02",
+  "generated_at": "2026-12-03T14:20:28.040343+00:00",
+  "price_date": "2026-12-03",
   "record": {
-    "current_price": 732.0,
-    "change_from_signal_month_pct": 1.1,
-    "return_since_gc_pct": 0.0
+    "current_price": 736.0,
+    "change_from_signal_month_pct": 1.66,
+    "return_since_gc_pct": 0.55
   },
   "daily": [
     {
@@ -1010,22 +1010,35 @@
       "sma200": 727.99,
       "rsi14": 48.06,
       "rsi5": 49.24
+    },
+    {
+      "date": "2026-12-03",
+      "open": 732.0,
+      "high": 736.0,
+      "low": 732.0,
+      "close": 736.0,
+      "volume": 400.0,
+      "sma25": 732.76,
+      "sma75": 733.81,
+      "sma200": 728.03,
+      "rsi14": 48.06,
+      "rsi5": 49.24
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-02",
-    "monthly_rsi14": 51.52,
-    "monthly_rsi_ma5": 51.89,
-    "spread": -0.37,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "price_date": "2026-12-03",
+    "monthly_rsi14": 52.58,
+    "monthly_rsi_ma5": 52.1,
+    "spread": 0.48,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-07",
     "confirmed_status": "CONTINUE",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-02T09:59:23.724973+00:00"
+  "provisional_generated_at": "2026-12-03T14:21:43.817585+00:00"
 }

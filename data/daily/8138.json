@@ -2,12 +2,12 @@
   "code": "8138",
   "ticker": "8138.T",
   "name": "三京化成",
-  "generated_at": "2026-12-02T09:58:32.364286+00:00",
-  "price_date": "2026-12-01",
+  "generated_at": "2026-12-03T14:20:28.040343+00:00",
+  "price_date": "2026-12-03",
   "record": {
-    "current_price": 4250.0,
-    "change_from_signal_month_pct": 2.41,
-    "return_since_gc_pct": 2.41
+    "current_price": 4165.0,
+    "change_from_signal_month_pct": 0.36,
+    "return_since_gc_pct": 0.36
   },
   "daily": [
     {
@@ -997,22 +997,48 @@
       "sma200": 4235.0,
       "rsi14": 52.84,
       "rsi5": 53.02
+    },
+    {
+      "date": "2026-12-02",
+      "open": 4250.0,
+      "high": 4250.0,
+      "low": 4250.0,
+      "close": 4250.0,
+      "volume": 100.0,
+      "sma25": 4123.6,
+      "sma75": 4168.13,
+      "sma200": 4233.35,
+      "rsi14": 52.84,
+      "rsi5": 53.02
+    },
+    {
+      "date": "2026-12-03",
+      "open": 4270.0,
+      "high": 4270.0,
+      "low": 4165.0,
+      "close": 4165.0,
+      "volume": 500.0,
+      "sma25": 4127.8,
+      "sma75": 4166.8,
+      "sma200": 4231.27,
+      "rsi14": 52.84,
+      "rsi5": 53.02
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-01",
-    "monthly_rsi14": 55.03,
-    "monthly_rsi_ma5": 54.12,
-    "spread": 0.91,
-    "active": true,
-    "status": "CONTINUE",
-    "changed_from_confirmed": false,
+    "price_date": "2026-12-03",
+    "monthly_rsi14": 53.32,
+    "monthly_rsi_ma5": 53.78,
+    "spread": -0.46,
+    "active": false,
+    "status": "DC",
+    "changed_from_confirmed": true,
     "confirmed_month": "2026-07",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-02T09:59:23.724973+00:00"
+  "provisional_generated_at": "2026-12-03T14:21:43.817585+00:00"
 }
