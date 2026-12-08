@@ -2,12 +2,12 @@
   "code": "4255",
   "ticker": "4255.T",
   "name": "ＴＨＥＣＯＯ",
-  "generated_at": "2026-12-04T20:13:58.862765+00:00",
-  "price_date": "2026-12-03",
+  "generated_at": "2026-12-08T01:06:13.177454+00:00",
+  "price_date": "2026-12-08",
   "record": {
-    "current_price": 5100.0,
-    "change_from_signal_month_pct": 107.32,
-    "return_since_gc_pct": 112.32
+    "current_price": 4930.0,
+    "change_from_signal_month_pct": 100.41,
+    "return_since_gc_pct": 105.25
   },
   "daily": [
     {
@@ -1023,22 +1023,61 @@
       "sma200": 2777.01,
       "rsi14": 63.78,
       "rsi5": 64.54
+    },
+    {
+      "date": "2026-12-04",
+      "open": 5200.0,
+      "high": 5480.0,
+      "low": 5100.0,
+      "close": 5370.0,
+      "volume": 25000.0,
+      "sma25": 4170.6,
+      "sma75": 3683.87,
+      "sma200": 2792.67,
+      "rsi14": 63.78,
+      "rsi5": 64.54
+    },
+    {
+      "date": "2026-12-07",
+      "open": 5300.0,
+      "high": 5460.0,
+      "low": 5030.0,
+      "close": 5070.0,
+      "volume": 20300.0,
+      "sma25": 4245.0,
+      "sma75": 3701.87,
+      "sma200": 2806.16,
+      "rsi14": 63.78,
+      "rsi5": 64.54
+    },
+    {
+      "date": "2026-12-08",
+      "open": 5070.0,
+      "high": 5170.0,
+      "low": 4910.0,
+      "close": 4930.0,
+      "volume": 3600.0,
+      "sma25": 4313.2,
+      "sma75": 3717.0,
+      "sma200": 2818.87,
+      "rsi14": 63.78,
+      "rsi5": 64.54
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-03",
-    "monthly_rsi14": 81.32,
-    "monthly_rsi_ma5": 79.1,
-    "spread": 2.22,
-    "active": true,
-    "status": "CONTINUE",
-    "changed_from_confirmed": false,
+    "price_date": "2026-12-08",
+    "monthly_rsi14": 78.52,
+    "monthly_rsi_ma5": 78.54,
+    "spread": -0.02,
+    "active": false,
+    "status": "DC",
+    "changed_from_confirmed": true,
     "confirmed_month": "2026-07",
     "confirmed_status": "CONTINUE",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-04T20:14:51.833924+00:00"
+  "provisional_generated_at": "2026-12-08T01:06:51.327996+00:00"
 }

@@ -2,12 +2,12 @@
   "code": "4169",
   "ticker": "4169.T",
   "name": "ＥＮＥＣＨＡＮＧＥ",
-  "generated_at": "2026-12-04T20:13:58.862765+00:00",
-  "price_date": "2026-12-03",
+  "generated_at": "2026-12-08T01:06:13.177454+00:00",
+  "price_date": "2026-12-08",
   "record": {
-    "current_price": 258.0,
-    "change_from_signal_month_pct": 7.95,
-    "return_since_gc_pct": 7.95
+    "current_price": 244.0,
+    "change_from_signal_month_pct": 2.09,
+    "return_since_gc_pct": 2.09
   },
   "daily": [
     {
@@ -1023,22 +1023,61 @@
       "sma200": 256.88,
       "rsi14": 39.21,
       "rsi5": 40.37
+    },
+    {
+      "date": "2026-12-04",
+      "open": 260.0,
+      "high": 265.0,
+      "low": 250.0,
+      "close": 252.0,
+      "volume": 248300.0,
+      "sma25": 258.04,
+      "sma75": 266.71,
+      "sma200": 256.7,
+      "rsi14": 39.21,
+      "rsi5": 40.37
+    },
+    {
+      "date": "2026-12-07",
+      "open": 252.0,
+      "high": 257.0,
+      "low": 245.0,
+      "close": 247.0,
+      "volume": 246600.0,
+      "sma25": 257.16,
+      "sma75": 265.51,
+      "sma200": 256.63,
+      "rsi14": 39.21,
+      "rsi5": 40.37
+    },
+    {
+      "date": "2026-12-08",
+      "open": 242.0,
+      "high": 247.0,
+      "low": 239.0,
+      "close": 244.0,
+      "volume": 53600.0,
+      "sma25": 256.28,
+      "sma75": 264.4,
+      "sma200": 256.54,
+      "rsi14": 39.21,
+      "rsi5": 40.37
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-03",
-    "monthly_rsi14": 36.2,
-    "monthly_rsi_ma5": 36.16,
-    "spread": 0.03,
-    "active": true,
-    "status": "CONTINUE",
-    "changed_from_confirmed": false,
+    "price_date": "2026-12-08",
+    "monthly_rsi14": 34.9,
+    "monthly_rsi_ma5": 35.9,
+    "spread": -1.01,
+    "active": false,
+    "status": "DC",
+    "changed_from_confirmed": true,
     "confirmed_month": "2026-07",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-04T20:14:51.833924+00:00"
+  "provisional_generated_at": "2026-12-08T01:06:51.327996+00:00"
 }

@@ -2,12 +2,12 @@
   "code": "7482",
   "ticker": "7482.T",
   "name": "シモジマ",
-  "generated_at": "2026-12-04T20:13:58.862765+00:00",
-  "price_date": "2026-12-03",
+  "generated_at": "2026-12-08T01:06:13.177454+00:00",
+  "price_date": "2026-12-08",
   "record": {
-    "current_price": 1508.0,
-    "change_from_signal_month_pct": 9.51,
-    "return_since_gc_pct": 9.51
+    "current_price": 1532.0,
+    "change_from_signal_month_pct": 11.26,
+    "return_since_gc_pct": 11.26
   },
   "daily": [
     {
@@ -1023,22 +1023,61 @@
       "sma200": 1408.72,
       "rsi14": 53.82,
       "rsi5": 56.52
+    },
+    {
+      "date": "2026-12-04",
+      "open": 1508.0,
+      "high": 1517.0,
+      "low": 1484.0,
+      "close": 1513.0,
+      "volume": 37100.0,
+      "sma25": 1475.84,
+      "sma75": 1479.53,
+      "sma200": 1409.21,
+      "rsi14": 53.82,
+      "rsi5": 56.52
+    },
+    {
+      "date": "2026-12-07",
+      "open": 1513.0,
+      "high": 1523.0,
+      "low": 1506.0,
+      "close": 1523.0,
+      "volume": 38800.0,
+      "sma25": 1479.36,
+      "sma75": 1480.29,
+      "sma200": 1409.77,
+      "rsi14": 53.82,
+      "rsi5": 56.52
+    },
+    {
+      "date": "2026-12-08",
+      "open": 1525.0,
+      "high": 1534.0,
+      "low": 1523.0,
+      "close": 1532.0,
+      "volume": 8300.0,
+      "sma25": 1483.12,
+      "sma75": 1481.16,
+      "sma200": 1410.29,
+      "rsi14": 53.82,
+      "rsi5": 56.52
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-03",
-    "monthly_rsi14": 61.49,
-    "monthly_rsi_ma5": 61.85,
-    "spread": -0.36,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "price_date": "2026-12-08",
+    "monthly_rsi14": 62.82,
+    "monthly_rsi_ma5": 62.11,
+    "spread": 0.71,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-07",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-04T20:14:51.833924+00:00"
+  "provisional_generated_at": "2026-12-08T01:06:51.327996+00:00"
 }

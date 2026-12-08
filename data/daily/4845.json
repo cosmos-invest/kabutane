@@ -2,12 +2,12 @@
   "code": "4845",
   "ticker": "4845.T",
   "name": "スカラ",
-  "generated_at": "2026-12-04T20:13:58.862765+00:00",
-  "price_date": "2026-12-03",
+  "generated_at": "2026-12-08T01:06:13.177454+00:00",
+  "price_date": "2026-12-08",
   "record": {
-    "current_price": 331.0,
-    "change_from_signal_month_pct": -0.9,
-    "return_since_gc_pct": -0.9
+    "current_price": 326.0,
+    "change_from_signal_month_pct": -2.4,
+    "return_since_gc_pct": -2.4
   },
   "daily": [
     {
@@ -1023,22 +1023,61 @@
       "sma200": 342.0,
       "rsi14": 25.33,
       "rsi5": 26.22
+    },
+    {
+      "date": "2026-12-04",
+      "open": 331.0,
+      "high": 332.0,
+      "low": 329.0,
+      "close": 331.0,
+      "volume": 24300.0,
+      "sma25": 323.0,
+      "sma75": 336.81,
+      "sma200": 341.79,
+      "rsi14": 25.33,
+      "rsi5": 26.22
+    },
+    {
+      "date": "2026-12-07",
+      "open": 329.0,
+      "high": 330.0,
+      "low": 326.0,
+      "close": 327.0,
+      "volume": 53800.0,
+      "sma25": 323.52,
+      "sma75": 336.56,
+      "sma200": 341.56,
+      "rsi14": 25.33,
+      "rsi5": 26.22
+    },
+    {
+      "date": "2026-12-08",
+      "open": 325.0,
+      "high": 326.0,
+      "low": 324.0,
+      "close": 326.0,
+      "volume": 23500.0,
+      "sma25": 323.76,
+      "sma75": 336.15,
+      "sma200": 341.3,
+      "rsi14": 25.33,
+      "rsi5": 26.22
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-03",
-    "monthly_rsi14": 29.92,
-    "monthly_rsi_ma5": 29.25,
-    "spread": 0.67,
-    "active": true,
-    "status": "CONTINUE",
-    "changed_from_confirmed": false,
+    "price_date": "2026-12-08",
+    "monthly_rsi14": 28.69,
+    "monthly_rsi_ma5": 29.0,
+    "spread": -0.31,
+    "active": false,
+    "status": "DC",
+    "changed_from_confirmed": true,
     "confirmed_month": "2026-07",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-04T20:14:51.833924+00:00"
+  "provisional_generated_at": "2026-12-08T01:06:51.327996+00:00"
 }

@@ -2,12 +2,12 @@
   "code": "2146",
   "ticker": "2146.T",
   "name": "ＵＴグループ",
-  "generated_at": "2026-12-04T20:13:58.862765+00:00",
-  "price_date": "2026-12-03",
+  "generated_at": "2026-12-08T01:06:13.177454+00:00",
+  "price_date": "2026-12-08",
   "record": {
-    "current_price": 242.0,
-    "change_from_signal_month_pct": 31.52,
-    "return_since_gc_pct": 31.52
+    "current_price": 248.0,
+    "change_from_signal_month_pct": 34.78,
+    "return_since_gc_pct": 34.78
   },
   "daily": [
     {
@@ -1023,22 +1023,61 @@
       "sma200": 205.56,
       "rsi14": 50.37,
       "rsi5": 50.95
+    },
+    {
+      "date": "2026-12-04",
+      "open": 242.0,
+      "high": 245.0,
+      "low": 240.0,
+      "close": 240.0,
+      "volume": 2764500.0,
+      "sma25": 233.64,
+      "sma75": 235.27,
+      "sma200": 205.7,
+      "rsi14": 50.37,
+      "rsi5": 50.95
+    },
+    {
+      "date": "2026-12-07",
+      "open": 242.0,
+      "high": 248.0,
+      "low": 242.0,
+      "close": 246.0,
+      "volume": 2667900.0,
+      "sma25": 233.76,
+      "sma75": 235.57,
+      "sma200": 205.86,
+      "rsi14": 50.37,
+      "rsi5": 50.95
+    },
+    {
+      "date": "2026-12-08",
+      "open": 246.0,
+      "high": 249.0,
+      "low": 245.0,
+      "close": 248.0,
+      "volume": 607900.0,
+      "sma25": 234.0,
+      "sma75": 235.88,
+      "sma200": 206.03,
+      "rsi14": 50.37,
+      "rsi5": 50.95
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-03",
-    "monthly_rsi14": 64.96,
-    "monthly_rsi_ma5": 65.19,
-    "spread": -0.24,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "price_date": "2026-12-08",
+    "monthly_rsi14": 66.17,
+    "monthly_rsi_ma5": 65.44,
+    "spread": 0.74,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-07",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-04T20:14:51.833924+00:00"
+  "provisional_generated_at": "2026-12-08T01:06:51.327996+00:00"
 }

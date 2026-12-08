@@ -2,12 +2,12 @@
   "code": "3965",
   "ticker": "3965.T",
   "name": "キャピタル・アセット・プランニング",
-  "generated_at": "2026-12-04T20:13:58.862765+00:00",
-  "price_date": "2026-12-03",
+  "generated_at": "2026-12-08T01:06:13.177454+00:00",
+  "price_date": "2026-12-08",
   "record": {
-    "current_price": 880.0,
-    "change_from_signal_month_pct": 2.33,
-    "return_since_gc_pct": 2.33
+    "current_price": 873.0,
+    "change_from_signal_month_pct": 1.51,
+    "return_since_gc_pct": 1.51
   },
   "daily": [
     {
@@ -1023,22 +1023,61 @@
       "sma200": 854.09,
       "rsi14": 54.25,
       "rsi5": 55.74
+    },
+    {
+      "date": "2026-12-04",
+      "open": 878.0,
+      "high": 878.0,
+      "low": 876.0,
+      "close": 876.0,
+      "volume": 1900.0,
+      "sma25": 865.64,
+      "sma75": 872.57,
+      "sma200": 854.47,
+      "rsi14": 54.25,
+      "rsi5": 55.74
+    },
+    {
+      "date": "2026-12-07",
+      "open": 876.0,
+      "high": 877.0,
+      "low": 876.0,
+      "close": 876.0,
+      "volume": 3500.0,
+      "sma25": 866.4,
+      "sma75": 872.55,
+      "sma200": 854.82,
+      "rsi14": 54.25,
+      "rsi5": 55.74
+    },
+    {
+      "date": "2026-12-08",
+      "open": 875.0,
+      "high": 875.0,
+      "low": 873.0,
+      "close": 873.0,
+      "volume": 500.0,
+      "sma25": 867.04,
+      "sma75": 872.47,
+      "sma200": 855.15,
+      "rsi14": 54.25,
+      "rsi5": 55.74
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-03",
-    "monthly_rsi14": 55.37,
-    "monthly_rsi_ma5": 55.09,
-    "spread": 0.29,
-    "active": true,
-    "status": "CONTINUE",
-    "changed_from_confirmed": false,
+    "price_date": "2026-12-08",
+    "monthly_rsi14": 54.58,
+    "monthly_rsi_ma5": 54.93,
+    "spread": -0.34,
+    "active": false,
+    "status": "DC",
+    "changed_from_confirmed": true,
     "confirmed_month": "2026-07",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-04T20:14:51.833924+00:00"
+  "provisional_generated_at": "2026-12-08T01:06:51.327996+00:00"
 }

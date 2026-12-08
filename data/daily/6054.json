@@ -2,12 +2,12 @@
   "code": "6054",
   "ticker": "6054.T",
   "name": "リブセンス",
-  "generated_at": "2026-12-04T20:13:58.862765+00:00",
-  "price_date": "2026-12-03",
+  "generated_at": "2026-12-08T01:06:13.177454+00:00",
+  "price_date": "2026-12-08",
   "record": {
-    "current_price": 103.0,
-    "change_from_signal_month_pct": -9.65,
-    "return_since_gc_pct": -9.65
+    "current_price": 102.0,
+    "change_from_signal_month_pct": -10.53,
+    "return_since_gc_pct": -10.53
   },
   "daily": [
     {
@@ -1023,22 +1023,61 @@
       "sma200": 115.22,
       "rsi14": 36.38,
       "rsi5": 37.54
+    },
+    {
+      "date": "2026-12-04",
+      "open": 103.0,
+      "high": 104.0,
+      "low": 103.0,
+      "close": 103.0,
+      "volume": 16500.0,
+      "sma25": 102.16,
+      "sma75": 108.55,
+      "sma200": 115.11,
+      "rsi14": 36.38,
+      "rsi5": 37.54
+    },
+    {
+      "date": "2026-12-07",
+      "open": 103.0,
+      "high": 103.0,
+      "low": 101.0,
+      "close": 101.0,
+      "volume": 24100.0,
+      "sma25": 101.88,
+      "sma75": 108.37,
+      "sma200": 115.0,
+      "rsi14": 36.38,
+      "rsi5": 37.54
+    },
+    {
+      "date": "2026-12-08",
+      "open": 102.0,
+      "high": 102.0,
+      "low": 102.0,
+      "close": 102.0,
+      "volume": 3800.0,
+      "sma25": 101.72,
+      "sma75": 108.17,
+      "sma200": 114.89,
+      "rsi14": 36.38,
+      "rsi5": 37.54
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-03",
-    "monthly_rsi14": 28.48,
-    "monthly_rsi_ma5": 28.44,
-    "spread": 0.04,
-    "active": true,
-    "status": "CONTINUE",
-    "changed_from_confirmed": false,
+    "price_date": "2026-12-08",
+    "monthly_rsi14": 27.86,
+    "monthly_rsi_ma5": 28.32,
+    "spread": -0.46,
+    "active": false,
+    "status": "DC",
+    "changed_from_confirmed": true,
     "confirmed_month": "2026-07",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-04T20:14:51.833924+00:00"
+  "provisional_generated_at": "2026-12-08T01:06:51.327996+00:00"
 }

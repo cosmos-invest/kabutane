@@ -2,12 +2,12 @@
   "code": "4751",
   "ticker": "4751.T",
   "name": "サイバーエージェント",
-  "generated_at": "2026-12-04T20:13:58.862765+00:00",
-  "price_date": "2026-12-03",
+  "generated_at": "2026-12-08T01:06:13.177454+00:00",
+  "price_date": "2026-12-08",
   "record": {
-    "current_price": 1341.0,
-    "change_from_signal_month_pct": -7.87,
-    "return_since_gc_pct": -1.54
+    "current_price": 1295.5,
+    "change_from_signal_month_pct": -10.99,
+    "return_since_gc_pct": -4.88
   },
   "daily": [
     {
@@ -1023,22 +1023,61 @@
       "sma200": 1335.12,
       "rsi14": 51.02,
       "rsi5": 55.85
+    },
+    {
+      "date": "2026-12-04",
+      "open": 1326.0,
+      "high": 1332.0,
+      "low": 1294.5,
+      "close": 1326.0,
+      "volume": 3243300.0,
+      "sma25": 1323.84,
+      "sma75": 1291.23,
+      "sma200": 1335.51,
+      "rsi14": 51.02,
+      "rsi5": 55.85
+    },
+    {
+      "date": "2026-12-07",
+      "open": 1336.0,
+      "high": 1343.5,
+      "low": 1291.0,
+      "close": 1305.0,
+      "volume": 3810700.0,
+      "sma25": 1326.36,
+      "sma75": 1291.75,
+      "sma200": 1335.24,
+      "rsi14": 51.02,
+      "rsi5": 55.85
+    },
+    {
+      "date": "2026-12-08",
+      "open": 1318.0,
+      "high": 1320.0,
+      "low": 1291.0,
+      "close": 1295.5,
+      "volume": 593500.0,
+      "sma25": 1327.4,
+      "sma75": 1292.19,
+      "sma200": 1334.55,
+      "rsi14": 51.02,
+      "rsi5": 55.85
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-03",
-    "monthly_rsi14": 52.13,
-    "monthly_rsi_ma5": 50.76,
-    "spread": 1.37,
-    "active": true,
-    "status": "CONTINUE",
-    "changed_from_confirmed": false,
+    "price_date": "2026-12-08",
+    "monthly_rsi14": 50.07,
+    "monthly_rsi_ma5": 50.35,
+    "spread": -0.28,
+    "active": false,
+    "status": "DC",
+    "changed_from_confirmed": true,
     "confirmed_month": "2026-07",
     "confirmed_status": "CONTINUE",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-04T20:14:51.833924+00:00"
+  "provisional_generated_at": "2026-12-08T01:06:51.327996+00:00"
 }

@@ -2,12 +2,12 @@
   "code": "2999",
   "ticker": "2999.T",
   "name": "ホームポジション",
-  "generated_at": "2026-12-04T20:13:58.862765+00:00",
-  "price_date": "2026-12-03",
+  "generated_at": "2026-12-08T01:06:13.177454+00:00",
+  "price_date": "2026-12-08",
   "record": {
-    "current_price": 506.0,
-    "change_from_signal_month_pct": -21.06,
-    "return_since_gc_pct": 9.29
+    "current_price": 503.0,
+    "change_from_signal_month_pct": -21.53,
+    "return_since_gc_pct": 8.64
   },
   "daily": [
     {
@@ -1023,15 +1023,54 @@
       "sma200": 539.56,
       "rsi14": 60.55,
       "rsi5": 65.69
+    },
+    {
+      "date": "2026-12-04",
+      "open": 505.0,
+      "high": 505.0,
+      "low": 502.0,
+      "close": 502.0,
+      "volume": 1500.0,
+      "sma25": 489.8,
+      "sma75": 519.03,
+      "sma200": 539.64,
+      "rsi14": 60.55,
+      "rsi5": 65.69
+    },
+    {
+      "date": "2026-12-07",
+      "open": 508.0,
+      "high": 510.0,
+      "low": 502.0,
+      "close": 509.0,
+      "volume": 8100.0,
+      "sma25": 490.04,
+      "sma75": 517.44,
+      "sma200": 539.78,
+      "rsi14": 60.55,
+      "rsi5": 65.69
+    },
+    {
+      "date": "2026-12-08",
+      "open": 503.0,
+      "high": 503.0,
+      "low": 503.0,
+      "close": 503.0,
+      "volume": 1100.0,
+      "sma25": 490.36,
+      "sma75": 515.69,
+      "sma200": 539.89,
+      "rsi14": 60.55,
+      "rsi5": 65.69
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-03",
-    "monthly_rsi14": 51.68,
-    "monthly_rsi_ma5": 52.31,
-    "spread": -0.63,
+    "price_date": "2026-12-08",
+    "monthly_rsi14": 51.38,
+    "monthly_rsi_ma5": 52.25,
+    "spread": -0.88,
     "active": false,
     "status": "DC",
     "changed_from_confirmed": true,
@@ -1040,5 +1079,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-04T20:14:51.833924+00:00"
+  "provisional_generated_at": "2026-12-08T01:06:51.327996+00:00"
 }

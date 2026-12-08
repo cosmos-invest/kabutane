@@ -2,12 +2,12 @@
   "code": "7811",
   "ticker": "7811.T",
   "name": "中本パックス",
-  "generated_at": "2026-12-04T20:13:58.862765+00:00",
-  "price_date": "2026-12-03",
+  "generated_at": "2026-12-08T01:06:13.177454+00:00",
+  "price_date": "2026-12-08",
   "record": {
-    "current_price": 2420.0,
-    "change_from_signal_month_pct": 27.64,
-    "return_since_gc_pct": 27.64
+    "current_price": 2334.0,
+    "change_from_signal_month_pct": 23.1,
+    "return_since_gc_pct": 23.1
   },
   "daily": [
     {
@@ -1023,22 +1023,61 @@
       "sma200": 2033.73,
       "rsi14": 55.13,
       "rsi5": 55.44
+    },
+    {
+      "date": "2026-12-04",
+      "open": 2409.0,
+      "high": 2409.0,
+      "low": 2338.0,
+      "close": 2345.0,
+      "volume": 18100.0,
+      "sma25": 2351.36,
+      "sma75": 2241.64,
+      "sma200": 2035.39,
+      "rsi14": 55.13,
+      "rsi5": 55.44
+    },
+    {
+      "date": "2026-12-07",
+      "open": 2345.0,
+      "high": 2358.0,
+      "low": 2312.0,
+      "close": 2321.0,
+      "volume": 19100.0,
+      "sma25": 2345.8,
+      "sma75": 2246.65,
+      "sma200": 2036.92,
+      "rsi14": 55.13,
+      "rsi5": 55.44
+    },
+    {
+      "date": "2026-12-08",
+      "open": 2335.0,
+      "high": 2359.0,
+      "low": 2315.0,
+      "close": 2334.0,
+      "volume": 3300.0,
+      "sma25": 2341.32,
+      "sma75": 2251.75,
+      "sma200": 2038.41,
+      "rsi14": 55.13,
+      "rsi5": 55.44
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-03",
-    "monthly_rsi14": 69.45,
-    "monthly_rsi_ma5": 68.48,
-    "spread": 0.97,
-    "active": true,
-    "status": "CONTINUE",
-    "changed_from_confirmed": false,
+    "price_date": "2026-12-08",
+    "monthly_rsi14": 67.19,
+    "monthly_rsi_ma5": 68.03,
+    "spread": -0.84,
+    "active": false,
+    "status": "DC",
+    "changed_from_confirmed": true,
     "confirmed_month": "2026-07",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-04T20:14:51.833924+00:00"
+  "provisional_generated_at": "2026-12-08T01:06:51.327996+00:00"
 }

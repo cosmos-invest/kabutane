@@ -2,12 +2,12 @@
   "code": "9976",
   "ticker": "9976.T",
   "name": "セキチュー",
-  "generated_at": "2026-12-04T20:13:58.862765+00:00",
-  "price_date": "2026-12-03",
+  "generated_at": "2026-12-08T01:06:13.177454+00:00",
+  "price_date": "2026-12-07",
   "record": {
-    "current_price": 1070.0,
-    "change_from_signal_month_pct": 1.42,
-    "return_since_gc_pct": 1.9
+    "current_price": 1052.0,
+    "change_from_signal_month_pct": -0.28,
+    "return_since_gc_pct": 0.19
   },
   "daily": [
     {
@@ -1023,22 +1023,48 @@
       "sma200": 1056.77,
       "rsi14": 41.69,
       "rsi5": 44.91
+    },
+    {
+      "date": "2026-12-04",
+      "open": 1052.0,
+      "high": 1052.0,
+      "low": 1052.0,
+      "close": 1052.0,
+      "volume": 700.0,
+      "sma25": 1058.8,
+      "sma75": 1071.95,
+      "sma200": 1056.78,
+      "rsi14": 41.69,
+      "rsi5": 44.91
+    },
+    {
+      "date": "2026-12-07",
+      "open": 1053.0,
+      "high": 1053.0,
+      "low": 1052.0,
+      "close": 1052.0,
+      "volume": 400.0,
+      "sma25": 1057.72,
+      "sma75": 1071.89,
+      "sma200": 1056.71,
+      "rsi14": 41.69,
+      "rsi5": 44.91
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-03",
-    "monthly_rsi14": 49.23,
-    "monthly_rsi_ma5": 49.05,
-    "spread": 0.18,
-    "active": true,
-    "status": "CONTINUE",
-    "changed_from_confirmed": false,
+    "price_date": "2026-12-07",
+    "monthly_rsi14": 46.02,
+    "monthly_rsi_ma5": 48.41,
+    "spread": -2.39,
+    "active": false,
+    "status": "DC",
+    "changed_from_confirmed": true,
     "confirmed_month": "2026-07",
     "confirmed_status": "CONTINUE",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-04T20:14:51.833924+00:00"
+  "provisional_generated_at": "2026-12-08T01:06:51.327996+00:00"
 }

@@ -2,12 +2,12 @@
   "code": "3426",
   "ticker": "3426.T",
   "name": "アトムリビンテック",
-  "generated_at": "2026-12-04T20:13:58.862765+00:00",
-  "price_date": "2026-12-03",
+  "generated_at": "2026-12-08T01:06:13.177454+00:00",
+  "price_date": "2026-12-07",
   "record": {
-    "current_price": 1313.0,
-    "change_from_signal_month_pct": 0.61,
-    "return_since_gc_pct": 0.61
+    "current_price": 1305.0,
+    "change_from_signal_month_pct": 0.0,
+    "return_since_gc_pct": 0.0
   },
   "daily": [
     {
@@ -1023,22 +1023,48 @@
       "sma200": 1305.13,
       "rsi14": 43.29,
       "rsi5": 43.62
+    },
+    {
+      "date": "2026-12-04",
+      "open": 1306.0,
+      "high": 1306.0,
+      "low": 1305.0,
+      "close": 1305.0,
+      "volume": 200.0,
+      "sma25": 1302.32,
+      "sma75": 1300.29,
+      "sma200": 1305.06,
+      "rsi14": 43.29,
+      "rsi5": 43.62
+    },
+    {
+      "date": "2026-12-07",
+      "open": 1305.0,
+      "high": 1305.0,
+      "low": 1305.0,
+      "close": 1305.0,
+      "volume": 700.0,
+      "sma25": 1302.52,
+      "sma75": 1300.41,
+      "sma200": 1304.96,
+      "rsi14": 43.29,
+      "rsi5": 43.62
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-03",
-    "monthly_rsi14": 49.71,
-    "monthly_rsi_ma5": 48.63,
-    "spread": 1.08,
-    "active": true,
-    "status": "CONTINUE",
-    "changed_from_confirmed": false,
+    "price_date": "2026-12-07",
+    "monthly_rsi14": 48.28,
+    "monthly_rsi_ma5": 48.34,
+    "spread": -0.07,
+    "active": false,
+    "status": "DC",
+    "changed_from_confirmed": true,
     "confirmed_month": "2026-07",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-04T20:14:51.833924+00:00"
+  "provisional_generated_at": "2026-12-08T01:06:51.327996+00:00"
 }

@@ -2,12 +2,12 @@
   "code": "9832",
   "ticker": "9832.T",
   "name": "オートバックスセブン",
-  "generated_at": "2026-12-04T20:13:58.862765+00:00",
-  "price_date": "2026-12-03",
+  "generated_at": "2026-12-08T01:06:13.177454+00:00",
+  "price_date": "2026-12-08",
   "record": {
-    "current_price": 1525.0,
-    "change_from_signal_month_pct": -1.99,
-    "return_since_gc_pct": -1.99
+    "current_price": 1545.0,
+    "change_from_signal_month_pct": -0.71,
+    "return_since_gc_pct": -0.71
   },
   "daily": [
     {
@@ -1023,22 +1023,61 @@
       "sma200": 1551.46,
       "rsi14": 47.98,
       "rsi5": 50.83
+    },
+    {
+      "date": "2026-12-04",
+      "open": 1522.0,
+      "high": 1542.0,
+      "low": 1511.0,
+      "close": 1536.0,
+      "volume": 233500.0,
+      "sma25": 1537.4,
+      "sma75": 1547.83,
+      "sma200": 1550.81,
+      "rsi14": 47.98,
+      "rsi5": 50.83
+    },
+    {
+      "date": "2026-12-07",
+      "open": 1530.0,
+      "high": 1551.0,
+      "low": 1527.0,
+      "close": 1548.0,
+      "volume": 193300.0,
+      "sma25": 1540.04,
+      "sma75": 1548.0,
+      "sma200": 1550.19,
+      "rsi14": 47.98,
+      "rsi5": 50.83
+    },
+    {
+      "date": "2026-12-08",
+      "open": 1556.0,
+      "high": 1557.0,
+      "low": 1543.0,
+      "close": 1545.0,
+      "volume": 23100.0,
+      "sma25": 1541.6,
+      "sma75": 1548.27,
+      "sma200": 1549.51,
+      "rsi14": 47.98,
+      "rsi5": 50.83
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-03",
-    "monthly_rsi14": 47.83,
-    "monthly_rsi_ma5": 48.4,
-    "spread": -0.57,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "price_date": "2026-12-08",
+    "monthly_rsi14": 49.34,
+    "monthly_rsi_ma5": 48.71,
+    "spread": 0.64,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-07",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-04T20:14:51.833924+00:00"
+  "provisional_generated_at": "2026-12-08T01:06:51.327996+00:00"
 }

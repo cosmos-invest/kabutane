@@ -2,12 +2,12 @@
   "code": "1433",
   "ticker": "1433.T",
   "name": "ベステラ",
-  "generated_at": "2026-12-04T20:13:58.862765+00:00",
-  "price_date": "2026-12-03",
+  "generated_at": "2026-12-08T01:06:13.177454+00:00",
+  "price_date": "2026-12-08",
   "record": {
-    "current_price": 1132.0,
-    "change_from_signal_month_pct": 0.35,
-    "return_since_gc_pct": 0.35
+    "current_price": 1119.0,
+    "change_from_signal_month_pct": -0.8,
+    "return_since_gc_pct": -0.8
   },
   "daily": [
     {
@@ -1023,15 +1023,54 @@
       "sma200": 1155.1,
       "rsi14": 49.97,
       "rsi5": 51.13
+    },
+    {
+      "date": "2026-12-04",
+      "open": 1132.0,
+      "high": 1133.0,
+      "low": 1114.0,
+      "close": 1125.0,
+      "volume": 51500.0,
+      "sma25": 1133.6,
+      "sma75": 1188.92,
+      "sma200": 1154.73,
+      "rsi14": 49.97,
+      "rsi5": 51.13
+    },
+    {
+      "date": "2026-12-07",
+      "open": 1129.0,
+      "high": 1130.0,
+      "low": 1108.0,
+      "close": 1117.0,
+      "volume": 58800.0,
+      "sma25": 1130.44,
+      "sma75": 1188.32,
+      "sma200": 1154.34,
+      "rsi14": 49.97,
+      "rsi5": 51.13
+    },
+    {
+      "date": "2026-12-08",
+      "open": 1113.0,
+      "high": 1119.0,
+      "low": 1106.0,
+      "close": 1119.0,
+      "volume": 8900.0,
+      "sma25": 1127.6,
+      "sma75": 1187.37,
+      "sma200": 1153.83,
+      "rsi14": 49.97,
+      "rsi5": 51.13
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-03",
-    "monthly_rsi14": 49.61,
-    "monthly_rsi_ma5": 52.12,
-    "spread": -2.5,
+    "price_date": "2026-12-08",
+    "monthly_rsi14": 49.01,
+    "monthly_rsi_ma5": 51.99,
+    "spread": -2.99,
     "active": false,
     "status": "DC",
     "changed_from_confirmed": true,
@@ -1040,5 +1079,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-04T20:14:51.833924+00:00"
+  "provisional_generated_at": "2026-12-08T01:06:51.327996+00:00"
 }

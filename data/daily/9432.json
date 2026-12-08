@@ -2,12 +2,12 @@
   "code": "9432",
   "ticker": "9432.T",
   "name": "ＮＴＴ",
-  "generated_at": "2026-12-04T20:13:58.862765+00:00",
-  "price_date": "2026-12-03",
+  "generated_at": "2026-12-08T01:06:13.177454+00:00",
+  "price_date": "2026-12-08",
   "record": {
-    "current_price": 169.6,
-    "change_from_signal_month_pct": 11.29,
-    "return_since_gc_pct": 11.29
+    "current_price": 174.6,
+    "change_from_signal_month_pct": 14.57,
+    "return_since_gc_pct": 14.57
   },
   "daily": [
     {
@@ -1023,22 +1023,61 @@
       "sma200": 158.81,
       "rsi14": 46.86,
       "rsi5": 48.58
+    },
+    {
+      "date": "2026-12-04",
+      "open": 169.8,
+      "high": 173.8,
+      "low": 165.0,
+      "close": 173.5,
+      "volume": 251443900.0,
+      "sma25": 168.08,
+      "sma75": 170.7,
+      "sma200": 158.92,
+      "rsi14": 46.86,
+      "rsi5": 48.58
+    },
+    {
+      "date": "2026-12-07",
+      "open": 174.0,
+      "high": 174.5,
+      "low": 172.7,
+      "close": 173.2,
+      "volume": 180840100.0,
+      "sma25": 168.15,
+      "sma75": 170.84,
+      "sma200": 159.02,
+      "rsi14": 46.86,
+      "rsi5": 48.58
+    },
+    {
+      "date": "2026-12-08",
+      "open": 174.9,
+      "high": 175.3,
+      "low": 173.7,
+      "close": 174.6,
+      "volume": 58021700.0,
+      "sma25": 168.2,
+      "sma75": 171.02,
+      "sma200": 159.13,
+      "rsi14": 46.86,
+      "rsi5": 48.58
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-03",
-    "monthly_rsi14": 57.45,
-    "monthly_rsi_ma5": 59.15,
-    "spread": -1.71,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "price_date": "2026-12-08",
+    "monthly_rsi14": 60.49,
+    "monthly_rsi_ma5": 59.76,
+    "spread": 0.73,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-07",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-04T20:14:51.833924+00:00"
+  "provisional_generated_at": "2026-12-08T01:06:51.327996+00:00"
 }

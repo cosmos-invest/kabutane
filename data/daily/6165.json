@@ -2,12 +2,12 @@
   "code": "6165",
   "ticker": "6165.T",
   "name": "パンチ工業",
-  "generated_at": "2026-12-04T20:13:58.862765+00:00",
-  "price_date": "2026-12-03",
+  "generated_at": "2026-12-08T01:06:13.177454+00:00",
+  "price_date": "2026-12-08",
   "record": {
-    "current_price": 559.0,
-    "change_from_signal_month_pct": 11.35,
-    "return_since_gc_pct": 11.35
+    "current_price": 546.0,
+    "change_from_signal_month_pct": 8.76,
+    "return_since_gc_pct": 8.76
   },
   "daily": [
     {
@@ -1023,22 +1023,61 @@
       "sma200": 519.26,
       "rsi14": 55.29,
       "rsi5": 55.81
+    },
+    {
+      "date": "2026-12-04",
+      "open": 559.0,
+      "high": 559.0,
+      "low": 543.0,
+      "close": 544.0,
+      "volume": 82100.0,
+      "sma25": 528.04,
+      "sma75": 543.84,
+      "sma200": 519.37,
+      "rsi14": 55.29,
+      "rsi5": 55.81
+    },
+    {
+      "date": "2026-12-07",
+      "open": 549.0,
+      "high": 558.0,
+      "low": 540.0,
+      "close": 549.0,
+      "volume": 84900.0,
+      "sma25": 527.6,
+      "sma75": 544.12,
+      "sma200": 519.46,
+      "rsi14": 55.29,
+      "rsi5": 55.81
+    },
+    {
+      "date": "2026-12-08",
+      "open": 541.0,
+      "high": 548.0,
+      "low": 538.0,
+      "close": 546.0,
+      "volume": 8400.0,
+      "sma25": 527.48,
+      "sma75": 544.24,
+      "sma200": 519.5,
+      "rsi14": 55.29,
+      "rsi5": 55.81
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-03",
-    "monthly_rsi14": 61.11,
-    "monthly_rsi_ma5": 60.55,
-    "spread": 0.56,
-    "active": true,
-    "status": "CONTINUE",
-    "changed_from_confirmed": false,
+    "price_date": "2026-12-08",
+    "monthly_rsi14": 59.62,
+    "monthly_rsi_ma5": 60.25,
+    "spread": -0.63,
+    "active": false,
+    "status": "DC",
+    "changed_from_confirmed": true,
     "confirmed_month": "2026-07",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-04T20:14:51.833924+00:00"
+  "provisional_generated_at": "2026-12-08T01:06:51.327996+00:00"
 }

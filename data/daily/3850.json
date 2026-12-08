@@ -2,12 +2,12 @@
   "code": "3850",
   "ticker": "3850.T",
   "name": "エヌ・ティ・ティ・データ・イントラマート",
-  "generated_at": "2026-12-04T20:13:58.862765+00:00",
-  "price_date": "2026-12-03",
+  "generated_at": "2026-12-08T01:06:13.177454+00:00",
+  "price_date": "2026-12-08",
   "record": {
-    "current_price": 3195.0,
-    "change_from_signal_month_pct": 0.0,
-    "return_since_gc_pct": 7.25
+    "current_price": 3200.0,
+    "change_from_signal_month_pct": 0.16,
+    "return_since_gc_pct": 7.42
   },
   "daily": [
     {
@@ -1023,15 +1023,54 @@
       "sma200": 3191.05,
       "rsi14": 47.78,
       "rsi5": 53.2
+    },
+    {
+      "date": "2026-12-04",
+      "open": 3150.0,
+      "high": 3220.0,
+      "low": 3150.0,
+      "close": 3195.0,
+      "volume": 12800.0,
+      "sma25": 3193.0,
+      "sma75": 3576.07,
+      "sma200": 3189.03,
+      "rsi14": 47.78,
+      "rsi5": 53.2
+    },
+    {
+      "date": "2026-12-07",
+      "open": 3185.0,
+      "high": 3205.0,
+      "low": 3165.0,
+      "close": 3180.0,
+      "volume": 8400.0,
+      "sma25": 3186.8,
+      "sma75": 3574.33,
+      "sma200": 3187.35,
+      "rsi14": 47.78,
+      "rsi5": 53.2
+    },
+    {
+      "date": "2026-12-08",
+      "open": 3180.0,
+      "high": 3200.0,
+      "low": 3155.0,
+      "close": 3200.0,
+      "volume": 3200.0,
+      "sma25": 3186.8,
+      "sma75": 3572.07,
+      "sma200": 3184.55,
+      "rsi14": 47.78,
+      "rsi5": 53.2
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-03",
-    "monthly_rsi14": 51.66,
-    "monthly_rsi_ma5": 55.48,
-    "spread": -3.82,
+    "price_date": "2026-12-08",
+    "monthly_rsi14": 51.73,
+    "monthly_rsi_ma5": 55.5,
+    "spread": -3.77,
     "active": false,
     "status": "DC",
     "changed_from_confirmed": true,
@@ -1040,5 +1079,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-04T20:14:51.833924+00:00"
+  "provisional_generated_at": "2026-12-08T01:06:51.327996+00:00"
 }

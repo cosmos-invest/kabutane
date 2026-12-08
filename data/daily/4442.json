@@ -2,12 +2,12 @@
   "code": "4442",
   "ticker": "4442.T",
   "name": "バルテス・ホールディングス",
-  "generated_at": "2026-12-04T20:13:58.862765+00:00",
-  "price_date": "2026-12-03",
+  "generated_at": "2026-12-08T01:06:13.177454+00:00",
+  "price_date": "2026-12-08",
   "record": {
-    "current_price": 395.0,
-    "change_from_signal_month_pct": -3.66,
-    "return_since_gc_pct": -3.66
+    "current_price": 386.0,
+    "change_from_signal_month_pct": -5.85,
+    "return_since_gc_pct": -5.85
   },
   "daily": [
     {
@@ -1023,22 +1023,61 @@
       "sma200": 415.35,
       "rsi14": 41.87,
       "rsi5": 43.15
+    },
+    {
+      "date": "2026-12-04",
+      "open": 406.0,
+      "high": 410.0,
+      "low": 399.0,
+      "close": 399.0,
+      "volume": 68900.0,
+      "sma25": 417.88,
+      "sma75": 422.07,
+      "sma200": 415.22,
+      "rsi14": 41.87,
+      "rsi5": 43.15
+    },
+    {
+      "date": "2026-12-07",
+      "open": 399.0,
+      "high": 404.0,
+      "low": 389.0,
+      "close": 389.0,
+      "volume": 110300.0,
+      "sma25": 415.4,
+      "sma75": 421.96,
+      "sma200": 415.06,
+      "rsi14": 41.87,
+      "rsi5": 43.15
+    },
+    {
+      "date": "2026-12-08",
+      "open": 388.0,
+      "high": 388.0,
+      "low": 380.0,
+      "close": 386.0,
+      "volume": 33400.0,
+      "sma25": 412.44,
+      "sma75": 421.79,
+      "sma200": 414.86,
+      "rsi14": 41.87,
+      "rsi5": 43.15
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-03",
-    "monthly_rsi14": 36.65,
-    "monthly_rsi_ma5": 36.39,
-    "spread": 0.26,
-    "active": true,
-    "status": "CONTINUE",
-    "changed_from_confirmed": false,
+    "price_date": "2026-12-08",
+    "monthly_rsi14": 35.64,
+    "monthly_rsi_ma5": 36.19,
+    "spread": -0.55,
+    "active": false,
+    "status": "DC",
+    "changed_from_confirmed": true,
     "confirmed_month": "2026-07",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-04T20:14:51.833924+00:00"
+  "provisional_generated_at": "2026-12-08T01:06:51.327996+00:00"
 }

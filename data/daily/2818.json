@@ -2,12 +2,12 @@
   "code": "2818",
   "ticker": "2818.T",
   "name": "ピエトロ",
-  "generated_at": "2026-12-04T20:13:58.862765+00:00",
-  "price_date": "2026-12-03",
+  "generated_at": "2026-12-08T01:06:13.177454+00:00",
+  "price_date": "2026-12-08",
   "record": {
-    "current_price": 1747.0,
-    "change_from_signal_month_pct": -0.74,
-    "return_since_gc_pct": -0.74
+    "current_price": 1750.0,
+    "change_from_signal_month_pct": -0.57,
+    "return_since_gc_pct": -0.57
   },
   "daily": [
     {
@@ -1023,22 +1023,61 @@
       "sma200": 1750.76,
       "rsi14": 45.11,
       "rsi5": 50.97
+    },
+    {
+      "date": "2026-12-04",
+      "open": 1751.0,
+      "high": 1754.0,
+      "low": 1749.0,
+      "close": 1752.0,
+      "volume": 2200.0,
+      "sma25": 1743.32,
+      "sma75": 1752.37,
+      "sma200": 1750.64,
+      "rsi14": 45.11,
+      "rsi5": 50.97
+    },
+    {
+      "date": "2026-12-07",
+      "open": 1755.0,
+      "high": 1755.0,
+      "low": 1750.0,
+      "close": 1752.0,
+      "volume": 4500.0,
+      "sma25": 1743.72,
+      "sma75": 1752.28,
+      "sma200": 1750.53,
+      "rsi14": 45.11,
+      "rsi5": 50.97
+    },
+    {
+      "date": "2026-12-08",
+      "open": 1752.0,
+      "high": 1752.0,
+      "low": 1750.0,
+      "close": 1750.0,
+      "volume": 500.0,
+      "sma25": 1744.08,
+      "sma75": 1752.15,
+      "sma200": 1750.42,
+      "rsi14": 45.11,
+      "rsi5": 50.97
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-03",
-    "monthly_rsi14": 45.82,
-    "monthly_rsi_ma5": 46.14,
-    "spread": -0.33,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "price_date": "2026-12-08",
+    "monthly_rsi14": 46.65,
+    "monthly_rsi_ma5": 46.31,
+    "spread": 0.34,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-07",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-04T20:14:51.833924+00:00"
+  "provisional_generated_at": "2026-12-08T01:06:51.327996+00:00"
 }

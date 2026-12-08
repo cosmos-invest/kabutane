@@ -2,12 +2,12 @@
   "code": "4025",
   "ticker": "4025.T",
   "name": "多木化学",
-  "generated_at": "2026-12-04T20:13:58.862765+00:00",
-  "price_date": "2026-12-03",
+  "generated_at": "2026-12-08T01:06:13.177454+00:00",
+  "price_date": "2026-12-08",
   "record": {
-    "current_price": 6040.0,
-    "change_from_signal_month_pct": 21.65,
-    "return_since_gc_pct": 106.07
+    "current_price": 5910.0,
+    "change_from_signal_month_pct": 19.03,
+    "return_since_gc_pct": 101.64
   },
   "daily": [
     {
@@ -1023,22 +1023,61 @@
       "sma200": 5050.23,
       "rsi14": 64.04,
       "rsi5": 65.31
+    },
+    {
+      "date": "2026-12-04",
+      "open": 6040.0,
+      "high": 6140.0,
+      "low": 5860.0,
+      "close": 5920.0,
+      "volume": 18700.0,
+      "sma25": 5444.8,
+      "sma75": 5680.27,
+      "sma200": 5059.75,
+      "rsi14": 64.04,
+      "rsi5": 65.31
+    },
+    {
+      "date": "2026-12-07",
+      "open": 6010.0,
+      "high": 6010.0,
+      "low": 5890.0,
+      "close": 5910.0,
+      "volume": 16400.0,
+      "sma25": 5462.0,
+      "sma75": 5681.6,
+      "sma200": 5070.02,
+      "rsi14": 64.04,
+      "rsi5": 65.31
+    },
+    {
+      "date": "2026-12-08",
+      "open": 5910.0,
+      "high": 5910.0,
+      "low": 5810.0,
+      "close": 5910.0,
+      "volume": 2400.0,
+      "sma25": 5480.4,
+      "sma75": 5677.6,
+      "sma200": 5079.98,
+      "rsi14": 64.04,
+      "rsi5": 65.31
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-03",
-    "monthly_rsi14": 70.82,
-    "monthly_rsi_ma5": 70.44,
-    "spread": 0.39,
-    "active": true,
-    "status": "CONTINUE",
-    "changed_from_confirmed": false,
+    "price_date": "2026-12-08",
+    "monthly_rsi14": 69.82,
+    "monthly_rsi_ma5": 70.24,
+    "spread": -0.41,
+    "active": false,
+    "status": "DC",
+    "changed_from_confirmed": true,
     "confirmed_month": "2026-07",
     "confirmed_status": "CONTINUE",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-04T20:14:51.833924+00:00"
+  "provisional_generated_at": "2026-12-08T01:06:51.327996+00:00"
 }

@@ -2,12 +2,12 @@
   "code": "6284",
   "ticker": "6284.T",
   "name": "日精エー・エス・ビー機械",
-  "generated_at": "2026-12-04T20:13:58.862765+00:00",
-  "price_date": "2026-12-03",
+  "generated_at": "2026-12-08T01:06:13.177454+00:00",
+  "price_date": "2026-12-08",
   "record": {
-    "current_price": 8550.0,
-    "change_from_signal_month_pct": -5.73,
-    "return_since_gc_pct": -5.73
+    "current_price": 8390.0,
+    "change_from_signal_month_pct": -7.5,
+    "return_since_gc_pct": -7.5
   },
   "daily": [
     {
@@ -1023,22 +1023,61 @@
       "sma200": 8576.5,
       "rsi14": 64.04,
       "rsi5": 65.4
+    },
+    {
+      "date": "2026-12-04",
+      "open": 8540.0,
+      "high": 8550.0,
+      "low": 8160.0,
+      "close": 8180.0,
+      "volume": 54500.0,
+      "sma25": 7966.0,
+      "sma75": 8339.47,
+      "sma200": 8584.9,
+      "rsi14": 64.04,
+      "rsi5": 65.4
+    },
+    {
+      "date": "2026-12-07",
+      "open": 8210.0,
+      "high": 8450.0,
+      "low": 8200.0,
+      "close": 8390.0,
+      "volume": 57600.0,
+      "sma25": 7980.8,
+      "sma75": 8325.73,
+      "sma200": 8593.95,
+      "rsi14": 64.04,
+      "rsi5": 65.4
+    },
+    {
+      "date": "2026-12-08",
+      "open": 8390.0,
+      "high": 8450.0,
+      "low": 8300.0,
+      "close": 8390.0,
+      "volume": 27500.0,
+      "sma25": 7999.6,
+      "sma75": 8312.8,
+      "sma200": 8602.65,
+      "rsi14": 64.04,
+      "rsi5": 65.4
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-03",
-    "monthly_rsi14": 60.12,
-    "monthly_rsi_ma5": 59.6,
-    "spread": 0.53,
-    "active": true,
-    "status": "CONTINUE",
-    "changed_from_confirmed": false,
+    "price_date": "2026-12-08",
+    "monthly_rsi14": 59.22,
+    "monthly_rsi_ma5": 59.42,
+    "spread": -0.2,
+    "active": false,
+    "status": "DC",
+    "changed_from_confirmed": true,
     "confirmed_month": "2026-07",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-04T20:14:51.833924+00:00"
+  "provisional_generated_at": "2026-12-08T01:06:51.327996+00:00"
 }

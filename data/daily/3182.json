@@ -2,12 +2,12 @@
   "code": "3182",
   "ticker": "3182.T",
   "name": "オイシックス",
-  "generated_at": "2026-12-04T20:13:58.862765+00:00",
-  "price_date": "2026-12-03",
+  "generated_at": "2026-12-08T01:06:13.177454+00:00",
+  "price_date": "2026-12-08",
   "record": {
-    "current_price": 1688.0,
-    "change_from_signal_month_pct": 3.62,
-    "return_since_gc_pct": 14.6
+    "current_price": 1753.0,
+    "change_from_signal_month_pct": 7.61,
+    "return_since_gc_pct": 19.01
   },
   "daily": [
     {
@@ -1023,22 +1023,61 @@
       "sma200": 1546.52,
       "rsi14": 47.64,
       "rsi5": 52.67
+    },
+    {
+      "date": "2026-12-04",
+      "open": 1688.0,
+      "high": 1728.0,
+      "low": 1659.0,
+      "close": 1722.0,
+      "volume": 114700.0,
+      "sma25": 1720.04,
+      "sma75": 1680.35,
+      "sma200": 1548.1,
+      "rsi14": 47.64,
+      "rsi5": 52.67
+    },
+    {
+      "date": "2026-12-07",
+      "open": 1708.0,
+      "high": 1760.0,
+      "low": 1707.0,
+      "close": 1757.0,
+      "volume": 99500.0,
+      "sma25": 1725.76,
+      "sma75": 1681.25,
+      "sma200": 1549.71,
+      "rsi14": 47.64,
+      "rsi5": 52.67
+    },
+    {
+      "date": "2026-12-08",
+      "open": 1770.0,
+      "high": 1781.0,
+      "low": 1730.0,
+      "close": 1753.0,
+      "volume": 29300.0,
+      "sma25": 1730.04,
+      "sma75": 1682.17,
+      "sma200": 1551.2,
+      "rsi14": 47.64,
+      "rsi5": 52.67
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-03",
-    "monthly_rsi14": 54.43,
-    "monthly_rsi_ma5": 55.19,
-    "spread": -0.76,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "price_date": "2026-12-08",
+    "monthly_rsi14": 57.59,
+    "monthly_rsi_ma5": 55.82,
+    "spread": 1.77,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-07",
     "confirmed_status": "CONTINUE",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-04T20:14:51.833924+00:00"
+  "provisional_generated_at": "2026-12-08T01:06:51.327996+00:00"
 }

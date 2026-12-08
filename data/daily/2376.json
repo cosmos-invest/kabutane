@@ -2,12 +2,12 @@
   "code": "2376",
   "ticker": "2376.T",
   "name": "サイネックス",
-  "generated_at": "2026-12-04T20:13:58.862765+00:00",
-  "price_date": "2026-12-03",
+  "generated_at": "2026-12-08T01:06:13.177454+00:00",
+  "price_date": "2026-12-07",
   "record": {
-    "current_price": 792.0,
-    "change_from_signal_month_pct": 2.06,
-    "return_since_gc_pct": 0.25
+    "current_price": 769.0,
+    "change_from_signal_month_pct": -0.9,
+    "return_since_gc_pct": -2.66
   },
   "daily": [
     {
@@ -1023,15 +1023,41 @@
       "sma200": 756.11,
       "rsi14": 50.52,
       "rsi5": 52.06
+    },
+    {
+      "date": "2026-12-04",
+      "open": 792.0,
+      "high": 792.0,
+      "low": 774.0,
+      "close": 781.0,
+      "volume": 1700.0,
+      "sma25": 769.72,
+      "sma75": 774.12,
+      "sma200": 755.99,
+      "rsi14": 50.52,
+      "rsi5": 52.06
+    },
+    {
+      "date": "2026-12-07",
+      "open": 784.0,
+      "high": 784.0,
+      "low": 769.0,
+      "close": 769.0,
+      "volume": 2100.0,
+      "sma25": 770.76,
+      "sma75": 774.13,
+      "sma200": 756.11,
+      "rsi14": 50.52,
+      "rsi5": 52.06
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-03",
-    "monthly_rsi14": 54.86,
-    "monthly_rsi_ma5": 52.64,
-    "spread": 2.22,
+    "price_date": "2026-12-07",
+    "monthly_rsi14": 52.55,
+    "monthly_rsi_ma5": 52.18,
+    "spread": 0.37,
     "active": true,
     "status": "CONTINUE",
     "changed_from_confirmed": false,
@@ -1040,5 +1066,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-04T20:14:51.833924+00:00"
+  "provisional_generated_at": "2026-12-08T01:06:51.327996+00:00"
 }

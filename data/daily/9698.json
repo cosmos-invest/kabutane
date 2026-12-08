@@ -2,12 +2,12 @@
   "code": "9698",
   "ticker": "9698.T",
   "name": "クレオ",
-  "generated_at": "2026-12-04T20:13:58.862765+00:00",
-  "price_date": "2026-12-03",
+  "generated_at": "2026-12-08T01:06:13.177454+00:00",
+  "price_date": "2026-12-07",
   "record": {
-    "current_price": 1218.0,
-    "change_from_signal_month_pct": -3.72,
-    "return_since_gc_pct": 1.08
+    "current_price": 1217.0,
+    "change_from_signal_month_pct": -3.79,
+    "return_since_gc_pct": 1.0
   },
   "daily": [
     {
@@ -1023,15 +1023,41 @@
       "sma200": 1229.19,
       "rsi14": 58.28,
       "rsi5": 63.68
+    },
+    {
+      "date": "2026-12-04",
+      "open": 1221.0,
+      "high": 1228.0,
+      "low": 1216.0,
+      "close": 1222.0,
+      "volume": 3000.0,
+      "sma25": 1192.88,
+      "sma75": 1258.32,
+      "sma200": 1229.12,
+      "rsi14": 58.28,
+      "rsi5": 63.68
+    },
+    {
+      "date": "2026-12-07",
+      "open": 1225.0,
+      "high": 1225.0,
+      "low": 1216.0,
+      "close": 1217.0,
+      "volume": 800.0,
+      "sma25": 1193.24,
+      "sma75": 1257.25,
+      "sma200": 1229.02,
+      "rsi14": 58.28,
+      "rsi5": 63.68
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-03",
-    "monthly_rsi14": 55.56,
-    "monthly_rsi_ma5": 60.41,
-    "spread": -4.86,
+    "price_date": "2026-12-07",
+    "monthly_rsi14": 55.46,
+    "monthly_rsi_ma5": 60.39,
+    "spread": -4.94,
     "active": false,
     "status": "DC",
     "changed_from_confirmed": true,
@@ -1040,5 +1066,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-04T20:14:51.833924+00:00"
+  "provisional_generated_at": "2026-12-08T01:06:51.327996+00:00"
 }

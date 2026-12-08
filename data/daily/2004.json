@@ -2,12 +2,12 @@
   "code": "2004",
   "ticker": "2004.T",
   "name": "昭和産業",
-  "generated_at": "2026-12-04T20:13:58.862765+00:00",
-  "price_date": "2026-12-03",
+  "generated_at": "2026-12-08T01:06:13.177454+00:00",
+  "price_date": "2026-12-08",
   "record": {
-    "current_price": 4025.0,
-    "change_from_signal_month_pct": 13.38,
-    "return_since_gc_pct": 18.73
+    "current_price": 4100.0,
+    "change_from_signal_month_pct": 15.49,
+    "return_since_gc_pct": 20.94
   },
   "daily": [
     {
@@ -1023,22 +1023,61 @@
       "sma200": 3522.15,
       "rsi14": 57.06,
       "rsi5": 63.19
+    },
+    {
+      "date": "2026-12-04",
+      "open": 4050.0,
+      "high": 4145.0,
+      "low": 3985.0,
+      "close": 4145.0,
+      "volume": 70900.0,
+      "sma25": 4046.8,
+      "sma75": 3896.6,
+      "sma200": 3526.5,
+      "rsi14": 57.06,
+      "rsi5": 63.19
+    },
+    {
+      "date": "2026-12-07",
+      "open": 4145.0,
+      "high": 4145.0,
+      "low": 4090.0,
+      "close": 4115.0,
+      "volume": 67000.0,
+      "sma25": 4052.0,
+      "sma75": 3903.4,
+      "sma200": 3530.43,
+      "rsi14": 57.06,
+      "rsi5": 63.19
+    },
+    {
+      "date": "2026-12-08",
+      "open": 4125.0,
+      "high": 4145.0,
+      "low": 4095.0,
+      "close": 4100.0,
+      "volume": 5700.0,
+      "sma25": 4051.2,
+      "sma75": 3910.07,
+      "sma200": 3534.22,
+      "rsi14": 57.06,
+      "rsi5": 63.19
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-03",
-    "monthly_rsi14": 68.05,
-    "monthly_rsi_ma5": 68.21,
-    "spread": -0.16,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "price_date": "2026-12-08",
+    "monthly_rsi14": 69.21,
+    "monthly_rsi_ma5": 68.44,
+    "spread": 0.77,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-07",
     "confirmed_status": "CONTINUE",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-04T20:14:51.833924+00:00"
+  "provisional_generated_at": "2026-12-08T01:06:51.327996+00:00"
 }

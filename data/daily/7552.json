@@ -2,12 +2,12 @@
   "code": "7552",
   "ticker": "7552.T",
   "name": "ハピネット",
-  "generated_at": "2026-12-04T20:13:58.862765+00:00",
-  "price_date": "2026-12-03",
+  "generated_at": "2026-12-08T01:06:13.177454+00:00",
+  "price_date": "2026-12-08",
   "record": {
-    "current_price": 6640.0,
-    "change_from_signal_month_pct": 100.3,
-    "return_since_gc_pct": 120.6
+    "current_price": 6240.0,
+    "change_from_signal_month_pct": 88.24,
+    "return_since_gc_pct": 107.31
   },
   "daily": [
     {
@@ -1023,22 +1023,61 @@
       "sma200": 3738.98,
       "rsi14": 57.81,
       "rsi5": 64.66
+    },
+    {
+      "date": "2026-12-04",
+      "open": 6440.0,
+      "high": 6530.0,
+      "low": 6120.0,
+      "close": 6360.0,
+      "volume": 721800.0,
+      "sma25": 6624.0,
+      "sma75": 5209.27,
+      "sma200": 3757.21,
+      "rsi14": 57.81,
+      "rsi5": 64.66
+    },
+    {
+      "date": "2026-12-07",
+      "open": 6400.0,
+      "high": 6420.0,
+      "low": 6260.0,
+      "close": 6320.0,
+      "volume": 352800.0,
+      "sma25": 6643.6,
+      "sma75": 5247.13,
+      "sma200": 3774.75,
+      "rsi14": 57.81,
+      "rsi5": 64.66
+    },
+    {
+      "date": "2026-12-08",
+      "open": 6320.0,
+      "high": 6390.0,
+      "low": 6210.0,
+      "close": 6240.0,
+      "volume": 78800.0,
+      "sma25": 6649.2,
+      "sma75": 5284.27,
+      "sma200": 3791.32,
+      "rsi14": 57.81,
+      "rsi5": 64.66
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-03",
-    "monthly_rsi14": 81.51,
-    "monthly_rsi_ma5": 80.67,
-    "spread": 0.85,
-    "active": true,
-    "status": "CONTINUE",
-    "changed_from_confirmed": false,
+    "price_date": "2026-12-08",
+    "monthly_rsi14": 75.7,
+    "monthly_rsi_ma5": 79.51,
+    "spread": -3.81,
+    "active": false,
+    "status": "DC",
+    "changed_from_confirmed": true,
     "confirmed_month": "2026-07",
     "confirmed_status": "CONTINUE",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-04T20:14:51.833924+00:00"
+  "provisional_generated_at": "2026-12-08T01:06:51.327996+00:00"
 }

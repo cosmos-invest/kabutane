@@ -2,12 +2,12 @@
   "code": "9509",
   "ticker": "9509.T",
   "name": "北海道電力",
-  "generated_at": "2026-12-04T20:13:58.862765+00:00",
-  "price_date": "2026-12-03",
+  "generated_at": "2026-12-08T01:06:13.177454+00:00",
+  "price_date": "2026-12-08",
   "record": {
-    "current_price": 1104.0,
-    "change_from_signal_month_pct": 7.6,
-    "return_since_gc_pct": 7.6
+    "current_price": 1066.0,
+    "change_from_signal_month_pct": 3.9,
+    "return_since_gc_pct": 3.9
   },
   "daily": [
     {
@@ -1023,22 +1023,61 @@
       "sma200": 1049.09,
       "rsi14": 51.99,
       "rsi5": 53.43
+    },
+    {
+      "date": "2026-12-04",
+      "open": 1102.5,
+      "high": 1104.0,
+      "low": 1082.0,
+      "close": 1090.5,
+      "volume": 1185000.0,
+      "sma25": 1088.28,
+      "sma75": 1098.41,
+      "sma200": 1048.96,
+      "rsi14": 51.99,
+      "rsi5": 53.43
+    },
+    {
+      "date": "2026-12-07",
+      "open": 1084.5,
+      "high": 1085.0,
+      "low": 1072.5,
+      "close": 1073.5,
+      "volume": 986100.0,
+      "sma25": 1086.82,
+      "sma75": 1098.81,
+      "sma200": 1048.92,
+      "rsi14": 51.99,
+      "rsi5": 53.43
+    },
+    {
+      "date": "2026-12-08",
+      "open": 1065.0,
+      "high": 1068.0,
+      "low": 1059.0,
+      "close": 1066.0,
+      "volume": 183600.0,
+      "sma25": 1086.3,
+      "sma75": 1098.93,
+      "sma200": 1048.8,
+      "rsi14": 51.99,
+      "rsi5": 53.43
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-03",
-    "monthly_rsi14": 56.2,
-    "monthly_rsi_ma5": 56.13,
-    "spread": 0.06,
-    "active": true,
-    "status": "CONTINUE",
-    "changed_from_confirmed": false,
+    "price_date": "2026-12-08",
+    "monthly_rsi14": 54.63,
+    "monthly_rsi_ma5": 55.82,
+    "spread": -1.19,
+    "active": false,
+    "status": "DC",
+    "changed_from_confirmed": true,
     "confirmed_month": "2026-07",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-04T20:14:51.833924+00:00"
+  "provisional_generated_at": "2026-12-08T01:06:51.327996+00:00"
 }

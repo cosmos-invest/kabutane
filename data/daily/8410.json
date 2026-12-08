@@ -2,12 +2,12 @@
   "code": "8410",
   "ticker": "8410.T",
   "name": "セブン銀行",
-  "generated_at": "2026-12-04T20:13:58.862765+00:00",
-  "price_date": "2026-12-03",
+  "generated_at": "2026-12-08T01:06:13.177454+00:00",
+  "price_date": "2026-12-08",
   "record": {
-    "current_price": 351.3,
-    "change_from_signal_month_pct": 10.26,
-    "return_since_gc_pct": 24.84
+    "current_price": 345.2,
+    "change_from_signal_month_pct": 8.35,
+    "return_since_gc_pct": 22.67
   },
   "daily": [
     {
@@ -1023,22 +1023,61 @@
       "sma200": 306.15,
       "rsi14": 48.13,
       "rsi5": 59.47
+    },
+    {
+      "date": "2026-12-04",
+      "open": 347.2,
+      "high": 348.1,
+      "low": 342.3,
+      "close": 344.2,
+      "volume": 4442800.0,
+      "sma25": 347.24,
+      "sma75": 341.57,
+      "sma200": 306.33,
+      "rsi14": 48.13,
+      "rsi5": 59.47
+    },
+    {
+      "date": "2026-12-07",
+      "open": 344.0,
+      "high": 344.9,
+      "low": 340.2,
+      "close": 342.2,
+      "volume": 4465600.0,
+      "sma25": 347.51,
+      "sma75": 341.65,
+      "sma200": 306.56,
+      "rsi14": 48.13,
+      "rsi5": 59.47
+    },
+    {
+      "date": "2026-12-08",
+      "open": 346.0,
+      "high": 346.6,
+      "low": 342.5,
+      "close": 345.2,
+      "volume": 997700.0,
+      "sma25": 347.72,
+      "sma75": 341.78,
+      "sma200": 306.78,
+      "rsi14": 48.13,
+      "rsi5": 59.47
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-03",
-    "monthly_rsi14": 64.47,
-    "monthly_rsi_ma5": 63.25,
-    "spread": 1.21,
-    "active": true,
-    "status": "CONTINUE",
-    "changed_from_confirmed": false,
+    "price_date": "2026-12-08",
+    "monthly_rsi14": 62.59,
+    "monthly_rsi_ma5": 62.88,
+    "spread": -0.29,
+    "active": false,
+    "status": "DC",
+    "changed_from_confirmed": true,
     "confirmed_month": "2026-07",
     "confirmed_status": "CONTINUE",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-04T20:14:51.833924+00:00"
+  "provisional_generated_at": "2026-12-08T01:06:51.327996+00:00"
 }

@@ -2,12 +2,12 @@
   "code": "9221",
   "ticker": "9221.T",
   "name": "フルハシＥＰＯ",
-  "generated_at": "2026-12-04T20:13:58.862765+00:00",
-  "price_date": "2026-12-03",
+  "generated_at": "2026-12-08T01:06:13.177454+00:00",
+  "price_date": "2026-12-08",
   "record": {
-    "current_price": 1137.0,
-    "change_from_signal_month_pct": -8.45,
-    "return_since_gc_pct": -8.45
+    "current_price": 1159.0,
+    "change_from_signal_month_pct": -6.68,
+    "return_since_gc_pct": -6.68
   },
   "daily": [
     {
@@ -1023,22 +1023,61 @@
       "sma200": 1190.84,
       "rsi14": 56.64,
       "rsi5": 58.37
+    },
+    {
+      "date": "2026-12-04",
+      "open": 1135.0,
+      "high": 1149.0,
+      "low": 1135.0,
+      "close": 1137.0,
+      "volume": 17800.0,
+      "sma25": 1107.48,
+      "sma75": 1138.89,
+      "sma200": 1189.16,
+      "rsi14": 56.64,
+      "rsi5": 58.37
+    },
+    {
+      "date": "2026-12-07",
+      "open": 1149.0,
+      "high": 1164.0,
+      "low": 1148.0,
+      "close": 1156.0,
+      "volume": 24000.0,
+      "sma25": 1109.08,
+      "sma75": 1138.48,
+      "sma200": 1187.51,
+      "rsi14": 56.64,
+      "rsi5": 58.37
+    },
+    {
+      "date": "2026-12-08",
+      "open": 1158.0,
+      "high": 1159.0,
+      "low": 1154.0,
+      "close": 1159.0,
+      "volume": 2600.0,
+      "sma25": 1110.8,
+      "sma75": 1138.05,
+      "sma200": 1185.86,
+      "rsi14": 56.64,
+      "rsi5": 58.37
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-03",
-    "monthly_rsi14": 52.26,
-    "monthly_rsi_ma5": 52.3,
-    "spread": -0.04,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "price_date": "2026-12-08",
+    "monthly_rsi14": 53.62,
+    "monthly_rsi_ma5": 52.57,
+    "spread": 1.05,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-07",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-04T20:14:51.833924+00:00"
+  "provisional_generated_at": "2026-12-08T01:06:51.327996+00:00"
 }

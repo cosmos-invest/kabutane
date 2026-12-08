@@ -2,12 +2,12 @@
   "code": "9929",
   "ticker": "9929.T",
   "name": "平和紙業",
-  "generated_at": "2026-12-04T20:13:58.862765+00:00",
-  "price_date": "2026-12-03",
+  "generated_at": "2026-12-08T01:06:13.177454+00:00",
+  "price_date": "2026-12-07",
   "record": {
-    "current_price": 470.0,
-    "change_from_signal_month_pct": -0.21,
-    "return_since_gc_pct": -0.21
+    "current_price": 466.0,
+    "change_from_signal_month_pct": -1.06,
+    "return_since_gc_pct": -1.06
   },
   "daily": [
     {
@@ -1023,22 +1023,48 @@
       "sma200": 468.87,
       "rsi14": 54.79,
       "rsi5": 57.08
+    },
+    {
+      "date": "2026-12-04",
+      "open": 470.0,
+      "high": 470.0,
+      "low": 470.0,
+      "close": 470.0,
+      "volume": 800.0,
+      "sma25": 466.32,
+      "sma75": 469.76,
+      "sma200": 468.89,
+      "rsi14": 54.79,
+      "rsi5": 57.08
+    },
+    {
+      "date": "2026-12-07",
+      "open": 470.0,
+      "high": 472.0,
+      "low": 466.0,
+      "close": 466.0,
+      "volume": 2300.0,
+      "sma25": 466.32,
+      "sma75": 469.79,
+      "sma200": 468.89,
+      "rsi14": 54.79,
+      "rsi5": 57.08
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-03",
-    "monthly_rsi14": 57.48,
-    "monthly_rsi_ma5": 57.37,
-    "spread": 0.11,
-    "active": true,
-    "status": "CONTINUE",
-    "changed_from_confirmed": false,
+    "price_date": "2026-12-07",
+    "monthly_rsi14": 55.8,
+    "monthly_rsi_ma5": 57.03,
+    "spread": -1.23,
+    "active": false,
+    "status": "DC",
+    "changed_from_confirmed": true,
     "confirmed_month": "2026-07",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-04T20:14:51.833924+00:00"
+  "provisional_generated_at": "2026-12-08T01:06:51.327996+00:00"
 }

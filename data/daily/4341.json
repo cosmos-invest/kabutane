@@ -2,12 +2,12 @@
   "code": "4341",
   "ticker": "4341.T",
   "name": "西菱電機",
-  "generated_at": "2026-12-04T20:13:58.862765+00:00",
-  "price_date": "2026-12-03",
+  "generated_at": "2026-12-08T01:06:13.177454+00:00",
+  "price_date": "2026-12-07",
   "record": {
-    "current_price": 900.0,
-    "change_from_signal_month_pct": 1.58,
-    "return_since_gc_pct": 2.51
+    "current_price": 894.0,
+    "change_from_signal_month_pct": 0.9,
+    "return_since_gc_pct": 1.82
   },
   "daily": [
     {
@@ -1023,22 +1023,48 @@
       "sma200": 873.25,
       "rsi14": 51.25,
       "rsi5": 55.76
+    },
+    {
+      "date": "2026-12-04",
+      "open": 900.0,
+      "high": 901.0,
+      "low": 900.0,
+      "close": 900.0,
+      "volume": 5400.0,
+      "sma25": 867.92,
+      "sma75": 892.56,
+      "sma200": 873.62,
+      "rsi14": 51.25,
+      "rsi5": 55.76
+    },
+    {
+      "date": "2026-12-07",
+      "open": 910.0,
+      "high": 910.0,
+      "low": 894.0,
+      "close": 894.0,
+      "volume": 4200.0,
+      "sma25": 867.4,
+      "sma75": 892.91,
+      "sma200": 874.02,
+      "rsi14": 51.25,
+      "rsi5": 55.76
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-03",
-    "monthly_rsi14": 55.71,
-    "monthly_rsi_ma5": 55.39,
-    "spread": 0.32,
-    "active": true,
-    "status": "CONTINUE",
-    "changed_from_confirmed": false,
+    "price_date": "2026-12-07",
+    "monthly_rsi14": 55.11,
+    "monthly_rsi_ma5": 55.27,
+    "spread": -0.15,
+    "active": false,
+    "status": "DC",
+    "changed_from_confirmed": true,
     "confirmed_month": "2026-07",
     "confirmed_status": "CONTINUE",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-04T20:14:51.833924+00:00"
+  "provisional_generated_at": "2026-12-08T01:06:51.327996+00:00"
 }

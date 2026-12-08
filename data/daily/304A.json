@@ -2,12 +2,12 @@
   "code": "304A",
   "ticker": "304A.T",
   "name": "フォルシア",
-  "generated_at": "2026-12-04T20:13:58.862765+00:00",
-  "price_date": "2026-12-03",
+  "generated_at": "2026-12-08T01:06:13.177454+00:00",
+  "price_date": "2026-12-08",
   "record": {
-    "current_price": 1842.0,
-    "change_from_signal_month_pct": -9.26,
-    "return_since_gc_pct": -0.38
+    "current_price": 1759.0,
+    "change_from_signal_month_pct": -13.35,
+    "return_since_gc_pct": -4.87
   },
   "daily": [
     {
@@ -1023,22 +1023,61 @@
       "sma200": 1872.02,
       "rsi14": 21.62,
       "rsi5": 26.94
+    },
+    {
+      "date": "2026-12-04",
+      "open": 1842.0,
+      "high": 1842.0,
+      "low": 1840.0,
+      "close": 1840.0,
+      "volume": 200.0,
+      "sma25": 1767.76,
+      "sma75": 1918.55,
+      "sma200": 1871.52,
+      "rsi14": 21.62,
+      "rsi5": 26.94
+    },
+    {
+      "date": "2026-12-07",
+      "open": 1839.0,
+      "high": 1839.0,
+      "low": 1799.0,
+      "close": 1799.0,
+      "volume": 200.0,
+      "sma25": 1765.72,
+      "sma75": 1916.92,
+      "sma200": 1870.96,
+      "rsi14": 21.62,
+      "rsi5": 26.94
+    },
+    {
+      "date": "2026-12-08",
+      "open": 1759.0,
+      "high": 1759.0,
+      "low": 1759.0,
+      "close": 1759.0,
+      "volume": 100.0,
+      "sma25": 1760.88,
+      "sma75": 1914.96,
+      "sma200": 1870.31,
+      "rsi14": 21.62,
+      "rsi5": 26.94
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-03",
-    "monthly_rsi14": 29.27,
-    "monthly_rsi_ma5": 28.4,
-    "spread": 0.86,
-    "active": true,
-    "status": "CONTINUE",
-    "changed_from_confirmed": false,
+    "price_date": "2026-12-08",
+    "monthly_rsi14": 26.95,
+    "monthly_rsi_ma5": 27.94,
+    "spread": -0.99,
+    "active": false,
+    "status": "DC",
+    "changed_from_confirmed": true,
     "confirmed_month": "2026-07",
     "confirmed_status": "CONTINUE",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-04T20:14:51.833924+00:00"
+  "provisional_generated_at": "2026-12-08T01:06:51.327996+00:00"
 }

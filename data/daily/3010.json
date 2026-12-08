@@ -2,12 +2,12 @@
   "code": "3010",
   "ticker": "3010.T",
   "name": "ポラリス・ホールディングス",
-  "generated_at": "2026-12-04T20:13:58.862765+00:00",
-  "price_date": "2026-12-03",
+  "generated_at": "2026-12-08T01:06:13.177454+00:00",
+  "price_date": "2026-12-08",
   "record": {
-    "current_price": 190.0,
-    "change_from_signal_month_pct": -2.56,
-    "return_since_gc_pct": -3.55
+    "current_price": 191.0,
+    "change_from_signal_month_pct": -2.05,
+    "return_since_gc_pct": -3.05
   },
   "daily": [
     {
@@ -1023,22 +1023,61 @@
       "sma200": 184.99,
       "rsi14": 48.9,
       "rsi5": 51.86
+    },
+    {
+      "date": "2026-12-04",
+      "open": 190.0,
+      "high": 192.0,
+      "low": 190.0,
+      "close": 190.0,
+      "volume": 164400.0,
+      "sma25": 187.68,
+      "sma75": 189.11,
+      "sma200": 185.02,
+      "rsi14": 48.9,
+      "rsi5": 51.86
+    },
+    {
+      "date": "2026-12-07",
+      "open": 192.0,
+      "high": 193.0,
+      "low": 190.0,
+      "close": 191.0,
+      "volume": 164000.0,
+      "sma25": 187.72,
+      "sma75": 189.12,
+      "sma200": 185.04,
+      "rsi14": 48.9,
+      "rsi5": 51.86
+    },
+    {
+      "date": "2026-12-08",
+      "open": 191.0,
+      "high": 191.0,
+      "low": 190.0,
+      "close": 191.0,
+      "volume": 19200.0,
+      "sma25": 187.76,
+      "sma75": 189.11,
+      "sma200": 185.06,
+      "rsi14": 48.9,
+      "rsi5": 51.86
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-03",
-    "monthly_rsi14": 50.59,
-    "monthly_rsi_ma5": 50.62,
-    "spread": -0.02,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "price_date": "2026-12-08",
+    "monthly_rsi14": 50.9,
+    "monthly_rsi_ma5": 50.68,
+    "spread": 0.22,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-07",
     "confirmed_status": "CONTINUE",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-04T20:14:51.833924+00:00"
+  "provisional_generated_at": "2026-12-08T01:06:51.327996+00:00"
 }

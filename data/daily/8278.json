@@ -2,12 +2,12 @@
   "code": "8278",
   "ticker": "8278.T",
   "name": "フジ",
-  "generated_at": "2026-12-04T20:13:58.862765+00:00",
-  "price_date": "2026-12-03",
+  "generated_at": "2026-12-08T01:06:13.177454+00:00",
+  "price_date": "2026-12-08",
   "record": {
-    "current_price": 2023.0,
-    "change_from_signal_month_pct": -0.3,
-    "return_since_gc_pct": -0.3
+    "current_price": 2028.0,
+    "change_from_signal_month_pct": -0.05,
+    "return_since_gc_pct": -0.05
   },
   "daily": [
     {
@@ -1023,15 +1023,54 @@
       "sma200": 2037.12,
       "rsi14": 49.69,
       "rsi5": 50.01
+    },
+    {
+      "date": "2026-12-04",
+      "open": 2023.0,
+      "high": 2054.0,
+      "low": 1987.0,
+      "close": 2046.0,
+      "volume": 131500.0,
+      "sma25": 2053.64,
+      "sma75": 2030.91,
+      "sma200": 2036.5,
+      "rsi14": 49.69,
+      "rsi5": 50.01
+    },
+    {
+      "date": "2026-12-07",
+      "open": 2037.0,
+      "high": 2046.0,
+      "low": 2017.0,
+      "close": 2033.0,
+      "volume": 74700.0,
+      "sma25": 2056.96,
+      "sma75": 2031.19,
+      "sma200": 2035.9,
+      "rsi14": 49.69,
+      "rsi5": 50.01
+    },
+    {
+      "date": "2026-12-08",
+      "open": 2050.0,
+      "high": 2053.0,
+      "low": 2023.0,
+      "close": 2028.0,
+      "volume": 9300.0,
+      "sma25": 2058.28,
+      "sma75": 2031.36,
+      "sma200": 2035.29,
+      "rsi14": 49.69,
+      "rsi5": 50.01
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-03",
-    "monthly_rsi14": 51.24,
-    "monthly_rsi_ma5": 51.02,
-    "spread": 0.22,
+    "price_date": "2026-12-08",
+    "monthly_rsi14": 51.69,
+    "monthly_rsi_ma5": 51.11,
+    "spread": 0.58,
     "active": true,
     "status": "CONTINUE",
     "changed_from_confirmed": false,
@@ -1040,5 +1079,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-04T20:14:51.833924+00:00"
+  "provisional_generated_at": "2026-12-08T01:06:51.327996+00:00"
 }

@@ -2,12 +2,12 @@
   "code": "1446",
   "ticker": "1446.T",
   "name": "キャンディル",
-  "generated_at": "2026-12-04T20:13:58.862765+00:00",
-  "price_date": "2026-12-03",
+  "generated_at": "2026-12-08T01:06:13.177454+00:00",
+  "price_date": "2026-12-08",
   "record": {
-    "current_price": 537.0,
-    "change_from_signal_month_pct": -0.37,
-    "return_since_gc_pct": -0.37
+    "current_price": 542.0,
+    "change_from_signal_month_pct": 0.56,
+    "return_since_gc_pct": 0.56
   },
   "daily": [
     {
@@ -1023,22 +1023,61 @@
       "sma200": 541.9,
       "rsi14": 43.65,
       "rsi5": 46.48
+    },
+    {
+      "date": "2026-12-04",
+      "open": 540.0,
+      "high": 542.0,
+      "low": 537.0,
+      "close": 538.0,
+      "volume": 5200.0,
+      "sma25": 537.28,
+      "sma75": 538.64,
+      "sma200": 541.67,
+      "rsi14": 43.65,
+      "rsi5": 46.48
+    },
+    {
+      "date": "2026-12-07",
+      "open": 540.0,
+      "high": 542.0,
+      "low": 539.0,
+      "close": 541.0,
+      "volume": 3500.0,
+      "sma25": 537.16,
+      "sma75": 538.6,
+      "sma200": 541.46,
+      "rsi14": 43.65,
+      "rsi5": 46.48
+    },
+    {
+      "date": "2026-12-08",
+      "open": 543.0,
+      "high": 543.0,
+      "low": 542.0,
+      "close": 542.0,
+      "volume": 1600.0,
+      "sma25": 537.08,
+      "sma75": 538.56,
+      "sma200": 541.24,
+      "rsi14": 43.65,
+      "rsi5": 46.48
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-03",
-    "monthly_rsi14": 44.02,
-    "monthly_rsi_ma5": 44.17,
-    "spread": -0.14,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "price_date": "2026-12-08",
+    "monthly_rsi14": 45.6,
+    "monthly_rsi_ma5": 44.48,
+    "spread": 1.12,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-07",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-04T20:14:51.833924+00:00"
+  "provisional_generated_at": "2026-12-08T01:06:51.327996+00:00"
 }

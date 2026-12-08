@@ -2,12 +2,12 @@
   "code": "5947",
   "ticker": "5947.T",
   "name": "リンナイ",
-  "generated_at": "2026-12-04T20:13:58.862765+00:00",
-  "price_date": "2026-12-03",
+  "generated_at": "2026-12-08T01:06:13.177454+00:00",
+  "price_date": "2026-12-08",
   "record": {
-    "current_price": 3638.0,
-    "change_from_signal_month_pct": 1.62,
-    "return_since_gc_pct": 1.62
+    "current_price": 3514.0,
+    "change_from_signal_month_pct": -1.84,
+    "return_since_gc_pct": -1.84
   },
   "daily": [
     {
@@ -1023,22 +1023,61 @@
       "sma200": 3604.93,
       "rsi14": 49.34,
       "rsi5": 50.22
+    },
+    {
+      "date": "2026-12-04",
+      "open": 3582.0,
+      "high": 3615.0,
+      "low": 3536.0,
+      "close": 3580.0,
+      "volume": 482400.0,
+      "sma25": 3571.72,
+      "sma75": 3515.16,
+      "sma200": 3601.61,
+      "rsi14": 49.34,
+      "rsi5": 50.22
+    },
+    {
+      "date": "2026-12-07",
+      "open": 3568.0,
+      "high": 3585.0,
+      "low": 3545.0,
+      "close": 3545.0,
+      "volume": 334100.0,
+      "sma25": 3577.04,
+      "sma75": 3513.76,
+      "sma200": 3597.82,
+      "rsi14": 49.34,
+      "rsi5": 50.22
+    },
+    {
+      "date": "2026-12-08",
+      "open": 3540.0,
+      "high": 3551.0,
+      "low": 3500.0,
+      "close": 3514.0,
+      "volume": 68600.0,
+      "sma25": 3577.6,
+      "sma75": 3512.49,
+      "sma200": 3593.84,
+      "rsi14": 49.34,
+      "rsi5": 50.22
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-03",
-    "monthly_rsi14": 54.06,
-    "monthly_rsi_ma5": 52.12,
-    "spread": 1.94,
-    "active": true,
-    "status": "CONTINUE",
-    "changed_from_confirmed": false,
+    "price_date": "2026-12-08",
+    "monthly_rsi14": 50.67,
+    "monthly_rsi_ma5": 51.45,
+    "spread": -0.78,
+    "active": false,
+    "status": "DC",
+    "changed_from_confirmed": true,
     "confirmed_month": "2026-07",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-04T20:14:51.833924+00:00"
+  "provisional_generated_at": "2026-12-08T01:06:51.327996+00:00"
 }

@@ -2,12 +2,12 @@
   "code": "3461",
   "ticker": "3461.T",
   "name": "パルマ",
-  "generated_at": "2026-12-04T20:13:58.862765+00:00",
-  "price_date": "2026-12-03",
+  "generated_at": "2026-12-08T01:06:13.177454+00:00",
+  "price_date": "2026-12-08",
   "record": {
-    "current_price": 576.0,
-    "change_from_signal_month_pct": -1.54,
-    "return_since_gc_pct": 2.86
+    "current_price": 609.0,
+    "change_from_signal_month_pct": 4.1,
+    "return_since_gc_pct": 8.75
   },
   "daily": [
     {
@@ -1023,22 +1023,61 @@
       "sma200": 567.79,
       "rsi14": 62.6,
       "rsi5": 65.62
+    },
+    {
+      "date": "2026-12-04",
+      "open": 580.0,
+      "high": 580.0,
+      "low": 575.0,
+      "close": 576.0,
+      "volume": 5200.0,
+      "sma25": 552.04,
+      "sma75": 580.13,
+      "sma200": 567.91,
+      "rsi14": 62.6,
+      "rsi5": 65.62
+    },
+    {
+      "date": "2026-12-07",
+      "open": 582.0,
+      "high": 610.0,
+      "low": 580.0,
+      "close": 601.0,
+      "volume": 15100.0,
+      "sma25": 553.96,
+      "sma75": 580.2,
+      "sma200": 568.16,
+      "rsi14": 62.6,
+      "rsi5": 65.62
+    },
+    {
+      "date": "2026-12-08",
+      "open": 608.0,
+      "high": 609.0,
+      "low": 602.0,
+      "close": 609.0,
+      "volume": 2400.0,
+      "sma25": 556.4,
+      "sma75": 580.32,
+      "sma200": 568.5,
+      "rsi14": 62.6,
+      "rsi5": 65.62
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-03",
-    "monthly_rsi14": 59.33,
-    "monthly_rsi_ma5": 60.92,
-    "spread": -1.6,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "price_date": "2026-12-08",
+    "monthly_rsi14": 63.63,
+    "monthly_rsi_ma5": 61.78,
+    "spread": 1.84,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-07",
     "confirmed_status": "CONTINUE",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-04T20:14:51.833924+00:00"
+  "provisional_generated_at": "2026-12-08T01:06:51.327996+00:00"
 }

@@ -2,12 +2,12 @@
   "code": "8125",
   "ticker": "8125.T",
   "name": "ワキタ",
-  "generated_at": "2026-12-04T20:13:58.862765+00:00",
-  "price_date": "2026-12-03",
+  "generated_at": "2026-12-08T01:06:13.177454+00:00",
+  "price_date": "2026-12-08",
   "record": {
-    "current_price": 1915.0,
-    "change_from_signal_month_pct": -0.36,
-    "return_since_gc_pct": -0.36
+    "current_price": 1925.0,
+    "change_from_signal_month_pct": 0.16,
+    "return_since_gc_pct": 0.16
   },
   "daily": [
     {
@@ -1023,22 +1023,61 @@
       "sma200": 1878.63,
       "rsi14": 53.51,
       "rsi5": 58.2
+    },
+    {
+      "date": "2026-12-04",
+      "open": 1914.0,
+      "high": 1923.0,
+      "low": 1893.0,
+      "close": 1913.0,
+      "volume": 171900.0,
+      "sma25": 1908.76,
+      "sma75": 1915.29,
+      "sma200": 1877.92,
+      "rsi14": 53.51,
+      "rsi5": 58.2
+    },
+    {
+      "date": "2026-12-07",
+      "open": 1913.0,
+      "high": 1933.0,
+      "low": 1908.0,
+      "close": 1933.0,
+      "volume": 111300.0,
+      "sma25": 1911.24,
+      "sma75": 1915.25,
+      "sma200": 1877.29,
+      "rsi14": 53.51,
+      "rsi5": 58.2
+    },
+    {
+      "date": "2026-12-08",
+      "open": 1935.0,
+      "high": 1935.0,
+      "low": 1924.0,
+      "close": 1925.0,
+      "volume": 8000.0,
+      "sma25": 1912.4,
+      "sma75": 1914.95,
+      "sma200": 1876.52,
+      "rsi14": 53.51,
+      "rsi5": 58.2
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-03",
-    "monthly_rsi14": 58.21,
-    "monthly_rsi_ma5": 58.34,
-    "spread": -0.12,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "price_date": "2026-12-08",
+    "monthly_rsi14": 58.7,
+    "monthly_rsi_ma5": 58.43,
+    "spread": 0.27,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-07",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-04T20:14:51.833924+00:00"
+  "provisional_generated_at": "2026-12-08T01:06:51.327996+00:00"
 }

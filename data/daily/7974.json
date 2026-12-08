@@ -2,12 +2,12 @@
   "code": "7974",
   "ticker": "7974.T",
   "name": "任天堂",
-  "generated_at": "2026-12-04T20:13:58.862765+00:00",
-  "price_date": "2026-12-03",
+  "generated_at": "2026-12-08T01:06:13.177454+00:00",
+  "price_date": "2026-12-08",
   "record": {
-    "current_price": 8544.0,
-    "change_from_signal_month_pct": 11.26,
-    "return_since_gc_pct": 11.26
+    "current_price": 8356.0,
+    "change_from_signal_month_pct": 8.82,
+    "return_since_gc_pct": 8.82
   },
   "daily": [
     {
@@ -1023,22 +1023,61 @@
       "sma200": 8155.23,
       "rsi14": 39.16,
       "rsi5": 41.13
+    },
+    {
+      "date": "2026-12-04",
+      "open": 8452.0,
+      "high": 8765.0,
+      "low": 8403.0,
+      "close": 8641.0,
+      "volume": 13984600.0,
+      "sma25": 8681.64,
+      "sma75": 8514.51,
+      "sma200": 8156.23,
+      "rsi14": 39.16,
+      "rsi5": 41.13
+    },
+    {
+      "date": "2026-12-07",
+      "open": 8688.0,
+      "high": 8765.0,
+      "low": 8466.0,
+      "close": 8489.0,
+      "volume": 8711200.0,
+      "sma25": 8694.88,
+      "sma75": 8509.03,
+      "sma200": 8155.36,
+      "rsi14": 39.16,
+      "rsi5": 41.13
+    },
+    {
+      "date": "2026-12-08",
+      "open": 8598.0,
+      "high": 8639.0,
+      "low": 8331.0,
+      "close": 8356.0,
+      "volume": 3289600.0,
+      "sma25": 8697.56,
+      "sma75": 8503.63,
+      "sma200": 8152.49,
+      "rsi14": 39.16,
+      "rsi5": 41.13
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-03",
-    "monthly_rsi14": 47.66,
-    "monthly_rsi_ma5": 47.51,
-    "spread": 0.15,
-    "active": true,
-    "status": "CONTINUE",
-    "changed_from_confirmed": false,
+    "price_date": "2026-12-08",
+    "monthly_rsi14": 46.81,
+    "monthly_rsi_ma5": 47.34,
+    "spread": -0.54,
+    "active": false,
+    "status": "DC",
+    "changed_from_confirmed": true,
     "confirmed_month": "2026-07",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-04T20:14:51.833924+00:00"
+  "provisional_generated_at": "2026-12-08T01:06:51.327996+00:00"
 }

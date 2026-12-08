@@ -2,12 +2,12 @@
   "code": "4192",
   "ticker": "4192.T",
   "name": "スパイダープラス",
-  "generated_at": "2026-12-04T20:13:58.862765+00:00",
-  "price_date": "2026-12-03",
+  "generated_at": "2026-12-08T01:06:13.177454+00:00",
+  "price_date": "2026-12-08",
   "record": {
-    "current_price": 309.0,
-    "change_from_signal_month_pct": 7.67,
-    "return_since_gc_pct": 7.67
+    "current_price": 283.0,
+    "change_from_signal_month_pct": -1.39,
+    "return_since_gc_pct": -1.39
   },
   "daily": [
     {
@@ -1023,22 +1023,61 @@
       "sma200": 291.89,
       "rsi14": 35.64,
       "rsi5": 37.37
+    },
+    {
+      "date": "2026-12-04",
+      "open": 311.0,
+      "high": 317.0,
+      "low": 292.0,
+      "close": 294.0,
+      "volume": 156500.0,
+      "sma25": 320.68,
+      "sma75": 316.27,
+      "sma200": 291.8,
+      "rsi14": 35.64,
+      "rsi5": 37.37
+    },
+    {
+      "date": "2026-12-07",
+      "open": 298.0,
+      "high": 305.0,
+      "low": 289.0,
+      "close": 290.0,
+      "volume": 126400.0,
+      "sma25": 317.56,
+      "sma75": 316.32,
+      "sma200": 291.68,
+      "rsi14": 35.64,
+      "rsi5": 37.37
+    },
+    {
+      "date": "2026-12-08",
+      "open": 285.0,
+      "high": 291.0,
+      "low": 278.0,
+      "close": 283.0,
+      "volume": 48100.0,
+      "sma25": 314.4,
+      "sma75": 316.24,
+      "sma200": 291.42,
+      "rsi14": 35.64,
+      "rsi5": 37.37
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-03",
-    "monthly_rsi14": 41.33,
-    "monthly_rsi_ma5": 40.89,
-    "spread": 0.45,
-    "active": true,
-    "status": "CONTINUE",
-    "changed_from_confirmed": false,
+    "price_date": "2026-12-08",
+    "monthly_rsi14": 38.67,
+    "monthly_rsi_ma5": 40.35,
+    "spread": -1.69,
+    "active": false,
+    "status": "DC",
+    "changed_from_confirmed": true,
     "confirmed_month": "2026-07",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-04T20:14:51.833924+00:00"
+  "provisional_generated_at": "2026-12-08T01:06:51.327996+00:00"
 }
