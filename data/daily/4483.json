@@ -2,12 +2,12 @@
   "code": "4483",
   "ticker": "4483.T",
   "name": "ＪＭＤＣ",
-  "generated_at": "2026-12-08T22:57:27.745549+00:00",
-  "price_date": "2026-12-08",
+  "generated_at": "2026-12-10T02:08:07.254083+00:00",
+  "price_date": "2026-12-10",
   "record": {
-    "current_price": 3500.0,
-    "change_from_signal_month_pct": 11.82,
-    "return_since_gc_pct": 11.82
+    "current_price": 3535.0,
+    "change_from_signal_month_pct": 12.94,
+    "return_since_gc_pct": 12.94
   },
   "daily": [
     {
@@ -1062,22 +1062,48 @@
       "sma200": 3371.59,
       "rsi14": 43.17,
       "rsi5": 44.24
+    },
+    {
+      "date": "2026-12-09",
+      "open": 3500.0,
+      "high": 3565.0,
+      "low": 3500.0,
+      "close": 3530.0,
+      "volume": 95500.0,
+      "sma25": 3602.4,
+      "sma75": 3598.8,
+      "sma200": 3370.8,
+      "rsi14": 43.17,
+      "rsi5": 44.24
+    },
+    {
+      "date": "2026-12-10",
+      "open": 3500.0,
+      "high": 3555.0,
+      "low": 3475.0,
+      "close": 3535.0,
+      "volume": 60400.0,
+      "sma25": 3604.8,
+      "sma75": 3600.6,
+      "sma200": 3370.14,
+      "rsi14": 43.17,
+      "rsi5": 44.24
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-08",
-    "monthly_rsi14": 47.98,
-    "monthly_rsi_ma5": 48.12,
-    "spread": -0.14,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "price_date": "2026-12-10",
+    "monthly_rsi14": 48.36,
+    "monthly_rsi_ma5": 48.2,
+    "spread": 0.16,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-07",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-08T22:58:20.893380+00:00"
+  "provisional_generated_at": "2026-12-10T02:09:17.939056+00:00"
 }

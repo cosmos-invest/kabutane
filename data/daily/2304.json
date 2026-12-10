@@ -2,12 +2,12 @@
   "code": "2304",
   "ticker": "2304.T",
   "name": "ＣＳＳホールディングス",
-  "generated_at": "2026-12-08T22:57:27.745549+00:00",
-  "price_date": "2026-12-08",
+  "generated_at": "2026-12-10T02:08:07.254083+00:00",
+  "price_date": "2026-12-10",
   "record": {
-    "current_price": 905.0,
-    "change_from_signal_month_pct": -3.93,
-    "return_since_gc_pct": -3.93
+    "current_price": 891.0,
+    "change_from_signal_month_pct": -5.41,
+    "return_since_gc_pct": -5.41
   },
   "daily": [
     {
@@ -1062,22 +1062,48 @@
       "sma200": 922.5,
       "rsi14": 54.51,
       "rsi5": 55.94
+    },
+    {
+      "date": "2026-12-09",
+      "open": 902.0,
+      "high": 902.0,
+      "low": 885.0,
+      "close": 898.0,
+      "volume": 4600.0,
+      "sma25": 879.72,
+      "sma75": 896.96,
+      "sma200": 922.27,
+      "rsi14": 54.51,
+      "rsi5": 55.94
+    },
+    {
+      "date": "2026-12-10",
+      "open": 896.0,
+      "high": 896.0,
+      "low": 891.0,
+      "close": 891.0,
+      "volume": 200.0,
+      "sma25": 879.96,
+      "sma75": 896.63,
+      "sma200": 921.98,
+      "rsi14": 54.51,
+      "rsi5": 55.94
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-08",
-    "monthly_rsi14": 49.1,
-    "monthly_rsi_ma5": 48.17,
-    "spread": 0.93,
-    "active": true,
-    "status": "CONTINUE",
-    "changed_from_confirmed": false,
+    "price_date": "2026-12-10",
+    "monthly_rsi14": 47.34,
+    "monthly_rsi_ma5": 47.82,
+    "spread": -0.48,
+    "active": false,
+    "status": "DC",
+    "changed_from_confirmed": true,
     "confirmed_month": "2026-07",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-08T22:58:20.893380+00:00"
+  "provisional_generated_at": "2026-12-10T02:09:17.939056+00:00"
 }

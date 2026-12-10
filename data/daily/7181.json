@@ -2,12 +2,12 @@
   "code": "7181",
   "ticker": "7181.T",
   "name": "かんぽ生命保険",
-  "generated_at": "2026-12-08T22:57:27.745549+00:00",
-  "price_date": "2026-12-08",
+  "generated_at": "2026-12-10T02:08:07.254083+00:00",
+  "price_date": "2026-12-10",
   "record": {
-    "current_price": 1805.5,
-    "change_from_signal_month_pct": 1.95,
-    "return_since_gc_pct": 1.95
+    "current_price": 1789.0,
+    "change_from_signal_month_pct": 1.02,
+    "return_since_gc_pct": 1.02
   },
   "daily": [
     {
@@ -1062,22 +1062,48 @@
       "sma200": 1648.71,
       "rsi14": 65.59,
       "rsi5": 70.52
+    },
+    {
+      "date": "2026-12-09",
+      "open": 1800.0,
+      "high": 1804.5,
+      "low": 1772.5,
+      "close": 1778.0,
+      "volume": 1933400.0,
+      "sma25": 1792.78,
+      "sma75": 1744.32,
+      "sma200": 1649.03,
+      "rsi14": 65.59,
+      "rsi5": 70.52
+    },
+    {
+      "date": "2026-12-10",
+      "open": 1808.5,
+      "high": 1811.0,
+      "low": 1787.0,
+      "close": 1789.0,
+      "volume": 419300.0,
+      "sma25": 1793.82,
+      "sma75": 1746.41,
+      "sma200": 1649.44,
+      "rsi14": 65.59,
+      "rsi5": 70.52
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-08",
-    "monthly_rsi14": 68.3,
-    "monthly_rsi_ma5": 68.11,
-    "spread": 0.19,
-    "active": true,
-    "status": "CONTINUE",
-    "changed_from_confirmed": false,
+    "price_date": "2026-12-10",
+    "monthly_rsi14": 67.27,
+    "monthly_rsi_ma5": 67.91,
+    "spread": -0.63,
+    "active": false,
+    "status": "DC",
+    "changed_from_confirmed": true,
     "confirmed_month": "2026-07",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-08T22:58:20.893380+00:00"
+  "provisional_generated_at": "2026-12-10T02:09:17.939056+00:00"
 }

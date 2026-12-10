@@ -2,12 +2,12 @@
   "code": "6539",
   "ticker": "6539.T",
   "name": "ＭＳ－Ｊａｐａｎ",
-  "generated_at": "2026-12-08T22:57:27.745549+00:00",
-  "price_date": "2026-12-08",
+  "generated_at": "2026-12-10T02:08:07.254083+00:00",
+  "price_date": "2026-12-10",
   "record": {
-    "current_price": 979.0,
-    "change_from_signal_month_pct": -1.21,
-    "return_since_gc_pct": -1.21
+    "current_price": 986.0,
+    "change_from_signal_month_pct": -0.5,
+    "return_since_gc_pct": -0.5
   },
   "daily": [
     {
@@ -1062,22 +1062,48 @@
       "sma200": 984.52,
       "rsi14": 44.37,
       "rsi5": 48.26
+    },
+    {
+      "date": "2026-12-09",
+      "open": 975.0,
+      "high": 982.0,
+      "low": 975.0,
+      "close": 982.0,
+      "volume": 31700.0,
+      "sma25": 981.52,
+      "sma75": 989.61,
+      "sma200": 984.12,
+      "rsi14": 44.37,
+      "rsi5": 48.26
+    },
+    {
+      "date": "2026-12-10",
+      "open": 982.0,
+      "high": 986.0,
+      "low": 979.0,
+      "close": 986.0,
+      "volume": 15700.0,
+      "sma25": 982.24,
+      "sma75": 989.39,
+      "sma200": 983.71,
+      "rsi14": 44.37,
+      "rsi5": 48.26
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-08",
-    "monthly_rsi14": 45.89,
-    "monthly_rsi_ma5": 46.53,
-    "spread": -0.65,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "price_date": "2026-12-10",
+    "monthly_rsi14": 46.78,
+    "monthly_rsi_ma5": 46.71,
+    "spread": 0.07,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-07",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-08T22:58:20.893380+00:00"
+  "provisional_generated_at": "2026-12-10T02:09:17.939056+00:00"
 }

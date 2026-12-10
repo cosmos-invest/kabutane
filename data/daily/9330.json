@@ -2,12 +2,12 @@
   "code": "9330",
   "ticker": "9330.T",
   "name": "揚羽",
-  "generated_at": "2026-12-08T22:57:27.745549+00:00",
-  "price_date": "2026-12-08",
+  "generated_at": "2026-12-10T02:08:07.254083+00:00",
+  "price_date": "2026-12-10",
   "record": {
-    "current_price": 865.0,
-    "change_from_signal_month_pct": -1.14,
-    "return_since_gc_pct": -1.14
+    "current_price": 869.0,
+    "change_from_signal_month_pct": -0.69,
+    "return_since_gc_pct": -0.69
   },
   "daily": [
     {
@@ -1062,22 +1062,48 @@
       "sma200": 868.95,
       "rsi14": 41.77,
       "rsi5": 43.35
+    },
+    {
+      "date": "2026-12-09",
+      "open": 867.0,
+      "high": 869.0,
+      "low": 866.0,
+      "close": 866.0,
+      "volume": 400.0,
+      "sma25": 861.0,
+      "sma75": 875.68,
+      "sma200": 869.2,
+      "rsi14": 41.77,
+      "rsi5": 43.35
+    },
+    {
+      "date": "2026-12-10",
+      "open": 866.0,
+      "high": 869.0,
+      "low": 866.0,
+      "close": 869.0,
+      "volume": 300.0,
+      "sma25": 860.76,
+      "sma75": 875.79,
+      "sma200": 869.43,
+      "rsi14": 41.77,
+      "rsi5": 43.35
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-08",
-    "monthly_rsi14": 43.08,
-    "monthly_rsi_ma5": 43.21,
-    "spread": -0.13,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "price_date": "2026-12-10",
+    "monthly_rsi14": 43.47,
+    "monthly_rsi_ma5": 43.29,
+    "spread": 0.19,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-07",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-08T22:58:20.893380+00:00"
+  "provisional_generated_at": "2026-12-10T02:09:17.939056+00:00"
 }

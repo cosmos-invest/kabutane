@@ -2,12 +2,12 @@
   "code": "4801",
   "ticker": "4801.T",
   "name": "セントラルスポーツ",
-  "generated_at": "2026-12-08T22:57:27.745549+00:00",
-  "price_date": "2026-12-08",
+  "generated_at": "2026-12-10T02:08:07.254083+00:00",
+  "price_date": "2026-12-10",
   "record": {
-    "current_price": 2328.0,
-    "change_from_signal_month_pct": -4.24,
-    "return_since_gc_pct": -1.36
+    "current_price": 2346.0,
+    "change_from_signal_month_pct": -3.5,
+    "return_since_gc_pct": -0.59
   },
   "daily": [
     {
@@ -1062,22 +1062,48 @@
       "sma200": 2375.1,
       "rsi14": 44.57,
       "rsi5": 50.27
+    },
+    {
+      "date": "2026-12-09",
+      "open": 2328.0,
+      "high": 2342.0,
+      "low": 2325.0,
+      "close": 2337.0,
+      "volume": 12200.0,
+      "sma25": 2325.56,
+      "sma75": 2356.92,
+      "sma200": 2374.37,
+      "rsi14": 44.57,
+      "rsi5": 50.27
+    },
+    {
+      "date": "2026-12-10",
+      "open": 2335.0,
+      "high": 2346.0,
+      "low": 2334.0,
+      "close": 2346.0,
+      "volume": 5400.0,
+      "sma25": 2329.08,
+      "sma75": 2355.51,
+      "sma200": 2373.7,
+      "rsi14": 44.57,
+      "rsi5": 50.27
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-08",
-    "monthly_rsi14": 45.01,
-    "monthly_rsi_ma5": 45.75,
-    "spread": -0.74,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "price_date": "2026-12-10",
+    "monthly_rsi14": 46.29,
+    "monthly_rsi_ma5": 46.0,
+    "spread": 0.29,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-07",
     "confirmed_status": "CONTINUE",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-08T22:58:20.893380+00:00"
+  "provisional_generated_at": "2026-12-10T02:09:17.939056+00:00"
 }

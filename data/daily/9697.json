@@ -2,12 +2,12 @@
   "code": "9697",
   "ticker": "9697.T",
   "name": "カプコン",
-  "generated_at": "2026-12-08T22:57:27.745549+00:00",
-  "price_date": "2026-12-08",
+  "generated_at": "2026-12-10T02:08:07.254083+00:00",
+  "price_date": "2026-12-10",
   "record": {
-    "current_price": 4240.0,
-    "change_from_signal_month_pct": 6.96,
-    "return_since_gc_pct": 6.96
+    "current_price": 4536.0,
+    "change_from_signal_month_pct": 14.43,
+    "return_since_gc_pct": 14.43
   },
   "daily": [
     {
@@ -1062,22 +1062,48 @@
       "sma200": 3716.93,
       "rsi14": 47.44,
       "rsi5": 57.3
+    },
+    {
+      "date": "2026-12-09",
+      "open": 4292.0,
+      "high": 4453.0,
+      "low": 4264.0,
+      "close": 4453.0,
+      "volume": 1939300.0,
+      "sma25": 4388.64,
+      "sma75": 4334.47,
+      "sma200": 3722.84,
+      "rsi14": 47.44,
+      "rsi5": 57.3
+    },
+    {
+      "date": "2026-12-10",
+      "open": 4385.0,
+      "high": 4550.0,
+      "low": 4368.0,
+      "close": 4536.0,
+      "volume": 993400.0,
+      "sma25": 4409.08,
+      "sma75": 4339.85,
+      "sma200": 3730.23,
+      "rsi14": 47.44,
+      "rsi5": 57.3
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-08",
-    "monthly_rsi14": 56.7,
-    "monthly_rsi_ma5": 57.77,
-    "spread": -1.07,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "price_date": "2026-12-10",
+    "monthly_rsi14": 60.56,
+    "monthly_rsi_ma5": 58.55,
+    "spread": 2.02,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-07",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-08T22:58:20.893380+00:00"
+  "provisional_generated_at": "2026-12-10T02:09:17.939056+00:00"
 }

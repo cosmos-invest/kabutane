@@ -2,12 +2,12 @@
   "code": "6988",
   "ticker": "6988.T",
   "name": "日東電工",
-  "generated_at": "2026-12-08T22:57:27.745549+00:00",
-  "price_date": "2026-12-08",
+  "generated_at": "2026-12-10T02:08:07.254083+00:00",
+  "price_date": "2026-12-10",
   "record": {
-    "current_price": 3668.0,
-    "change_from_signal_month_pct": 10.32,
-    "return_since_gc_pct": 10.32
+    "current_price": 3634.0,
+    "change_from_signal_month_pct": 9.29,
+    "return_since_gc_pct": 9.29
   },
   "daily": [
     {
@@ -1062,22 +1062,48 @@
       "sma200": 3339.66,
       "rsi14": 53.06,
       "rsi5": 57.1
+    },
+    {
+      "date": "2026-12-09",
+      "open": 3611.0,
+      "high": 3674.0,
+      "low": 3581.0,
+      "close": 3674.0,
+      "volume": 2604800.0,
+      "sma25": 3575.4,
+      "sma75": 3502.95,
+      "sma200": 3340.12,
+      "rsi14": 53.06,
+      "rsi5": 57.1
+    },
+    {
+      "date": "2026-12-10",
+      "open": 3690.0,
+      "high": 3704.0,
+      "low": 3626.0,
+      "close": 3634.0,
+      "volume": 494300.0,
+      "sma25": 3583.8,
+      "sma75": 3506.61,
+      "sma200": 3340.55,
+      "rsi14": 53.06,
+      "rsi5": 57.1
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-08",
-    "monthly_rsi14": 61.3,
-    "monthly_rsi_ma5": 60.83,
-    "spread": 0.47,
-    "active": true,
-    "status": "CONTINUE",
-    "changed_from_confirmed": false,
+    "price_date": "2026-12-10",
+    "monthly_rsi14": 60.47,
+    "monthly_rsi_ma5": 60.66,
+    "spread": -0.19,
+    "active": false,
+    "status": "DC",
+    "changed_from_confirmed": true,
     "confirmed_month": "2026-07",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-08T22:58:20.893380+00:00"
+  "provisional_generated_at": "2026-12-10T02:09:17.939056+00:00"
 }

@@ -2,12 +2,12 @@
   "code": "4238",
   "ticker": "4238.T",
   "name": "ミライアル",
-  "generated_at": "2026-12-08T22:57:27.745549+00:00",
-  "price_date": "2026-12-08",
+  "generated_at": "2026-12-10T02:08:07.254083+00:00",
+  "price_date": "2026-12-10",
   "record": {
-    "current_price": 1958.0,
-    "change_from_signal_month_pct": 25.19,
-    "return_since_gc_pct": 50.85
+    "current_price": 1857.0,
+    "change_from_signal_month_pct": 18.73,
+    "return_since_gc_pct": 43.07
   },
   "daily": [
     {
@@ -1062,22 +1062,48 @@
       "sma200": 1590.76,
       "rsi14": 54.02,
       "rsi5": 56.76
+    },
+    {
+      "date": "2026-12-09",
+      "open": 1964.0,
+      "high": 1978.0,
+      "low": 1796.0,
+      "close": 1822.0,
+      "volume": 488300.0,
+      "sma25": 1587.16,
+      "sma75": 1785.31,
+      "sma200": 1593.3,
+      "rsi14": 54.02,
+      "rsi5": 56.76
+    },
+    {
+      "date": "2026-12-10",
+      "open": 1858.0,
+      "high": 1954.0,
+      "low": 1848.0,
+      "close": 1857.0,
+      "volume": 153100.0,
+      "sma25": 1596.08,
+      "sma75": 1788.13,
+      "sma200": 1596.15,
+      "rsi14": 54.02,
+      "rsi5": 56.76
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-08",
-    "monthly_rsi14": 62.56,
-    "monthly_rsi_ma5": 61.65,
-    "spread": 0.92,
-    "active": true,
-    "status": "CONTINUE",
-    "changed_from_confirmed": false,
+    "price_date": "2026-12-10",
+    "monthly_rsi14": 60.47,
+    "monthly_rsi_ma5": 61.23,
+    "spread": -0.76,
+    "active": false,
+    "status": "DC",
+    "changed_from_confirmed": true,
     "confirmed_month": "2026-07",
     "confirmed_status": "CONTINUE",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-08T22:58:20.893380+00:00"
+  "provisional_generated_at": "2026-12-10T02:09:17.939056+00:00"
 }

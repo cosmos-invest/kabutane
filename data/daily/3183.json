@@ -2,12 +2,12 @@
   "code": "3183",
   "ticker": "3183.T",
   "name": "ウイン・パートナーズ",
-  "generated_at": "2026-12-08T22:57:27.745549+00:00",
-  "price_date": "2026-12-08",
+  "generated_at": "2026-12-10T02:08:07.254083+00:00",
+  "price_date": "2026-12-10",
   "record": {
-    "current_price": 1231.0,
-    "change_from_signal_month_pct": -6.81,
-    "return_since_gc_pct": -6.81
+    "current_price": 1240.0,
+    "change_from_signal_month_pct": -6.13,
+    "return_since_gc_pct": -6.13
   },
   "daily": [
     {
@@ -1062,22 +1062,48 @@
       "sma200": 1285.91,
       "rsi14": 50.07,
       "rsi5": 52.97
+    },
+    {
+      "date": "2026-12-09",
+      "open": 1224.0,
+      "high": 1235.0,
+      "low": 1224.0,
+      "close": 1234.0,
+      "volume": 15700.0,
+      "sma25": 1233.04,
+      "sma75": 1245.76,
+      "sma200": 1284.84,
+      "rsi14": 50.07,
+      "rsi5": 52.97
+    },
+    {
+      "date": "2026-12-10",
+      "open": 1234.0,
+      "high": 1241.0,
+      "low": 1234.0,
+      "close": 1240.0,
+      "volume": 3600.0,
+      "sma25": 1235.44,
+      "sma75": 1245.32,
+      "sma200": 1283.87,
+      "rsi14": 50.07,
+      "rsi5": 52.97
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-08",
-    "monthly_rsi14": 47.78,
-    "monthly_rsi_ma5": 48.02,
-    "spread": -0.24,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "price_date": "2026-12-10",
+    "monthly_rsi14": 48.49,
+    "monthly_rsi_ma5": 48.16,
+    "spread": 0.32,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-07",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-08T22:58:20.893380+00:00"
+  "provisional_generated_at": "2026-12-10T02:09:17.939056+00:00"
 }

@@ -2,12 +2,12 @@
   "code": "6849",
   "ticker": "6849.T",
   "name": "日本光電工業",
-  "generated_at": "2026-12-08T22:57:27.745549+00:00",
-  "price_date": "2026-12-08",
+  "generated_at": "2026-12-10T02:08:07.254083+00:00",
+  "price_date": "2026-12-10",
   "record": {
-    "current_price": 1527.0,
-    "change_from_signal_month_pct": -3.99,
-    "return_since_gc_pct": -3.99
+    "current_price": 1489.0,
+    "change_from_signal_month_pct": -6.38,
+    "return_since_gc_pct": -6.38
   },
   "daily": [
     {
@@ -1062,22 +1062,48 @@
       "sma200": 1525.41,
       "rsi14": 38.11,
       "rsi5": 44.15
+    },
+    {
+      "date": "2026-12-09",
+      "open": 1513.5,
+      "high": 1527.0,
+      "low": 1490.0,
+      "close": 1499.0,
+      "volume": 689600.0,
+      "sma25": 1524.18,
+      "sma75": 1556.86,
+      "sma200": 1524.01,
+      "rsi14": 38.11,
+      "rsi5": 44.15
+    },
+    {
+      "date": "2026-12-10",
+      "open": 1495.5,
+      "high": 1502.0,
+      "low": 1480.0,
+      "close": 1489.0,
+      "volume": 137100.0,
+      "sma25": 1520.26,
+      "sma75": 1556.93,
+      "sma200": 1522.97,
+      "rsi14": 38.11,
+      "rsi5": 44.15
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-08",
-    "monthly_rsi14": 44.12,
-    "monthly_rsi_ma5": 43.92,
-    "spread": 0.2,
-    "active": true,
-    "status": "CONTINUE",
-    "changed_from_confirmed": false,
+    "price_date": "2026-12-10",
+    "monthly_rsi14": 42.44,
+    "monthly_rsi_ma5": 43.59,
+    "spread": -1.15,
+    "active": false,
+    "status": "DC",
+    "changed_from_confirmed": true,
     "confirmed_month": "2026-07",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-08T22:58:20.893380+00:00"
+  "provisional_generated_at": "2026-12-10T02:09:17.939056+00:00"
 }

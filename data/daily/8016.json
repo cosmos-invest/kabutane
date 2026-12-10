@@ -2,12 +2,12 @@
   "code": "8016",
   "ticker": "8016.T",
   "name": "オンワードホールディングス",
-  "generated_at": "2026-12-08T22:57:27.745549+00:00",
-  "price_date": "2026-12-08",
+  "generated_at": "2026-12-10T02:08:07.254083+00:00",
+  "price_date": "2026-12-10",
   "record": {
-    "current_price": 757.0,
-    "change_from_signal_month_pct": -0.79,
-    "return_since_gc_pct": -0.79
+    "current_price": 767.0,
+    "change_from_signal_month_pct": 0.52,
+    "return_since_gc_pct": 0.52
   },
   "daily": [
     {
@@ -1062,22 +1062,48 @@
       "sma200": 750.77,
       "rsi14": 60.28,
       "rsi5": 62.52
+    },
+    {
+      "date": "2026-12-09",
+      "open": 755.0,
+      "high": 766.0,
+      "low": 752.0,
+      "close": 762.0,
+      "volume": 483900.0,
+      "sma25": 780.8,
+      "sma75": 751.55,
+      "sma200": 750.71,
+      "rsi14": 60.28,
+      "rsi5": 62.52
+    },
+    {
+      "date": "2026-12-10",
+      "open": 768.0,
+      "high": 769.0,
+      "low": 760.0,
+      "close": 767.0,
+      "volume": 83900.0,
+      "sma25": 781.04,
+      "sma75": 751.64,
+      "sma200": 750.65,
+      "rsi14": 60.28,
+      "rsi5": 62.52
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-08",
-    "monthly_rsi14": 58.38,
-    "monthly_rsi_ma5": 59.2,
-    "spread": -0.82,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "price_date": "2026-12-10",
+    "monthly_rsi14": 59.66,
+    "monthly_rsi_ma5": 59.46,
+    "spread": 0.2,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-07",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-08T22:58:20.893380+00:00"
+  "provisional_generated_at": "2026-12-10T02:09:17.939056+00:00"
 }

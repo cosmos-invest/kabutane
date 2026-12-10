@@ -2,12 +2,12 @@
   "code": "7974",
   "ticker": "7974.T",
   "name": "任天堂",
-  "generated_at": "2026-12-08T22:57:27.745549+00:00",
-  "price_date": "2026-12-08",
+  "generated_at": "2026-12-10T02:08:07.254083+00:00",
+  "price_date": "2026-12-10",
   "record": {
-    "current_price": 8401.0,
-    "change_from_signal_month_pct": 9.4,
-    "return_since_gc_pct": 9.4
+    "current_price": 9082.0,
+    "change_from_signal_month_pct": 18.27,
+    "return_since_gc_pct": 18.27
   },
   "daily": [
     {
@@ -1062,22 +1062,48 @@
       "sma200": 8152.72,
       "rsi14": 39.16,
       "rsi5": 41.13
+    },
+    {
+      "date": "2026-12-09",
+      "open": 8551.0,
+      "high": 8906.0,
+      "low": 8439.0,
+      "close": 8906.0,
+      "volume": 13934000.0,
+      "sma25": 8729.64,
+      "sma75": 8506.17,
+      "sma200": 8154.05,
+      "rsi14": 39.16,
+      "rsi5": 41.13
+    },
+    {
+      "date": "2026-12-10",
+      "open": 8725.0,
+      "high": 9246.0,
+      "low": 8699.0,
+      "close": 9082.0,
+      "volume": 9034600.0,
+      "sma25": 8758.8,
+      "sma75": 8512.91,
+      "sma200": 8157.7,
+      "rsi14": 39.16,
+      "rsi5": 41.13
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-08",
-    "monthly_rsi14": 47.01,
-    "monthly_rsi_ma5": 47.38,
-    "spread": -0.37,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "price_date": "2026-12-10",
+    "monthly_rsi14": 50.29,
+    "monthly_rsi_ma5": 48.04,
+    "spread": 2.25,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-07",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-08T22:58:20.893380+00:00"
+  "provisional_generated_at": "2026-12-10T02:09:17.939056+00:00"
 }

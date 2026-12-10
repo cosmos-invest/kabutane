@@ -2,12 +2,12 @@
   "code": "7366",
   "ticker": "7366.T",
   "name": "ＬＩＴＡＬＩＣＯ",
-  "generated_at": "2026-12-08T22:57:27.745549+00:00",
-  "price_date": "2026-12-08",
+  "generated_at": "2026-12-10T02:08:07.254083+00:00",
+  "price_date": "2026-12-10",
   "record": {
-    "current_price": 1954.0,
-    "change_from_signal_month_pct": 22.82,
-    "return_since_gc_pct": 62.56
+    "current_price": 1982.0,
+    "change_from_signal_month_pct": 24.58,
+    "return_since_gc_pct": 64.89
   },
   "daily": [
     {
@@ -1062,22 +1062,48 @@
       "sma200": 1639.6,
       "rsi14": 49.31,
       "rsi5": 54.45
+    },
+    {
+      "date": "2026-12-09",
+      "open": 1943.0,
+      "high": 1977.0,
+      "low": 1943.0,
+      "close": 1976.0,
+      "volume": 46300.0,
+      "sma25": 2018.08,
+      "sma75": 1945.63,
+      "sma200": 1642.95,
+      "rsi14": 49.31,
+      "rsi5": 54.45
+    },
+    {
+      "date": "2026-12-10",
+      "open": 1978.0,
+      "high": 1987.0,
+      "low": 1970.0,
+      "close": 1982.0,
+      "volume": 8900.0,
+      "sma25": 2018.32,
+      "sma75": 1947.77,
+      "sma200": 1646.43,
+      "rsi14": 49.31,
+      "rsi5": 54.45
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-08",
-    "monthly_rsi14": 62.22,
-    "monthly_rsi_ma5": 62.58,
-    "spread": -0.36,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "price_date": "2026-12-10",
+    "monthly_rsi14": 63.46,
+    "monthly_rsi_ma5": 62.83,
+    "spread": 0.64,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-07",
     "confirmed_status": "CONTINUE",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-08T22:58:20.893380+00:00"
+  "provisional_generated_at": "2026-12-10T02:09:17.939056+00:00"
 }

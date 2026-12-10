@@ -2,12 +2,12 @@
   "code": "9024",
   "ticker": "9024.T",
   "name": "西武ホールディングス",
-  "generated_at": "2026-12-08T22:57:27.745549+00:00",
-  "price_date": "2026-12-08",
+  "generated_at": "2026-12-10T02:08:07.254083+00:00",
+  "price_date": "2026-12-10",
   "record": {
-    "current_price": 3417.0,
-    "change_from_signal_month_pct": -4.07,
-    "return_since_gc_pct": -4.07
+    "current_price": 3554.0,
+    "change_from_signal_month_pct": -0.22,
+    "return_since_gc_pct": -0.22
   },
   "daily": [
     {
@@ -1062,22 +1062,48 @@
       "sma200": 3650.55,
       "rsi14": 48.8,
       "rsi5": 49.47
+    },
+    {
+      "date": "2026-12-09",
+      "open": 3431.0,
+      "high": 3542.0,
+      "low": 3431.0,
+      "close": 3540.0,
+      "volume": 655100.0,
+      "sma25": 3638.2,
+      "sma75": 3572.6,
+      "sma200": 3645.75,
+      "rsi14": 48.8,
+      "rsi5": 49.47
+    },
+    {
+      "date": "2026-12-10",
+      "open": 3544.0,
+      "high": 3561.0,
+      "low": 3503.0,
+      "close": 3554.0,
+      "volume": 110100.0,
+      "sma25": 3632.12,
+      "sma75": 3575.37,
+      "sma200": 3641.23,
+      "rsi14": 48.8,
+      "rsi5": 49.47
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-08",
-    "monthly_rsi14": 48.82,
-    "monthly_rsi_ma5": 49.76,
-    "spread": -0.95,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "price_date": "2026-12-10",
+    "monthly_rsi14": 50.35,
+    "monthly_rsi_ma5": 50.07,
+    "spread": 0.28,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-07",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-08T22:58:20.893380+00:00"
+  "provisional_generated_at": "2026-12-10T02:09:17.939056+00:00"
 }

@@ -2,12 +2,12 @@
   "code": "3042",
   "ticker": "3042.T",
   "name": "セキュアヴェイル",
-  "generated_at": "2026-12-08T22:57:27.745549+00:00",
-  "price_date": "2026-12-08",
+  "generated_at": "2026-12-10T02:08:07.254083+00:00",
+  "price_date": "2026-12-10",
   "record": {
-    "current_price": 696.0,
-    "change_from_signal_month_pct": 140.0,
-    "return_since_gc_pct": 140.0
+    "current_price": 634.0,
+    "change_from_signal_month_pct": 118.62,
+    "return_since_gc_pct": 118.62
   },
   "daily": [
     {
@@ -1062,22 +1062,48 @@
       "sma200": 412.95,
       "rsi14": 46.24,
       "rsi5": 46.37
+    },
+    {
+      "date": "2026-12-09",
+      "open": 686.0,
+      "high": 712.0,
+      "low": 634.0,
+      "close": 668.0,
+      "volume": 1268400.0,
+      "sma25": 746.28,
+      "sma75": 611.93,
+      "sma200": 414.38,
+      "rsi14": 46.24,
+      "rsi5": 46.37
+    },
+    {
+      "date": "2026-12-10",
+      "open": 658.0,
+      "high": 693.0,
+      "low": 632.0,
+      "close": 634.0,
+      "volume": 807500.0,
+      "sma25": 731.88,
+      "sma75": 616.49,
+      "sma200": 415.71,
+      "rsi14": 46.24,
+      "rsi5": 46.37
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-08",
-    "monthly_rsi14": 62.43,
-    "monthly_rsi_ma5": 62.02,
-    "spread": 0.4,
-    "active": true,
-    "status": "CONTINUE",
-    "changed_from_confirmed": false,
+    "price_date": "2026-12-10",
+    "monthly_rsi14": 60.6,
+    "monthly_rsi_ma5": 61.66,
+    "spread": -1.06,
+    "active": false,
+    "status": "DC",
+    "changed_from_confirmed": true,
     "confirmed_month": "2026-07",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-08T22:58:20.893380+00:00"
+  "provisional_generated_at": "2026-12-10T02:09:17.939056+00:00"
 }

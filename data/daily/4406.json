@@ -2,12 +2,12 @@
   "code": "4406",
   "ticker": "4406.T",
   "name": "新日本理化",
-  "generated_at": "2026-12-08T22:57:27.745549+00:00",
-  "price_date": "2026-12-08",
+  "generated_at": "2026-12-10T02:08:07.254083+00:00",
+  "price_date": "2026-12-10",
   "record": {
-    "current_price": 252.0,
-    "change_from_signal_month_pct": 24.75,
-    "return_since_gc_pct": 24.75
+    "current_price": 250.0,
+    "change_from_signal_month_pct": 23.76,
+    "return_since_gc_pct": 23.76
   },
   "daily": [
     {
@@ -1062,22 +1062,48 @@
       "sma200": 218.65,
       "rsi14": 45.37,
       "rsi5": 47.04
+    },
+    {
+      "date": "2026-12-09",
+      "open": 251.0,
+      "high": 255.0,
+      "low": 247.0,
+      "close": 250.0,
+      "volume": 594700.0,
+      "sma25": 233.16,
+      "sma75": 234.83,
+      "sma200": 218.69,
+      "rsi14": 45.37,
+      "rsi5": 47.04
+    },
+    {
+      "date": "2026-12-10",
+      "open": 253.0,
+      "high": 255.0,
+      "low": 249.0,
+      "close": 250.0,
+      "volume": 270500.0,
+      "sma25": 234.52,
+      "sma75": 234.85,
+      "sma200": 218.78,
+      "rsi14": 45.37,
+      "rsi5": 47.04
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-08",
-    "monthly_rsi14": 58.68,
-    "monthly_rsi_ma5": 58.3,
-    "spread": 0.37,
-    "active": true,
-    "status": "CONTINUE",
-    "changed_from_confirmed": false,
+    "price_date": "2026-12-10",
+    "monthly_rsi14": 58.03,
+    "monthly_rsi_ma5": 58.17,
+    "spread": -0.15,
+    "active": false,
+    "status": "DC",
+    "changed_from_confirmed": true,
     "confirmed_month": "2026-07",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-08T22:58:20.893380+00:00"
+  "provisional_generated_at": "2026-12-10T02:09:17.939056+00:00"
 }

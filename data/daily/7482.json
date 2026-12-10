@@ -2,12 +2,12 @@
   "code": "7482",
   "ticker": "7482.T",
   "name": "シモジマ",
-  "generated_at": "2026-12-08T22:57:27.745549+00:00",
-  "price_date": "2026-12-08",
+  "generated_at": "2026-12-10T02:08:07.254083+00:00",
+  "price_date": "2026-12-10",
   "record": {
-    "current_price": 1515.0,
-    "change_from_signal_month_pct": 10.02,
-    "return_since_gc_pct": 10.02
+    "current_price": 1539.0,
+    "change_from_signal_month_pct": 11.76,
+    "return_since_gc_pct": 11.76
   },
   "daily": [
     {
@@ -1062,22 +1062,48 @@
       "sma200": 1410.2,
       "rsi14": 53.82,
       "rsi5": 56.52
+    },
+    {
+      "date": "2026-12-09",
+      "open": 1515.0,
+      "high": 1536.0,
+      "low": 1515.0,
+      "close": 1533.0,
+      "volume": 37200.0,
+      "sma25": 1486.52,
+      "sma75": 1481.56,
+      "sma200": 1410.56,
+      "rsi14": 53.82,
+      "rsi5": 56.52
+    },
+    {
+      "date": "2026-12-10",
+      "open": 1538.0,
+      "high": 1541.0,
+      "low": 1530.0,
+      "close": 1539.0,
+      "volume": 11200.0,
+      "sma25": 1491.16,
+      "sma75": 1482.33,
+      "sma200": 1410.98,
+      "rsi14": 53.82,
+      "rsi5": 56.52
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-08",
-    "monthly_rsi14": 61.93,
-    "monthly_rsi_ma5": 61.93,
-    "spread": -0.0,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "price_date": "2026-12-10",
+    "monthly_rsi14": 63.18,
+    "monthly_rsi_ma5": 62.18,
+    "spread": 0.99,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-07",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-08T22:58:20.893380+00:00"
+  "provisional_generated_at": "2026-12-10T02:09:17.939056+00:00"
 }

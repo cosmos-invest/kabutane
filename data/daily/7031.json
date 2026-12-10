@@ -2,12 +2,12 @@
   "code": "7031",
   "ticker": "7031.T",
   "name": "インバウンドテック",
-  "generated_at": "2026-12-08T22:57:27.745549+00:00",
-  "price_date": "2026-12-08",
+  "generated_at": "2026-12-10T02:08:07.254083+00:00",
+  "price_date": "2026-12-10",
   "record": {
-    "current_price": 689.0,
-    "change_from_signal_month_pct": -3.64,
-    "return_since_gc_pct": -2.68
+    "current_price": 674.0,
+    "change_from_signal_month_pct": -5.73,
+    "return_since_gc_pct": -4.8
   },
   "daily": [
     {
@@ -1062,22 +1062,48 @@
       "sma200": 663.91,
       "rsi14": 38.33,
       "rsi5": 43.52
+    },
+    {
+      "date": "2026-12-09",
+      "open": 679.0,
+      "high": 679.0,
+      "low": 669.0,
+      "close": 669.0,
+      "volume": 400.0,
+      "sma25": 682.84,
+      "sma75": 695.4,
+      "sma200": 664.26,
+      "rsi14": 38.33,
+      "rsi5": 43.52
+    },
+    {
+      "date": "2026-12-10",
+      "open": 709.0,
+      "high": 709.0,
+      "low": 674.0,
+      "close": 674.0,
+      "volume": 1100.0,
+      "sma25": 682.8,
+      "sma75": 695.24,
+      "sma200": 664.63,
+      "rsi14": 38.33,
+      "rsi5": 43.52
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-08",
-    "monthly_rsi14": 41.11,
-    "monthly_rsi_ma5": 40.3,
-    "spread": 0.81,
-    "active": true,
-    "status": "CONTINUE",
-    "changed_from_confirmed": false,
+    "price_date": "2026-12-10",
+    "monthly_rsi14": 39.68,
+    "monthly_rsi_ma5": 40.01,
+    "spread": -0.34,
+    "active": false,
+    "status": "DC",
+    "changed_from_confirmed": true,
     "confirmed_month": "2026-07",
     "confirmed_status": "CONTINUE",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-08T22:58:20.893380+00:00"
+  "provisional_generated_at": "2026-12-10T02:09:17.939056+00:00"
 }
