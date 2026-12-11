@@ -2,12 +2,12 @@
   "code": "7472",
   "ticker": "7472.T",
   "name": "鳥羽洋行",
-  "generated_at": "2026-12-10T02:08:07.254083+00:00",
-  "price_date": "2026-12-09",
+  "generated_at": "2026-12-11T05:08:06.579030+00:00",
+  "price_date": "2026-12-11",
   "record": {
-    "current_price": 3780.0,
-    "change_from_signal_month_pct": -3.08,
-    "return_since_gc_pct": -3.08
+    "current_price": 3770.0,
+    "change_from_signal_month_pct": -3.33,
+    "return_since_gc_pct": -3.33
   },
   "daily": [
     {
@@ -1075,15 +1075,41 @@
       "sma200": 3819.78,
       "rsi14": 53.57,
       "rsi5": 56.57
+    },
+    {
+      "date": "2026-12-10",
+      "open": 3780.0,
+      "high": 3790.0,
+      "low": 3770.0,
+      "close": 3770.0,
+      "volume": 500.0,
+      "sma25": 3785.0,
+      "sma75": 3806.67,
+      "sma200": 3818.57,
+      "rsi14": 53.57,
+      "rsi5": 56.57
+    },
+    {
+      "date": "2026-12-11",
+      "open": 3770.0,
+      "high": 3770.0,
+      "low": 3755.0,
+      "close": 3770.0,
+      "volume": 700.0,
+      "sma25": 3788.0,
+      "sma75": 3804.93,
+      "sma200": 3817.35,
+      "rsi14": 53.57,
+      "rsi5": 56.57
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-09",
-    "monthly_rsi14": 51.37,
-    "monthly_rsi_ma5": 53.63,
-    "spread": -2.26,
+    "price_date": "2026-12-11",
+    "monthly_rsi14": 51.06,
+    "monthly_rsi_ma5": 53.57,
+    "spread": -2.51,
     "active": false,
     "status": "DC",
     "changed_from_confirmed": true,
@@ -1092,5 +1118,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-10T02:09:17.939056+00:00"
+  "provisional_generated_at": "2026-12-11T05:08:50.970217+00:00"
 }

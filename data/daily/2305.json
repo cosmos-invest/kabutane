@@ -2,12 +2,12 @@
   "code": "2305",
   "ticker": "2305.T",
   "name": "スタジオアリス",
-  "generated_at": "2026-12-10T02:08:07.254083+00:00",
-  "price_date": "2026-12-10",
+  "generated_at": "2026-12-11T05:08:06.579030+00:00",
+  "price_date": "2026-12-11",
   "record": {
-    "current_price": 1805.0,
-    "change_from_signal_month_pct": -8.93,
-    "return_since_gc_pct": -2.75
+    "current_price": 1819.0,
+    "change_from_signal_month_pct": -8.22,
+    "return_since_gc_pct": -1.99
   },
   "daily": [
     {
@@ -1088,22 +1088,35 @@
       "sma200": 1872.69,
       "rsi14": 37.77,
       "rsi5": 48.0
+    },
+    {
+      "date": "2026-12-11",
+      "open": 1802.0,
+      "high": 1820.0,
+      "low": 1802.0,
+      "close": 1819.0,
+      "volume": 11200.0,
+      "sma25": 1818.72,
+      "sma75": 1832.55,
+      "sma200": 1871.83,
+      "rsi14": 37.77,
+      "rsi5": 48.0
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-10",
-    "monthly_rsi14": 37.82,
-    "monthly_rsi_ma5": 38.65,
-    "spread": -0.83,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "price_date": "2026-12-11",
+    "monthly_rsi14": 39.06,
+    "monthly_rsi_ma5": 38.9,
+    "spread": 0.16,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-07",
     "confirmed_status": "CONTINUE",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-10T02:09:17.939056+00:00"
+  "provisional_generated_at": "2026-12-11T05:08:50.970217+00:00"
 }

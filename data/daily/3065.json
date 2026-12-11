@@ -2,12 +2,12 @@
   "code": "3065",
   "ticker": "3065.T",
   "name": "ライフフーズ",
-  "generated_at": "2026-12-10T02:08:07.254083+00:00",
-  "price_date": "2026-12-09",
+  "generated_at": "2026-12-11T05:08:06.579030+00:00",
+  "price_date": "2026-12-11",
   "record": {
-    "current_price": 1573.0,
-    "change_from_signal_month_pct": -2.72,
-    "return_since_gc_pct": -2.72
+    "current_price": 1566.0,
+    "change_from_signal_month_pct": -3.15,
+    "return_since_gc_pct": -3.15
   },
   "daily": [
     {
@@ -1075,22 +1075,48 @@
       "sma200": 1605.62,
       "rsi14": 40.14,
       "rsi5": 41.85
+    },
+    {
+      "date": "2026-12-10",
+      "open": 1573.0,
+      "high": 1573.0,
+      "low": 1573.0,
+      "close": 1573.0,
+      "volume": 0.0,
+      "sma25": 1574.68,
+      "sma75": 1585.92,
+      "sma200": 1605.26,
+      "rsi14": 40.14,
+      "rsi5": 41.85
+    },
+    {
+      "date": "2026-12-11",
+      "open": 1560.0,
+      "high": 1566.0,
+      "low": 1560.0,
+      "close": 1566.0,
+      "volume": 1500.0,
+      "sma25": 1573.84,
+      "sma75": 1585.23,
+      "sma200": 1604.86,
+      "rsi14": 40.14,
+      "rsi5": 41.85
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-09",
-    "monthly_rsi14": 34.61,
-    "monthly_rsi_ma5": 33.53,
-    "spread": 1.09,
-    "active": true,
-    "status": "CONTINUE",
-    "changed_from_confirmed": false,
+    "price_date": "2026-12-11",
+    "monthly_rsi14": 31.8,
+    "monthly_rsi_ma5": 32.96,
+    "spread": -1.17,
+    "active": false,
+    "status": "DC",
+    "changed_from_confirmed": true,
     "confirmed_month": "2026-07",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-10T02:09:17.939056+00:00"
+  "provisional_generated_at": "2026-12-11T05:08:50.970217+00:00"
 }

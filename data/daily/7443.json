@@ -2,12 +2,12 @@
   "code": "7443",
   "ticker": "7443.T",
   "name": "横浜魚類",
-  "generated_at": "2026-12-10T02:08:07.254083+00:00",
-  "price_date": "2026-12-09",
+  "generated_at": "2026-12-11T05:08:06.579030+00:00",
+  "price_date": "2026-12-11",
   "record": {
-    "current_price": 721.0,
-    "change_from_signal_month_pct": 12.31,
-    "return_since_gc_pct": 12.31
+    "current_price": 717.0,
+    "change_from_signal_month_pct": 11.68,
+    "return_since_gc_pct": 11.68
   },
   "daily": [
     {
@@ -1075,15 +1075,41 @@
       "sma200": 660.02,
       "rsi14": 54.59,
       "rsi5": 56.92
+    },
+    {
+      "date": "2026-12-10",
+      "open": 721.0,
+      "high": 721.0,
+      "low": 717.0,
+      "close": 718.0,
+      "volume": 1900.0,
+      "sma25": 701.96,
+      "sma75": 683.45,
+      "sma200": 660.22,
+      "rsi14": 54.59,
+      "rsi5": 56.92
+    },
+    {
+      "date": "2026-12-11",
+      "open": 707.0,
+      "high": 720.0,
+      "low": 705.0,
+      "close": 717.0,
+      "volume": 1700.0,
+      "sma25": 703.0,
+      "sma75": 684.15,
+      "sma200": 660.4,
+      "rsi14": 54.59,
+      "rsi5": 56.92
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-09",
-    "monthly_rsi14": 69.24,
-    "monthly_rsi_ma5": 65.05,
-    "spread": 4.19,
+    "price_date": "2026-12-11",
+    "monthly_rsi14": 68.73,
+    "monthly_rsi_ma5": 64.95,
+    "spread": 3.78,
     "active": true,
     "status": "CONTINUE",
     "changed_from_confirmed": false,
@@ -1092,5 +1118,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-10T02:09:17.939056+00:00"
+  "provisional_generated_at": "2026-12-11T05:08:50.970217+00:00"
 }

@@ -2,12 +2,12 @@
   "code": "8278",
   "ticker": "8278.T",
   "name": "フジ",
-  "generated_at": "2026-12-10T02:08:07.254083+00:00",
-  "price_date": "2026-12-10",
+  "generated_at": "2026-12-11T05:08:06.579030+00:00",
+  "price_date": "2026-12-11",
   "record": {
-    "current_price": 2024.0,
-    "change_from_signal_month_pct": -0.25,
-    "return_since_gc_pct": -0.25
+    "current_price": 2033.0,
+    "change_from_signal_month_pct": 0.2,
+    "return_since_gc_pct": 0.2
   },
   "daily": [
     {
@@ -1088,15 +1088,28 @@
       "sma200": 2033.73,
       "rsi14": 49.69,
       "rsi5": 50.01
+    },
+    {
+      "date": "2026-12-11",
+      "open": 2035.0,
+      "high": 2040.0,
+      "low": 2021.0,
+      "close": 2033.0,
+      "volume": 58700.0,
+      "sma25": 2055.76,
+      "sma75": 2030.03,
+      "sma200": 2033.11,
+      "rsi14": 49.69,
+      "rsi5": 50.01
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-10",
-    "monthly_rsi14": 51.33,
-    "monthly_rsi_ma5": 51.04,
-    "spread": 0.3,
+    "price_date": "2026-12-11",
+    "monthly_rsi14": 52.13,
+    "monthly_rsi_ma5": 51.19,
+    "spread": 0.93,
     "active": true,
     "status": "CONTINUE",
     "changed_from_confirmed": false,
@@ -1105,5 +1118,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-10T02:09:17.939056+00:00"
+  "provisional_generated_at": "2026-12-11T05:08:50.970217+00:00"
 }

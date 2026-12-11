@@ -2,12 +2,12 @@
   "code": "9979",
   "ticker": "9979.T",
   "name": "大庄",
-  "generated_at": "2026-12-10T02:08:07.254083+00:00",
-  "price_date": "2026-12-10",
+  "generated_at": "2026-12-11T05:08:06.579030+00:00",
+  "price_date": "2026-12-11",
   "record": {
-    "current_price": 1013.0,
-    "change_from_signal_month_pct": -9.55,
-    "return_since_gc_pct": -9.55
+    "current_price": 1018.0,
+    "change_from_signal_month_pct": -9.11,
+    "return_since_gc_pct": -9.11
   },
   "daily": [
     {
@@ -1088,22 +1088,35 @@
       "sma200": 1066.77,
       "rsi14": 44.79,
       "rsi5": 49.76
+    },
+    {
+      "date": "2026-12-11",
+      "open": 1010.0,
+      "high": 1018.0,
+      "low": 1008.0,
+      "close": 1018.0,
+      "volume": 22600.0,
+      "sma25": 1012.48,
+      "sma75": 1024.03,
+      "sma200": 1065.95,
+      "rsi14": 44.79,
+      "rsi5": 49.76
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-10",
-    "monthly_rsi14": 42.4,
-    "monthly_rsi_ma5": 42.68,
-    "spread": -0.28,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "price_date": "2026-12-11",
+    "monthly_rsi14": 42.81,
+    "monthly_rsi_ma5": 42.77,
+    "spread": 0.05,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-07",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-10T02:09:17.939056+00:00"
+  "provisional_generated_at": "2026-12-11T05:08:50.970217+00:00"
 }

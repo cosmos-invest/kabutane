@@ -2,12 +2,12 @@
   "code": "8005",
   "ticker": "8005.T",
   "name": "スクロール",
-  "generated_at": "2026-12-10T02:08:07.254083+00:00",
-  "price_date": "2026-12-10",
+  "generated_at": "2026-12-11T05:08:06.579030+00:00",
+  "price_date": "2026-12-11",
   "record": {
-    "current_price": 1777.0,
-    "change_from_signal_month_pct": 4.47,
-    "return_since_gc_pct": 7.76
+    "current_price": 1752.0,
+    "change_from_signal_month_pct": 3.0,
+    "return_since_gc_pct": 6.25
   },
   "daily": [
     {
@@ -1088,15 +1088,28 @@
       "sma200": 1628.81,
       "rsi14": 73.91,
       "rsi5": 78.88
+    },
+    {
+      "date": "2026-12-11",
+      "open": 1766.0,
+      "high": 1770.0,
+      "low": 1746.0,
+      "close": 1752.0,
+      "volume": 57600.0,
+      "sma25": 1771.08,
+      "sma75": 1768.84,
+      "sma200": 1630.81,
+      "rsi14": 73.91,
+      "rsi5": 78.88
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-10",
-    "monthly_rsi14": 74.24,
-    "monthly_rsi_ma5": 75.3,
-    "spread": -1.06,
+    "price_date": "2026-12-11",
+    "monthly_rsi14": 73.44,
+    "monthly_rsi_ma5": 75.14,
+    "spread": -1.7,
     "active": false,
     "status": "DC",
     "changed_from_confirmed": true,
@@ -1105,5 +1118,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-10T02:09:17.939056+00:00"
+  "provisional_generated_at": "2026-12-11T05:08:50.970217+00:00"
 }
