@@ -2,12 +2,12 @@
   "code": "3490",
   "ticker": "3490.T",
   "name": "アズ企画設計",
-  "generated_at": "2026-12-12T04:58:11.220117+00:00",
-  "price_date": "2026-12-11",
+  "generated_at": "2026-12-15T09:20:25.623886+00:00",
+  "price_date": "2026-12-15",
   "record": {
-    "current_price": 3170.0,
-    "change_from_signal_month_pct": 1.6,
-    "return_since_gc_pct": 6.38
+    "current_price": 3165.0,
+    "change_from_signal_month_pct": 1.44,
+    "return_since_gc_pct": 6.21
   },
   "daily": [
     {
@@ -1101,15 +1101,41 @@
       "sma200": 2991.16,
       "rsi14": 61.77,
       "rsi5": 67.67
+    },
+    {
+      "date": "2026-12-14",
+      "open": 3175.0,
+      "high": 3200.0,
+      "low": 3165.0,
+      "close": 3165.0,
+      "volume": 2300.0,
+      "sma25": 3123.4,
+      "sma75": 3110.0,
+      "sma200": 2992.11,
+      "rsi14": 61.77,
+      "rsi5": 67.67
+    },
+    {
+      "date": "2026-12-15",
+      "open": 3175.0,
+      "high": 3175.0,
+      "low": 3160.0,
+      "close": 3165.0,
+      "volume": 2000.0,
+      "sma25": 3128.0,
+      "sma75": 3109.67,
+      "sma200": 2993.16,
+      "rsi14": 61.77,
+      "rsi5": 67.67
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-11",
-    "monthly_rsi14": 65.79,
-    "monthly_rsi_ma5": 64.52,
-    "spread": 1.27,
+    "price_date": "2026-12-15",
+    "monthly_rsi14": 65.64,
+    "monthly_rsi_ma5": 64.49,
+    "spread": 1.15,
     "active": true,
     "status": "CONTINUE",
     "changed_from_confirmed": false,
@@ -1118,5 +1144,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-12T04:59:28.383122+00:00"
+  "provisional_generated_at": "2026-12-15T09:21:17.591999+00:00"
 }

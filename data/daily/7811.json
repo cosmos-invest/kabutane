@@ -2,12 +2,12 @@
   "code": "7811",
   "ticker": "7811.T",
   "name": "中本パックス",
-  "generated_at": "2026-12-12T04:58:11.220117+00:00",
-  "price_date": "2026-12-11",
+  "generated_at": "2026-12-15T09:20:25.623886+00:00",
+  "price_date": "2026-12-15",
   "record": {
-    "current_price": 2308.0,
-    "change_from_signal_month_pct": 21.73,
-    "return_since_gc_pct": 21.73
+    "current_price": 2373.0,
+    "change_from_signal_month_pct": 25.16,
+    "return_since_gc_pct": 25.16
   },
   "daily": [
     {
@@ -1101,22 +1101,48 @@
       "sma200": 2042.58,
       "rsi14": 55.13,
       "rsi5": 55.44
+    },
+    {
+      "date": "2026-12-14",
+      "open": 2325.0,
+      "high": 2330.0,
+      "low": 2314.0,
+      "close": 2320.0,
+      "volume": 11100.0,
+      "sma25": 2336.08,
+      "sma75": 2272.12,
+      "sma200": 2044.06,
+      "rsi14": 55.13,
+      "rsi5": 55.44
+    },
+    {
+      "date": "2026-12-15",
+      "open": 2336.0,
+      "high": 2373.0,
+      "low": 2336.0,
+      "close": 2373.0,
+      "volume": 12800.0,
+      "sma25": 2337.48,
+      "sma75": 2277.65,
+      "sma200": 2045.82,
+      "rsi14": 55.13,
+      "rsi5": 55.44
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-11",
-    "monthly_rsi14": 66.44,
-    "monthly_rsi_ma5": 67.88,
-    "spread": -1.44,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "price_date": "2026-12-15",
+    "monthly_rsi14": 68.26,
+    "monthly_rsi_ma5": 68.24,
+    "spread": 0.01,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-07",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-12T04:59:28.383122+00:00"
+  "provisional_generated_at": "2026-12-15T09:21:17.591999+00:00"
 }

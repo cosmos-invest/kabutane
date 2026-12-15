@@ -2,12 +2,12 @@
   "code": "7202",
   "ticker": "7202.T",
   "name": "いすゞ自動車",
-  "generated_at": "2026-12-12T04:58:11.220117+00:00",
-  "price_date": "2026-12-11",
+  "generated_at": "2026-12-15T09:20:25.623886+00:00",
+  "price_date": "2026-12-15",
   "record": {
-    "current_price": 2098.0,
-    "change_from_signal_month_pct": -12.67,
-    "return_since_gc_pct": -12.67
+    "current_price": 2141.0,
+    "change_from_signal_month_pct": -10.88,
+    "return_since_gc_pct": -10.88
   },
   "daily": [
     {
@@ -1101,22 +1101,48 @@
       "sma200": 2265.16,
       "rsi14": 53.25,
       "rsi5": 55.88
+    },
+    {
+      "date": "2026-12-14",
+      "open": 2125.0,
+      "high": 2155.5,
+      "low": 2115.5,
+      "close": 2144.5,
+      "volume": 2512400.0,
+      "sma25": 2114.26,
+      "sma75": 2138.83,
+      "sma200": 2261.83,
+      "rsi14": 53.25,
+      "rsi5": 55.88
+    },
+    {
+      "date": "2026-12-15",
+      "open": 2144.5,
+      "high": 2147.0,
+      "low": 2111.5,
+      "close": 2141.0,
+      "volume": 2160000.0,
+      "sma25": 2114.18,
+      "sma75": 2137.55,
+      "sma200": 2258.49,
+      "rsi14": 53.25,
+      "rsi5": 55.88
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-11",
-    "monthly_rsi14": 49.04,
-    "monthly_rsi_ma5": 49.51,
-    "spread": -0.46,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "price_date": "2026-12-15",
+    "monthly_rsi14": 50.1,
+    "monthly_rsi_ma5": 49.72,
+    "spread": 0.38,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-07",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-12T04:59:28.383122+00:00"
+  "provisional_generated_at": "2026-12-15T09:21:17.591999+00:00"
 }

@@ -2,12 +2,12 @@
   "code": "6309",
   "ticker": "6309.T",
   "name": "巴工業",
-  "generated_at": "2026-12-12T04:58:11.220117+00:00",
-  "price_date": "2026-12-11",
+  "generated_at": "2026-12-15T09:20:25.623886+00:00",
+  "price_date": "2026-12-15",
   "record": {
-    "current_price": 1915.0,
-    "change_from_signal_month_pct": -1.14,
-    "return_since_gc_pct": -1.14
+    "current_price": 1986.0,
+    "change_from_signal_month_pct": 2.53,
+    "return_since_gc_pct": 2.53
   },
   "daily": [
     {
@@ -1101,22 +1101,48 @@
       "sma200": 1898.53,
       "rsi14": 57.89,
       "rsi5": 61.2
+    },
+    {
+      "date": "2026-12-14",
+      "open": 2002.0,
+      "high": 2043.0,
+      "low": 1958.0,
+      "close": 1976.0,
+      "volume": 323100.0,
+      "sma25": 1884.28,
+      "sma75": 1942.71,
+      "sma200": 1898.02,
+      "rsi14": 57.89,
+      "rsi5": 61.2
+    },
+    {
+      "date": "2026-12-15",
+      "open": 1988.0,
+      "high": 1999.0,
+      "low": 1966.0,
+      "close": 1986.0,
+      "volume": 148200.0,
+      "sma25": 1890.04,
+      "sma75": 1942.05,
+      "sma200": 1897.4,
+      "rsi14": 57.89,
+      "rsi5": 61.2
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-11",
-    "monthly_rsi14": 58.85,
-    "monthly_rsi_ma5": 60.05,
-    "spread": -1.2,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "price_date": "2026-12-15",
+    "monthly_rsi14": 60.76,
+    "monthly_rsi_ma5": 60.43,
+    "spread": 0.33,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-07",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-12T04:59:28.383122+00:00"
+  "provisional_generated_at": "2026-12-15T09:21:17.591999+00:00"
 }

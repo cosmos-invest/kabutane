@@ -2,12 +2,12 @@
   "code": "6238",
   "ticker": "6238.T",
   "name": "フリュー",
-  "generated_at": "2026-12-12T04:58:11.220117+00:00",
-  "price_date": "2026-12-11",
+  "generated_at": "2026-12-15T09:20:25.623886+00:00",
+  "price_date": "2026-12-15",
   "record": {
-    "current_price": 1685.0,
-    "change_from_signal_month_pct": 21.49,
-    "return_since_gc_pct": 33.94
+    "current_price": 1673.0,
+    "change_from_signal_month_pct": 20.62,
+    "return_since_gc_pct": 32.99
   },
   "daily": [
     {
@@ -1101,22 +1101,48 @@
       "sma200": 1391.76,
       "rsi14": 61.45,
       "rsi5": 64.69
+    },
+    {
+      "date": "2026-12-14",
+      "open": 1703.0,
+      "high": 1768.0,
+      "low": 1674.0,
+      "close": 1726.0,
+      "volume": 204200.0,
+      "sma25": 1697.68,
+      "sma75": 1525.8,
+      "sma200": 1394.81,
+      "rsi14": 61.45,
+      "rsi5": 64.69
+    },
+    {
+      "date": "2026-12-15",
+      "open": 1686.0,
+      "high": 1728.0,
+      "low": 1658.0,
+      "close": 1673.0,
+      "volume": 347500.0,
+      "sma25": 1706.88,
+      "sma75": 1529.05,
+      "sma200": 1397.24,
+      "rsi14": 61.45,
+      "rsi5": 64.69
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-11",
-    "monthly_rsi14": 64.51,
-    "monthly_rsi_ma5": 64.13,
-    "spread": 0.38,
-    "active": true,
-    "status": "CONTINUE",
-    "changed_from_confirmed": false,
+    "price_date": "2026-12-15",
+    "monthly_rsi14": 63.86,
+    "monthly_rsi_ma5": 64.0,
+    "spread": -0.14,
+    "active": false,
+    "status": "DC",
+    "changed_from_confirmed": true,
     "confirmed_month": "2026-07",
     "confirmed_status": "CONTINUE",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-12T04:59:28.383122+00:00"
+  "provisional_generated_at": "2026-12-15T09:21:17.591999+00:00"
 }

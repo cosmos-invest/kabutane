@@ -2,12 +2,12 @@
   "code": "7520",
   "ticker": "7520.T",
   "name": "エコス",
-  "generated_at": "2026-12-12T04:58:11.220117+00:00",
-  "price_date": "2026-12-11",
+  "generated_at": "2026-12-15T09:20:25.623886+00:00",
+  "price_date": "2026-12-15",
   "record": {
-    "current_price": 2338.0,
-    "change_from_signal_month_pct": -5.08,
-    "return_since_gc_pct": -5.08
+    "current_price": 2445.0,
+    "change_from_signal_month_pct": -0.73,
+    "return_since_gc_pct": -0.73
   },
   "daily": [
     {
@@ -1101,22 +1101,48 @@
       "sma200": 2445.38,
       "rsi14": 46.8,
       "rsi5": 50.25
+    },
+    {
+      "date": "2026-12-14",
+      "open": 2332.0,
+      "high": 2411.0,
+      "low": 2315.0,
+      "close": 2392.0,
+      "volume": 14400.0,
+      "sma25": 2311.04,
+      "sma75": 2411.2,
+      "sma200": 2441.47,
+      "rsi14": 46.8,
+      "rsi5": 50.25
+    },
+    {
+      "date": "2026-12-15",
+      "open": 2393.0,
+      "high": 2466.0,
+      "low": 2393.0,
+      "close": 2445.0,
+      "volume": 21200.0,
+      "sma25": 2316.2,
+      "sma75": 2408.32,
+      "sma200": 2437.41,
+      "rsi14": 46.8,
+      "rsi5": 50.25
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-11",
-    "monthly_rsi14": 47.1,
-    "monthly_rsi_ma5": 49.01,
-    "spread": -1.92,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "price_date": "2026-12-15",
+    "monthly_rsi14": 50.34,
+    "monthly_rsi_ma5": 49.66,
+    "spread": 0.68,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-07",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-12T04:59:28.383122+00:00"
+  "provisional_generated_at": "2026-12-15T09:21:17.591999+00:00"
 }

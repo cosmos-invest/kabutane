@@ -2,12 +2,12 @@
   "code": "1992",
   "ticker": "1992.T",
   "name": "神田通信機",
-  "generated_at": "2026-12-12T04:58:11.220117+00:00",
-  "price_date": "2026-12-11",
+  "generated_at": "2026-12-15T09:20:25.623886+00:00",
+  "price_date": "2026-12-15",
   "record": {
-    "current_price": 3250.0,
-    "change_from_signal_month_pct": 10.36,
-    "return_since_gc_pct": 8.37
+    "current_price": 3350.0,
+    "change_from_signal_month_pct": 13.75,
+    "return_since_gc_pct": 11.7
   },
   "daily": [
     {
@@ -1101,15 +1101,41 @@
       "sma200": 2893.86,
       "rsi14": 64.92,
       "rsi5": 65.83
+    },
+    {
+      "date": "2026-12-14",
+      "open": 3250.0,
+      "high": 3300.0,
+      "low": 3250.0,
+      "close": 3300.0,
+      "volume": 1000.0,
+      "sma25": 2993.0,
+      "sma75": 2960.11,
+      "sma200": 2896.12,
+      "rsi14": 64.92,
+      "rsi5": 65.83
+    },
+    {
+      "date": "2026-12-15",
+      "open": 3350.0,
+      "high": 3350.0,
+      "low": 3350.0,
+      "close": 3350.0,
+      "volume": 400.0,
+      "sma25": 3011.88,
+      "sma75": 2966.11,
+      "sma200": 2898.8,
+      "rsi14": 64.92,
+      "rsi5": 65.83
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-11",
-    "monthly_rsi14": 73.41,
-    "monthly_rsi_ma5": 67.02,
-    "spread": 6.39,
+    "price_date": "2026-12-15",
+    "monthly_rsi14": 75.45,
+    "monthly_rsi_ma5": 67.43,
+    "spread": 8.02,
     "active": true,
     "status": "CONTINUE",
     "changed_from_confirmed": false,
@@ -1118,5 +1144,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-12T04:59:28.383122+00:00"
+  "provisional_generated_at": "2026-12-15T09:21:17.591999+00:00"
 }

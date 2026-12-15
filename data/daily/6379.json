@@ -2,12 +2,12 @@
   "code": "6379",
   "ticker": "6379.T",
   "name": "レイズネクスト",
-  "generated_at": "2026-12-12T04:58:11.220117+00:00",
-  "price_date": "2026-12-11",
+  "generated_at": "2026-12-15T09:20:25.623886+00:00",
+  "price_date": "2026-12-15",
   "record": {
-    "current_price": 990.0,
-    "change_from_signal_month_pct": -65.99,
-    "return_since_gc_pct": -65.99
+    "current_price": 988.0,
+    "change_from_signal_month_pct": -66.06,
+    "return_since_gc_pct": -66.06
   },
   "daily": [
     {
@@ -1101,15 +1101,41 @@
       "sma200": 1945.12,
       "rsi14": 63.71,
       "rsi5": 74.35
+    },
+    {
+      "date": "2026-12-14",
+      "open": 993.0,
+      "high": 999.0,
+      "low": 980.0,
+      "close": 984.0,
+      "volume": 112200.0,
+      "sma25": 966.44,
+      "sma75": 1126.94,
+      "sma200": 1937.48,
+      "rsi14": 63.71,
+      "rsi5": 74.35
+    },
+    {
+      "date": "2026-12-15",
+      "open": 990.0,
+      "high": 992.0,
+      "low": 980.0,
+      "close": 988.0,
+      "volume": 90800.0,
+      "sma25": 968.56,
+      "sma75": 1098.32,
+      "sma200": 1929.73,
+      "rsi14": 63.71,
+      "rsi5": 74.35
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-11",
-    "monthly_rsi14": 36.58,
+    "price_date": "2026-12-15",
+    "monthly_rsi14": 36.56,
     "monthly_rsi_ma5": 36.65,
-    "spread": -0.07,
+    "spread": -0.09,
     "active": false,
     "status": "DC",
     "changed_from_confirmed": true,
@@ -1118,5 +1144,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-12T04:59:28.383122+00:00"
+  "provisional_generated_at": "2026-12-15T09:21:17.591999+00:00"
 }

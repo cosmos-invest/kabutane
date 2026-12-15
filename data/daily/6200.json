@@ -2,12 +2,12 @@
   "code": "6200",
   "ticker": "6200.T",
   "name": "インソース",
-  "generated_at": "2026-12-12T04:58:11.220117+00:00",
-  "price_date": "2026-12-11",
+  "generated_at": "2026-12-15T09:20:25.623886+00:00",
+  "price_date": "2026-12-15",
   "record": {
-    "current_price": 601.0,
-    "change_from_signal_month_pct": -20.29,
-    "return_since_gc_pct": -20.29
+    "current_price": 625.0,
+    "change_from_signal_month_pct": -17.11,
+    "return_since_gc_pct": -17.11
   },
   "daily": [
     {
@@ -1101,15 +1101,41 @@
       "sma200": 674.28,
       "rsi14": 37.44,
       "rsi5": 44.25
+    },
+    {
+      "date": "2026-12-14",
+      "open": 600.0,
+      "high": 614.0,
+      "low": 600.0,
+      "close": 608.0,
+      "volume": 513900.0,
+      "sma25": 643.64,
+      "sma75": 682.57,
+      "sma200": 673.8,
+      "rsi14": 37.44,
+      "rsi5": 44.25
+    },
+    {
+      "date": "2026-12-15",
+      "open": 615.0,
+      "high": 627.0,
+      "low": 613.0,
+      "close": 625.0,
+      "volume": 551000.0,
+      "sma25": 640.96,
+      "sma75": 681.11,
+      "sma200": 673.42,
+      "rsi14": 37.44,
+      "rsi5": 44.25
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-11",
-    "monthly_rsi14": 36.15,
-    "monthly_rsi_ma5": 38.99,
-    "spread": -2.85,
+    "price_date": "2026-12-15",
+    "monthly_rsi14": 37.3,
+    "monthly_rsi_ma5": 39.22,
+    "spread": -1.93,
     "active": false,
     "status": "DC",
     "changed_from_confirmed": true,
@@ -1118,5 +1144,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-12T04:59:28.383122+00:00"
+  "provisional_generated_at": "2026-12-15T09:21:17.591999+00:00"
 }

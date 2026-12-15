@@ -2,12 +2,12 @@
   "code": "9820",
   "ticker": "9820.T",
   "name": "エムティジェネックス",
-  "generated_at": "2026-12-12T04:58:11.220117+00:00",
-  "price_date": "2026-12-11",
+  "generated_at": "2026-12-15T09:20:25.623886+00:00",
+  "price_date": "2026-12-15",
   "record": {
-    "current_price": 4275.0,
-    "change_from_signal_month_pct": 15.54,
-    "return_since_gc_pct": 15.54
+    "current_price": 4255.0,
+    "change_from_signal_month_pct": 15.0,
+    "return_since_gc_pct": 15.0
   },
   "daily": [
     {
@@ -1101,15 +1101,41 @@
       "sma200": 3720.6,
       "rsi14": 60.61,
       "rsi5": 63.5
+    },
+    {
+      "date": "2026-12-14",
+      "open": 4305.0,
+      "high": 4305.0,
+      "low": 4215.0,
+      "close": 4305.0,
+      "volume": 1400.0,
+      "sma25": 4136.0,
+      "sma75": 3876.6,
+      "sma200": 3724.65,
+      "rsi14": 60.61,
+      "rsi5": 63.5
+    },
+    {
+      "date": "2026-12-15",
+      "open": 4300.0,
+      "high": 4300.0,
+      "low": 4255.0,
+      "close": 4255.0,
+      "volume": 500.0,
+      "sma25": 4165.2,
+      "sma75": 3883.87,
+      "sma200": 3728.18,
+      "rsi14": 60.61,
+      "rsi5": 63.5
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-11",
-    "monthly_rsi14": 70.02,
-    "monthly_rsi_ma5": 67.26,
-    "spread": 2.76,
+    "price_date": "2026-12-15",
+    "monthly_rsi14": 69.76,
+    "monthly_rsi_ma5": 67.21,
+    "spread": 2.55,
     "active": true,
     "status": "CONTINUE",
     "changed_from_confirmed": false,
@@ -1118,5 +1144,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-12T04:59:28.383122+00:00"
+  "provisional_generated_at": "2026-12-15T09:21:17.591999+00:00"
 }

@@ -2,12 +2,12 @@
   "code": "4377",
   "ticker": "4377.T",
   "name": "ワンキャリア",
-  "generated_at": "2026-12-12T04:58:11.220117+00:00",
-  "price_date": "2026-12-11",
+  "generated_at": "2026-12-15T09:20:25.623886+00:00",
+  "price_date": "2026-12-15",
   "record": {
-    "current_price": 2409.0,
-    "change_from_signal_month_pct": 13.63,
-    "return_since_gc_pct": 23.35
+    "current_price": 2529.0,
+    "change_from_signal_month_pct": 19.29,
+    "return_since_gc_pct": 29.49
   },
   "daily": [
     {
@@ -1101,22 +1101,48 @@
       "sma200": 2152.1,
       "rsi14": 50.54,
       "rsi5": 54.75
+    },
+    {
+      "date": "2026-12-14",
+      "open": 2428.0,
+      "high": 2495.0,
+      "low": 2428.0,
+      "close": 2469.0,
+      "volume": 25600.0,
+      "sma25": 2482.52,
+      "sma75": 2459.35,
+      "sma200": 2154.16,
+      "rsi14": 50.54,
+      "rsi5": 54.75
+    },
+    {
+      "date": "2026-12-15",
+      "open": 2481.0,
+      "high": 2529.0,
+      "low": 2460.0,
+      "close": 2529.0,
+      "volume": 37800.0,
+      "sma25": 2488.0,
+      "sma75": 2461.01,
+      "sma200": 2156.78,
+      "rsi14": 50.54,
+      "rsi5": 54.75
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-11",
-    "monthly_rsi14": 57.86,
-    "monthly_rsi_ma5": 59.66,
-    "spread": -1.8,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "price_date": "2026-12-15",
+    "monthly_rsi14": 60.35,
+    "monthly_rsi_ma5": 60.15,
+    "spread": 0.19,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-07",
     "confirmed_status": "CONTINUE",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-12T04:59:28.383122+00:00"
+  "provisional_generated_at": "2026-12-15T09:21:17.591999+00:00"
 }

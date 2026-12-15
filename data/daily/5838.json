@@ -2,12 +2,12 @@
   "code": "5838",
   "ticker": "5838.T",
   "name": "楽天銀行",
-  "generated_at": "2026-12-12T04:58:11.220117+00:00",
-  "price_date": "2026-12-11",
+  "generated_at": "2026-12-15T09:20:25.623886+00:00",
+  "price_date": "2026-12-15",
   "record": {
-    "current_price": 3729.0,
-    "change_from_signal_month_pct": -31.87,
-    "return_since_gc_pct": -31.87
+    "current_price": 3769.0,
+    "change_from_signal_month_pct": -31.13,
+    "return_since_gc_pct": -31.13
   },
   "daily": [
     {
@@ -1101,15 +1101,41 @@
       "sma200": 5803.4,
       "rsi14": 49.92,
       "rsi5": 50.08
+    },
+    {
+      "date": "2026-12-14",
+      "open": 3799.0,
+      "high": 4147.0,
+      "low": 3761.0,
+      "close": 3920.0,
+      "volume": 5370900.0,
+      "sma25": 4415.84,
+      "sma75": 5610.04,
+      "sma200": 5780.81,
+      "rsi14": 49.92,
+      "rsi5": 50.08
+    },
+    {
+      "date": "2026-12-15",
+      "open": 3811.0,
+      "high": 3919.0,
+      "low": 3748.0,
+      "close": 3769.0,
+      "volume": 2532500.0,
+      "sma25": 4321.88,
+      "sma75": 5577.4,
+      "sma200": 5755.7,
+      "rsi14": 49.92,
+      "rsi5": 50.08
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-11",
-    "monthly_rsi14": 40.69,
-    "monthly_rsi_ma5": 49.01,
-    "spread": -8.32,
+    "price_date": "2026-12-15",
+    "monthly_rsi14": 40.86,
+    "monthly_rsi_ma5": 49.04,
+    "spread": -8.18,
     "active": false,
     "status": "DC",
     "changed_from_confirmed": true,
@@ -1118,5 +1144,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-12T04:59:28.383122+00:00"
+  "provisional_generated_at": "2026-12-15T09:21:17.591999+00:00"
 }

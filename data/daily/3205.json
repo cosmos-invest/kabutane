@@ -2,12 +2,12 @@
   "code": "3205",
   "ticker": "3205.T",
   "name": "ダイドーリミテッド",
-  "generated_at": "2026-12-12T04:58:11.220117+00:00",
-  "price_date": "2026-12-11",
+  "generated_at": "2026-12-15T09:20:25.623886+00:00",
+  "price_date": "2026-12-15",
   "record": {
-    "current_price": 733.0,
-    "change_from_signal_month_pct": 0.14,
-    "return_since_gc_pct": 0.14
+    "current_price": 770.0,
+    "change_from_signal_month_pct": 5.19,
+    "return_since_gc_pct": 5.19
   },
   "daily": [
     {
@@ -1101,22 +1101,48 @@
       "sma200": 766.74,
       "rsi14": 44.35,
       "rsi5": 44.89
+    },
+    {
+      "date": "2026-12-14",
+      "open": 738.0,
+      "high": 750.0,
+      "low": 733.0,
+      "close": 749.0,
+      "volume": 131000.0,
+      "sma25": 739.2,
+      "sma75": 739.07,
+      "sma200": 763.79,
+      "rsi14": 44.35,
+      "rsi5": 44.89
+    },
+    {
+      "date": "2026-12-15",
+      "open": 748.0,
+      "high": 777.0,
+      "low": 747.0,
+      "close": 770.0,
+      "volume": 262000.0,
+      "sma25": 740.44,
+      "sma75": 739.45,
+      "sma200": 761.14,
+      "rsi14": 44.35,
+      "rsi5": 44.89
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-11",
-    "monthly_rsi14": 46.68,
-    "monthly_rsi_ma5": 47.04,
-    "spread": -0.36,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "price_date": "2026-12-15",
+    "monthly_rsi14": 48.61,
+    "monthly_rsi_ma5": 47.43,
+    "spread": 1.18,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-07",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-12T04:59:28.383122+00:00"
+  "provisional_generated_at": "2026-12-15T09:21:17.591999+00:00"
 }

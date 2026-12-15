@@ -2,12 +2,12 @@
   "code": "9213",
   "ticker": "9213.T",
   "name": "セイファート",
-  "generated_at": "2026-12-12T04:58:11.220117+00:00",
-  "price_date": "2026-12-11",
+  "generated_at": "2026-12-15T09:20:25.623886+00:00",
+  "price_date": "2026-12-15",
   "record": {
-    "current_price": 1245.0,
-    "change_from_signal_month_pct": 19.02,
-    "return_since_gc_pct": 32.45
+    "current_price": 1200.0,
+    "change_from_signal_month_pct": 14.72,
+    "return_since_gc_pct": 27.66
   },
   "daily": [
     {
@@ -1101,15 +1101,41 @@
       "sma200": 984.9,
       "rsi14": 52.03,
       "rsi5": 54.47
+    },
+    {
+      "date": "2026-12-14",
+      "open": 1262.0,
+      "high": 1262.0,
+      "low": 1175.0,
+      "close": 1196.0,
+      "volume": 30400.0,
+      "sma25": 937.16,
+      "sma75": 1036.59,
+      "sma200": 987.26,
+      "rsi14": 52.03,
+      "rsi5": 54.47
+    },
+    {
+      "date": "2026-12-15",
+      "open": 1215.0,
+      "high": 1215.0,
+      "low": 1175.0,
+      "close": 1200.0,
+      "volume": 15600.0,
+      "sma25": 948.08,
+      "sma75": 1038.65,
+      "sma200": 989.54,
+      "rsi14": 52.03,
+      "rsi5": 54.47
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-11",
-    "monthly_rsi14": 56.86,
-    "monthly_rsi_ma5": 51.55,
-    "spread": 5.32,
+    "price_date": "2026-12-15",
+    "monthly_rsi14": 55.75,
+    "monthly_rsi_ma5": 51.32,
+    "spread": 4.42,
     "active": true,
     "status": "CONTINUE",
     "changed_from_confirmed": false,
@@ -1118,5 +1144,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-12T04:59:28.383122+00:00"
+  "provisional_generated_at": "2026-12-15T09:21:17.591999+00:00"
 }

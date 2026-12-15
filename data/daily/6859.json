@@ -2,12 +2,12 @@
   "code": "6859",
   "ticker": "6859.T",
   "name": "エスペック",
-  "generated_at": "2026-12-12T04:58:11.220117+00:00",
-  "price_date": "2026-12-11",
+  "generated_at": "2026-12-15T09:20:25.623886+00:00",
+  "price_date": "2026-12-15",
   "record": {
-    "current_price": 3745.0,
-    "change_from_signal_month_pct": -3.73,
-    "return_since_gc_pct": -5.55
+    "current_price": 3850.0,
+    "change_from_signal_month_pct": -1.03,
+    "return_since_gc_pct": -2.9
   },
   "daily": [
     {
@@ -1101,15 +1101,41 @@
       "sma200": 3851.05,
       "rsi14": 59.24,
       "rsi5": 60.21
+    },
+    {
+      "date": "2026-12-14",
+      "open": 3815.0,
+      "high": 3850.0,
+      "low": 3795.0,
+      "close": 3810.0,
+      "volume": 35700.0,
+      "sma25": 3736.2,
+      "sma75": 3996.2,
+      "sma200": 3851.36,
+      "rsi14": 59.24,
+      "rsi5": 60.21
+    },
+    {
+      "date": "2026-12-15",
+      "open": 3770.0,
+      "high": 3860.0,
+      "low": 3770.0,
+      "close": 3850.0,
+      "volume": 47100.0,
+      "sma25": 3746.0,
+      "sma75": 3995.73,
+      "sma200": 3851.61,
+      "rsi14": 59.24,
+      "rsi5": 60.21
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-11",
-    "monthly_rsi14": 55.46,
-    "monthly_rsi_ma5": 60.2,
-    "spread": -4.73,
+    "price_date": "2026-12-15",
+    "monthly_rsi14": 57.26,
+    "monthly_rsi_ma5": 60.56,
+    "spread": -3.29,
     "active": false,
     "status": "DC",
     "changed_from_confirmed": true,
@@ -1118,5 +1144,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-12T04:59:28.383122+00:00"
+  "provisional_generated_at": "2026-12-15T09:21:17.591999+00:00"
 }

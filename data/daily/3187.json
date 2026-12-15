@@ -2,12 +2,12 @@
   "code": "3187",
   "ticker": "3187.T",
   "name": "ミラタップ",
-  "generated_at": "2026-12-12T04:58:11.220117+00:00",
-  "price_date": "2026-12-11",
+  "generated_at": "2026-12-15T09:20:25.623886+00:00",
+  "price_date": "2026-12-15",
   "record": {
-    "current_price": 381.0,
-    "change_from_signal_month_pct": 21.73,
-    "return_since_gc_pct": 21.73
+    "current_price": 400.0,
+    "change_from_signal_month_pct": 27.8,
+    "return_since_gc_pct": 27.8
   },
   "daily": [
     {
@@ -1101,22 +1101,48 @@
       "sma200": 310.95,
       "rsi14": 36.54,
       "rsi5": 45.16
+    },
+    {
+      "date": "2026-12-14",
+      "open": 382.0,
+      "high": 397.0,
+      "low": 382.0,
+      "close": 394.0,
+      "volume": 8200.0,
+      "sma25": 389.48,
+      "sma75": 382.68,
+      "sma200": 311.54,
+      "rsi14": 36.54,
+      "rsi5": 45.16
+    },
+    {
+      "date": "2026-12-15",
+      "open": 394.0,
+      "high": 403.0,
+      "low": 392.0,
+      "close": 400.0,
+      "volume": 14200.0,
+      "sma25": 390.92,
+      "sma75": 383.19,
+      "sma200": 312.17,
+      "rsi14": 36.54,
+      "rsi5": 45.16
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-11",
-    "monthly_rsi14": 51.16,
-    "monthly_rsi_ma5": 51.51,
-    "spread": -0.35,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "price_date": "2026-12-15",
+    "monthly_rsi14": 53.39,
+    "monthly_rsi_ma5": 51.95,
+    "spread": 1.44,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-07",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-12T04:59:28.383122+00:00"
+  "provisional_generated_at": "2026-12-15T09:21:17.591999+00:00"
 }

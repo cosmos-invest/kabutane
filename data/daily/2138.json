@@ -2,12 +2,12 @@
   "code": "2138",
   "ticker": "2138.T",
   "name": "クルーズ",
-  "generated_at": "2026-12-12T04:58:11.220117+00:00",
-  "price_date": "2026-12-11",
+  "generated_at": "2026-12-15T09:20:25.623886+00:00",
+  "price_date": "2026-12-15",
   "record": {
-    "current_price": 468.0,
-    "change_from_signal_month_pct": 2.18,
-    "return_since_gc_pct": 2.18
+    "current_price": 456.0,
+    "change_from_signal_month_pct": -0.44,
+    "return_since_gc_pct": -0.44
   },
   "daily": [
     {
@@ -1101,15 +1101,41 @@
       "sma200": 475.48,
       "rsi14": 37.24,
       "rsi5": 39.25
+    },
+    {
+      "date": "2026-12-14",
+      "open": 469.0,
+      "high": 474.0,
+      "low": 457.0,
+      "close": 458.0,
+      "volume": 59100.0,
+      "sma25": 470.4,
+      "sma75": 446.23,
+      "sma200": 474.69,
+      "rsi14": 37.24,
+      "rsi5": 39.25
+    },
+    {
+      "date": "2026-12-15",
+      "open": 452.0,
+      "high": 460.0,
+      "low": 451.0,
+      "close": 456.0,
+      "volume": 38200.0,
+      "sma25": 471.4,
+      "sma75": 446.2,
+      "sma200": 473.94,
+      "rsi14": 37.24,
+      "rsi5": 39.25
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-11",
-    "monthly_rsi14": 39.6,
-    "monthly_rsi_ma5": 36.82,
-    "spread": 2.79,
+    "price_date": "2026-12-15",
+    "monthly_rsi14": 38.9,
+    "monthly_rsi_ma5": 36.68,
+    "spread": 2.22,
     "active": true,
     "status": "CONTINUE",
     "changed_from_confirmed": false,
@@ -1118,5 +1144,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-12T04:59:28.383122+00:00"
+  "provisional_generated_at": "2026-12-15T09:21:17.591999+00:00"
 }

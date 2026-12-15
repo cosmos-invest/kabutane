@@ -2,12 +2,12 @@
   "code": "3997",
   "ticker": "3997.T",
   "name": "トレードワークス",
-  "generated_at": "2026-12-12T04:58:11.220117+00:00",
-  "price_date": "2026-12-11",
+  "generated_at": "2026-12-15T09:20:25.623886+00:00",
+  "price_date": "2026-12-15",
   "record": {
-    "current_price": 415.0,
-    "change_from_signal_month_pct": 3.49,
-    "return_since_gc_pct": 3.49
+    "current_price": 400.0,
+    "change_from_signal_month_pct": -0.25,
+    "return_since_gc_pct": -0.25
   },
   "daily": [
     {
@@ -1101,22 +1101,48 @@
       "sma200": 391.03,
       "rsi14": 61.54,
       "rsi5": 61.54
+    },
+    {
+      "date": "2026-12-14",
+      "open": 410.0,
+      "high": 410.0,
+      "low": 402.0,
+      "close": 405.0,
+      "volume": 79700.0,
+      "sma25": 373.88,
+      "sma75": 394.59,
+      "sma200": 390.2,
+      "rsi14": 61.54,
+      "rsi5": 61.54
+    },
+    {
+      "date": "2026-12-15",
+      "open": 405.0,
+      "high": 407.0,
+      "low": 397.0,
+      "close": 400.0,
+      "volume": 59900.0,
+      "sma25": 376.12,
+      "sma75": 395.01,
+      "sma200": 389.41,
+      "rsi14": 61.54,
+      "rsi5": 61.54
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-11",
-    "monthly_rsi14": 60.26,
-    "monthly_rsi_ma5": 59.86,
-    "spread": 0.4,
-    "active": true,
-    "status": "CONTINUE",
-    "changed_from_confirmed": false,
+    "price_date": "2026-12-15",
+    "monthly_rsi14": 59.07,
+    "monthly_rsi_ma5": 59.62,
+    "spread": -0.55,
+    "active": false,
+    "status": "DC",
+    "changed_from_confirmed": true,
     "confirmed_month": "2026-07",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-12T04:59:28.383122+00:00"
+  "provisional_generated_at": "2026-12-15T09:21:17.591999+00:00"
 }

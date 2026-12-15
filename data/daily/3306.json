@@ -2,12 +2,12 @@
   "code": "3306",
   "ticker": "3306.T",
   "name": "日本製麻",
-  "generated_at": "2026-12-12T04:58:11.220117+00:00",
-  "price_date": "2026-12-11",
+  "generated_at": "2026-12-15T09:20:25.623886+00:00",
+  "price_date": "2026-12-15",
   "record": {
-    "current_price": 338.0,
-    "change_from_signal_month_pct": -58.22,
-    "return_since_gc_pct": -58.22
+    "current_price": 309.0,
+    "change_from_signal_month_pct": -61.8,
+    "return_since_gc_pct": -61.8
   },
   "daily": [
     {
@@ -1101,15 +1101,41 @@
       "sma200": 635.38,
       "rsi14": 49.75,
       "rsi5": 59.74
+    },
+    {
+      "date": "2026-12-14",
+      "open": 338.0,
+      "high": 338.0,
+      "low": 304.0,
+      "close": 313.0,
+      "volume": 204000.0,
+      "sma25": 439.2,
+      "sma75": 571.24,
+      "sma200": 633.42,
+      "rsi14": 49.75,
+      "rsi5": 59.74
+    },
+    {
+      "date": "2026-12-15",
+      "open": 311.0,
+      "high": 318.0,
+      "low": 305.0,
+      "close": 309.0,
+      "volume": 95700.0,
+      "sma25": 431.36,
+      "sma75": 567.53,
+      "sma200": 631.45,
+      "rsi14": 49.75,
+      "rsi5": 59.74
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-11",
-    "monthly_rsi14": 33.35,
-    "monthly_rsi_ma5": 42.23,
-    "spread": -8.88,
+    "price_date": "2026-12-15",
+    "monthly_rsi14": 32.47,
+    "monthly_rsi_ma5": 42.05,
+    "spread": -9.58,
     "active": false,
     "status": "DC",
     "changed_from_confirmed": true,
@@ -1118,5 +1144,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-12T04:59:28.383122+00:00"
+  "provisional_generated_at": "2026-12-15T09:21:17.591999+00:00"
 }

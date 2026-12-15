@@ -2,12 +2,12 @@
   "code": "4662",
   "ticker": "4662.T",
   "name": "フォーカスシステムズ",
-  "generated_at": "2026-12-12T04:58:11.220117+00:00",
-  "price_date": "2026-12-11",
+  "generated_at": "2026-12-15T09:20:25.623886+00:00",
+  "price_date": "2026-12-15",
   "record": {
-    "current_price": 1672.0,
-    "change_from_signal_month_pct": -4.35,
-    "return_since_gc_pct": 4.11
+    "current_price": 1719.0,
+    "change_from_signal_month_pct": -1.66,
+    "return_since_gc_pct": 7.04
   },
   "daily": [
     {
@@ -1101,22 +1101,48 @@
       "sma200": 1642.64,
       "rsi14": 59.21,
       "rsi5": 64.84
+    },
+    {
+      "date": "2026-12-14",
+      "open": 1697.0,
+      "high": 1697.0,
+      "low": 1670.0,
+      "close": 1674.0,
+      "volume": 14100.0,
+      "sma25": 1656.72,
+      "sma75": 1667.77,
+      "sma200": 1642.23,
+      "rsi14": 59.21,
+      "rsi5": 64.84
+    },
+    {
+      "date": "2026-12-15",
+      "open": 1666.0,
+      "high": 1721.0,
+      "low": 1666.0,
+      "close": 1719.0,
+      "volume": 26100.0,
+      "sma25": 1660.24,
+      "sma75": 1667.79,
+      "sma200": 1642.22,
+      "rsi14": 59.21,
+      "rsi5": 64.84
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-11",
-    "monthly_rsi14": 58.51,
-    "monthly_rsi_ma5": 59.55,
-    "spread": -1.04,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "price_date": "2026-12-15",
+    "monthly_rsi14": 60.28,
+    "monthly_rsi_ma5": 59.9,
+    "spread": 0.37,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-07",
     "confirmed_status": "CONTINUE",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-12T04:59:28.383122+00:00"
+  "provisional_generated_at": "2026-12-15T09:21:17.591999+00:00"
 }

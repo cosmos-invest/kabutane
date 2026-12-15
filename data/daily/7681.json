@@ -2,12 +2,12 @@
   "code": "7681",
   "ticker": "7681.T",
   "name": "レオクラン",
-  "generated_at": "2026-12-12T04:58:11.220117+00:00",
-  "price_date": "2026-12-11",
+  "generated_at": "2026-12-15T09:20:25.623886+00:00",
+  "price_date": "2026-12-15",
   "record": {
-    "current_price": 960.0,
-    "change_from_signal_month_pct": 0.52,
-    "return_since_gc_pct": 6.67
+    "current_price": 977.0,
+    "change_from_signal_month_pct": 2.3,
+    "return_since_gc_pct": 8.56
   },
   "daily": [
     {
@@ -1101,22 +1101,48 @@
       "sma200": 918.68,
       "rsi14": 43.86,
       "rsi5": 49.59
+    },
+    {
+      "date": "2026-12-14",
+      "open": 975.0,
+      "high": 995.0,
+      "low": 970.0,
+      "close": 991.0,
+      "volume": 7800.0,
+      "sma25": 901.88,
+      "sma75": 952.99,
+      "sma200": 918.88,
+      "rsi14": 43.86,
+      "rsi5": 49.59
+    },
+    {
+      "date": "2026-12-15",
+      "open": 980.0,
+      "high": 980.0,
+      "low": 974.0,
+      "close": 977.0,
+      "volume": 1800.0,
+      "sma25": 908.88,
+      "sma75": 952.61,
+      "sma200": 919.02,
+      "rsi14": 43.86,
+      "rsi5": 49.59
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-11",
-    "monthly_rsi14": 50.45,
-    "monthly_rsi_ma5": 51.5,
-    "spread": -1.05,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "price_date": "2026-12-15",
+    "monthly_rsi14": 51.95,
+    "monthly_rsi_ma5": 51.8,
+    "spread": 0.15,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-07",
     "confirmed_status": "CONTINUE",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-12T04:59:28.383122+00:00"
+  "provisional_generated_at": "2026-12-15T09:21:17.591999+00:00"
 }

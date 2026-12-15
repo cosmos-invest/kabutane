@@ -2,12 +2,12 @@
   "code": "7236",
   "ticker": "7236.T",
   "name": "ティラド",
-  "generated_at": "2026-12-12T04:58:11.220117+00:00",
-  "price_date": "2026-12-11",
+  "generated_at": "2026-12-15T09:20:25.623886+00:00",
+  "price_date": "2026-12-15",
   "record": {
-    "current_price": 1447.0,
-    "change_from_signal_month_pct": -2.43,
-    "return_since_gc_pct": -2.62
+    "current_price": 1531.0,
+    "change_from_signal_month_pct": 3.24,
+    "return_since_gc_pct": 3.03
   },
   "daily": [
     {
@@ -1101,15 +1101,41 @@
       "sma200": 1319.63,
       "rsi14": 71.43,
       "rsi5": 75.4
+    },
+    {
+      "date": "2026-12-14",
+      "open": 1475.0,
+      "high": 1486.0,
+      "low": 1461.0,
+      "close": 1482.0,
+      "volume": 193200.0,
+      "sma25": 1363.32,
+      "sma75": 1421.63,
+      "sma200": 1321.36,
+      "rsi14": 71.43,
+      "rsi5": 75.4
+    },
+    {
+      "date": "2026-12-15",
+      "open": 1525.0,
+      "high": 1549.0,
+      "low": 1495.0,
+      "close": 1531.0,
+      "volume": 526100.0,
+      "sma25": 1371.96,
+      "sma75": 1421.39,
+      "sma200": 1323.27,
+      "rsi14": 71.43,
+      "rsi5": 75.4
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-11",
-    "monthly_rsi14": 66.81,
-    "monthly_rsi_ma5": 68.83,
-    "spread": -2.02,
+    "price_date": "2026-12-15",
+    "monthly_rsi14": 68.52,
+    "monthly_rsi_ma5": 69.17,
+    "spread": -0.65,
     "active": false,
     "status": "DC",
     "changed_from_confirmed": true,
@@ -1118,5 +1144,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-12T04:59:28.383122+00:00"
+  "provisional_generated_at": "2026-12-15T09:21:17.591999+00:00"
 }

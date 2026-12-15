@@ -2,12 +2,12 @@
   "code": "7299",
   "ticker": "7299.T",
   "name": "フジオーゼックス",
-  "generated_at": "2026-12-12T04:58:11.220117+00:00",
-  "price_date": "2026-12-11",
+  "generated_at": "2026-12-15T09:20:25.623886+00:00",
+  "price_date": "2026-12-15",
   "record": {
-    "current_price": 1756.0,
-    "change_from_signal_month_pct": -5.13,
-    "return_since_gc_pct": -5.13
+    "current_price": 1790.0,
+    "change_from_signal_month_pct": -3.3,
+    "return_since_gc_pct": -3.3
   },
   "daily": [
     {
@@ -1101,22 +1101,48 @@
       "sma200": 1809.76,
       "rsi14": 59.8,
       "rsi5": 60.47
+    },
+    {
+      "date": "2026-12-14",
+      "open": 1754.0,
+      "high": 1802.0,
+      "low": 1754.0,
+      "close": 1790.0,
+      "volume": 2200.0,
+      "sma25": 1741.88,
+      "sma75": 1775.11,
+      "sma200": 1807.88,
+      "rsi14": 59.8,
+      "rsi5": 60.47
+    },
+    {
+      "date": "2026-12-15",
+      "open": 1778.0,
+      "high": 1802.0,
+      "low": 1774.0,
+      "close": 1790.0,
+      "volume": 1500.0,
+      "sma25": 1745.28,
+      "sma75": 1773.64,
+      "sma200": 1806.11,
+      "rsi14": 59.8,
+      "rsi5": 60.47
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-11",
-    "monthly_rsi14": 57.57,
-    "monthly_rsi_ma5": 58.4,
-    "spread": -0.84,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "price_date": "2026-12-15",
+    "monthly_rsi14": 58.72,
+    "monthly_rsi_ma5": 58.63,
+    "spread": 0.08,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-07",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-12T04:59:28.383122+00:00"
+  "provisional_generated_at": "2026-12-15T09:21:17.591999+00:00"
 }

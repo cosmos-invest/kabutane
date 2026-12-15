@@ -2,12 +2,12 @@
   "code": "9843",
   "ticker": "9843.T",
   "name": "ニトリホールディングス",
-  "generated_at": "2026-12-12T04:58:11.220117+00:00",
-  "price_date": "2026-12-11",
+  "generated_at": "2026-12-15T09:20:25.623886+00:00",
+  "price_date": "2026-12-15",
   "record": {
-    "current_price": 3502.0,
-    "change_from_signal_month_pct": 37.96,
-    "return_since_gc_pct": 37.96
+    "current_price": 3343.0,
+    "change_from_signal_month_pct": 31.69,
+    "return_since_gc_pct": 31.69
   },
   "daily": [
     {
@@ -1101,22 +1101,48 @@
       "sma200": 2870.0,
       "rsi14": 42.15,
       "rsi5": 44.14
+    },
+    {
+      "date": "2026-12-14",
+      "open": 3473.0,
+      "high": 3538.0,
+      "low": 3424.0,
+      "close": 3443.0,
+      "volume": 2030900.0,
+      "sma25": 3585.08,
+      "sma75": 3321.77,
+      "sma200": 2870.06,
+      "rsi14": 42.15,
+      "rsi5": 44.14
+    },
+    {
+      "date": "2026-12-15",
+      "open": 3451.0,
+      "high": 3465.0,
+      "low": 3321.0,
+      "close": 3343.0,
+      "volume": 2470400.0,
+      "sma25": 3581.72,
+      "sma75": 3325.43,
+      "sma200": 2869.64,
+      "rsi14": 42.15,
+      "rsi5": 44.14
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-11",
-    "monthly_rsi14": 56.62,
-    "monthly_rsi_ma5": 55.08,
-    "spread": 1.53,
-    "active": true,
-    "status": "CONTINUE",
-    "changed_from_confirmed": false,
+    "price_date": "2026-12-15",
+    "monthly_rsi14": 54.42,
+    "monthly_rsi_ma5": 54.64,
+    "spread": -0.23,
+    "active": false,
+    "status": "DC",
+    "changed_from_confirmed": true,
     "confirmed_month": "2026-07",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-12T04:59:28.383122+00:00"
+  "provisional_generated_at": "2026-12-15T09:21:17.591999+00:00"
 }

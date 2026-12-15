@@ -2,12 +2,12 @@
   "code": "4911",
   "ticker": "4911.T",
   "name": "資生堂",
-  "generated_at": "2026-12-12T04:58:11.220117+00:00",
-  "price_date": "2026-12-11",
+  "generated_at": "2026-12-15T09:20:25.623886+00:00",
+  "price_date": "2026-12-15",
   "record": {
-    "current_price": 4223.0,
-    "change_from_signal_month_pct": 33.89,
-    "return_since_gc_pct": 33.89
+    "current_price": 4184.0,
+    "change_from_signal_month_pct": 32.66,
+    "return_since_gc_pct": 32.66
   },
   "daily": [
     {
@@ -1101,15 +1101,41 @@
       "sma200": 3302.97,
       "rsi14": 46.32,
       "rsi5": 49.32
+    },
+    {
+      "date": "2026-12-14",
+      "open": 4273.0,
+      "high": 4392.0,
+      "low": 4263.0,
+      "close": 4285.0,
+      "volume": 1769000.0,
+      "sma25": 4246.56,
+      "sma75": 3767.93,
+      "sma200": 3308.68,
+      "rsi14": 46.32,
+      "rsi5": 49.32
+    },
+    {
+      "date": "2026-12-15",
+      "open": 4335.0,
+      "high": 4335.0,
+      "low": 4160.0,
+      "close": 4184.0,
+      "volume": 1740400.0,
+      "sma25": 4259.48,
+      "sma75": 3774.81,
+      "sma200": 3314.12,
+      "rsi14": 46.32,
+      "rsi5": 49.32
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-11",
-    "monthly_rsi14": 58.8,
-    "monthly_rsi_ma5": 55.56,
-    "spread": 3.24,
+    "price_date": "2026-12-15",
+    "monthly_rsi14": 58.25,
+    "monthly_rsi_ma5": 55.45,
+    "spread": 2.8,
     "active": true,
     "status": "CONTINUE",
     "changed_from_confirmed": false,
@@ -1118,5 +1144,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-12T04:59:28.383122+00:00"
+  "provisional_generated_at": "2026-12-15T09:21:17.591999+00:00"
 }

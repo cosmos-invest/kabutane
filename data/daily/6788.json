@@ -2,12 +2,12 @@
   "code": "6788",
   "ticker": "6788.T",
   "name": "日本トリム",
-  "generated_at": "2026-12-12T04:58:11.220117+00:00",
-  "price_date": "2026-12-11",
+  "generated_at": "2026-12-15T09:20:25.623886+00:00",
+  "price_date": "2026-12-15",
   "record": {
-    "current_price": 5310.0,
-    "change_from_signal_month_pct": 11.44,
-    "return_since_gc_pct": 11.44
+    "current_price": 5350.0,
+    "change_from_signal_month_pct": 12.28,
+    "return_since_gc_pct": 12.28
   },
   "daily": [
     {
@@ -1101,15 +1101,41 @@
       "sma200": 4788.43,
       "rsi14": 54.54,
       "rsi5": 60.49
+    },
+    {
+      "date": "2026-12-14",
+      "open": 5310.0,
+      "high": 5400.0,
+      "low": 5310.0,
+      "close": 5390.0,
+      "volume": 5800.0,
+      "sma25": 5209.2,
+      "sma75": 5170.93,
+      "sma200": 4790.12,
+      "rsi14": 54.54,
+      "rsi5": 60.49
+    },
+    {
+      "date": "2026-12-15",
+      "open": 5390.0,
+      "high": 5400.0,
+      "low": 5280.0,
+      "close": 5350.0,
+      "volume": 6100.0,
+      "sma25": 5207.2,
+      "sma75": 5176.07,
+      "sma200": 4791.77,
+      "rsi14": 54.54,
+      "rsi5": 60.49
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-11",
-    "monthly_rsi14": 65.99,
-    "monthly_rsi_ma5": 65.2,
-    "spread": 0.79,
+    "price_date": "2026-12-15",
+    "monthly_rsi14": 66.47,
+    "monthly_rsi_ma5": 65.3,
+    "spread": 1.17,
     "active": true,
     "status": "CONTINUE",
     "changed_from_confirmed": false,
@@ -1118,5 +1144,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-12T04:59:28.383122+00:00"
+  "provisional_generated_at": "2026-12-15T09:21:17.591999+00:00"
 }

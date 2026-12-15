@@ -2,12 +2,12 @@
   "code": "2435",
   "ticker": "2435.T",
   "name": "シダー",
-  "generated_at": "2026-12-12T04:58:11.220117+00:00",
-  "price_date": "2026-12-11",
+  "generated_at": "2026-12-15T09:20:25.623886+00:00",
+  "price_date": "2026-12-15",
   "record": {
-    "current_price": 198.0,
-    "change_from_signal_month_pct": -7.04,
-    "return_since_gc_pct": -7.04
+    "current_price": 208.0,
+    "change_from_signal_month_pct": -2.35,
+    "return_since_gc_pct": -2.35
   },
   "daily": [
     {
@@ -1101,22 +1101,48 @@
       "sma200": 210.46,
       "rsi14": 47.15,
       "rsi5": 47.33
+    },
+    {
+      "date": "2026-12-14",
+      "open": 202.0,
+      "high": 219.0,
+      "low": 198.0,
+      "close": 209.0,
+      "volume": 40900.0,
+      "sma25": 203.68,
+      "sma75": 204.72,
+      "sma200": 210.42,
+      "rsi14": 47.15,
+      "rsi5": 47.33
+    },
+    {
+      "date": "2026-12-15",
+      "open": 217.0,
+      "high": 217.0,
+      "low": 207.0,
+      "close": 208.0,
+      "volume": 7000.0,
+      "sma25": 204.24,
+      "sma75": 204.69,
+      "sma200": 210.36,
+      "rsi14": 47.15,
+      "rsi5": 47.33
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-11",
-    "monthly_rsi14": 36.6,
-    "monthly_rsi_ma5": 38.74,
-    "spread": -2.15,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "price_date": "2026-12-15",
+    "monthly_rsi14": 41.08,
+    "monthly_rsi_ma5": 39.64,
+    "spread": 1.44,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-07",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-12T04:59:28.383122+00:00"
+  "provisional_generated_at": "2026-12-15T09:21:17.591999+00:00"
 }

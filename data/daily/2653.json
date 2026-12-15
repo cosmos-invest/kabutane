@@ -2,12 +2,12 @@
   "code": "2653",
   "ticker": "2653.T",
   "name": "イオン九州",
-  "generated_at": "2026-12-12T04:58:11.220117+00:00",
-  "price_date": "2026-12-11",
+  "generated_at": "2026-12-15T09:20:25.623886+00:00",
+  "price_date": "2026-12-15",
   "record": {
-    "current_price": 2749.0,
-    "change_from_signal_month_pct": -3.07,
-    "return_since_gc_pct": -3.07
+    "current_price": 2775.0,
+    "change_from_signal_month_pct": -2.15,
+    "return_since_gc_pct": -2.15
   },
   "daily": [
     {
@@ -1101,22 +1101,48 @@
       "sma200": 2794.01,
       "rsi14": 51.9,
       "rsi5": 52.89
+    },
+    {
+      "date": "2026-12-14",
+      "open": 2749.0,
+      "high": 2770.0,
+      "low": 2748.0,
+      "close": 2770.0,
+      "volume": 16800.0,
+      "sma25": 2739.0,
+      "sma75": 2752.17,
+      "sma200": 2793.22,
+      "rsi14": 51.9,
+      "rsi5": 52.89
+    },
+    {
+      "date": "2026-12-15",
+      "open": 2765.0,
+      "high": 2778.0,
+      "low": 2765.0,
+      "close": 2775.0,
+      "volume": 8700.0,
+      "sma25": 2739.68,
+      "sma75": 2751.39,
+      "sma200": 2792.39,
+      "rsi14": 51.9,
+      "rsi5": 52.89
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-11",
-    "monthly_rsi14": 50.46,
-    "monthly_rsi_ma5": 50.62,
-    "spread": -0.17,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "price_date": "2026-12-15",
+    "monthly_rsi14": 51.66,
+    "monthly_rsi_ma5": 50.86,
+    "spread": 0.79,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-07",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-12T04:59:28.383122+00:00"
+  "provisional_generated_at": "2026-12-15T09:21:17.591999+00:00"
 }

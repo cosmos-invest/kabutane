@@ -2,12 +2,12 @@
   "code": "3771",
   "ticker": "3771.T",
   "name": "システムリサーチ",
-  "generated_at": "2026-12-12T04:58:11.220117+00:00",
-  "price_date": "2026-12-11",
+  "generated_at": "2026-12-15T09:20:25.623886+00:00",
+  "price_date": "2026-12-15",
   "record": {
-    "current_price": 1895.0,
-    "change_from_signal_month_pct": 3.16,
-    "return_since_gc_pct": 3.16
+    "current_price": 1927.0,
+    "change_from_signal_month_pct": 4.9,
+    "return_since_gc_pct": 4.9
   },
   "daily": [
     {
@@ -1101,22 +1101,48 @@
       "sma200": 1816.41,
       "rsi14": 50.13,
       "rsi5": 54.23
+    },
+    {
+      "date": "2026-12-14",
+      "open": 1909.0,
+      "high": 1929.0,
+      "low": 1902.0,
+      "close": 1916.0,
+      "volume": 18900.0,
+      "sma25": 1859.52,
+      "sma75": 1895.4,
+      "sma200": 1816.89,
+      "rsi14": 50.13,
+      "rsi5": 54.23
+    },
+    {
+      "date": "2026-12-15",
+      "open": 1913.0,
+      "high": 1941.0,
+      "low": 1913.0,
+      "close": 1927.0,
+      "volume": 26400.0,
+      "sma25": 1863.96,
+      "sma75": 1894.71,
+      "sma200": 1817.41,
+      "rsi14": 50.13,
+      "rsi5": 54.23
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-11",
-    "monthly_rsi14": 55.47,
-    "monthly_rsi_ma5": 55.49,
-    "spread": -0.02,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "price_date": "2026-12-15",
+    "monthly_rsi14": 56.6,
+    "monthly_rsi_ma5": 55.72,
+    "spread": 0.89,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-07",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-12T04:59:28.383122+00:00"
+  "provisional_generated_at": "2026-12-15T09:21:17.591999+00:00"
 }

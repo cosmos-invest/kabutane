@@ -2,12 +2,12 @@
   "code": "4243",
   "ticker": "4243.T",
   "name": "ニックス",
-  "generated_at": "2026-12-12T04:58:11.220117+00:00",
-  "price_date": "2026-12-11",
+  "generated_at": "2026-12-15T09:20:25.623886+00:00",
+  "price_date": "2026-12-15",
   "record": {
-    "current_price": 804.0,
-    "change_from_signal_month_pct": -12.42,
-    "return_since_gc_pct": -10.77
+    "current_price": 801.0,
+    "change_from_signal_month_pct": -12.75,
+    "return_since_gc_pct": -11.1
   },
   "daily": [
     {
@@ -1101,15 +1101,41 @@
       "sma200": 918.48,
       "rsi14": 58.11,
       "rsi5": 59.59
+    },
+    {
+      "date": "2026-12-14",
+      "open": 801.0,
+      "high": 801.0,
+      "low": 798.0,
+      "close": 800.0,
+      "volume": 1300.0,
+      "sma25": 816.28,
+      "sma75": 953.15,
+      "sma200": 917.83,
+      "rsi14": 58.11,
+      "rsi5": 59.59
+    },
+    {
+      "date": "2026-12-15",
+      "open": 801.0,
+      "high": 801.0,
+      "low": 801.0,
+      "close": 801.0,
+      "volume": 500.0,
+      "sma25": 810.84,
+      "sma75": 949.53,
+      "sma200": 917.27,
+      "rsi14": 58.11,
+      "rsi5": 59.59
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-11",
-    "monthly_rsi14": 46.02,
-    "monthly_rsi_ma5": 57.88,
-    "spread": -11.86,
+    "price_date": "2026-12-15",
+    "monthly_rsi14": 45.8,
+    "monthly_rsi_ma5": 57.84,
+    "spread": -12.04,
     "active": false,
     "status": "DC",
     "changed_from_confirmed": true,
@@ -1118,5 +1144,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-12T04:59:28.383122+00:00"
+  "provisional_generated_at": "2026-12-15T09:21:17.591999+00:00"
 }

@@ -2,12 +2,12 @@
   "code": "3915",
   "ticker": "3915.T",
   "name": "テラスカイ",
-  "generated_at": "2026-12-12T04:58:11.220117+00:00",
-  "price_date": "2026-12-11",
+  "generated_at": "2026-12-15T09:20:25.623886+00:00",
+  "price_date": "2026-12-15",
   "record": {
-    "current_price": 1988.0,
-    "change_from_signal_month_pct": -4.33,
-    "return_since_gc_pct": -3.64
+    "current_price": 2109.0,
+    "change_from_signal_month_pct": 1.49,
+    "return_since_gc_pct": 2.23
   },
   "daily": [
     {
@@ -1101,15 +1101,41 @@
       "sma200": 2098.9,
       "rsi14": 47.08,
       "rsi5": 49.61
+    },
+    {
+      "date": "2026-12-14",
+      "open": 2022.0,
+      "high": 2057.0,
+      "low": 1995.0,
+      "close": 2016.0,
+      "volume": 44000.0,
+      "sma25": 1983.2,
+      "sma75": 2187.59,
+      "sma200": 2099.43,
+      "rsi14": 47.08,
+      "rsi5": 49.61
+    },
+    {
+      "date": "2026-12-15",
+      "open": 2010.0,
+      "high": 2136.0,
+      "low": 2010.0,
+      "close": 2109.0,
+      "volume": 100700.0,
+      "sma25": 1984.8,
+      "sma75": 2185.29,
+      "sma200": 2100.4,
+      "rsi14": 47.08,
+      "rsi5": 49.61
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-11",
-    "monthly_rsi14": 47.74,
-    "monthly_rsi_ma5": 50.35,
-    "spread": -2.61,
+    "price_date": "2026-12-15",
+    "monthly_rsi14": 49.77,
+    "monthly_rsi_ma5": 50.75,
+    "spread": -0.99,
     "active": false,
     "status": "DC",
     "changed_from_confirmed": true,
@@ -1118,5 +1144,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-12T04:59:28.383122+00:00"
+  "provisional_generated_at": "2026-12-15T09:21:17.591999+00:00"
 }

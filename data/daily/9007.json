@@ -2,12 +2,12 @@
   "code": "9007",
   "ticker": "9007.T",
   "name": "小田急電鉄",
-  "generated_at": "2026-12-12T04:58:11.220117+00:00",
-  "price_date": "2026-12-11",
+  "generated_at": "2026-12-15T09:20:25.623886+00:00",
+  "price_date": "2026-12-15",
   "record": {
-    "current_price": 1773.0,
-    "change_from_signal_month_pct": 0.42,
-    "return_since_gc_pct": 6.36
+    "current_price": 1801.0,
+    "change_from_signal_month_pct": 2.01,
+    "return_since_gc_pct": 8.04
   },
   "daily": [
     {
@@ -1101,15 +1101,41 @@
       "sma200": 1715.32,
       "rsi14": 47.47,
       "rsi5": 53.03
+    },
+    {
+      "date": "2026-12-14",
+      "open": 1771.0,
+      "high": 1799.0,
+      "low": 1767.5,
+      "close": 1795.0,
+      "volume": 1240900.0,
+      "sma25": 1790.98,
+      "sma75": 1772.97,
+      "sma200": 1715.6,
+      "rsi14": 47.47,
+      "rsi5": 53.03
+    },
+    {
+      "date": "2026-12-15",
+      "open": 1791.5,
+      "high": 1808.5,
+      "low": 1781.5,
+      "close": 1801.0,
+      "volume": 1174300.0,
+      "sma25": 1790.6,
+      "sma75": 1773.49,
+      "sma200": 1715.61,
+      "rsi14": 47.47,
+      "rsi5": 53.03
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-11",
-    "monthly_rsi14": 51.19,
-    "monthly_rsi_ma5": 50.38,
-    "spread": 0.82,
+    "price_date": "2026-12-15",
+    "monthly_rsi14": 52.73,
+    "monthly_rsi_ma5": 50.69,
+    "spread": 2.05,
     "active": true,
     "status": "CONTINUE",
     "changed_from_confirmed": false,
@@ -1118,5 +1144,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-12T04:59:28.383122+00:00"
+  "provisional_generated_at": "2026-12-15T09:21:17.591999+00:00"
 }

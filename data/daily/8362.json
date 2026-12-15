@@ -2,12 +2,12 @@
   "code": "8362",
   "ticker": "8362.T",
   "name": "福井銀行",
-  "generated_at": "2026-12-12T04:58:11.220117+00:00",
-  "price_date": "2026-12-11",
+  "generated_at": "2026-12-15T09:20:25.623886+00:00",
+  "price_date": "2026-12-15",
   "record": {
-    "current_price": 4745.0,
-    "change_from_signal_month_pct": -16.46,
-    "return_since_gc_pct": 26.53
+    "current_price": 4715.0,
+    "change_from_signal_month_pct": -16.99,
+    "return_since_gc_pct": 25.73
   },
   "daily": [
     {
@@ -1101,15 +1101,41 @@
       "sma200": 5433.65,
       "rsi14": 81.9,
       "rsi5": 87.82
+    },
+    {
+      "date": "2026-12-14",
+      "open": 4675.0,
+      "high": 4770.0,
+      "low": 4575.0,
+      "close": 4745.0,
+      "volume": 117200.0,
+      "sma25": 5517.6,
+      "sma75": 6713.47,
+      "sma200": 5440.93,
+      "rsi14": 81.9,
+      "rsi5": 87.82
+    },
+    {
+      "date": "2026-12-15",
+      "open": 4735.0,
+      "high": 4750.0,
+      "low": 4650.0,
+      "close": 4715.0,
+      "volume": 94300.0,
+      "sma25": 5465.0,
+      "sma75": 6689.0,
+      "sma200": 5447.8,
+      "rsi14": 81.9,
+      "rsi5": 87.82
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-11",
-    "monthly_rsi14": 55.65,
-    "monthly_rsi_ma5": 75.22,
-    "spread": -19.57,
+    "price_date": "2026-12-15",
+    "monthly_rsi14": 55.43,
+    "monthly_rsi_ma5": 75.18,
+    "spread": -19.74,
     "active": false,
     "status": "DC",
     "changed_from_confirmed": true,
@@ -1118,5 +1144,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-12T04:59:28.383122+00:00"
+  "provisional_generated_at": "2026-12-15T09:21:17.591999+00:00"
 }

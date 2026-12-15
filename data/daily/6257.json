@@ -2,12 +2,12 @@
   "code": "6257",
   "ticker": "6257.T",
   "name": "藤商事",
-  "generated_at": "2026-12-12T04:58:11.220117+00:00",
-  "price_date": "2026-12-11",
+  "generated_at": "2026-12-15T09:20:25.623886+00:00",
+  "price_date": "2026-12-15",
   "record": {
-    "current_price": 991.0,
-    "change_from_signal_month_pct": -4.07,
-    "return_since_gc_pct": -0.4
+    "current_price": 1000.0,
+    "change_from_signal_month_pct": -3.19,
+    "return_since_gc_pct": 0.5
   },
   "daily": [
     {
@@ -1101,22 +1101,48 @@
       "sma200": 1004.25,
       "rsi14": 39.66,
       "rsi5": 43.83
+    },
+    {
+      "date": "2026-12-14",
+      "open": 993.0,
+      "high": 1007.0,
+      "low": 993.0,
+      "close": 1007.0,
+      "volume": 35100.0,
+      "sma25": 990.08,
+      "sma75": 1000.08,
+      "sma200": 1004.04,
+      "rsi14": 39.66,
+      "rsi5": 43.83
+    },
+    {
+      "date": "2026-12-15",
+      "open": 1002.0,
+      "high": 1007.0,
+      "low": 1000.0,
+      "close": 1000.0,
+      "volume": 28100.0,
+      "sma25": 990.48,
+      "sma75": 999.96,
+      "sma200": 1003.82,
+      "rsi14": 39.66,
+      "rsi5": 43.83
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-11",
-    "monthly_rsi14": 37.34,
-    "monthly_rsi_ma5": 37.66,
-    "spread": -0.32,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "price_date": "2026-12-15",
+    "monthly_rsi14": 38.54,
+    "monthly_rsi_ma5": 37.9,
+    "spread": 0.64,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-07",
     "confirmed_status": "CONTINUE",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-12T04:59:28.383122+00:00"
+  "provisional_generated_at": "2026-12-15T09:21:17.591999+00:00"
 }

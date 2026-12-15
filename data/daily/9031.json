@@ -2,12 +2,12 @@
   "code": "9031",
   "ticker": "9031.T",
   "name": "西日本鉄道",
-  "generated_at": "2026-12-12T04:58:11.220117+00:00",
-  "price_date": "2026-12-11",
+  "generated_at": "2026-12-15T09:20:25.623886+00:00",
+  "price_date": "2026-12-15",
   "record": {
-    "current_price": 3065.0,
-    "change_from_signal_month_pct": -1.83,
-    "return_since_gc_pct": -1.83
+    "current_price": 3127.0,
+    "change_from_signal_month_pct": 0.16,
+    "return_since_gc_pct": 0.16
   },
   "daily": [
     {
@@ -1101,15 +1101,41 @@
       "sma200": 2990.28,
       "rsi14": 61.08,
       "rsi5": 64.52
+    },
+    {
+      "date": "2026-12-14",
+      "open": 3071.0,
+      "high": 3135.0,
+      "low": 3067.0,
+      "close": 3131.0,
+      "volume": 170800.0,
+      "sma25": 3033.26,
+      "sma75": 2989.89,
+      "sma200": 2990.12,
+      "rsi14": 61.08,
+      "rsi5": 64.52
+    },
+    {
+      "date": "2026-12-15",
+      "open": 3135.0,
+      "high": 3147.0,
+      "low": 3101.0,
+      "close": 3127.0,
+      "volume": 113900.0,
+      "sma25": 3037.86,
+      "sma75": 2990.17,
+      "sma200": 2989.8,
+      "rsi14": 61.08,
+      "rsi5": 64.52
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-11",
-    "monthly_rsi14": 60.02,
-    "monthly_rsi_ma5": 58.16,
-    "spread": 1.86,
+    "price_date": "2026-12-15",
+    "monthly_rsi14": 61.49,
+    "monthly_rsi_ma5": 58.46,
+    "spread": 3.03,
     "active": true,
     "status": "CONTINUE",
     "changed_from_confirmed": false,
@@ -1118,5 +1144,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-12T04:59:28.383122+00:00"
+  "provisional_generated_at": "2026-12-15T09:21:17.591999+00:00"
 }

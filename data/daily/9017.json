@@ -2,12 +2,12 @@
   "code": "9017",
   "ticker": "9017.T",
   "name": "新潟交通",
-  "generated_at": "2026-12-12T04:58:11.220117+00:00",
-  "price_date": "2026-12-11",
+  "generated_at": "2026-12-15T09:20:25.623886+00:00",
+  "price_date": "2026-12-15",
   "record": {
-    "current_price": 1950.0,
-    "change_from_signal_month_pct": -2.74,
-    "return_since_gc_pct": -2.74
+    "current_price": 1945.0,
+    "change_from_signal_month_pct": -2.99,
+    "return_since_gc_pct": -2.99
   },
   "daily": [
     {
@@ -1101,15 +1101,41 @@
       "sma200": 1995.84,
       "rsi14": 38.57,
       "rsi5": 41.66
+    },
+    {
+      "date": "2026-12-14",
+      "open": 1945.0,
+      "high": 1945.0,
+      "low": 1940.0,
+      "close": 1941.0,
+      "volume": 1000.0,
+      "sma25": 1947.36,
+      "sma75": 1969.75,
+      "sma200": 1994.98,
+      "rsi14": 38.57,
+      "rsi5": 41.66
+    },
+    {
+      "date": "2026-12-15",
+      "open": 1947.0,
+      "high": 1950.0,
+      "low": 1940.0,
+      "close": 1945.0,
+      "volume": 1200.0,
+      "sma25": 1947.2,
+      "sma75": 1969.08,
+      "sma200": 1994.15,
+      "rsi14": 38.57,
+      "rsi5": 41.66
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-11",
-    "monthly_rsi14": 36.31,
-    "monthly_rsi_ma5": 38.49,
-    "spread": -2.18,
+    "price_date": "2026-12-15",
+    "monthly_rsi14": 35.63,
+    "monthly_rsi_ma5": 38.35,
+    "spread": -2.72,
     "active": false,
     "status": "DC",
     "changed_from_confirmed": true,
@@ -1118,5 +1144,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-12T04:59:28.383122+00:00"
+  "provisional_generated_at": "2026-12-15T09:21:17.591999+00:00"
 }

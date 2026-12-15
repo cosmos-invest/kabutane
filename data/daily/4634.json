@@ -2,12 +2,12 @@
   "code": "4634",
   "ticker": "4634.T",
   "name": "ａｒｔｉｅｎｃｅ",
-  "generated_at": "2026-12-12T04:58:11.220117+00:00",
-  "price_date": "2026-12-11",
+  "generated_at": "2026-12-15T09:20:25.623886+00:00",
+  "price_date": "2026-12-15",
   "record": {
-    "current_price": 5040.0,
-    "change_from_signal_month_pct": 13.0,
-    "return_since_gc_pct": 16.8
+    "current_price": 5230.0,
+    "change_from_signal_month_pct": 17.26,
+    "return_since_gc_pct": 21.21
   },
   "daily": [
     {
@@ -1101,22 +1101,48 @@
       "sma200": 4505.18,
       "rsi14": 64.88,
       "rsi5": 69.06
+    },
+    {
+      "date": "2026-12-14",
+      "open": 5140.0,
+      "high": 5180.0,
+      "low": 5100.0,
+      "close": 5180.0,
+      "volume": 92400.0,
+      "sma25": 4962.6,
+      "sma75": 5021.07,
+      "sma200": 4510.3,
+      "rsi14": 64.88,
+      "rsi5": 69.06
+    },
+    {
+      "date": "2026-12-15",
+      "open": 5150.0,
+      "high": 5250.0,
+      "low": 5150.0,
+      "close": 5230.0,
+      "volume": 204300.0,
+      "sma25": 4983.4,
+      "sma75": 5024.0,
+      "sma200": 4515.3,
+      "rsi14": 64.88,
+      "rsi5": 69.06
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-11",
-    "monthly_rsi14": 72.01,
-    "monthly_rsi_ma5": 73.8,
-    "spread": -1.79,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "price_date": "2026-12-15",
+    "monthly_rsi14": 74.64,
+    "monthly_rsi_ma5": 74.33,
+    "spread": 0.31,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-07",
     "confirmed_status": "CONTINUE",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-12T04:59:28.383122+00:00"
+  "provisional_generated_at": "2026-12-15T09:21:17.591999+00:00"
 }

@@ -2,12 +2,12 @@
   "code": "2813",
   "ticker": "2813.T",
   "name": "和弘食品",
-  "generated_at": "2026-12-12T04:58:11.220117+00:00",
-  "price_date": "2026-12-11",
+  "generated_at": "2026-12-15T09:20:25.623886+00:00",
+  "price_date": "2026-12-15",
   "record": {
-    "current_price": 3965.0,
-    "change_from_signal_month_pct": -0.13,
-    "return_since_gc_pct": 24.49
+    "current_price": 4000.0,
+    "change_from_signal_month_pct": 0.76,
+    "return_since_gc_pct": 25.59
   },
   "daily": [
     {
@@ -1101,22 +1101,48 @@
       "sma200": 3934.18,
       "rsi14": 52.37,
       "rsi5": 52.67
+    },
+    {
+      "date": "2026-12-14",
+      "open": 3960.0,
+      "high": 4005.0,
+      "low": 3960.0,
+      "close": 4000.0,
+      "volume": 600.0,
+      "sma25": 4040.0,
+      "sma75": 3961.2,
+      "sma200": 3937.28,
+      "rsi14": 52.37,
+      "rsi5": 52.67
+    },
+    {
+      "date": "2026-12-15",
+      "open": 3970.0,
+      "high": 4000.0,
+      "low": 3970.0,
+      "close": 4000.0,
+      "volume": 500.0,
+      "sma25": 4043.0,
+      "sma75": 3961.87,
+      "sma200": 3940.22,
+      "rsi14": 52.37,
+      "rsi5": 52.67
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-11",
-    "monthly_rsi14": 52.94,
-    "monthly_rsi_ma5": 53.12,
-    "spread": -0.18,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "price_date": "2026-12-15",
+    "monthly_rsi14": 53.55,
+    "monthly_rsi_ma5": 53.24,
+    "spread": 0.31,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-07",
     "confirmed_status": "CONTINUE",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-12T04:59:28.383122+00:00"
+  "provisional_generated_at": "2026-12-15T09:21:17.591999+00:00"
 }

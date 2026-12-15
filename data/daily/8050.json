@@ -2,12 +2,12 @@
   "code": "8050",
   "ticker": "8050.T",
   "name": "セイコーグループ",
-  "generated_at": "2026-12-12T04:58:11.220117+00:00",
-  "price_date": "2026-12-11",
+  "generated_at": "2026-12-15T09:20:25.623886+00:00",
+  "price_date": "2026-12-15",
   "record": {
-    "current_price": 8096.0,
-    "change_from_signal_month_pct": 1.96,
-    "return_since_gc_pct": 14.51
+    "current_price": 8083.0,
+    "change_from_signal_month_pct": 1.8,
+    "return_since_gc_pct": 14.33
   },
   "daily": [
     {
@@ -1101,15 +1101,41 @@
       "sma200": 8069.06,
       "rsi14": 76.94,
       "rsi5": 79.83
+    },
+    {
+      "date": "2026-12-14",
+      "open": 8314.0,
+      "high": 8499.0,
+      "low": 8288.0,
+      "close": 8353.0,
+      "volume": 403300.0,
+      "sma25": 8517.36,
+      "sma75": 9713.88,
+      "sma200": 8084.15,
+      "rsi14": 76.94,
+      "rsi5": 79.83
+    },
+    {
+      "date": "2026-12-15",
+      "open": 8203.0,
+      "high": 8290.0,
+      "low": 8083.0,
+      "close": 8083.0,
+      "volume": 531700.0,
+      "sma25": 8472.6,
+      "sma75": 9681.65,
+      "sma200": 8097.69,
+      "rsi14": 76.94,
+      "rsi5": 79.83
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-11",
-    "monthly_rsi14": 60.22,
-    "monthly_rsi_ma5": 71.77,
-    "spread": -11.55,
+    "price_date": "2026-12-15",
+    "monthly_rsi14": 60.16,
+    "monthly_rsi_ma5": 71.76,
+    "spread": -11.6,
     "active": false,
     "status": "DC",
     "changed_from_confirmed": true,
@@ -1118,5 +1144,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-12T04:59:28.383122+00:00"
+  "provisional_generated_at": "2026-12-15T09:21:17.591999+00:00"
 }

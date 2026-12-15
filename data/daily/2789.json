@@ -2,12 +2,12 @@
   "code": "2789",
   "ticker": "2789.T",
   "name": "カルラ",
-  "generated_at": "2026-12-12T04:58:11.220117+00:00",
-  "price_date": "2026-12-11",
+  "generated_at": "2026-12-15T09:20:25.623886+00:00",
+  "price_date": "2026-12-15",
   "record": {
-    "current_price": 482.0,
-    "change_from_signal_month_pct": 1.9,
-    "return_since_gc_pct": 4.1
+    "current_price": 475.0,
+    "change_from_signal_month_pct": 0.42,
+    "return_since_gc_pct": 2.59
   },
   "daily": [
     {
@@ -1101,15 +1101,41 @@
       "sma200": 471.04,
       "rsi14": 50.27,
       "rsi5": 54.23
+    },
+    {
+      "date": "2026-12-14",
+      "open": 481.0,
+      "high": 485.0,
+      "low": 479.0,
+      "close": 482.0,
+      "volume": 10700.0,
+      "sma25": 485.16,
+      "sma75": 481.69,
+      "sma200": 471.0,
+      "rsi14": 50.27,
+      "rsi5": 54.23
+    },
+    {
+      "date": "2026-12-15",
+      "open": 481.0,
+      "high": 481.0,
+      "low": 474.0,
+      "close": 475.0,
+      "volume": 8400.0,
+      "sma25": 484.68,
+      "sma75": 481.63,
+      "sma200": 470.92,
+      "rsi14": 50.27,
+      "rsi5": 54.23
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-11",
-    "monthly_rsi14": 55.31,
-    "monthly_rsi_ma5": 57.29,
-    "spread": -1.98,
+    "price_date": "2026-12-15",
+    "monthly_rsi14": 52.58,
+    "monthly_rsi_ma5": 56.74,
+    "spread": -4.16,
     "active": false,
     "status": "DC",
     "changed_from_confirmed": true,
@@ -1118,5 +1144,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-12T04:59:28.383122+00:00"
+  "provisional_generated_at": "2026-12-15T09:21:17.591999+00:00"
 }

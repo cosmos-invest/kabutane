@@ -2,12 +2,12 @@
   "code": "5947",
   "ticker": "5947.T",
   "name": "リンナイ",
-  "generated_at": "2026-12-12T04:58:11.220117+00:00",
-  "price_date": "2026-12-11",
+  "generated_at": "2026-12-15T09:20:25.623886+00:00",
+  "price_date": "2026-12-15",
   "record": {
-    "current_price": 3544.0,
-    "change_from_signal_month_pct": -1.01,
-    "return_since_gc_pct": -1.01
+    "current_price": 3564.0,
+    "change_from_signal_month_pct": -0.45,
+    "return_since_gc_pct": -0.45
   },
   "daily": [
     {
@@ -1101,22 +1101,48 @@
       "sma200": 3585.6,
       "rsi14": 49.34,
       "rsi5": 50.22
+    },
+    {
+      "date": "2026-12-14",
+      "open": 3546.0,
+      "high": 3591.0,
+      "low": 3546.0,
+      "close": 3577.0,
+      "volume": 310800.0,
+      "sma25": 3583.04,
+      "sma75": 3510.57,
+      "sma200": 3583.42,
+      "rsi14": 49.34,
+      "rsi5": 50.22
+    },
+    {
+      "date": "2026-12-15",
+      "open": 3577.0,
+      "high": 3595.0,
+      "low": 3543.0,
+      "close": 3564.0,
+      "volume": 547000.0,
+      "sma25": 3584.0,
+      "sma75": 3510.64,
+      "sma200": 3580.93,
+      "rsi14": 49.34,
+      "rsi5": 50.22
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-11",
-    "monthly_rsi14": 51.46,
-    "monthly_rsi_ma5": 51.6,
-    "spread": -0.15,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "price_date": "2026-12-15",
+    "monthly_rsi14": 51.99,
+    "monthly_rsi_ma5": 51.71,
+    "spread": 0.28,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-07",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-12T04:59:28.383122+00:00"
+  "provisional_generated_at": "2026-12-15T09:21:17.591999+00:00"
 }

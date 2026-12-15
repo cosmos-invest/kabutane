@@ -2,12 +2,12 @@
   "code": "6322",
   "ticker": "6322.T",
   "name": "タクミナ",
-  "generated_at": "2026-12-12T04:58:11.220117+00:00",
-  "price_date": "2026-12-11",
+  "generated_at": "2026-12-15T09:20:25.623886+00:00",
+  "price_date": "2026-12-15",
   "record": {
-    "current_price": 1640.0,
-    "change_from_signal_month_pct": 2.37,
-    "return_since_gc_pct": 3.14
+    "current_price": 1659.0,
+    "change_from_signal_month_pct": 3.56,
+    "return_since_gc_pct": 4.34
   },
   "daily": [
     {
@@ -1101,15 +1101,41 @@
       "sma200": 1594.72,
       "rsi14": 46.23,
       "rsi5": 47.86
+    },
+    {
+      "date": "2026-12-14",
+      "open": 1645.0,
+      "high": 1650.0,
+      "low": 1636.0,
+      "close": 1650.0,
+      "volume": 700.0,
+      "sma25": 1626.4,
+      "sma75": 1604.76,
+      "sma200": 1595.09,
+      "rsi14": 46.23,
+      "rsi5": 47.86
+    },
+    {
+      "date": "2026-12-15",
+      "open": 1650.0,
+      "high": 1665.0,
+      "low": 1640.0,
+      "close": 1659.0,
+      "volume": 3500.0,
+      "sma25": 1628.76,
+      "sma75": 1605.79,
+      "sma200": 1595.45,
+      "rsi14": 46.23,
+      "rsi5": 47.86
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-11",
-    "monthly_rsi14": 52.04,
-    "monthly_rsi_ma5": 51.39,
-    "spread": 0.65,
+    "price_date": "2026-12-15",
+    "monthly_rsi14": 53.79,
+    "monthly_rsi_ma5": 51.74,
+    "spread": 2.05,
     "active": true,
     "status": "CONTINUE",
     "changed_from_confirmed": false,
@@ -1118,5 +1144,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-12T04:59:28.383122+00:00"
+  "provisional_generated_at": "2026-12-15T09:21:17.591999+00:00"
 }

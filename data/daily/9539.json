@@ -2,12 +2,12 @@
   "code": "9539",
   "ticker": "9539.T",
   "name": "京葉瓦斯",
-  "generated_at": "2026-12-12T04:58:11.220117+00:00",
-  "price_date": "2026-12-11",
+  "generated_at": "2026-12-15T09:20:25.623886+00:00",
+  "price_date": "2026-12-15",
   "record": {
-    "current_price": 1277.0,
-    "change_from_signal_month_pct": -12.41,
-    "return_since_gc_pct": -6.1
+    "current_price": 1239.0,
+    "change_from_signal_month_pct": -15.02,
+    "return_since_gc_pct": -8.9
   },
   "daily": [
     {
@@ -1101,15 +1101,41 @@
       "sma200": 1346.92,
       "rsi14": 66.99,
       "rsi5": 67.73
+    },
+    {
+      "date": "2026-12-14",
+      "open": 1250.0,
+      "high": 1251.0,
+      "low": 1211.0,
+      "close": 1239.0,
+      "volume": 10900.0,
+      "sma25": 1244.56,
+      "sma75": 1292.01,
+      "sma200": 1346.78,
+      "rsi14": 66.99,
+      "rsi5": 67.73
+    },
+    {
+      "date": "2026-12-15",
+      "open": 1230.0,
+      "high": 1239.0,
+      "low": 1230.0,
+      "close": 1239.0,
+      "volume": 700.0,
+      "sma25": 1245.72,
+      "sma75": 1290.07,
+      "sma200": 1346.6,
+      "rsi14": 66.99,
+      "rsi5": 67.73
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-11",
-    "monthly_rsi14": 55.17,
-    "monthly_rsi_ma5": 56.69,
-    "spread": -1.52,
+    "price_date": "2026-12-15",
+    "monthly_rsi14": 52.75,
+    "monthly_rsi_ma5": 56.21,
+    "spread": -3.46,
     "active": false,
     "status": "DC",
     "changed_from_confirmed": true,
@@ -1118,5 +1144,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-12T04:59:28.383122+00:00"
+  "provisional_generated_at": "2026-12-15T09:21:17.591999+00:00"
 }

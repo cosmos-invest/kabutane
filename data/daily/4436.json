@@ -2,12 +2,12 @@
   "code": "4436",
   "ticker": "4436.T",
   "name": "ミンカブ・ジ・インフォノイド",
-  "generated_at": "2026-12-12T04:58:11.220117+00:00",
-  "price_date": "2026-12-11",
+  "generated_at": "2026-12-15T09:20:25.623886+00:00",
+  "price_date": "2026-12-15",
   "record": {
-    "current_price": 508.0,
-    "change_from_signal_month_pct": 11.89,
-    "return_since_gc_pct": 6.05
+    "current_price": 522.0,
+    "change_from_signal_month_pct": 14.98,
+    "return_since_gc_pct": 8.98
   },
   "daily": [
     {
@@ -1101,22 +1101,48 @@
       "sma200": 472.24,
       "rsi14": 32.15,
       "rsi5": 34.65
+    },
+    {
+      "date": "2026-12-14",
+      "open": 513.0,
+      "high": 523.0,
+      "low": 512.0,
+      "close": 520.0,
+      "volume": 28400.0,
+      "sma25": 529.52,
+      "sma75": 527.45,
+      "sma200": 472.49,
+      "rsi14": 32.15,
+      "rsi5": 34.65
+    },
+    {
+      "date": "2026-12-15",
+      "open": 524.0,
+      "high": 532.0,
+      "low": 517.0,
+      "close": 522.0,
+      "volume": 56300.0,
+      "sma25": 530.24,
+      "sma75": 528.84,
+      "sma200": 472.67,
+      "rsi14": 32.15,
+      "rsi5": 34.65
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-11",
-    "monthly_rsi14": 41.49,
-    "monthly_rsi_ma5": 41.51,
-    "spread": -0.02,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "price_date": "2026-12-15",
+    "monthly_rsi14": 42.09,
+    "monthly_rsi_ma5": 41.63,
+    "spread": 0.46,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-07",
     "confirmed_status": "CONTINUE",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-12T04:59:28.383122+00:00"
+  "provisional_generated_at": "2026-12-15T09:21:17.591999+00:00"
 }

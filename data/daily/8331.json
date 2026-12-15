@@ -2,12 +2,12 @@
   "code": "8331",
   "ticker": "8331.T",
   "name": "千葉銀行",
-  "generated_at": "2026-12-12T04:58:11.220117+00:00",
-  "price_date": "2026-12-11",
+  "generated_at": "2026-12-15T09:20:25.623886+00:00",
+  "price_date": "2026-12-15",
   "record": {
-    "current_price": 2256.5,
-    "change_from_signal_month_pct": -14.1,
-    "return_since_gc_pct": -8.53
+    "current_price": 2250.0,
+    "change_from_signal_month_pct": -14.35,
+    "return_since_gc_pct": -8.8
   },
   "daily": [
     {
@@ -1101,15 +1101,41 @@
       "sma200": 2459.87,
       "rsi14": 72.1,
       "rsi5": 76.96
+    },
+    {
+      "date": "2026-12-14",
+      "open": 2256.0,
+      "high": 2299.0,
+      "low": 2238.0,
+      "close": 2291.0,
+      "volume": 2125500.0,
+      "sma25": 2437.36,
+      "sma75": 2603.25,
+      "sma200": 2460.01,
+      "rsi14": 72.1,
+      "rsi5": 76.96
+    },
+    {
+      "date": "2026-12-15",
+      "open": 2287.5,
+      "high": 2291.5,
+      "low": 2232.5,
+      "close": 2250.0,
+      "volume": 2658900.0,
+      "sma25": 2427.42,
+      "sma75": 2596.85,
+      "sma200": 2459.65,
+      "rsi14": 72.1,
+      "rsi5": 76.96
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-11",
-    "monthly_rsi14": 57.67,
-    "monthly_rsi_ma5": 69.28,
-    "spread": -11.61,
+    "price_date": "2026-12-15",
+    "monthly_rsi14": 57.48,
+    "monthly_rsi_ma5": 69.24,
+    "spread": -11.76,
     "active": false,
     "status": "DC",
     "changed_from_confirmed": true,
@@ -1118,5 +1144,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-12T04:59:28.383122+00:00"
+  "provisional_generated_at": "2026-12-15T09:21:17.591999+00:00"
 }

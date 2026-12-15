@@ -2,12 +2,12 @@
   "code": "2501",
   "ticker": "2501.T",
   "name": "サッポロビール",
-  "generated_at": "2026-12-12T04:58:11.220117+00:00",
-  "price_date": "2026-12-11",
+  "generated_at": "2026-12-15T09:20:25.623886+00:00",
+  "price_date": "2026-12-15",
   "record": {
-    "current_price": 2150.0,
-    "change_from_signal_month_pct": 6.89,
-    "return_since_gc_pct": 5.91
+    "current_price": 2156.0,
+    "change_from_signal_month_pct": 7.18,
+    "return_since_gc_pct": 6.21
   },
   "daily": [
     {
@@ -1101,15 +1101,41 @@
       "sma200": 1878.78,
       "rsi14": 63.06,
       "rsi5": 66.64
+    },
+    {
+      "date": "2026-12-14",
+      "open": 2143.0,
+      "high": 2192.0,
+      "low": 2140.0,
+      "close": 2171.0,
+      "volume": 597700.0,
+      "sma25": 2206.9,
+      "sma75": 2011.23,
+      "sma200": 1880.96,
+      "rsi14": 63.06,
+      "rsi5": 66.64
+    },
+    {
+      "date": "2026-12-15",
+      "open": 2183.0,
+      "high": 2188.5,
+      "low": 2129.5,
+      "close": 2156.0,
+      "volume": 621800.0,
+      "sma25": 2203.56,
+      "sma75": 2014.42,
+      "sma200": 1883.04,
+      "rsi14": 63.06,
+      "rsi5": 66.64
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-11",
-    "monthly_rsi14": 66.51,
-    "monthly_rsi_ma5": 63.34,
-    "spread": 3.17,
+    "price_date": "2026-12-15",
+    "monthly_rsi14": 66.77,
+    "monthly_rsi_ma5": 63.4,
+    "spread": 3.37,
     "active": true,
     "status": "CONTINUE",
     "changed_from_confirmed": false,
@@ -1118,5 +1144,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-12T04:59:28.383122+00:00"
+  "provisional_generated_at": "2026-12-15T09:21:17.591999+00:00"
 }
