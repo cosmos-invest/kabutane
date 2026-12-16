@@ -1,4 +1,4 @@
-const CACHE_VERSION = "kabutane-pwa-v34";
+const CACHE_VERSION = "kabutane-pwa-v35";
 const STATIC_CACHE = `${CACHE_VERSION}-static`;
 
 // These files are required for the detail page to boot. If even one cannot be
@@ -83,6 +83,7 @@ const OPTIONAL_ASSETS = [
   "./assets/market-insights.css",
   "./assets/shikiho-room.css",
   "./assets/shikiho-room.js",
+  "./assets/edition.js",
   "./assets/today-kabutane.css",
   "./assets/today-kabutane.js",
   "./assets/all-stocks.css?v=2",

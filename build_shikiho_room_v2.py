@@ -27,12 +27,14 @@ def split_adjusted_history(frame: pd.DataFrame) -> pd.DataFrame:
     return result.dropna(subset=["close"])
 
 
-# build_payload resolves this function from the original module at runtime.
-room.split_adjusted_history = split_adjusted_history
-
-
 def main() -> None:
-    room.main()
+    # Use Yahoo's already adjusted prices only for the v2 build.
+    original = room.split_adjusted_history
+    try:
+        room.split_adjusted_history = split_adjusted_history
+        room.main()
+    finally:
+        room.split_adjusted_history = original
 
 
 if __name__ == "__main__":

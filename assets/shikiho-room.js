@@ -70,7 +70,7 @@
       summaryCard("Aランク 5社", summaries.A || {}, "注目した5社"),
       summaryCard("Bランク 10社", summaries.B || {}, "定点観測する10社"),
     ].join("");
-    $("#shikihoBasketChart").innerHTML = sparkline(payload.basket_paths?.ALL || [], 620, 145);
+    editionUI.chart($("#shikihoBasketChart"), payload.basket_paths?.ALL);
     $("#shikihoBasketCaption").innerHTML = `6月18日を0％として、20社を同じ比率で持った仮想バスケットです。TOPIX代替は <strong class="${performanceClass(benchmark.return_pct)}">${pct(benchmark.return_pct)}</strong>。`;
     renderGuides();
   }
@@ -87,7 +87,7 @@
   }
 
   function stockSort(rows) {
-    const direction = state.sort === "drawdown" ? 1 : -1;
+    const direction = -1; // Drawdowns are negative. Closest to zero first.
     return [...rows].sort((a, b) => {
       if (state.sort === "rank") {
         const tierOrder = { S: 0, A: 1, B: 2 };
@@ -139,16 +139,17 @@
     const query = state.query.trim().toLowerCase();
     let rows = state.payload.records || [];
     if (state.tier !== "ALL") rows = rows.filter((row) => row.tier === state.tier);
-    if (query) rows = rows.filter((row) => [row.code, row.name, row.display_name, row.market, row.sector, row.thesis].some((value) => String(value || "").toLowerCase().includes(query)));
+    if (query) rows = rows.filter((row) => [row.code, row.name, row.display_name, row.market, row.sector, row.thesis].some((value) => editionUI.normalize(value).includes(query)));
     rows = stockSort(rows);
     $("#shikihoStockCount").textContent = `${rows.length}社`;
     $("#shikihoStockGrid").innerHTML = rows.length ? rows.map(stockCard).join("") : '<p class="shikiho-empty">条件に合う会社がありません。</p>';
   }
 
   function bindRoomControls() {
+    $$("[data-shikiho-tier]").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.shikihoTier === state.tier)));
     $$("[data-shikiho-tier]").forEach((button) => button.addEventListener("click", () => {
       state.tier = button.dataset.shikihoTier;
-      $$("[data-shikiho-tier]").forEach((item) => item.classList.toggle("active", item === button));
+      $$("[data-shikiho-tier]").forEach((item) => { item.classList.toggle("active", item === button); item.setAttribute("aria-pressed", String(item === button)); });
       renderStocks();
     }));
     $("#shikihoSort").addEventListener("change", (event) => {
@@ -156,7 +157,7 @@
       renderStocks();
     });
     $("#shikihoSearch").addEventListener("input", (event) => {
-      state.query = event.target.value;
+      state.query = editionUI.normalize(event.target.value);
       renderStocks();
     });
   }
