@@ -44,18 +44,20 @@ class PublicStockUniverseTests(unittest.TestCase):
         self.assertIn('provisional_signal: daily.provisional_signal || null', js)
         self.assertIn('core-detail-fallback.js?v=3', detail)
         self.assertIn('暫定GC / 暫定DC', detail)
-        self.assertIn('全銘柄から発見・抽出する一覧機能はプレミアム側', detail)
+        self.assertIn('全銘柄から発見・抽出する一覧機能は無料の観察レーダー側', detail)
 
     def test_premium_page_keeps_provisional_gc(self):
         html = self.text("premium-supply-beta.html")
         js = self.text("assets/premium-supply-beta.js")
         self.assertIn("暫定GC", html)
         self.assertIn('GC: "暫定GC"', js)
+        self.assertNotIn('id="roomGate"', html)
+        self.assertIn("premium-supply-beta.html", self.text("research.html"))
 
     def test_repository_product_rule_is_durable(self):
         rules = self.text("AGENTS.md")
-        self.assertIn('暫定GCの「発見」はプレミアム専用', rules)
-        self.assertIn("個別銘柄ページは例外", rules)
+        self.assertIn('全機能無料公開', rules)
+        self.assertIn("無料の観察室", rules)
         self.assertIn("コスモス🌸 / ルーモ✨ / エール💜", rules)
         self.assertIn("玄人向け設定", rules)
         self.assertIn("learn.html", rules)

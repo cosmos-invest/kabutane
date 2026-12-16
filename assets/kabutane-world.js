@@ -3,7 +3,6 @@
 
   if (typeof window === "undefined" || document.querySelector(".kabutane-world-launcher")) return;
 
-  const QA_URL = "https://note.com/qa/cosmos_invest";
   const PAGE = document.body?.dataset?.page || (document.getElementById("priceChart") ? "detail" : "index");
   const STORAGE_KEY = "kabutane_world_visits_v1";
 
@@ -184,7 +183,7 @@
     const node = document.createElement("section");
     node.className = "world-inline-greeting";
     node.innerHTML = `<div class="world-inline-faces" aria-hidden="true"><i class="cosmos"></i><i class="lumo"></i><i class="aile"></i></div><div><strong>${visitCount > 1 ? "おかえり！3人が待ってたよ。" : "3人と一緒に進めるよ。"}</strong><p>${config.welcome}</p><button type="button">3人に話しかける →</button></div>`;
-    const anchor = PAGE === "index" ? main.querySelector(".kabutane-hero") : main.firstElementChild;
+    const anchor = PAGE === "index" ? main.querySelector(".kt-home, .kabutane-hero") : main.firstElementChild;
     anchor?.insertAdjacentElement("afterend", node);
     node.querySelector("button").addEventListener("click", () => window.KabutaneWorld?.open());
   }

@@ -76,7 +76,7 @@ jobs:
                   raise SystemExit(f"Monthly strategy marker missing: {marker}")
           if "monthly-strategy.html" not in redirect or "monthly-strategy.html" not in nested:
               raise SystemExit("Old monthly report routes do not redirect to the v16 strategy page")
-          for marker in ("3人に話す", "note.com/qa/cosmos_invest", "monthly-report", "localStorage"):
+          for marker in ("3人に話す", "monthly-report", "localStorage"):
               if marker not in world:
                   raise SystemExit(f"World conversation marker missing: {marker}")
           for marker in ("ensureKabutaneWorld", "assets/kabutane-world.js", "assets/kabutane-world.css"):

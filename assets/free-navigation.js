@@ -5,7 +5,6 @@
     const nested=/\/(ranking|monthly-report)\/(index\.html)?$/.test(location.pathname);
     const base=nested?"../":"";
     const name=location.pathname.split("/").filter(Boolean).at(-1)||"";
-    const hash=location.hash;
     const groups={
       home:["index.html","today.html"],find:["all-stocks.html","extended-universe.html","detail.html"],watch:["watchlist.html","large-holdings.html"],
       practice:["practice.html","replay.html","replay-select.html","history.html","howto.html","learn.html","signal-method.html"],
@@ -17,6 +16,7 @@
       ["home","index.html","🏡","ホーム"],["find","index.html#search-start","🔎","探す"],["watch","watchlist.html","☆","気になる株"],["practice","practice.html","🌱","練習"],["research","research.html","📚","研究"]
     ].map(([k,path,icon,label])=>'<a data-kt-tab="'+k+'" href="'+base+path+'"><span aria-hidden="true">'+icon+'</span><span>'+label+'</span></a>').join("")+'</div></div>';
     document.body.prepend(nav);document.body.classList.add("kt-has-nav");
+    if(!document.querySelector('meta[name="robots"]')){const m=document.createElement("meta");m.name="robots";m.content="noindex";document.head.appendChild(m)}
     function mark(){nav.querySelectorAll("[data-kt-tab]").forEach(a=>{if(a.dataset.ktTab===active())a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")})}
     mark();window.addEventListener("hashchange",mark);
   }
