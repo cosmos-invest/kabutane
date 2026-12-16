@@ -82,7 +82,7 @@ def clamp(value: float, minimum: float, maximum: float) -> float:
     return max(minimum, min(maximum, value))
 
 
-def score_history(history: list[dict[str, Any]]) -> dict[str, Any] | None:
+def recent_weeks(history: list[dict[str, Any]]) -> list[dict[str, Any]]:
     # Keep the weekly scoring horizon with daily input.
     weekly = {}
     for row in sorted(history, key=lambda r: str(r.get("date") or "")):
@@ -95,9 +95,17 @@ def score_history(history: list[dict[str, Any]]) -> dict[str, Any] | None:
     rows = list(weekly.values())[-5:]
     # Keep only the contiguous recent run; never compare July with December.
     for i in range(len(rows)-1, 0, -1):
-        if (date.fromisoformat(rows[i]["date"]) - date.fromisoformat(rows[i-1]["date"])).days > 10:
+        day = date.fromisoformat(rows[i]["date"])
+        previous = date.fromisoformat(rows[i-1]["date"])
+        gap = (day - previous).days
+        if gap > 10 or gap + previous.weekday() - day.weekday() != 7:
             rows = rows[i:]
             break
+    return rows
+
+
+def score_history(history: list[dict[str, Any]]) -> dict[str, Any] | None:
+    rows = recent_weeks(history)
     if len(rows) >= 2 and rows[-1].get("frequency") == "daily":
         a, b = finite(rows[-1].get("buy_balance")), finite(rows[-2].get("buy_balance"))
         rows[-1] = dict(rows[-1], buy_change=a-b) if a is not None and b is not None else rows[-1]
@@ -198,11 +206,16 @@ def build_screen() -> dict[str, Any]:
     except (OSError, ValueError):
         latest_report = None
     candidates: list[dict[str, Any]] = []
-    eligible = 0
+    eligible = core_eligible = 0
     for code, history in histories.items():
         result = score_history(history)
-        if len(history) >= 4:
+        weeks = recent_weeks(history)
+        if (len(weeks) >= 4 and weeks[-1]["date"] == latest_report
+                and (finite(weeks[0].get("buy_balance")) or 0) > 0
+                and finite(weeks[-1].get("buy_balance")) is not None):
             eligible += 1
+            if universe.get(code, {}).get("scope") == "core":
+                core_eligible += 1
         if result is None or (latest_report and result.get("latest_date") != latest_report):
             continue
         meta = universe.get(code)
@@ -243,6 +256,7 @@ def build_screen() -> dict[str, Any]:
         "latest_date": margin_index.get("latest_date"),
         "screened_codes": len(histories),
         "eligible_codes": eligible,
+        "core_eligible_codes": core_eligible,
         "candidate_count": len(candidates),
         "notice": "β版。信用残高だけを使った需給改善候補で、株価・出来高・価格帯別出来高を合わせた最終判断ではありません。",
         "candidates": candidates,

@@ -26,7 +26,7 @@ from urllib.error import HTTPError, URLError
 from urllib.parse import urljoin, urlparse
 from urllib.request import Request, urlopen
 
-JPX_PAGE = "https://www.jpx.co.jp/markets/statistics-equities/margin/05.html"
+JPX_PAGE = "https://www.jpx.co.jp/markets/statistics-equities/margin/01.html"
 USER_AGENT = "kabutane-margin-balance/1.0 (+https://github.com/cosmos-invest/kabutane)"
 PDF_NAME_RE = re.compile(r"(?:syumatsu(?P<date>\d{8})\d*|(?P<daily_date>\d{8})_mtall)\.pdf", re.IGNORECASE)
 ROW_RE = re.compile(
@@ -142,8 +142,17 @@ DAILY_TOTAL_RE = re.compile(r"^\s*(?P<sell>\d[\d,]*)\s+(?P<sell_change>▲?\s*\d
 
 def parse_daily_report_text(text: str, report_date: str) -> dict:
     records = {}
+    # In wrapped names the share row can lose its code. Match the ISIN
+    # against the amount row, never taking quantities from that row.
+    codes = {}
+    for code, isin in re.findall(r"\b([0-9A-Z]{4,5})\s+([A-Z]{2}[A-Z0-9]{10})\s+金額", text):
+        codes.setdefault(isin, set()).add(code)
     for line in text.splitlines():
         match = DAILY_ROW_RE.search(line)
+        if not match:
+            part = re.search(r"\b([A-Z]{2}[A-Z0-9]{10})\s+株数", line)
+            if part and len(options := codes.get(part[1], set())) == 1:
+                match = DAILY_ROW_RE.match(next(iter(options)) + " " + line[part.start():])
         if not match:
             continue
         total = DAILY_TOTAL_RE.match(match.group("tail"))
@@ -301,6 +310,7 @@ def write_shards(
         "publication_note": "営業日16:00頃にJPX掲載（2026年9月28日以降は日次）" if daily else "週次公表",
         "latest_date": latest_date,
         "covered_codes": len(total_codes),
+        "latest_report_codes": sum(len(records) for day, _, records in snapshots if day == latest_date),
         "reports": source_files,
     }
     if write_if_meaningfully_changed(output_dir / "latest.json", index, generated_at):
@@ -351,6 +361,10 @@ def collect(output_dir: Path) -> dict:
     for report_date, url in pdfs:
         pdf_bytes = prefetched.pop(url, None) or fetch_bytes(url)
         text = pdf_to_text(pdf_bytes)
+        if report_date >= "2026-09-28":
+            dates = set(re.findall(r"(20[0-9]{2}/[01]?[0-9]/[0-3]?[0-9])\s*申込み現在", text))
+            if {dt.datetime.strptime(d, "%Y/%m/%d").date().isoformat() for d in dates} != {report_date}:
+                raise RuntimeError(f"Unexpected JPX report date: {report_date} {dates}")
         records = parse_report_text(text, report_date)
         if url.lower().endswith("_mtall.pdf") and len(records) < 3000:
             raise RuntimeError(f"Daily PDF coverage too low: {report_date} {len(records)}")

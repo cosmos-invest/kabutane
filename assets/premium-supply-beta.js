@@ -429,9 +429,12 @@
         payload.large_holdings_generated_at = holderPayload.generated_at || null;
       }
       const marginAge=(Date.parse(payload.price_date||"")-Date.parse(payload.margin_date||""))/86400000;
-      if(!Number.isFinite(marginAge)||marginAge>14){
+      if(!Number.isFinite(marginAge)||marginAge>14||marginAge<0){
         if(starterCards)starterCards.innerHTML='<p class="premium-starter-loading">信用残高が古いため、今日の3社の自動提示を一時停止しています。全銘柄レーダーは過去の需給を含む参考値として確認できます。</p>';
         if(starterStatus)starterStatus.textContent="信用残高の更新後に自動提示を再開します。";
+      }else if(!(payload.margin_eligible_codes>0)){
+        if(starterCards)starterCards.textContent="信用残高は取得済みです。連続する4週分のデータが揃うまで、今日の3社はお休みします。";
+        if(starterStatus)starterStatus.textContent="需給の評価待ち";
       }else renderStarterCards();
       renderSummary();
       renderRows();

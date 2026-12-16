@@ -3,7 +3,7 @@ from __future__ import annotations
 from pathlib import Path
 import unittest
 
-from scripts.build_supply_demand_screen import score_history
+from scripts.build_supply_demand_screen import recent_weeks, score_history
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -24,6 +24,10 @@ class SupplyDemandScreenTests(unittest.TestCase):
         self.assertGreater(result["buy_reduction_pct"], 30)
         self.assertGreater(result["ratio_reduction_pct"], 50)
         self.assertEqual(result["buy_down_steps"], 4)
+
+    def test_skipped_iso_week_breaks_window_even_at_ten_days(self):
+        rows = [{"date": d} for d in ("2026-12-04", "2026-12-14")]
+        self.assertEqual(recent_weeks(rows), rows[-1:])
 
     def test_daily_rows_do_not_count_as_four_weeks(self):
         rows=[{"date":f"2026-12-{d:02d}","buy_balance":100000-d*3000,"sell_balance":1000,"ratio":20,"frequency":"daily"} for d in (7,8,9,10,11)]

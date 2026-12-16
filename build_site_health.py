@@ -18,15 +18,17 @@ def main():
     summer=read("curated/shikiho-2026-summer-performance.json"); spring=read("curated/shikiho-2027-spring-performance.json")
     quality=read("quality/live-quarantine.json"); cq=read("core/quality/quote-quarantine.json"); ext=read("extended/latest.json")
     records=public.get("records") or []
+    price_date=radar.get("price_date")
+    same_day=sum(bool(price_date) and r.get("price_date")==price_date and valid_price(r.get("current_price")) for r in records)
     confirmed=Counter(r.get("confirmed_month") for r in records if r.get("confirmed_month"))
     stale=sum(r.get("fundamentals_stale") is True for r in records)
     basket=spring.get("basket") or []
     ef=etf.get("summary") or {}
     def item(name,date,limit,note="",**extra):return dict(name=name,date=date,limit=limit,note=note,**extra)
     rows=[
-      item("全銘柄株価・観察レーダー",radar.get("price_date"),4,f"{core.get('daily_coverage','—')}/{core.get('core_count','—')}社"),
-      item("全銘柄確定月足",max(confirmed,default=None),None,f"{sum(confirmed.values())}社の判定",monthly=True),
-      item("信用残高",margin.get("latest_date"),7,"日次公表・週単位評価"),
+      item("全銘柄株価・観察レーダー",radar.get("price_date"),4,f"基準日一致 {same_day}/{core.get('core_count','—')}社（取引中は速報）"),
+      item("全銘柄確定月足",max(confirmed,default=None),None,f"表示月の判定 {confirmed[max(confirmed,default=None)]}社",monthly=True),
+      item("信用残高",margin.get("latest_date"),7,"連続4週の評価待ち" if radar.get("margin_eligible_codes")==0 else "日次公表・週単位評価"),
       item("大口保有",str(holder.get("generated_at") or "")[:10] or None,10,"収集日。提出日とは別"),
       item("旧月足ランキング",legacy.get("signal_month"),None,"旧判定月",monthly=True),
       item("ETF組入変化",str(etf.get("generated_at") or "")[:10] or None,4,f"{ef.get('available_count','—')}/{ef.get('active_target_count','—')}ファンド、取得エラー {ef.get('error_count','—')}件"),
