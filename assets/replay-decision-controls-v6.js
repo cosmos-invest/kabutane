@@ -50,6 +50,7 @@
     const style = document.createElement("style");
     style.id = "replayDecisionControlStyleV6";
     style.textContent = `
+      #replayDecisionSurfaceV6 #replayAdvancedToolsV6:not([hidden]){display:block!important}
       .replay-advanced-tools-v6{order:-1;border:1px solid #eadbe3;border-radius:11px;background:rgba(255,255,255,.74)}
       .replay-advanced-tools-v6>summary{min-height:34px;display:flex;align-items:center;padding:6px 9px;list-style:none;cursor:pointer;color:#765f6d;font-size:.66rem;font-weight:900}
       .replay-advanced-tools-v6>summary::-webkit-details-marker{display:none}.replay-advanced-tools-v6>summary:after{content:"＋";margin-left:auto;color:#a6688e}.replay-advanced-tools-v6[open]>summary:after{content:"−"}

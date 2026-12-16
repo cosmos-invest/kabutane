@@ -336,6 +336,19 @@ def split_batch_frame(batch: pd.DataFrame, ticker: str, ticker_count: int) -> pd
     return frame
 
 
+def valid_quotes(frame: pd.DataFrame) -> pd.DataFrame:
+    """Reject unpriced or inconsistent bars before calculating any signal."""
+    if frame.empty:
+        return frame
+    fields = [name for name in ("Open", "High", "Low", "Close") if name in frame]
+    prices = frame[fields].apply(pd.to_numeric, errors="coerce")
+    ok = ((prices > 0) & (prices <= 1_000_000)).all(axis=1)
+    if len(fields) == 4:
+        ok &= (prices.Low <= prices.Open) & (prices.Low <= prices.Close)
+        ok &= (prices.High >= prices.Open) & (prices.High >= prices.Close)
+    return frame.loc[ok].copy()
+
+
 def download_frames(
     tickers: list[str],
     period: str,
@@ -355,7 +368,7 @@ def download_frames(
             continue
 
         for ticker in chunk:
-            frame = split_batch_frame(batch, ticker, len(chunk))
+            frame = valid_quotes(split_batch_frame(batch, ticker, len(chunk)))
             if frame.empty:
                 errors.append({"ticker": ticker, "stage": stage, "message": "価格データなし"})
             else:
@@ -1588,6 +1601,8 @@ def main() -> None:
         raise RuntimeError("有効な月足データを1銘柄も取得できませんでした。")
 
     latest_month = max(frame.index[-1] for frame in monthly_by_ticker.values())
+    if latest_month != current_period - 1:
+        raise RuntimeError(f"Unexpected latest completed month: {latest_month}")
     months = list(pd.period_range(end=latest_month, periods=HISTORY_MONTHS, freq="M"))
     records_by_month: dict[pd.Period, list[dict[str, Any]]] = {}
     out_by_month: dict[pd.Period, list[dict[str, Any]]] = {}
@@ -1647,7 +1662,7 @@ def main() -> None:
     for record in latest_records:
         daily = trim_daily_for_chart(daily_frames.get(record["ticker"], pd.DataFrame()))
         closes = pd.to_numeric(daily.get("Close"), errors="coerce").dropna() if not daily.empty else pd.Series(dtype=float)
-        current_price = to_float(closes.iloc[-1]) if not closes.empty else to_float(record.get("signal_month_close"))
+        current_price = to_float(closes.iloc[-1]) if not closes.empty else None
         signal_close = to_float(record.get("signal_month_close"))
         gc_price = to_float(record.get("gc_price"))
         record["current_price"] = rounded(current_price)

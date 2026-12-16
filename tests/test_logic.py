@@ -329,3 +329,10 @@ class ScannerLogicTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class MonthlyQuoteTests(unittest.TestCase):
+    def test_price_filter_keeps_valid_zero_volume_only(self):
+        raw = pd.DataFrame([[10,12,9,11,0],[10,12,9,13,0],[10,12,9,3100000000,0],[10,12,0,10,0]],
+                           columns=["Open","High","Low","Close","Volume"])
+        self.assertEqual(scanner.valid_quotes(raw).index.tolist(), [0])
