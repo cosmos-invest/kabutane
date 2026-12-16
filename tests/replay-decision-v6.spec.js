@@ -10,7 +10,15 @@ test.use({
 async function startReplay(page, mode = "guided") {
   const errors = [];
   page.on("pageerror", (error) => errors.push(error.message));
-  await page.goto("http://127.0.0.1:4173/replay.html?code=5942", { waitUntil: "domcontentloaded", timeout: 30000 });
+  // The set of replayable companies changes every month.
+  const fs = require("node:fs");
+  const charts = require("node:path").join(__dirname, "../data/charts");
+  const file = fs.readdirSync(charts).sort().find(name =>
+    /^[0-9A-Z]{4}\.json$/.test(name) &&
+    JSON.parse(fs.readFileSync(charts + "/" + name, "utf8")).daily?.length >= 300
+  );
+  expect(file, "A replay chart with sufficient history is required").toBeTruthy();
+  await page.goto(`http://127.0.0.1:4173/replay.html?code=${file.slice(0,4)}`, { waitUntil: "domcontentloaded", timeout: 30000 });
   await expect(page.locator("#replayModeSelector")).toBeVisible({ timeout: 20000 });
   await page.locator(`[data-replay-mode="${mode}"]`).click();
   const start = page.locator("#startSessionButton");
