@@ -211,6 +211,7 @@ const characterGuide = (() => {
     root.querySelector(".character-reopen").addEventListener("click", () => root.classList.remove("collapsed"));
     root.querySelectorAll(".character-avatar").forEach((button) => button.addEventListener("click", () => showCharacter(button.dataset.character)));
     show(0);
+    if (["find", "all-stocks", "learn"].includes(document.body.dataset.page)) root.classList.add("collapsed");
   }
 
   return { init, showCharacter };

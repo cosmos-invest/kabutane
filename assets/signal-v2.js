@@ -161,7 +161,19 @@ const SignalV2 = (() => {
     section.className = "signal-method-card";
     section.setAttribute("data-signal-canonical", "true");
     section.innerHTML = `<div><span class="signal-method-kicker">OFFICIAL SIGNAL DEFINITION</span><h2>TradingView方式の月足RSI14と、その5か月移動平均で統一</h2><p>完成済み月足の終値からWilder RSI14を計算し、RSI14が5か月SMAを上回る期間を対象とします。</p><div id="signalStaleWarning" class="signal-stale-warning" hidden></div></div><div class="signal-method-actions"><span id="signalVersionBadge" class="signal-version-badge">データ方式を確認中…</span><a class="signal-method-link" href="signal-method.html">計算方法を見る</a></div>`;
-    main.prepend(section);
+    if (["find", "learn", "watchlist", "all-stocks"].includes(document.body.dataset.page)) {
+      const details = document.createElement("details");
+      details.className = "kt-method";
+      details.innerHTML = "<summary>月足RSIの計算方法を見る</summary>";
+      const warning = section.querySelector("#signalStaleWarning");
+      details.append(section);
+      const intro = main.querySelector("#search-start, .all-stocks-hero, .learn-hero, .watchlist-hero");
+      if (intro) intro.after(details);
+      else main.prepend(details);
+      main.prepend(warning);
+    } else {
+      main.prepend(section);
+    }
   }
 
   async function verifyDataVersion() {

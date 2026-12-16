@@ -1,4 +1,4 @@
-const CACHE_VERSION = "kabutane-pwa-v35";
+const CACHE_VERSION = "kabutane-pwa-v36";
 const STATIC_CACHE = `${CACHE_VERSION}-static`;
 
 // These files are required for the detail page to boot. If even one cannot be
