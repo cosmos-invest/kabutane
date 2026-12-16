@@ -7,6 +7,7 @@ from collections import defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
+from quote_quality import valid_rank_row, valid_price
 
 ROOT = Path(__file__).resolve().parent
 DATA_DIR = ROOT / "data"
@@ -111,7 +112,7 @@ def comparison_snapshot(previous: dict[str, Any], current_price_date: str | None
 def build_ranking(latest: dict[str, Any], previous: dict[str, Any], price_date: str | None) -> dict[str, Any]:
     comparison = comparison_snapshot(previous, price_date)
     previous_by_code = {str(row.get("code")): row for row in comparison.get("rows") or []}
-    ranked = [record for record in latest.get("records") or [] if to_float(record.get("return_since_gc_pct")) is not None]
+    ranked = [record for record in latest.get("records") or [] if valid_rank_row(record)]
     ranked.sort(key=lambda row: (-(to_float(row.get("return_since_gc_pct")) or 0), str(row.get("code") or "")))
 
     rows: list[dict[str, Any]] = []
@@ -121,7 +122,7 @@ def build_ranking(latest: dict[str, Any], previous: dict[str, Any], price_date: 
         previous_rank = int(prior.get("rank")) if prior.get("rank") is not None else None
         current_price = to_float(record.get("current_price"))
         previous_price = to_float(prior.get("current_price"))
-        day_change = ((current_price / previous_price - 1) * 100) if current_price and previous_price else None
+        day_change = ((current_price / previous_price - 1) * 100) if valid_price(current_price) and valid_price(previous_price) else None
         rank_change = previous_rank - rank if previous_rank is not None else None
         row = {
             "rank": rank,

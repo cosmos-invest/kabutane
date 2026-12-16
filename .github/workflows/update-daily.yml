@@ -60,7 +60,9 @@ jobs:
           DAILY_YF_BATCH_SIZE: "80"
           DAILY_DOWNLOAD_PERIOD: "1mo"
         run: |
+          python clean_current_data.py
           python update_daily.py
+          python clean_current_data.py
           python provisional_signal.py
           python build_market_reports.py
           python build_shikiho_room_v2.py
@@ -82,7 +84,9 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/latest.json data/daily data/daily-update-status.json data/ranking.json data/daily-change.json data/monthly-report.json data/daily-snapshot.json data/daily-events.json data/premium/etf-pcf history/daily history/daily-events data/curated/shikiho-2026-summer-performance.json result.csv
+          git add -A data/latest.json data/daily data/daily-update-status.json data/ranking.json data/daily-change.json data/monthly-report.json data/daily-snapshot.json data/daily-events.json data/premium/etf-pcf history/daily history/daily-events data/curated/shikiho-2026-summer-performance.json result.csv
+          if [ -d data/quality ]; then git add -A data/quality; fi
+          if [ -d history/quality ]; then git add -A history/quality; fi
           if git diff --cached --quiet; then
             echo "No daily price changes"
             exit 0

@@ -2,13 +2,15 @@ name: Deploy GitHub Pages
 
 on:
   workflow_run:
-    workflows: ["Update monthly RSI data", "Audit data quality", "Update JPX margin balance", "Update extended listed universe", "Update core universe data", "Update premium engine research"]
+    workflows: ["Update monthly RSI data", "Audit data quality", "Update JPX margin balance", "Update extended listed universe", "Update core universe data", "Update premium engine research", "Clean live quote data"]
     types: [completed]
   push:
     branches: ["main"]
     paths:
       - "**/*.html"
       - "build_shikiho_spring_2027.py"
+      - "clean_current_data.py"
+      - "quote_quality.py"
       - "manifest.webmanifest"
       - "sw.js"
       - "assets/**"
@@ -48,6 +50,9 @@ jobs:
         uses: actions/checkout@v4
         with:
           ref: main
+
+      - name: Quarantine invalid live quotes before publishing
+        run: python clean_current_data.py
 
       - name: Validate current data contract
         run: python validate_data_contract.py

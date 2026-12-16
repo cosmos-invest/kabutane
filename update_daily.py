@@ -10,6 +10,7 @@ from typing import Any
 import pandas as pd
 
 import test as pipeline
+from quote_quality import valid_price, valid_bar
 
 ROOT = Path(__file__).resolve().parent
 LATEST_FILE = ROOT / "data" / "latest.json"
@@ -239,6 +240,11 @@ def main() -> None:
         all_existing_rows = rows_by_date(base_rows, overlay_rows)
         existing_frame = rows_to_frame(all_existing_rows)
         new_frame = downloaded.get(ticker, pd.DataFrame())
+        # Reject corrupt OHLC rows before merging into the series.
+        if not existing_frame.empty:
+            existing_frame = existing_frame.loc[existing_frame.apply(valid_bar, axis=1)]
+        if not new_frame.empty:
+            new_frame = new_frame.loc[new_frame.apply(valid_bar, axis=1)]
         combined = combine_frames(existing_frame, new_frame)
         if combined.empty:
             updated_records.append(record)
@@ -252,10 +258,11 @@ def main() -> None:
             continue
 
         last_price = pipeline.to_float(daily_rows[-1].get("close"))
-        if last_price is None:
+        if not valid_price(last_price):
             updated_records.append(record)
             continue
         updated_record = update_record_price(record, last_price)
+        updated_record.pop("quote_quality", None)
         price_date = str(daily_rows[-1]["date"])
         latest_price_date = max(latest_price_date or price_date, price_date)
         overlay = {

@@ -320,7 +320,7 @@ async function init() {
     const response = await fetch(`data/latest.json?v=${Date.now()}`, { cache: "no-store" });
     if (!response.ok) throw new Error(`データの読込に失敗しました (${response.status})`);
     simpleState.data = await response.json();
-    simpleState.rows = simpleState.data.records || [];
+    simpleState.rows = (simpleState.data.records || []).filter(r => r.quote_quality !== "review_required" && Number.isFinite(Number(r.current_price)) && Number(r.current_price)>0 && Number(r.current_price)<=1000000);
     els.generatedAt.textContent = `データ生成: ${formatDate(simpleState.data.generated_at)}`;
     els.signalMonth.textContent = `判定月 ${simpleState.data.signal_month || "—"}`;
     render();
