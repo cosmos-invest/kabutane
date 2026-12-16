@@ -1,0 +1,1 @@
+(async()=>{const el=document.getElementById("ktHomeData");try{const r=await fetch("data/daily-update-status.json",{cache:"no-cache"});if(!r.ok)throw Error();const j=await r.json();el.textContent=j.price_date?"旧銘柄観察データの株価基準日 "+j.price_date+" ／ 各画面の更新日をご確認ください。":"各画面の更新日をご確認ください。"}catch{el.textContent="更新日は各画面でご確認ください。"}})();

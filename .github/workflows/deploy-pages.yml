@@ -62,7 +62,7 @@ jobs:
         run: |
           mkdir -p _site
           cp \
-            index.html practice.html research.html shikiho.html detail.html backtest.html replay.html replay-select.html howto.html learn.html signal-method.html \
+            index.html find.html sitemap.html practice.html research.html shikiho.html detail.html backtest.html replay.html replay-select.html howto.html learn.html signal-method.html \
             ranking.html monthly-report.html monthly-strategy.html history.html shikiho-summer-2026.html shikiho-spring-2027.html today.html all-stocks.html monthly-dc.html watchlist.html \
             extended-universe.html premium-supply-beta.html premium-etf-pcf.html large-holdings.html \
             manifest.webmanifest sw.js .nojekyll result.csv out.csv stocks.csv \
@@ -163,7 +163,7 @@ jobs:
           ! grep -q 'fetch(`data/core/radar.json' _site/assets/all-stocks.js
           ! grep -q '"provisional_status":"GC"' _site/data/core/public-radar.json
           ! grep -q 'monthly_rsi_spread' _site/data/core/public-radar.json
-          grep -q 'all-stocks.html' _site/index.html
+          grep -q 'all-stocks.html' _site/find.html
           grep -q 'all-stocks.html?signal=DC' _site/monthly-dc.html
           grep -q '拡張対象銘柄' _site/extended-universe.html
           ! grep -q 'id="roomGate"' _site/premium-supply-beta.html
@@ -173,7 +173,8 @@ jobs:
           grep -q 'ETF100万口あたり' _site/premium-etf-pcf.html
           grep -q '観察優先度の検証室' _site/premium-supply-beta.html
           grep -q 'EDINET LARGE HOLDINGS' _site/large-holdings.html
-          grep -q '迷ったら、4つの問いを順番に' _site/index.html
+          test -f _site/sitemap.html
+          grep -q 'id="candidateGrid"' _site/find.html
           grep -q 'STEP 4 — 大口' _site/detail.html
           grep -q '暫定GC / DC' _site/detail.html
           node --check _site/assets/all-stocks.js

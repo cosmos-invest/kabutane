@@ -138,7 +138,7 @@
           <button type="button" class="world-topic" data-topic="caution">気をつけること</button>
         </div>
         
-        <p class="world-footnote">ここでの会話は、画面に合わせて用意した案内だよ。個別の質問はnote質問箱へ送ってね。</p>
+        <p class="world-footnote">ここでの会話は、画面に合わせて用意した案内だよ。分からない言葉は学び・FAQを見てね。</p>
       </div>`;
 
     document.body.append(backdrop, panel, launcher);

@@ -1,4 +1,4 @@
-const CACHE_VERSION = "kabutane-pwa-v31";
+const CACHE_VERSION = "kabutane-pwa-v32";
 const STATIC_CACHE = `${CACHE_VERSION}-static`;
 
 // These files are required for the detail page to boot. If even one cannot be
@@ -26,6 +26,11 @@ const CRITICAL_ASSETS = [
 
 const OPTIONAL_ASSETS = [
   "./index.html",
+  "./find.html",
+  "./sitemap.html",
+  "./assets/compact-home.js",
+  "./assets/free-learning.css?v=2",
+  "./assets/free-navigation.js?v=2",
   "./practice.html",
   "./research.html",
   "./shikiho.html",

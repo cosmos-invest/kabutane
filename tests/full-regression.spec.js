@@ -42,7 +42,7 @@ async function openPage(page, path) {
 }
 
 async function currentCandidateCode(page) {
-  const response = await page.goto(`${BASE_URL}/index.html`, {
+  const response = await page.goto(`${BASE_URL}/find.html`, {
     waitUntil: "domcontentloaded",
     timeout: 30000,
   });
@@ -61,6 +61,8 @@ async function currentCandidateCode(page) {
 async function checkIndex(page) {
   const done = await openPage(page, "index.html");
   await expect(page.locator("#heroTitle")).toBeVisible();
+  await expect(page.getByRole("link",{name:"サイトマップ"}).first()).toBeVisible();
+  await page.goto(`${BASE_URL}/find.html`,{waitUntil:"domcontentloaded"});
   await expect(page.locator("#candidateGrid")).toBeVisible();
   await expect.poll(() => page.locator("#candidateGrid > *").count(), { timeout: 20000 }).toBeGreaterThan(0);
   await expect(page.locator("#generatedAt")).not.toContainText("取得中", { timeout: 20000 });
