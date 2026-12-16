@@ -102,9 +102,11 @@
 
   function rankingRow(row) {
     const returnValue = finite(row.return_since_gc_pct);
+    const priorDate = row.price_date !== freshState.ranking?.price_date
+      ? `<small>株価 ${escapeHtml(row.price_date || "日付未確認")}</small>` : "";
     return `<a class="ranking-row" href="detail.html?code=${encodeURIComponent(row.code)}">
       <span class="ranking-position">${row.rank}</span>
-      <span class="ranking-main"><strong>${escapeHtml(row.name)} <small>(${escapeHtml(row.code)})</small></strong><small>${escapeHtml(row.market || "その他")}・${escapeHtml(row.jpx_sector_name || "その他")}｜GC ${escapeHtml(row.gc_month || "—")}｜継続 ${escapeHtml(row.months_active ?? "—")}か月</small></span>
+      <span class="ranking-main"><strong>${escapeHtml(row.name)} <small>(${escapeHtml(row.code)})</small></strong><small>${escapeHtml(row.market || "その他")}・${escapeHtml(row.jpx_sector_name || "その他")}｜GC ${escapeHtml(row.gc_month || "—")}｜継続 ${escapeHtml(row.months_active ?? "—")}か月</small>${priorDate}</span>
       <span class="ranking-metrics"><strong class="${returnValue !== null && returnValue >= 0 ? "positive" : "negative"}">${signed(returnValue)}</strong>${rankMark(row)}${finite(row.daily_change_pct) !== null ? `<small>前日比 ${signed(row.daily_change_pct)}</small>` : ""}</span>
     </a>`;
   }

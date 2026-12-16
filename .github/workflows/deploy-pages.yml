@@ -53,6 +53,8 @@ jobs:
 
       - name: Quarantine invalid live quotes before publishing
         run: python clean_current_data.py
+      - name: Match ranked prices to dated observations
+        run: python reconcile_ranking_dates.py
 
       - name: Quarantine invalid core quotes before publishing
         run: python clean_core_quotes.py

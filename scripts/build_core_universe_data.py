@@ -22,7 +22,7 @@ DEFAULT_OUTPUT = ROOT / "data" / "core"
 FUNDAMENTALS_CACHE = ROOT / "data" / "fundamentals_cache.json"
 
 DAILY_PERIOD = os.getenv("CORE_DAILY_PERIOD", "1y")
-MONTHLY_PERIOD = os.getenv("CORE_MONTHLY_PERIOD", "10y")
+MONTHLY_PERIOD = os.getenv("CORE_MONTHLY_PERIOD", "max")
 BATCH_SIZE = int(os.getenv("CORE_YF_BATCH_SIZE", "80"))
 DOWNLOAD_RETRIES = int(os.getenv("CORE_YF_DOWNLOAD_RETRIES", "2"))
 FUNDAMENTALS_WORKERS = int(os.getenv("CORE_FUNDAMENTALS_WORKERS", "6"))
