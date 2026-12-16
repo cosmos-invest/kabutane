@@ -10,6 +10,7 @@
   <link rel="stylesheet" href="assets/kabutane.css">
   <link rel="stylesheet" href="assets/beginner-journey.css?v=1">
   <link rel="stylesheet" href="assets/learn.css?v=1">
+<link rel="stylesheet" href="assets/free-learning.css?v=1"><script src="assets/free-navigation.js?v=1" defer></script>
 </head>
 <body data-page="learn" class="pastel-theme learn-page">
   <header class="site-header"><div class="header-inner"><div><a class="back-link" href="index.html">← ホームへ</a><p class="eyebrow">KABUTANE LEARNING GARDEN</p><h1>学び・FAQ</h1><p class="subtitle">難しい言葉は暗記しなくてOK。「何を見るための数字か」から、やさしく確認できます。</p></div><div class="header-meta"></div></div></header>
@@ -142,22 +143,22 @@
 
     <section class="panel note-panel"><h2>そのほか、かぶたねで使う考え方</h2>
       <details open><summary><strong>全銘柄から何を選べばいい？</strong></summary><p><a href="all-stocks.html">全銘柄一覧</a>では、最初に3人の案内フィルターを使えます。<strong>コスモス🌸</strong>は長期の上昇トレンド、<strong>ルーモ✨</strong>は出来高を伴うチャートの動き出し、<strong>エール💜</strong>は自己資本・ROE・FCF・売上成長など会社の体力を重視します。慣れた人は「玄人向け設定」で市場・トレンド・出来高・高値距離・財務条件を自由に組み合わせられます。</p></details>
-      <details><summary><strong>確定シグナルと暫定シグナルの違いは？</strong></summary><p><strong>確定NEW・確定継続・確定OUT</strong>は、月末まで完成した月足だけで判定します。ランキング、月初レポート、GC後騰落率には、この確定値だけを使います。</p><p>進行中月の暫定シグナルは月末までに変わるため、確定情報と分けて扱います。個別銘柄ページと手動ウォッチリストでは暫定GC / 暫定DCを現在の観察情報として確認できますが、正式なNEW / OUTではありません。暫定GCを全銘柄から探し出す一覧・優先順位・需給との複合判定はプレミアム機能へ分離します。</p></details>
+      <details><summary><strong>確定シグナルと暫定シグナルの違いは？</strong></summary><p><strong>確定NEW・確定継続・確定OUT</strong>は、月末まで完成した月足だけで判定します。ランキング、月初レポート、GC後騰落率には、この確定値だけを使います。</p><p>進行中月の暫定シグナルは月末までに変わるため、確定情報と分けて扱います。個別銘柄・気になる株に加え、<a href="premium-supply-beta.html">無料の観察レーダー</a>で全銘柄の暫定GC・接近・需給の複合条件を確認できます。</p></details>
       <details><summary><strong>上昇トレンドの簡易判定</strong></summary><p>株価と複数の移動平均線の位置・向きから、長期的な流れが上向きかを確認します。SEPAの考え方を参考にしていますが、すべての条件を完全再現するものではありません。</p></details>
       <details><summary><strong>値動きの収束（VCP）</strong></summary><p>値幅が少しずつ小さくなる状態を見ます。力をためている可能性がありますが、上昇を保証する形ではありません。</p></details>
       <details><summary><strong>勢いの点火（モメンタム・MVP）</strong></summary><p>株価、出来高、相対的な強さが同時に動いているかを確認します。すでに上昇した後に点灯する場合もあるため、損切りまでの距離と一緒に見ます。</p></details>
     </section>
 
-    <section class="panel note-panel"><h2>四季報観察室</h2><p><a href="shikiho-spring-2027.html">2027年新春号</a>では2026年12月16日の厳選29社を固定し、基準日終値からの価格騰落率をTOPIX連動ETF（1306）と比較します。配当なし、株式分割補正済み、全29社とETFの同日データが揃う日だけ等金額成績を計算します。選定時のランクと変更履歴を分け、暫定GC一覧は表示しません。決算・修正・増配はリンク先で確認してください。</p></section>
+    <section class="panel note-panel"><h2>四季報観察室</h2><p><a href="shikiho.html">全号一覧</a>は無料公開です。</p><p><a href="shikiho-spring-2027.html">2027年新春号</a>では2026年12月16日の厳選29社を固定し、基準日終値からの価格騰落率をTOPIX連動ETF（1306）と比較します。配当なし、株式分割補正済み、全29社とETFの同日データが揃う日だけ等金額成績を計算します。選定時のランクと変更履歴を分け、暫定GCは無料観察レーダーで確認できます。決算・修正・増配はリンク先で確認してください。</p></section>
     <section class="panel note-panel"><h2>データと更新</h2>
-      <details open><summary><strong>何を取得していますか？</strong></summary><p>Yahoo Finance経由で株価・出来高・配当・株式分割等を取得し、信用残高はJPXの週次データを使います。大量保有報告書・変更報告書はEDINET（金融庁）から取得し、記載値を分類します。プレミアムでは、JPXのETF一覧・ETFデータベースからアクティブETFとPCF掲載先を確認し、各配信先のPCFを共通形式へ変換します。有料API、TDnet、決算予定・業績修正・増配の自動取得には接続していません。</p></details>
-      <details><summary><strong>いつ更新されますか？</strong></summary><p>確定NEW・CONTINUE・OUTは月末確定後の月次更新で変わります。プライム・スタンダード・グロースの内国普通株全体について、日足と進行中月の観察データを平日夜に再計算します。アクティブETFのPCFも同じ平日夜の更新で取得し、PCFファイル内の基準日を画面に表示します。信用残高はJPXの週次公表後に自動確認し、新しい基準日のデータがあるときだけ更新します。プレミアム観察優先度の研究履歴は全銘柄レーダーや信用需給の更新後に保存し、実際に生成した時刻も記録します。信用需給の更新が株価基準日より後なら、そのgenerationを古い株価日のcohortには採用しません。市場の休場日、PCF配信時間、GitHub Actionsの混雑時は遅れる場合があります。</p></details>
+      <details open><summary><strong>何を取得していますか？</strong></summary><p>Yahoo Finance経由で株価・出来高・配当・株式分割等を取得し、信用残高はJPXの週次データを使います。大量保有報告書・変更報告書はEDINET（金融庁）から取得し、記載値を分類します。観察レーダー・ETF研究では、JPXのETF一覧・ETFデータベースからアクティブETFとPCF掲載先を確認し、各配信先のPCFを共通形式へ変換します。有料API、TDnet、決算予定・業績修正・増配の自動取得には接続していません。</p></details>
+      <details><summary><strong>いつ更新されますか？</strong></summary><p>確定NEW・CONTINUE・OUTは月末確定後の月次更新で変わります。プライム・スタンダード・グロースの内国普通株全体について、日足と進行中月の観察データを平日夜に再計算します。アクティブETFのPCFも同じ平日夜の更新で取得し、PCFファイル内の基準日を画面に表示します。信用残高はJPXの週次公表後に自動確認し、新しい基準日のデータがあるときだけ更新します。観察優先度の研究履歴は全銘柄レーダーや信用需給の更新後に保存し、実際に生成した時刻も記録します。信用需給の更新が株価基準日より後なら、そのgenerationを古い株価日のcohortには採用しません。市場の休場日、PCF配信時間、GitHub Actionsの混雑時は遅れる場合があります。</p></details>
       <details><summary><strong>対象市場は？</strong></summary><p>JPXの上場銘柄一覧を使い、プライム・スタンダード・グロースの国内普通株式を対象にします。ETF・ETN・REIT・TOKYO PRO・外国株などは通常株のスクリーニングへ混ぜません。新規上場などで月足期間が不足する銘柄は、計算可能になるまで判定待ちになります。</p></details>
       <details><summary><strong>財務情報が「—」になるのはなぜ？</strong></summary><p>大量アクセスを避けるため、財務プロフィールは全対象銘柄を一度に取得せず、Yahoo Financeのキャッシュを使いながら未取得・古い銘柄を段階的に補完します。未取得や取得不能は0ではなく「情報なし」です。</p></details>
     </section>
 
     <section class="panel note-panel"><h2>FAQ</h2>
-      <details><summary><strong>なぜ進行中月の上抜け候補は公開一覧にないの？</strong></summary><p>月末確定前に新たな上抜けを検出する情報は、全銘柄を毎日走査して先回り候補を探すプレミアム機能として分離しています。公開一覧では、その銘柄を特定できる専用フィルター・サマリー・進行中月のクロス値を表示しません。ただし、すでに気になる銘柄があり個別詳細を開いた場合や、自分で「気になる株」へ登録した場合は、その銘柄の暫定GC / 暫定DCを確認できます。月末に確定したあとは正式シグナルとして通常側へ反映します。</p></details>
+      <details><summary><strong>暫定GCの候補はどこで探す？</strong></summary><p>通常の全銘柄一覧は確定月足中心です。<a href="premium-supply-beta.html">観察レーダー</a>では進行中月の上抜け候補を無料で探せます。月末確定前の情報なので、正式なNEWとは区別しましょう。</p></details>
       <details><summary><strong>TradingViewでDCなのに、かぶたねが継続なのはなぜ？</strong></summary><p>TradingViewが進行中月を含めている場合、月途中で先にDCして見えることがあります。かぶたねの確定ステータスは前月末までの完成済み月足なので、その月末までは確定状態は変わりません。公開の全銘柄一覧では暫定DCで絞ることもできます。</p></details>
       <details><summary><strong>🌸コスモス注目は買い推奨ですか？</strong></summary><p>いいえ。勢いと長期トレンドの両方を詳しく確認したい「調査候補」です。会社の公式情報、チャート、許容できる損失を確認して判断してください。</p></details>
       <details><summary><strong>決算や重要情報はどこで確認しますか？</strong></summary><p>かぶたねでは自動取得しません。実際に投資する前に、対象企業の公式IRページや証券会社の情報で確認してください。</p></details>

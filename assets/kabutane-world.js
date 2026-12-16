@@ -138,7 +138,7 @@
           <button type="button" class="world-topic" data-topic="first">最初にすること</button>
           <button type="button" class="world-topic" data-topic="caution">気をつけること</button>
         </div>
-        <a class="world-question-link" href="${QA_URL}" target="_blank" rel="noopener noreferrer"><span>自由に質問したいことがある</span><strong>note質問箱へ ↗</strong></a>
+        
         <p class="world-footnote">ここでの会話は、画面に合わせて用意した案内だよ。個別の質問はnote質問箱へ送ってね。</p>
       </div>`;
 

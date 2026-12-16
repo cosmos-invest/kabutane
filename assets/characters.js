@@ -149,21 +149,7 @@ const characterGuide = (() => {
   }
 
   function injectNavigation() {
-    const headerMeta = document.querySelector(".header-meta");
-    if (!headerMeta || headerMeta.querySelector(".site-nav")) return;
-    const currentFile = window.location.pathname.split("/").pop() || "index.html";
-    const nav = document.createElement("nav");
-    nav.className = "site-nav";
-    nav.setAttribute("aria-label", "サイト内ナビゲーション");
-    nav.innerHTML = [
-      ["index.html", "銘柄を探す"],
-      ["backtest.html", "運用を試す"],
-      ["replay.html", "売買を練習"],
-      ["howto.html", "使い方"],
-      ["learn.html", "学び・FAQ"],
-    ].map(([href, label]) => `<a href="${href}"${currentFile === href ? ' class="active" aria-current="page"' : ""}>${label}</a>`).join("")
-      + '<a class="note-nav-link" href="https://note.com/cosmos_invest" target="_blank" rel="noopener noreferrer">note ↗</a>';
-    headerMeta.prepend(nav);
+    // Shared free navigation is loaded by the page itself.
   }
 
   function injectBrand() {

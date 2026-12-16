@@ -62,7 +62,7 @@ jobs:
         run: |
           mkdir -p _site
           cp \
-            index.html detail.html backtest.html replay.html replay-select.html howto.html learn.html signal-method.html \
+            index.html practice.html research.html shikiho.html detail.html backtest.html replay.html replay-select.html howto.html learn.html signal-method.html \
             ranking.html monthly-report.html monthly-strategy.html history.html shikiho-summer-2026.html shikiho-spring-2027.html today.html all-stocks.html monthly-dc.html watchlist.html \
             extended-universe.html premium-supply-beta.html premium-etf-pcf.html large-holdings.html \
             manifest.webmanifest sw.js .nojekyll result.csv out.csv stocks.csv \
@@ -78,6 +78,11 @@ jobs:
 
       - name: Verify public pages and PWA files
         run: |
+          test -f _site/practice.html
+          test -f _site/research.html
+          test -f _site/shikiho.html
+          test -f _site/assets/free-navigation.js
+          node --check _site/assets/free-navigation.js
           test -f _site/manifest.webmanifest
           test -f _site/sw.js
           test -f _site/replay-select.html
