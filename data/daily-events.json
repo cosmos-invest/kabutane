@@ -1,19 +1,19 @@
 {
   "schema_version": "kabutane_daily_events_v1",
-  "generated_at": "2026-12-16T09:38:26.930994+00:00",
+  "generated_at": "2026-12-16T20:41:55.082701+00:00",
   "snapshot_date": "2026-12-16",
   "previous_snapshot_date": "2026-12-15",
   "comparison_state": "compared",
   "signal_version": "tv_wilder_rsi14_sma5_v1",
   "signal_month": "2026-11",
   "summary": {
-    "event_count": 2309,
-    "high_count": 499,
-    "medium_count": 1344,
-    "low_count": 466,
-    "signal_count": 1818,
+    "event_count": 2382,
+    "high_count": 549,
+    "medium_count": 1371,
+    "low_count": 462,
+    "signal_count": 1895,
     "ranking_count": 468,
-    "price_count": 4,
+    "price_count": 0,
     "performance_count": 19
   },
   "events": [
@@ -11008,6 +11008,1783 @@
       "after": {
         "status": "NEW",
         "signal_month": "2026-11"
+      }
+    },
+    {
+      "event_id": "2026-12-16:PROVISIONAL_DC:1766:d4d88e55aedf",
+      "date": "2026-12-16",
+      "type": "PROVISIONAL_DC",
+      "category": "signal",
+      "severity": "high",
+      "priority": 92,
+      "code": "1766",
+      "ticker": "1766.T",
+      "name": "東建コーポレーション",
+      "market": "プライム",
+      "sector": "建設業",
+      "title": "暫定DCを検出",
+      "detail": "当月途中の最新日足で試算した月足RSIが、正式判定と異なる側へ動いています。月末確定までは参考情報です。",
+      "before": {
+        "status": "CONTINUE",
+        "spread": 2.22
+      },
+      "after": {
+        "status": "DC",
+        "spread": -0.21,
+        "price_date": "2026-12-16"
+      }
+    },
+    {
+      "event_id": "2026-12-16:PROVISIONAL_DC:1925:9a574f232b0a",
+      "date": "2026-12-16",
+      "type": "PROVISIONAL_DC",
+      "category": "signal",
+      "severity": "high",
+      "priority": 92,
+      "code": "1925",
+      "ticker": "1925.T",
+      "name": "大和ハウス工業",
+      "market": "プライム",
+      "sector": "建設業",
+      "title": "暫定DCを検出",
+      "detail": "当月途中の最新日足で試算した月足RSIが、正式判定と異なる側へ動いています。月末確定までは参考情報です。",
+      "before": {
+        "status": "CONTINUE",
+        "spread": 0.8
+      },
+      "after": {
+        "status": "DC",
+        "spread": -0.14,
+        "price_date": "2026-12-16"
+      }
+    },
+    {
+      "event_id": "2026-12-16:PROVISIONAL_DC:2146:9000a0ea522e",
+      "date": "2026-12-16",
+      "type": "PROVISIONAL_DC",
+      "category": "signal",
+      "severity": "high",
+      "priority": 92,
+      "code": "2146",
+      "ticker": "2146.T",
+      "name": "ＵＴグループ",
+      "market": "プライム",
+      "sector": "サービス業",
+      "title": "暫定DCを検出",
+      "detail": "当月途中の最新日足で試算した月足RSIが、正式判定と異なる側へ動いています。月末確定までは参考情報です。",
+      "before": {
+        "status": "CONTINUE",
+        "spread": 1.04
+      },
+      "after": {
+        "status": "DC",
+        "spread": -0.22,
+        "price_date": "2026-12-16"
+      }
+    },
+    {
+      "event_id": "2026-12-16:PROVISIONAL_DC:2435:a1f087ce6df1",
+      "date": "2026-12-16",
+      "type": "PROVISIONAL_DC",
+      "category": "signal",
+      "severity": "high",
+      "priority": 92,
+      "code": "2435",
+      "ticker": "2435.T",
+      "name": "シダー",
+      "market": "スタンダード",
+      "sector": "サービス業",
+      "title": "暫定DCを検出",
+      "detail": "当月途中の最新日足で試算した月足RSIが、正式判定と異なる側へ動いています。月末確定までは参考情報です。",
+      "before": {
+        "status": "CONTINUE",
+        "spread": 1.44
+      },
+      "after": {
+        "status": "DC",
+        "spread": -0.94,
+        "price_date": "2026-12-16"
+      }
+    },
+    {
+      "event_id": "2026-12-16:PROVISIONAL_DC:2503:5a7190b380f0",
+      "date": "2026-12-16",
+      "type": "PROVISIONAL_DC",
+      "category": "signal",
+      "severity": "high",
+      "priority": 92,
+      "code": "2503",
+      "ticker": "2503.T",
+      "name": "キリンホールディングス",
+      "market": "プライム",
+      "sector": "食料品",
+      "title": "暫定DCを検出",
+      "detail": "当月途中の最新日足で試算した月足RSIが、正式判定と異なる側へ動いています。月末確定までは参考情報です。",
+      "before": {
+        "status": "CONTINUE",
+        "spread": 0.98
+      },
+      "after": {
+        "status": "DC",
+        "spread": -1.2,
+        "price_date": "2026-12-16"
+      }
+    },
+    {
+      "event_id": "2026-12-16:PROVISIONAL_DC:2664:10ccf3b672cc",
+      "date": "2026-12-16",
+      "type": "PROVISIONAL_DC",
+      "category": "signal",
+      "severity": "high",
+      "priority": 92,
+      "code": "2664",
+      "ticker": "2664.T",
+      "name": "カワチ薬品",
+      "market": "プライム",
+      "sector": "小売業",
+      "title": "暫定DCを検出",
+      "detail": "当月途中の最新日足で試算した月足RSIが、正式判定と異なる側へ動いています。月末確定までは参考情報です。",
+      "before": {
+        "status": "CONTINUE",
+        "spread": 1.58
+      },
+      "after": {
+        "status": "DC",
+        "spread": -0.09,
+        "price_date": "2026-12-16"
+      }
+    },
+    {
+      "event_id": "2026-12-16:PROVISIONAL_DC:2678:803fa73677e9",
+      "date": "2026-12-16",
+      "type": "PROVISIONAL_DC",
+      "category": "signal",
+      "severity": "high",
+      "priority": 92,
+      "code": "2678",
+      "ticker": "2678.T",
+      "name": "アスクル",
+      "market": "プライム",
+      "sector": "小売業",
+      "title": "暫定DCを検出",
+      "detail": "当月途中の最新日足で試算した月足RSIが、正式判定と異なる側へ動いています。月末確定までは参考情報です。",
+      "before": {
+        "status": "CONTINUE",
+        "spread": 2.01
+      },
+      "after": {
+        "status": "DC",
+        "spread": -0.37,
+        "price_date": "2026-12-16"
+      }
+    },
+    {
+      "event_id": "2026-12-16:PROVISIONAL_DC:2809:2853c5c24761",
+      "date": "2026-12-16",
+      "type": "PROVISIONAL_DC",
+      "category": "signal",
+      "severity": "high",
+      "priority": 92,
+      "code": "2809",
+      "ticker": "2809.T",
+      "name": "キユーピー",
+      "market": "プライム",
+      "sector": "食料品",
+      "title": "暫定DCを検出",
+      "detail": "当月途中の最新日足で試算した月足RSIが、正式判定と異なる側へ動いています。月末確定までは参考情報です。",
+      "before": {
+        "status": "CONTINUE",
+        "spread": 1.58
+      },
+      "after": {
+        "status": "DC",
+        "spread": -0.82,
+        "price_date": "2026-12-16"
+      }
+    },
+    {
+      "event_id": "2026-12-16:PROVISIONAL_DC:2813:0c3169015c67",
+      "date": "2026-12-16",
+      "type": "PROVISIONAL_DC",
+      "category": "signal",
+      "severity": "high",
+      "priority": 92,
+      "code": "2813",
+      "ticker": "2813.T",
+      "name": "和弘食品",
+      "market": "スタンダード",
+      "sector": "食料品",
+      "title": "暫定DCを検出",
+      "detail": "当月途中の最新日足で試算した月足RSIが、正式判定と異なる側へ動いています。月末確定までは参考情報です。",
+      "before": {
+        "status": "CONTINUE",
+        "spread": 0.31
+      },
+      "after": {
+        "status": "DC",
+        "spread": -0.2,
+        "price_date": "2026-12-16"
+      }
+    },
+    {
+      "event_id": "2026-12-16:PROVISIONAL_DC:2930:52f8e8fd7127",
+      "date": "2026-12-16",
+      "type": "PROVISIONAL_DC",
+      "category": "signal",
+      "severity": "high",
+      "priority": 92,
+      "code": "2930",
+      "ticker": "2930.T",
+      "name": "北の達人コーポレーション",
+      "market": "プライム",
+      "sector": "化学",
+      "title": "暫定DCを検出",
+      "detail": "当月途中の最新日足で試算した月足RSIが、正式判定と異なる側へ動いています。月末確定までは参考情報です。",
+      "before": {
+        "status": "CONTINUE",
+        "spread": 1.62
+      },
+      "after": {
+        "status": "DC",
+        "spread": -8.71,
+        "price_date": "2026-12-16"
+      }
+    },
+    {
+      "event_id": "2026-12-16:PROVISIONAL_DC:3001:2f1ca57a6e9a",
+      "date": "2026-12-16",
+      "type": "PROVISIONAL_DC",
+      "category": "signal",
+      "severity": "high",
+      "priority": 92,
+      "code": "3001",
+      "ticker": "3001.T",
+      "name": "片倉工業",
+      "market": "スタンダード",
+      "sector": "繊維製品",
+      "title": "暫定DCを検出",
+      "detail": "当月途中の最新日足で試算した月足RSIが、正式判定と異なる側へ動いています。月末確定までは参考情報です。",
+      "before": {
+        "status": "CONTINUE",
+        "spread": 1.67
+      },
+      "after": {
+        "status": "DC",
+        "spread": -3.43,
+        "price_date": "2026-12-16"
+      }
+    },
+    {
+      "event_id": "2026-12-16:PROVISIONAL_DC:3048:4d993ae6ab0c",
+      "date": "2026-12-16",
+      "type": "PROVISIONAL_DC",
+      "category": "signal",
+      "severity": "high",
+      "priority": 92,
+      "code": "3048",
+      "ticker": "3048.T",
+      "name": "ビックカメラ",
+      "market": "プライム",
+      "sector": "小売業",
+      "title": "暫定DCを検出",
+      "detail": "当月途中の最新日足で試算した月足RSIが、正式判定と異なる側へ動いています。月末確定までは参考情報です。",
+      "before": {
+        "status": "CONTINUE",
+        "spread": 0.37
+      },
+      "after": {
+        "status": "DC",
+        "spread": -0.43,
+        "price_date": "2026-12-16"
+      }
+    },
+    {
+      "event_id": "2026-12-16:PROVISIONAL_DC:3050:061288d7d72b",
+      "date": "2026-12-16",
+      "type": "PROVISIONAL_DC",
+      "category": "signal",
+      "severity": "high",
+      "priority": 92,
+      "code": "3050",
+      "ticker": "3050.T",
+      "name": "ＤＣＭホールディングス",
+      "market": "プライム",
+      "sector": "小売業",
+      "title": "暫定DCを検出",
+      "detail": "当月途中の最新日足で試算した月足RSIが、正式判定と異なる側へ動いています。月末確定までは参考情報です。",
+      "before": {
+        "status": "CONTINUE",
+        "spread": 0.23
+      },
+      "after": {
+        "status": "DC",
+        "spread": -1.5,
+        "price_date": "2026-12-16"
+      }
+    },
+    {
+      "event_id": "2026-12-16:PROVISIONAL_DC:3080:26faa50804ab",
+      "date": "2026-12-16",
+      "type": "PROVISIONAL_DC",
+      "category": "signal",
+      "severity": "high",
+      "priority": 92,
+      "code": "3080",
+      "ticker": "3080.T",
+      "name": "ジェーソン",
+      "market": "スタンダード",
+      "sector": "小売業",
+      "title": "暫定DCを検出",
+      "detail": "当月途中の最新日足で試算した月足RSIが、正式判定と異なる側へ動いています。月末確定までは参考情報です。",
+      "before": {
+        "status": "CONTINUE",
+        "spread": 0.23
+      },
+      "after": {
+        "status": "DC",
+        "spread": -0.1,
+        "price_date": "2026-12-16"
+      }
+    },
+    {
+      "event_id": "2026-12-16:PROVISIONAL_DC:3182:7e008423150d",
+      "date": "2026-12-16",
+      "type": "PROVISIONAL_DC",
+      "category": "signal",
+      "severity": "high",
+      "priority": 92,
+      "code": "3182",
+      "ticker": "3182.T",
+      "name": "オイシックス",
+      "market": "プライム",
+      "sector": "小売業",
+      "title": "暫定DCを検出",
+      "detail": "当月途中の最新日足で試算した月足RSIが、正式判定と異なる側へ動いています。月末確定までは参考情報です。",
+      "before": {
+        "status": "CONTINUE",
+        "spread": 0.45
+      },
+      "after": {
+        "status": "DC",
+        "spread": -1.85,
+        "price_date": "2026-12-16"
+      }
+    },
+    {
+      "event_id": "2026-12-16:PROVISIONAL_DC:3223:fc6dd9c52e89",
+      "date": "2026-12-16",
+      "type": "PROVISIONAL_DC",
+      "category": "signal",
+      "severity": "high",
+      "priority": 92,
+      "code": "3223",
+      "ticker": "3223.T",
+      "name": "エスエルディー",
+      "market": "スタンダード",
+      "sector": "小売業",
+      "title": "暫定DCを検出",
+      "detail": "当月途中の最新日足で試算した月足RSIが、正式判定と異なる側へ動いています。月末確定までは参考情報です。",
+      "before": {
+        "status": "CONTINUE",
+        "spread": 0.01
+      },
+      "after": {
+        "status": "DC",
+        "spread": -1.42,
+        "price_date": "2026-12-16"
+      }
+    },
+    {
+      "event_id": "2026-12-16:PROVISIONAL_DC:3843:9510a4af9ff6",
+      "date": "2026-12-16",
+      "type": "PROVISIONAL_DC",
+      "category": "signal",
+      "severity": "high",
+      "priority": 92,
+      "code": "3843",
+      "ticker": "3843.T",
+      "name": "フリービット",
+      "market": "プライム",
+      "sector": "情報・通信業",
+      "title": "暫定DCを検出",
+      "detail": "当月途中の最新日足で試算した月足RSIが、正式判定と異なる側へ動いています。月末確定までは参考情報です。",
+      "before": {
+        "status": "CONTINUE",
+        "spread": 2.09
+      },
+      "after": {
+        "status": "DC",
+        "spread": -3.73,
+        "price_date": "2026-12-16"
+      }
+    },
+    {
+      "event_id": "2026-12-16:PROVISIONAL_DC:3880:9f4f849f6fdd",
+      "date": "2026-12-16",
+      "type": "PROVISIONAL_DC",
+      "category": "signal",
+      "severity": "high",
+      "priority": 92,
+      "code": "3880",
+      "ticker": "3880.T",
+      "name": "大王製紙",
+      "market": "プライム",
+      "sector": "パルプ・紙",
+      "title": "暫定DCを検出",
+      "detail": "当月途中の最新日足で試算した月足RSIが、正式判定と異なる側へ動いています。月末確定までは参考情報です。",
+      "before": {
+        "status": "CONTINUE",
+        "spread": 1.05
+      },
+      "after": {
+        "status": "DC",
+        "spread": -0.51,
+        "price_date": "2026-12-16"
+      }
+    },
+    {
+      "event_id": "2026-12-16:PROVISIONAL_DC:3950:2e4099dafc5a",
+      "date": "2026-12-16",
+      "type": "PROVISIONAL_DC",
+      "category": "signal",
+      "severity": "high",
+      "priority": 92,
+      "code": "3950",
+      "ticker": "3950.T",
+      "name": "ザ・パック",
+      "market": "プライム",
+      "sector": "パルプ・紙",
+      "title": "暫定DCを検出",
+      "detail": "当月途中の最新日足で試算した月足RSIが、正式判定と異なる側へ動いています。月末確定までは参考情報です。",
+      "before": {
+        "status": "CONTINUE",
+        "spread": 1.38
+      },
+      "after": {
+        "status": "DC",
+        "spread": -3.54,
+        "price_date": "2026-12-16"
+      }
+    },
+    {
+      "event_id": "2026-12-16:PROVISIONAL_DC:3988:f6b5378be1f1",
+      "date": "2026-12-16",
+      "type": "PROVISIONAL_DC",
+      "category": "signal",
+      "severity": "high",
+      "priority": 92,
+      "code": "3988",
+      "ticker": "3988.T",
+      "name": "ＳＹＳホールディングス",
+      "market": "スタンダード",
+      "sector": "情報・通信業",
+      "title": "暫定DCを検出",
+      "detail": "当月途中の最新日足で試算した月足RSIが、正式判定と異なる側へ動いています。月末確定までは参考情報です。",
+      "before": {
+        "status": "CONTINUE",
+        "spread": 8.54
+      },
+      "after": {
+        "status": "DC",
+        "spread": -3.35,
+        "price_date": "2026-12-16"
+      }
+    },
+    {
+      "event_id": "2026-12-16:PROVISIONAL_DC:4476:a48543c99ac3",
+      "date": "2026-12-16",
+      "type": "PROVISIONAL_DC",
+      "category": "signal",
+      "severity": "high",
+      "priority": 92,
+      "code": "4476",
+      "ticker": "4476.T",
+      "name": "ＡＩ　ＣＲＯＳＳ",
+      "market": "グロース",
+      "sector": "情報・通信業",
+      "title": "暫定DCを検出",
+      "detail": "当月途中の最新日足で試算した月足RSIが、正式判定と異なる側へ動いています。月末確定までは参考情報です。",
+      "before": {
+        "status": "CONTINUE",
+        "spread": 0.5
+      },
+      "after": {
+        "status": "DC",
+        "spread": -0.19,
+        "price_date": "2026-12-16"
+      }
+    },
+    {
+      "event_id": "2026-12-16:PROVISIONAL_DC:4502:c8e03257325c",
+      "date": "2026-12-16",
+      "type": "PROVISIONAL_DC",
+      "category": "signal",
+      "severity": "high",
+      "priority": 92,
+      "code": "4502",
+      "ticker": "4502.T",
+      "name": "武田薬品工業",
+      "market": "プライム",
+      "sector": "医薬品",
+      "title": "暫定DCを検出",
+      "detail": "当月途中の最新日足で試算した月足RSIが、正式判定と異なる側へ動いています。月末確定までは参考情報です。",
+      "before": {
+        "status": "CONTINUE",
+        "spread": 4.54
+      },
+      "after": {
+        "status": "DC",
+        "spread": -0.22,
+        "price_date": "2026-12-16"
+      }
+    },
+    {
+      "event_id": "2026-12-16:PROVISIONAL_DC:4985:a67db229e233",
+      "date": "2026-12-16",
+      "type": "PROVISIONAL_DC",
+      "category": "signal",
+      "severity": "high",
+      "priority": 92,
+      "code": "4985",
+      "ticker": "4985.T",
+      "name": "アース製薬",
+      "market": "プライム",
+      "sector": "化学",
+      "title": "暫定DCを検出",
+      "detail": "当月途中の最新日足で試算した月足RSIが、正式判定と異なる側へ動いています。月末確定までは参考情報です。",
+      "before": {
+        "status": "CONTINUE",
+        "spread": 0.66
+      },
+      "after": {
+        "status": "DC",
+        "spread": -0.58,
+        "price_date": "2026-12-16"
+      }
+    },
+    {
+      "event_id": "2026-12-16:PROVISIONAL_DC:5033:50030ca99766",
+      "date": "2026-12-16",
+      "type": "PROVISIONAL_DC",
+      "category": "signal",
+      "severity": "high",
+      "priority": 92,
+      "code": "5033",
+      "ticker": "5033.T",
+      "name": "ヌーラボ",
+      "market": "グロース",
+      "sector": "情報・通信業",
+      "title": "暫定DCを検出",
+      "detail": "当月途中の最新日足で試算した月足RSIが、正式判定と異なる側へ動いています。月末確定までは参考情報です。",
+      "before": {
+        "status": "CONTINUE",
+        "spread": 1.68
+      },
+      "after": {
+        "status": "DC",
+        "spread": -0.96,
+        "price_date": "2026-12-16"
+      }
+    },
+    {
+      "event_id": "2026-12-16:PROVISIONAL_DC:5136:1aabcab5eadf",
+      "date": "2026-12-16",
+      "type": "PROVISIONAL_DC",
+      "category": "signal",
+      "severity": "high",
+      "priority": 92,
+      "code": "5136",
+      "ticker": "5136.T",
+      "name": "ｔｒｉｐｌａ",
+      "market": "グロース",
+      "sector": "情報・通信業",
+      "title": "暫定DCを検出",
+      "detail": "当月途中の最新日足で試算した月足RSIが、正式判定と異なる側へ動いています。月末確定までは参考情報です。",
+      "before": {
+        "status": "CONTINUE",
+        "spread": 2.55
+      },
+      "after": {
+        "status": "DC",
+        "spread": -2.47,
+        "price_date": "2026-12-16"
+      }
+    },
+    {
+      "event_id": "2026-12-16:PROVISIONAL_DC:5273:abb6f12e185c",
+      "date": "2026-12-16",
+      "type": "PROVISIONAL_DC",
+      "category": "signal",
+      "severity": "high",
+      "priority": 92,
+      "code": "5273",
+      "ticker": "5273.T",
+      "name": "三谷セキサン",
+      "market": "スタンダード",
+      "sector": "ガラス・土石製品",
+      "title": "暫定DCを検出",
+      "detail": "当月途中の最新日足で試算した月足RSIが、正式判定と異なる側へ動いています。月末確定までは参考情報です。",
+      "before": {
+        "status": "CONTINUE",
+        "spread": 2.65
+      },
+      "after": {
+        "status": "DC",
+        "spread": -0.12,
+        "price_date": "2026-12-16"
+      }
+    },
+    {
+      "event_id": "2026-12-16:PROVISIONAL_DC:5401:895d51eb02b8",
+      "date": "2026-12-16",
+      "type": "PROVISIONAL_DC",
+      "category": "signal",
+      "severity": "high",
+      "priority": 92,
+      "code": "5401",
+      "ticker": "5401.T",
+      "name": "日本製鉄",
+      "market": "プライム",
+      "sector": "鉄鋼",
+      "title": "暫定DCを検出",
+      "detail": "当月途中の最新日足で試算した月足RSIが、正式判定と異なる側へ動いています。月末確定までは参考情報です。",
+      "before": {
+        "status": "CONTINUE",
+        "spread": 0.38
+      },
+      "after": {
+        "status": "DC",
+        "spread": -1.06,
+        "price_date": "2026-12-16"
+      }
+    },
+    {
+      "event_id": "2026-12-16:PROVISIONAL_DC:5411:356baaa8ad59",
+      "date": "2026-12-16",
+      "type": "PROVISIONAL_DC",
+      "category": "signal",
+      "severity": "high",
+      "priority": 92,
+      "code": "5411",
+      "ticker": "5411.T",
+      "name": "ＪＦＥホールディングス",
+      "market": "プライム",
+      "sector": "鉄鋼",
+      "title": "暫定DCを検出",
+      "detail": "当月途中の最新日足で試算した月足RSIが、正式判定と異なる側へ動いています。月末確定までは参考情報です。",
+      "before": {
+        "status": "CONTINUE",
+        "spread": 0.83
+      },
+      "after": {
+        "status": "DC",
+        "spread": -0.39,
+        "price_date": "2026-12-16"
+      }
+    },
+    {
+      "event_id": "2026-12-16:PROVISIONAL_DC:5947:f8c8cda7b55a",
+      "date": "2026-12-16",
+      "type": "PROVISIONAL_DC",
+      "category": "signal",
+      "severity": "high",
+      "priority": 92,
+      "code": "5947",
+      "ticker": "5947.T",
+      "name": "リンナイ",
+      "market": "プライム",
+      "sector": "金属製品",
+      "title": "暫定DCを検出",
+      "detail": "当月途中の最新日足で試算した月足RSIが、正式判定と異なる側へ動いています。月末確定までは参考情報です。",
+      "before": {
+        "status": "CONTINUE",
+        "spread": 0.28
+      },
+      "after": {
+        "status": "DC",
+        "spread": -1.71,
+        "price_date": "2026-12-16"
+      }
+    },
+    {
+      "event_id": "2026-12-16:PROVISIONAL_DC:6457:dcc77270351e",
+      "date": "2026-12-16",
+      "type": "PROVISIONAL_DC",
+      "category": "signal",
+      "severity": "high",
+      "priority": 92,
+      "code": "6457",
+      "ticker": "6457.T",
+      "name": "グローリー",
+      "market": "プライム",
+      "sector": "機械",
+      "title": "暫定DCを検出",
+      "detail": "当月途中の最新日足で試算した月足RSIが、正式判定と異なる側へ動いています。月末確定までは参考情報です。",
+      "before": {
+        "status": "CONTINUE",
+        "spread": 2.73
+      },
+      "after": {
+        "status": "DC",
+        "spread": -1.12,
+        "price_date": "2026-12-16"
+      }
+    },
+    {
+      "event_id": "2026-12-16:PROVISIONAL_DC:7085:d5a06b07fdde",
+      "date": "2026-12-16",
+      "type": "PROVISIONAL_DC",
+      "category": "signal",
+      "severity": "high",
+      "priority": 92,
+      "code": "7085",
+      "ticker": "7085.T",
+      "name": "カーブスホールディングス",
+      "market": "プライム",
+      "sector": "サービス業",
+      "title": "暫定DCを検出",
+      "detail": "当月途中の最新日足で試算した月足RSIが、正式判定と異なる側へ動いています。月末確定までは参考情報です。",
+      "before": {
+        "status": "CONTINUE",
+        "spread": 1.41
+      },
+      "after": {
+        "status": "DC",
+        "spread": -0.34,
+        "price_date": "2026-12-16"
+      }
+    },
+    {
+      "event_id": "2026-12-16:PROVISIONAL_DC:7128:51d163c2b216",
+      "date": "2026-12-16",
+      "type": "PROVISIONAL_DC",
+      "category": "signal",
+      "severity": "high",
+      "priority": 92,
+      "code": "7128",
+      "ticker": "7128.T",
+      "name": "ユニソルホールディングス",
+      "market": "プライム",
+      "sector": "卸売業",
+      "title": "暫定DCを検出",
+      "detail": "当月途中の最新日足で試算した月足RSIが、正式判定と異なる側へ動いています。月末確定までは参考情報です。",
+      "before": {
+        "status": "CONTINUE",
+        "spread": 1.25
+      },
+      "after": {
+        "status": "DC",
+        "spread": -0.34,
+        "price_date": "2026-12-16"
+      }
+    },
+    {
+      "event_id": "2026-12-16:PROVISIONAL_DC:7191:beb184df2141",
+      "date": "2026-12-16",
+      "type": "PROVISIONAL_DC",
+      "category": "signal",
+      "severity": "high",
+      "priority": 92,
+      "code": "7191",
+      "ticker": "7191.T",
+      "name": "イントラスト",
+      "market": "スタンダード",
+      "sector": "その他金融業",
+      "title": "暫定DCを検出",
+      "detail": "当月途中の最新日足で試算した月足RSIが、正式判定と異なる側へ動いています。月末確定までは参考情報です。",
+      "before": {
+        "status": "CONTINUE",
+        "spread": 0.87
+      },
+      "after": {
+        "status": "DC",
+        "spread": -0.08,
+        "price_date": "2026-12-16"
+      }
+    },
+    {
+      "event_id": "2026-12-16:PROVISIONAL_DC:7532:05f7a3b28654",
+      "date": "2026-12-16",
+      "type": "PROVISIONAL_DC",
+      "category": "signal",
+      "severity": "high",
+      "priority": 92,
+      "code": "7532",
+      "ticker": "7532.T",
+      "name": "パン・パシフィック・インターナショナルホールディングス",
+      "market": "プライム",
+      "sector": "小売業",
+      "title": "暫定DCを検出",
+      "detail": "当月途中の最新日足で試算した月足RSIが、正式判定と異なる側へ動いています。月末確定までは参考情報です。",
+      "before": {
+        "status": "CONTINUE",
+        "spread": 0.72
+      },
+      "after": {
+        "status": "DC",
+        "spread": -0.43,
+        "price_date": "2026-12-16"
+      }
+    },
+    {
+      "event_id": "2026-12-16:PROVISIONAL_DC:7716:5b6485119cee",
+      "date": "2026-12-16",
+      "type": "PROVISIONAL_DC",
+      "category": "signal",
+      "severity": "high",
+      "priority": 92,
+      "code": "7716",
+      "ticker": "7716.T",
+      "name": "ナカニシ",
+      "market": "スタンダード",
+      "sector": "精密機器",
+      "title": "暫定DCを検出",
+      "detail": "当月途中の最新日足で試算した月足RSIが、正式判定と異なる側へ動いています。月末確定までは参考情報です。",
+      "before": {
+        "status": "CONTINUE",
+        "spread": 2.82
+      },
+      "after": {
+        "status": "DC",
+        "spread": -2.37,
+        "price_date": "2026-12-16"
+      }
+    },
+    {
+      "event_id": "2026-12-16:PROVISIONAL_DC:7751:4cbb5bb94e32",
+      "date": "2026-12-16",
+      "type": "PROVISIONAL_DC",
+      "category": "signal",
+      "severity": "high",
+      "priority": 92,
+      "code": "7751",
+      "ticker": "7751.T",
+      "name": "キヤノン",
+      "market": "プライム",
+      "sector": "電気機器",
+      "title": "暫定DCを検出",
+      "detail": "当月途中の最新日足で試算した月足RSIが、正式判定と異なる側へ動いています。月末確定までは参考情報です。",
+      "before": {
+        "status": "CONTINUE",
+        "spread": 1.01
+      },
+      "after": {
+        "status": "DC",
+        "spread": -0.37,
+        "price_date": "2026-12-16"
+      }
+    },
+    {
+      "event_id": "2026-12-16:PROVISIONAL_DC:7811:e714446a0cae",
+      "date": "2026-12-16",
+      "type": "PROVISIONAL_DC",
+      "category": "signal",
+      "severity": "high",
+      "priority": 92,
+      "code": "7811",
+      "ticker": "7811.T",
+      "name": "中本パックス",
+      "market": "スタンダード",
+      "sector": "その他製品",
+      "title": "暫定DCを検出",
+      "detail": "当月途中の最新日足で試算した月足RSIが、正式判定と異なる側へ動いています。月末確定までは参考情報です。",
+      "before": {
+        "status": "CONTINUE",
+        "spread": 0.01
+      },
+      "after": {
+        "status": "DC",
+        "spread": -0.35,
+        "price_date": "2026-12-16"
+      }
+    },
+    {
+      "event_id": "2026-12-16:PROVISIONAL_DC:7951:059936ad6ebd",
+      "date": "2026-12-16",
+      "type": "PROVISIONAL_DC",
+      "category": "signal",
+      "severity": "high",
+      "priority": 92,
+      "code": "7951",
+      "ticker": "7951.T",
+      "name": "ヤマハ",
+      "market": "プライム",
+      "sector": "その他製品",
+      "title": "暫定DCを検出",
+      "detail": "当月途中の最新日足で試算した月足RSIが、正式判定と異なる側へ動いています。月末確定までは参考情報です。",
+      "before": {
+        "status": "CONTINUE",
+        "spread": 2.44
+      },
+      "after": {
+        "status": "DC",
+        "spread": -0.07,
+        "price_date": "2026-12-16"
+      }
+    },
+    {
+      "event_id": "2026-12-16:PROVISIONAL_DC:8016:d7f347ea4121",
+      "date": "2026-12-16",
+      "type": "PROVISIONAL_DC",
+      "category": "signal",
+      "severity": "high",
+      "priority": 92,
+      "code": "8016",
+      "ticker": "8016.T",
+      "name": "オンワードホールディングス",
+      "market": "プライム",
+      "sector": "繊維製品",
+      "title": "暫定DCを検出",
+      "detail": "当月途中の最新日足で試算した月足RSIが、正式判定と異なる側へ動いています。月末確定までは参考情報です。",
+      "before": {
+        "status": "CONTINUE",
+        "spread": 1.49
+      },
+      "after": {
+        "status": "DC",
+        "spread": -1.03,
+        "price_date": "2026-12-16"
+      }
+    },
+    {
+      "event_id": "2026-12-16:PROVISIONAL_DC:8111:e200289f5689",
+      "date": "2026-12-16",
+      "type": "PROVISIONAL_DC",
+      "category": "signal",
+      "severity": "high",
+      "priority": 92,
+      "code": "8111",
+      "ticker": "8111.T",
+      "name": "ゴールドウイン",
+      "market": "プライム",
+      "sector": "繊維製品",
+      "title": "暫定DCを検出",
+      "detail": "当月途中の最新日足で試算した月足RSIが、正式判定と異なる側へ動いています。月末確定までは参考情報です。",
+      "before": {
+        "status": "CONTINUE",
+        "spread": 0.17
+      },
+      "after": {
+        "status": "DC",
+        "spread": -0.59,
+        "price_date": "2026-12-16"
+      }
+    },
+    {
+      "event_id": "2026-12-16:PROVISIONAL_DC:8131:de26a0bf3506",
+      "date": "2026-12-16",
+      "type": "PROVISIONAL_DC",
+      "category": "signal",
+      "severity": "high",
+      "priority": 92,
+      "code": "8131",
+      "ticker": "8131.T",
+      "name": "ミツウロコグループホールディングス",
+      "market": "スタンダード",
+      "sector": "卸売業",
+      "title": "暫定DCを検出",
+      "detail": "当月途中の最新日足で試算した月足RSIが、正式判定と異なる側へ動いています。月末確定までは参考情報です。",
+      "before": {
+        "status": "CONTINUE",
+        "spread": 0.86
+      },
+      "after": {
+        "status": "DC",
+        "spread": -2.13,
+        "price_date": "2026-12-16"
+      }
+    },
+    {
+      "event_id": "2026-12-16:PROVISIONAL_DC:8138:ba2d915e3865",
+      "date": "2026-12-16",
+      "type": "PROVISIONAL_DC",
+      "category": "signal",
+      "severity": "high",
+      "priority": 92,
+      "code": "8138",
+      "ticker": "8138.T",
+      "name": "三京化成",
+      "market": "スタンダード",
+      "sector": "卸売業",
+      "title": "暫定DCを検出",
+      "detail": "当月途中の最新日足で試算した月足RSIが、正式判定と異なる側へ動いています。月末確定までは参考情報です。",
+      "before": {
+        "status": "CONTINUE",
+        "spread": 0.75
+      },
+      "after": {
+        "status": "DC",
+        "spread": -0.06,
+        "price_date": "2026-12-16"
+      }
+    },
+    {
+      "event_id": "2026-12-16:PROVISIONAL_DC:8225:bff442e4a714",
+      "date": "2026-12-16",
+      "type": "PROVISIONAL_DC",
+      "category": "signal",
+      "severity": "high",
+      "priority": 92,
+      "code": "8225",
+      "ticker": "8225.T",
+      "name": "タカチホ",
+      "market": "スタンダード",
+      "sector": "卸売業",
+      "title": "暫定DCを検出",
+      "detail": "当月途中の最新日足で試算した月足RSIが、正式判定と異なる側へ動いています。月末確定までは参考情報です。",
+      "before": {
+        "status": "CONTINUE",
+        "spread": 0.9
+      },
+      "after": {
+        "status": "DC",
+        "spread": -0.1,
+        "price_date": "2026-12-16"
+      }
+    },
+    {
+      "event_id": "2026-12-16:PROVISIONAL_DC:8273:c35c20aca8ee",
+      "date": "2026-12-16",
+      "type": "PROVISIONAL_DC",
+      "category": "signal",
+      "severity": "high",
+      "priority": 92,
+      "code": "8273",
+      "ticker": "8273.T",
+      "name": "イズミ",
+      "market": "プライム",
+      "sector": "小売業",
+      "title": "暫定DCを検出",
+      "detail": "当月途中の最新日足で試算した月足RSIが、正式判定と異なる側へ動いています。月末確定までは参考情報です。",
+      "before": {
+        "status": "CONTINUE",
+        "spread": 2.49
+      },
+      "after": {
+        "status": "DC",
+        "spread": -0.07,
+        "price_date": "2026-12-16"
+      }
+    },
+    {
+      "event_id": "2026-12-16:PROVISIONAL_DC:8281:7d238bea56ba",
+      "date": "2026-12-16",
+      "type": "PROVISIONAL_DC",
+      "category": "signal",
+      "severity": "high",
+      "priority": 92,
+      "code": "8281",
+      "ticker": "8281.T",
+      "name": "ゼビオホールディングス",
+      "market": "プライム",
+      "sector": "小売業",
+      "title": "暫定DCを検出",
+      "detail": "当月途中の最新日足で試算した月足RSIが、正式判定と異なる側へ動いています。月末確定までは参考情報です。",
+      "before": {
+        "status": "CONTINUE",
+        "spread": 1.6
+      },
+      "after": {
+        "status": "DC",
+        "spread": -0.15,
+        "price_date": "2026-12-16"
+      }
+    },
+    {
+      "event_id": "2026-12-16:PROVISIONAL_DC:8766:de4b6f5f782e",
+      "date": "2026-12-16",
+      "type": "PROVISIONAL_DC",
+      "category": "signal",
+      "severity": "high",
+      "priority": 92,
+      "code": "8766",
+      "ticker": "8766.T",
+      "name": "東京海上ホールディングス",
+      "market": "プライム",
+      "sector": "保険業",
+      "title": "暫定DCを検出",
+      "detail": "当月途中の最新日足で試算した月足RSIが、正式判定と異なる側へ動いています。月末確定までは参考情報です。",
+      "before": {
+        "status": "CONTINUE",
+        "spread": 0.09
+      },
+      "after": {
+        "status": "DC",
+        "spread": -6.67,
+        "price_date": "2026-12-16"
+      }
+    },
+    {
+      "event_id": "2026-12-16:PROVISIONAL_DC:9010:cecabb399231",
+      "date": "2026-12-16",
+      "type": "PROVISIONAL_DC",
+      "category": "signal",
+      "severity": "high",
+      "priority": 92,
+      "code": "9010",
+      "ticker": "9010.T",
+      "name": "富士急行",
+      "market": "プライム",
+      "sector": "陸運業",
+      "title": "暫定DCを検出",
+      "detail": "当月途中の最新日足で試算した月足RSIが、正式判定と異なる側へ動いています。月末確定までは参考情報です。",
+      "before": {
+        "status": "CONTINUE",
+        "spread": 0.08
+      },
+      "after": {
+        "status": "DC",
+        "spread": -1.88,
+        "price_date": "2026-12-16"
+      }
+    },
+    {
+      "event_id": "2026-12-16:PROVISIONAL_DC:9237:3b066f86c97f",
+      "date": "2026-12-16",
+      "type": "PROVISIONAL_DC",
+      "category": "signal",
+      "severity": "high",
+      "priority": 92,
+      "code": "9237",
+      "ticker": "9237.T",
+      "name": "笑美面",
+      "market": "グロース",
+      "sector": "サービス業",
+      "title": "暫定DCを検出",
+      "detail": "当月途中の最新日足で試算した月足RSIが、正式判定と異なる側へ動いています。月末確定までは参考情報です。",
+      "before": {
+        "status": "CONTINUE",
+        "spread": 1.43
+      },
+      "after": {
+        "status": "DC",
+        "spread": -1.84,
+        "price_date": "2026-12-16"
+      }
+    },
+    {
+      "event_id": "2026-12-16:PROVISIONAL_DC:9702:1183c41e0f13",
+      "date": "2026-12-16",
+      "type": "PROVISIONAL_DC",
+      "category": "signal",
+      "severity": "high",
+      "priority": 92,
+      "code": "9702",
+      "ticker": "9702.T",
+      "name": "アイ・エス・ビー",
+      "market": "プライム",
+      "sector": "情報・通信業",
+      "title": "暫定DCを検出",
+      "detail": "当月途中の最新日足で試算した月足RSIが、正式判定と異なる側へ動いています。月末確定までは参考情報です。",
+      "before": {
+        "status": "CONTINUE",
+        "spread": 0.81
+      },
+      "after": {
+        "status": "DC",
+        "spread": -0.6,
+        "price_date": "2026-12-16"
+      }
+    },
+    {
+      "event_id": "2026-12-16:PROVISIONAL_DC:9936:79e32be18074",
+      "date": "2026-12-16",
+      "type": "PROVISIONAL_DC",
+      "category": "signal",
+      "severity": "high",
+      "priority": 92,
+      "code": "9936",
+      "ticker": "9936.T",
+      "name": "王将フードサービス",
+      "market": "プライム",
+      "sector": "小売業",
+      "title": "暫定DCを検出",
+      "detail": "当月途中の最新日足で試算した月足RSIが、正式判定と異なる側へ動いています。月末確定までは参考情報です。",
+      "before": {
+        "status": "CONTINUE",
+        "spread": 0.65
+      },
+      "after": {
+        "status": "DC",
+        "spread": -0.12,
+        "price_date": "2026-12-16"
+      }
+    },
+    {
+      "event_id": "2026-12-16:PROVISIONAL_RECOVERY:1383:37bd58b82cbc",
+      "date": "2026-12-16",
+      "type": "PROVISIONAL_RECOVERY",
+      "category": "signal",
+      "severity": "medium",
+      "priority": 82,
+      "code": "1383",
+      "ticker": "1383.T",
+      "name": "ベルグアース",
+      "market": "スタンダード",
+      "sector": "水産・農林業",
+      "title": "暫定シグナルが正式状態側へ回復",
+      "detail": "前回は正式判定と異なる暫定状態でしたが、最新日足では正式状態側へ戻りました。",
+      "before": {
+        "status": "DC",
+        "spread": -1.8
+      },
+      "after": {
+        "status": "CONTINUE",
+        "spread": 1.34
+      }
+    },
+    {
+      "event_id": "2026-12-16:PROVISIONAL_RECOVERY:2175:e54e8879661d",
+      "date": "2026-12-16",
+      "type": "PROVISIONAL_RECOVERY",
+      "category": "signal",
+      "severity": "medium",
+      "priority": 82,
+      "code": "2175",
+      "ticker": "2175.T",
+      "name": "エス・エム・エス",
+      "market": "プライム",
+      "sector": "サービス業",
+      "title": "暫定シグナルが正式状態側へ回復",
+      "detail": "前回は正式判定と異なる暫定状態でしたが、最新日足では正式状態側へ戻りました。",
+      "before": {
+        "status": "DC",
+        "spread": -3.54
+      },
+      "after": {
+        "status": "CONTINUE",
+        "spread": 4.47
+      }
+    },
+    {
+      "event_id": "2026-12-16:PROVISIONAL_RECOVERY:2464:f69ef7d6e147",
+      "date": "2026-12-16",
+      "type": "PROVISIONAL_RECOVERY",
+      "category": "signal",
+      "severity": "medium",
+      "priority": 82,
+      "code": "2464",
+      "ticker": "2464.T",
+      "name": "Ａｏｂａ‐ＢＢＴ",
+      "market": "スタンダード",
+      "sector": "サービス業",
+      "title": "暫定シグナルが正式状態側へ回復",
+      "detail": "前回は正式判定と異なる暫定状態でしたが、最新日足では正式状態側へ戻りました。",
+      "before": {
+        "status": "DC",
+        "spread": -0.99
+      },
+      "after": {
+        "status": "CONTINUE",
+        "spread": 0.02
+      }
+    },
+    {
+      "event_id": "2026-12-16:PROVISIONAL_RECOVERY:5998:bbdaae314050",
+      "date": "2026-12-16",
+      "type": "PROVISIONAL_RECOVERY",
+      "category": "signal",
+      "severity": "medium",
+      "priority": 82,
+      "code": "5998",
+      "ticker": "5998.T",
+      "name": "アドバネクス",
+      "market": "スタンダード",
+      "sector": "金属製品",
+      "title": "暫定シグナルが正式状態側へ回復",
+      "detail": "前回は正式判定と異なる暫定状態でしたが、最新日足では正式状態側へ戻りました。",
+      "before": {
+        "status": "DC",
+        "spread": -0.84
+      },
+      "after": {
+        "status": "CONTINUE",
+        "spread": 0.46
+      }
+    },
+    {
+      "event_id": "2026-12-16:PROVISIONAL_RECOVERY:6036:1880bb651ef4",
+      "date": "2026-12-16",
+      "type": "PROVISIONAL_RECOVERY",
+      "category": "signal",
+      "severity": "medium",
+      "priority": 82,
+      "code": "6036",
+      "ticker": "6036.T",
+      "name": "ＫｅｅＰｅｒ技研",
+      "market": "プライム",
+      "sector": "サービス業",
+      "title": "暫定シグナルが正式状態側へ回復",
+      "detail": "前回は正式判定と異なる暫定状態でしたが、最新日足では正式状態側へ戻りました。",
+      "before": {
+        "status": "DC",
+        "spread": -1.1
+      },
+      "after": {
+        "status": "CONTINUE",
+        "spread": 1.96
+      }
+    },
+    {
+      "event_id": "2026-12-16:RSI_NEAR_CROSS:1379:e943a7d2d0d7",
+      "date": "2026-12-16",
+      "type": "RSI_NEAR_CROSS",
+      "category": "signal",
+      "severity": "medium",
+      "priority": 76,
+      "code": "1379",
+      "ticker": "1379.T",
+      "name": "ホクト",
+      "market": "プライム",
+      "sector": "水産・農林業",
+      "title": "月足RSIがクロス接近",
+      "detail": "暫定月足RSI14と5か月MAの差が 0.64pt まで縮まりました。",
+      "before": {
+        "spread": 2.11
+      },
+      "after": {
+        "spread": 0.64
+      }
+    },
+    {
+      "event_id": "2026-12-16:RSI_NEAR_CROSS:2429:a09139277ab3",
+      "date": "2026-12-16",
+      "type": "RSI_NEAR_CROSS",
+      "category": "signal",
+      "severity": "medium",
+      "priority": 76,
+      "code": "2429",
+      "ticker": "2429.T",
+      "name": "ワールドホールディングス",
+      "market": "プライム",
+      "sector": "サービス業",
+      "title": "月足RSIがクロス接近",
+      "detail": "暫定月足RSI14と5か月MAの差が 0.71pt まで縮まりました。",
+      "before": {
+        "spread": 1.69
+      },
+      "after": {
+        "spread": 0.71
+      }
+    },
+    {
+      "event_id": "2026-12-16:RSI_NEAR_CROSS:2602:9a70fdcb5b25",
+      "date": "2026-12-16",
+      "type": "RSI_NEAR_CROSS",
+      "category": "signal",
+      "severity": "medium",
+      "priority": 76,
+      "code": "2602",
+      "ticker": "2602.T",
+      "name": "日清オイリオグループ",
+      "market": "プライム",
+      "sector": "食料品",
+      "title": "月足RSIがクロス接近",
+      "detail": "暫定月足RSI14と5か月MAの差が 0.58pt まで縮まりました。",
+      "before": {
+        "spread": 2.48
+      },
+      "after": {
+        "spread": 0.58
+      }
+    },
+    {
+      "event_id": "2026-12-16:RSI_NEAR_CROSS:2815:554b256175dd",
+      "date": "2026-12-16",
+      "type": "RSI_NEAR_CROSS",
+      "category": "signal",
+      "severity": "medium",
+      "priority": 76,
+      "code": "2815",
+      "ticker": "2815.T",
+      "name": "アリアケジャパン",
+      "market": "プライム",
+      "sector": "食料品",
+      "title": "月足RSIがクロス接近",
+      "detail": "暫定月足RSI14と5か月MAの差が 0.99pt まで縮まりました。",
+      "before": {
+        "spread": 1.64
+      },
+      "after": {
+        "spread": 0.99
+      }
+    },
+    {
+      "event_id": "2026-12-16:RSI_NEAR_CROSS:3053:3a799e91f231",
+      "date": "2026-12-16",
+      "type": "RSI_NEAR_CROSS",
+      "category": "signal",
+      "severity": "medium",
+      "priority": 76,
+      "code": "3053",
+      "ticker": "3053.T",
+      "name": "ペッパーフードサービス",
+      "market": "スタンダード",
+      "sector": "小売業",
+      "title": "月足RSIがクロス接近",
+      "detail": "暫定月足RSI14と5か月MAの差が 0.26pt まで縮まりました。",
+      "before": {
+        "spread": 1.95
+      },
+      "after": {
+        "spread": 0.26
+      }
+    },
+    {
+      "event_id": "2026-12-16:RSI_NEAR_CROSS:3071:7e1fe0816976",
+      "date": "2026-12-16",
+      "type": "RSI_NEAR_CROSS",
+      "category": "signal",
+      "severity": "medium",
+      "priority": 76,
+      "code": "3071",
+      "ticker": "3071.T",
+      "name": "ストリーム",
+      "market": "スタンダード",
+      "sector": "小売業",
+      "title": "月足RSIがクロス接近",
+      "detail": "暫定月足RSI14と5か月MAの差が 0.47pt まで縮まりました。",
+      "before": {
+        "spread": 1.48
+      },
+      "after": {
+        "spread": 0.47
+      }
+    },
+    {
+      "event_id": "2026-12-16:RSI_NEAR_CROSS:3479:79e89852dac0",
+      "date": "2026-12-16",
+      "type": "RSI_NEAR_CROSS",
+      "category": "signal",
+      "severity": "medium",
+      "priority": 76,
+      "code": "3479",
+      "ticker": "3479.T",
+      "name": "ＴＫＰ",
+      "market": "グロース",
+      "sector": "不動産業",
+      "title": "月足RSIがクロス接近",
+      "detail": "暫定月足RSI14と5か月MAの差が 0.84pt まで縮まりました。",
+      "before": {
+        "spread": 1.26
+      },
+      "after": {
+        "spread": 0.84
+      }
+    },
+    {
+      "event_id": "2026-12-16:RSI_NEAR_CROSS:3626:6166ea23b255",
+      "date": "2026-12-16",
+      "type": "RSI_NEAR_CROSS",
+      "category": "signal",
+      "severity": "medium",
+      "priority": 76,
+      "code": "3626",
+      "ticker": "3626.T",
+      "name": "ＴＩＳＩ",
+      "market": "プライム",
+      "sector": "情報・通信業",
+      "title": "月足RSIがクロス接近",
+      "detail": "暫定月足RSI14と5か月MAの差が 0.50pt まで縮まりました。",
+      "before": {
+        "spread": 3.72
+      },
+      "after": {
+        "spread": 0.5
+      }
+    },
+    {
+      "event_id": "2026-12-16:RSI_NEAR_CROSS:3926:ced2f455def6",
+      "date": "2026-12-16",
+      "type": "RSI_NEAR_CROSS",
+      "category": "signal",
+      "severity": "medium",
+      "priority": 76,
+      "code": "3926",
+      "ticker": "3926.T",
+      "name": "オープンドア",
+      "market": "スタンダード",
+      "sector": "情報・通信業",
+      "title": "月足RSIがクロス接近",
+      "detail": "暫定月足RSI14と5か月MAの差が 0.53pt まで縮まりました。",
+      "before": {
+        "spread": 1.79
+      },
+      "after": {
+        "spread": 0.53
+      }
+    },
+    {
+      "event_id": "2026-12-16:RSI_NEAR_CROSS:3996:fea6103ad1d9",
+      "date": "2026-12-16",
+      "type": "RSI_NEAR_CROSS",
+      "category": "signal",
+      "severity": "medium",
+      "priority": 76,
+      "code": "3996",
+      "ticker": "3996.T",
+      "name": "サインポスト",
+      "market": "スタンダード",
+      "sector": "情報・通信業",
+      "title": "月足RSIがクロス接近",
+      "detail": "暫定月足RSI14と5か月MAの差が 0.38pt まで縮まりました。",
+      "before": {
+        "spread": 1.05
+      },
+      "after": {
+        "spread": 0.38
+      }
+    },
+    {
+      "event_id": "2026-12-16:RSI_NEAR_CROSS:4151:bb990ff20686",
+      "date": "2026-12-16",
+      "type": "RSI_NEAR_CROSS",
+      "category": "signal",
+      "severity": "medium",
+      "priority": 76,
+      "code": "4151",
+      "ticker": "4151.T",
+      "name": "協和キリン",
+      "market": "プライム",
+      "sector": "医薬品",
+      "title": "月足RSIがクロス接近",
+      "detail": "暫定月足RSI14と5か月MAの差が 0.98pt まで縮まりました。",
+      "before": {
+        "spread": 1.92
+      },
+      "after": {
+        "spread": 0.98
+      }
+    },
+    {
+      "event_id": "2026-12-16:RSI_NEAR_CROSS:4204:143ed427269a",
+      "date": "2026-12-16",
+      "type": "RSI_NEAR_CROSS",
+      "category": "signal",
+      "severity": "medium",
+      "priority": 76,
+      "code": "4204",
+      "ticker": "4204.T",
+      "name": "積水化学工業",
+      "market": "プライム",
+      "sector": "化学",
+      "title": "月足RSIがクロス接近",
+      "detail": "暫定月足RSI14と5か月MAの差が 0.62pt まで縮まりました。",
+      "before": {
+        "spread": 1.78
+      },
+      "after": {
+        "spread": 0.62
+      }
+    },
+    {
+      "event_id": "2026-12-16:RSI_NEAR_CROSS:4538:9d84939e13e7",
+      "date": "2026-12-16",
+      "type": "RSI_NEAR_CROSS",
+      "category": "signal",
+      "severity": "medium",
+      "priority": 76,
+      "code": "4538",
+      "ticker": "4538.T",
+      "name": "扶桑薬品工業",
+      "market": "プライム",
+      "sector": "医薬品",
+      "title": "月足RSIがクロス接近",
+      "detail": "暫定月足RSI14と5か月MAの差が 0.11pt まで縮まりました。",
+      "before": {
+        "spread": 1.86
+      },
+      "after": {
+        "spread": 0.11
+      }
+    },
+    {
+      "event_id": "2026-12-16:RSI_NEAR_CROSS:4911:e87ec13a2e1c",
+      "date": "2026-12-16",
+      "type": "RSI_NEAR_CROSS",
+      "category": "signal",
+      "severity": "medium",
+      "priority": 76,
+      "code": "4911",
+      "ticker": "4911.T",
+      "name": "資生堂",
+      "market": "プライム",
+      "sector": "化学",
+      "title": "月足RSIがクロス接近",
+      "detail": "暫定月足RSI14と5か月MAの差が 0.28pt まで縮まりました。",
+      "before": {
+        "spread": 2.8
+      },
+      "after": {
+        "spread": 0.28
+      }
+    },
+    {
+      "event_id": "2026-12-16:RSI_NEAR_CROSS:4922:c158dd6efae7",
+      "date": "2026-12-16",
+      "type": "RSI_NEAR_CROSS",
+      "category": "signal",
+      "severity": "medium",
+      "priority": 76,
+      "code": "4922",
+      "ticker": "4922.T",
+      "name": "コーセーホールディングス",
+      "market": "プライム",
+      "sector": "化学",
+      "title": "月足RSIがクロス接近",
+      "detail": "暫定月足RSI14と5か月MAの差が 0.39pt まで縮まりました。",
+      "before": {
+        "spread": 2.27
+      },
+      "after": {
+        "spread": 0.39
+      }
+    },
+    {
+      "event_id": "2026-12-16:RSI_NEAR_CROSS:5192:e5c062a2886b",
+      "date": "2026-12-16",
+      "type": "RSI_NEAR_CROSS",
+      "category": "signal",
+      "severity": "medium",
+      "priority": 76,
+      "code": "5192",
+      "ticker": "5192.T",
+      "name": "三ツ星ベルト",
+      "market": "プライム",
+      "sector": "ゴム製品",
+      "title": "月足RSIがクロス接近",
+      "detail": "暫定月足RSI14と5か月MAの差が 0.80pt まで縮まりました。",
+      "before": {
+        "spread": 1.63
+      },
+      "after": {
+        "spread": 0.8
+      }
+    },
+    {
+      "event_id": "2026-12-16:RSI_NEAR_CROSS:6554:4249a3bda043",
+      "date": "2026-12-16",
+      "type": "RSI_NEAR_CROSS",
+      "category": "signal",
+      "severity": "medium",
+      "priority": 76,
+      "code": "6554",
+      "ticker": "6554.T",
+      "name": "エスユーエス",
+      "market": "グロース",
+      "sector": "サービス業",
+      "title": "月足RSIがクロス接近",
+      "detail": "暫定月足RSI14と5か月MAの差が 0.69pt まで縮まりました。",
+      "before": {
+        "spread": 1.05
+      },
+      "after": {
+        "spread": 0.69
+      }
+    },
+    {
+      "event_id": "2026-12-16:RSI_NEAR_CROSS:7270:978ccd7d7832",
+      "date": "2026-12-16",
+      "type": "RSI_NEAR_CROSS",
+      "category": "signal",
+      "severity": "medium",
+      "priority": 76,
+      "code": "7270",
+      "ticker": "7270.T",
+      "name": "ＳＵＢＡＲＵ",
+      "market": "プライム",
+      "sector": "輸送用機器",
+      "title": "月足RSIがクロス接近",
+      "detail": "暫定月足RSI14と5か月MAの差が 0.60pt まで縮まりました。",
+      "before": {
+        "spread": 2.75
+      },
+      "after": {
+        "spread": 0.6
+      }
+    },
+    {
+      "event_id": "2026-12-16:RSI_NEAR_CROSS:7832:ebdcb37bb36e",
+      "date": "2026-12-16",
+      "type": "RSI_NEAR_CROSS",
+      "category": "signal",
+      "severity": "medium",
+      "priority": 76,
+      "code": "7832",
+      "ticker": "7832.T",
+      "name": "バンダイナムコホールディングス",
+      "market": "プライム",
+      "sector": "その他製品",
+      "title": "月足RSIがクロス接近",
+      "detail": "暫定月足RSI14と5か月MAの差が 0.20pt まで縮まりました。",
+      "before": {
+        "spread": 3.56
+      },
+      "after": {
+        "spread": 0.2
+      }
+    },
+    {
+      "event_id": "2026-12-16:RSI_NEAR_CROSS:9007:27fbcdef45ee",
+      "date": "2026-12-16",
+      "type": "RSI_NEAR_CROSS",
+      "category": "signal",
+      "severity": "medium",
+      "priority": 76,
+      "code": "9007",
+      "ticker": "9007.T",
+      "name": "小田急電鉄",
+      "market": "プライム",
+      "sector": "陸運業",
+      "title": "月足RSIがクロス接近",
+      "detail": "暫定月足RSI14と5か月MAの差が 0.51pt まで縮まりました。",
+      "before": {
+        "spread": 2.05
+      },
+      "after": {
+        "spread": 0.51
+      }
+    },
+    {
+      "event_id": "2026-12-16:RSI_NEAR_CROSS:9697:e3a07c9b8513",
+      "date": "2026-12-16",
+      "type": "RSI_NEAR_CROSS",
+      "category": "signal",
+      "severity": "medium",
+      "priority": 76,
+      "code": "9697",
+      "ticker": "9697.T",
+      "name": "カプコン",
+      "market": "プライム",
+      "sector": "情報・通信業",
+      "title": "月足RSIがクロス接近",
+      "detail": "暫定月足RSI14と5か月MAの差が 0.17pt まで縮まりました。",
+      "before": {
+        "spread": 1.45
+      },
+      "after": {
+        "spread": 0.17
+      }
+    },
+    {
+      "event_id": "2026-12-16:RSI_NEAR_CROSS:9991:19befc2d1f33",
+      "date": "2026-12-16",
+      "type": "RSI_NEAR_CROSS",
+      "category": "signal",
+      "severity": "medium",
+      "priority": 76,
+      "code": "9991",
+      "ticker": "9991.T",
+      "name": "ジェコス",
+      "market": "プライム",
+      "sector": "卸売業",
+      "title": "月足RSIがクロス接近",
+      "detail": "暫定月足RSI14と5か月MAの差が 0.24pt まで縮まりました。",
+      "before": {
+        "spread": 1.03
+      },
+      "after": {
+        "spread": 0.24
       }
     },
     {
@@ -46777,82 +48554,6 @@
       "after": {
         "rank": 473,
         "move": 225
-      }
-    },
-    {
-      "event_id": "2026-12-16:PRICE_MOVE:2175:c048f409ea1c",
-      "date": "2026-12-16",
-      "type": "PRICE_MOVE",
-      "category": "price",
-      "severity": "low",
-      "priority": 50,
-      "code": "2175",
-      "ticker": "2175.T",
-      "name": "エス・エム・エス",
-      "market": "プライム",
-      "sector": "サービス業",
-      "title": "当日17.9%上昇",
-      "detail": "最新の日次騰落率が +17.93% です。",
-      "after": {
-        "daily_change_pct": 17.93,
-        "current_price": 2967.0
-      }
-    },
-    {
-      "event_id": "2026-12-16:PRICE_MOVE:3624:bb22155574cf",
-      "date": "2026-12-16",
-      "type": "PRICE_MOVE",
-      "category": "price",
-      "severity": "low",
-      "priority": 50,
-      "code": "3624",
-      "ticker": "3624.T",
-      "name": "アクセルマーク",
-      "market": "グロース",
-      "sector": "情報・通信業",
-      "title": "当日4.1%下落",
-      "detail": "最新の日次騰落率が -4.09% です。",
-      "after": {
-        "daily_change_pct": -4.09,
-        "current_price": 164.0
-      }
-    },
-    {
-      "event_id": "2026-12-16:PRICE_MOVE:4124:f8ac5fa7c276",
-      "date": "2026-12-16",
-      "type": "PRICE_MOVE",
-      "category": "price",
-      "severity": "low",
-      "priority": 50,
-      "code": "4124",
-      "ticker": "4124.T",
-      "name": "大阪油化工業",
-      "market": "スタンダード",
-      "sector": "化学",
-      "title": "当日4.0%上昇",
-      "detail": "最新の日次騰落率が +4.02% です。",
-      "after": {
-        "daily_change_pct": 4.02,
-        "current_price": 4400.0
-      }
-    },
-    {
-      "event_id": "2026-12-16:PRICE_MOVE:4847:837e40156e8b",
-      "date": "2026-12-16",
-      "type": "PRICE_MOVE",
-      "category": "price",
-      "severity": "low",
-      "priority": 50,
-      "code": "4847",
-      "ticker": "4847.T",
-      "name": "インテリジェント　ウェイブ",
-      "market": "プライム",
-      "sector": "情報・通信業",
-      "title": "当日23.1%上昇",
-      "detail": "最新の日次騰落率が +23.11% です。",
-      "after": {
-        "daily_change_pct": 23.11,
-        "current_price": 2131.0
       }
     }
   ],
