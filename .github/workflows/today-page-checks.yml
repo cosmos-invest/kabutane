@@ -52,7 +52,7 @@ jobs:
           server_pid=$!
           trap 'kill ${server_pid} || true' EXIT
           sleep 1
-          curl -fsS http://127.0.0.1:8765/today.html | grep -q '今日のかぶたね'
-          curl -fsS http://127.0.0.1:8765/assets/today-kabutane.js | grep -q 'data/daily-events.json'
+          curl -fsS http://127.0.0.1:8765/today.html | grep -q 'premium-supply-beta.html#daily-changes'
+          curl -fsS http://127.0.0.1:8765/assets/today-kabutane.js | grep 'data/daily-events.json'
           curl -fsS http://127.0.0.1:8765/data/daily-events.json | python -m json.tool >/dev/null
           curl -fsS http://127.0.0.1:8765/data/daily-snapshot.json | python -m json.tool >/dev/null

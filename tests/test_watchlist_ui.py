@@ -67,9 +67,9 @@ class WatchlistUiTests(unittest.TestCase):
     def test_manual_watchlist_is_known_stock_exception(self):
         rules = self.text("AGENTS.md")
         learn = self.text("learn.html")
-        self.assertIn("手動ウォッチリストも個別確認と同じ例外", rules)
+        self.assertIn("既知銘柄を追う場所", rules)
         self.assertIn("手動登録した「気になる株」", learn)
-        self.assertIn("全市場抽出・順位付けしてはならない", rules)
+        self.assertIn("全市場発見機能と区別", rules)
 
     def test_premium_research_is_explained_and_versioned(self):
         premium = self.text("premium-supply-beta.html")

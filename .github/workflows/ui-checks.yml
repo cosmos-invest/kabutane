@@ -173,7 +173,7 @@ jobs:
           workflow = Path(".github/workflows/update-data.yml").read_text(encoding="utf-8")
           daily_workflow = Path(".github/workflows/update-daily.yml").read_text(encoding="utf-8")
 
-          for marker in ("かぶたね", "cosmos-hero.webp", "homePracticeLink", "note.com/cosmos_invest"):
+          for marker in ("かぶたね", "cosmos-hero.webp", "replay-select.html", "find.html", "sitemap.html", "premium-supply-beta.html"):
               if marker not in index:
                   raise SystemExit(f"Index is missing: {marker}")
           for marker in (
@@ -186,9 +186,11 @@ jobs:
           for marker in ("assets/detail-chart-viewport-core.js", "assets/detail-chart-viewport.js", "assets/detail-chart-viewport.css"):
               if marker not in detail:
                   raise SystemExit(f"Interactive detail chart is missing: {marker}")
-          for marker in ("assets/replay-guided-mode.js", "assets/replay-share-report.js"):
+          for marker in ("assets/replay-guided-mode.js", "assets/pwa-register.js"):
               if marker not in replay:
                   raise SystemExit(f"Replay feature is missing: {marker}")
+          if "assets/replay-score-report-v2.js" not in pwa:
+              raise SystemExit("Practice report loader missing")
           for marker in ("site-upgrades.js", "copy-audit.js", "practice-history-core.js", "practice-history.js"):
               if marker not in pwa:
                   raise SystemExit(f"PWA bootstrap is missing: {marker}")
@@ -203,8 +205,10 @@ jobs:
           for marker in ("進行中月の暫定値", "ランキング、月初レポート、確定ステータス"):
               if marker not in method:
                   raise SystemExit(f"Signal method clarification is missing: {marker}")
-          for marker in ("note.com/qa/cosmos_invest", "この銘柄が表示された理由", 'href="ranking/"', 'href="monthly-strategy.html?v=16"'):
-              if marker not in upgrades:
+          if "この銘柄が表示された理由" not in upgrades:
+              raise SystemExit("Stock explanation missing")
+          for marker in ('href="ranking.html"', 'href="monthly-strategy.html"'):
+              if marker not in Path("sitemap.html").read_text(encoding="utf-8"):
                   raise SystemExit(f"Beginner upgrade is missing: {marker}")
           for marker in ("rank_change", "今月NEW", "節目接近"):
               if marker not in market_pages:

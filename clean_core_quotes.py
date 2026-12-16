@@ -10,8 +10,46 @@ def load(p): return json.loads(p.read_text(encoding="utf-8"))
 def save(p,j):
     p.parent.mkdir(parents=True,exist_ok=True)
     p.write_text(json.dumps(j,ensure_ascii=False,separators=(",",":"),allow_nan=False)+"\n",encoding="utf-8")
+def repair_chart_bars(core):
+    """Keep original evidence and replace only from a matching daily observation."""
+    from quote_quality import valid_bar
+    def valid(row):
+        return len(row) >= 5 and valid_bar(dict(zip(("Open","High","Low","Close"),row[1:5])))
+    path = core/"quality"/"chart-bar-quarantine.json"
+    audit = load(path) if path.exists() else {"records": {}}
+    count = 0
+    for shard in sorted((core/"charts").glob("*.json")):
+        base = load(shard)
+        overlay = None
+        changed = False
+        for code, record in base["records"].items():
+            for i, row in enumerate(record.get("daily", [])):
+                if valid(row):
+                    continue
+                if overlay is None:
+                    overlay = load(core/"daily"/shard.name)["records"]
+                matches = [x for x in overlay.get(code, {}).get("daily", [])
+                           if x[0] == row[0] and valid(x)]
+                if len(matches) != 1:
+                    raise ValueError(f"Review required for {code} {row[0]}: no unique valid daily bar")
+                audit["records"].setdefault(f"{code}:{row[0]}", {"original": row, "replacement": matches[0]})
+                record["daily"][i] = matches[0]
+                changed = True
+                count += 1
+        if changed:
+            save(path, audit)
+            save(shard, base)
+    if count:
+        manifest = core/"manifest.json"
+        data = load(manifest)
+        data["bytes"]["chart_base"] = sum(f.stat().st_size for f in (core/"charts").glob("*.json"))
+        save(manifest, data)
+    print("Reconciled historical OHLC bars:",count)
+
+
 def main():
     d=ROOT/"data"/"core"
+    repair_chart_bars(d)
     path=d/"radar.json"
     radar=load(path)
     bad=[r for r in radar["records"] if r.get("current_price") is not None and not valid_price(r.get("current_price"))]

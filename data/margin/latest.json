@@ -1,38 +1,39 @@
 {
   "schema_version": 1,
   "ready": true,
-  "source": "JPX 銘柄別信用取引週末残高",
-  "source_url": "https://www.jpx.co.jp/markets/statistics-equities/margin/05.html",
-  "frequency": "weekly",
-  "publication_note": "毎週第2営業日（通常火曜）16:30頃にJPX掲載",
-  "latest_date": "2026-07-31",
-  "covered_codes": 4096,
+  "source": "JPX 銘柄別信用取引残高",
+  "source_url": "https://www.jpx.co.jp/markets/statistics-equities/margin/01.html",
+  "frequency": "daily",
+  "publication_note": "営業日16:00頃にJPX掲載（2026年9月28日以降は日次）",
+  "latest_date": "2026-12-14",
+  "covered_codes": 4288,
+  "latest_report_codes": 4222,
   "reports": [
     {
-      "date": "2026-07-03",
-      "url": "https://www.jpx.co.jp/markets/statistics-equities/margin/tvdivq0000001rnl-att/syumatsu2026070300.pdf",
-      "issues": 4085
+      "date": "2026-12-08",
+      "url": "https://www.jpx.co.jp/markets/statistics-equities/margin/tvdivq0000001rnl-att/20261208_mtall.pdf",
+      "issues": 4180
     },
     {
-      "date": "2026-07-10",
-      "url": "https://www.jpx.co.jp/markets/statistics-equities/margin/tvdivq0000001rnl-att/syumatsu2026071000.pdf",
-      "issues": 4085
+      "date": "2026-12-09",
+      "url": "https://www.jpx.co.jp/markets/statistics-equities/margin/tvdivq0000001rnl-att/20261209_mtall.pdf",
+      "issues": 4168
     },
     {
-      "date": "2026-07-17",
-      "url": "https://www.jpx.co.jp/markets/statistics-equities/margin/tvdivq0000001rnl-att/syumatsu2026071700.pdf",
-      "issues": 4088
+      "date": "2026-12-10",
+      "url": "https://www.jpx.co.jp/markets/statistics-equities/margin/tvdivq0000001rnl-att/20261210_mtall.pdf",
+      "issues": 4214
     },
     {
-      "date": "2026-07-24",
-      "url": "https://www.jpx.co.jp/markets/statistics-equities/margin/tvdivq0000001rnl-att/syumatsu2026072400.pdf",
-      "issues": 4089
+      "date": "2026-12-11",
+      "url": "https://www.jpx.co.jp/markets/statistics-equities/margin/tvdivq0000001rnl-att/20261211_mtall.pdf",
+      "issues": 4217
     },
     {
-      "date": "2026-07-31",
-      "url": "https://www.jpx.co.jp/markets/statistics-equities/margin/tvdivq0000001rnl-att/syumatsu2026073100.pdf",
-      "issues": 4090
+      "date": "2026-12-14",
+      "url": "https://www.jpx.co.jp/markets/statistics-equities/margin/tvdivq0000001rnl-att/20261214_mtall.pdf",
+      "issues": 4222
     }
   ],
-  "generated_at": "2026-08-05T03:21:52+00:00"
+  "generated_at": "2026-12-16T02:45:41+00:00"
 }

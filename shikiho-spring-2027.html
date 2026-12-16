@@ -27,7 +27,7 @@ body{background:#f7faf8;color:#253d36} .spring{max-width:1120px;margin:auto;padd
 <div class="controls"><label>会社を検索 <input id="search" type="search" placeholder="コード・会社名"></label><label>並び順 <select id="sort"><option value="rank">選定順</option><option value="return">騰落率</option><option value="drawdown">最大下落（小さい順）</option></select></label><button id="copy" type="button">29銘柄コードをコピー</button><span id="copyStatus" role="status"></span></div>
 <p id="count" aria-live="polite" class="muted"></p><div class="cards" id="stocks"></div></section>
 <section><h2>評価の変更履歴</h2><div id="revisions"></div><p class="muted">今後の評価変更は日時・理由を追記し、選定時の順位・ランクと29社の固定コホートを保持します。</p></section>
-<section><h2>決算・業績修正・増配の確認</h2><p>各カードから株探のニュース・会社情報と個別チャートを開けます。決算・適時開示は自動取得していません。公式の開示情報で確認してください。</p><div class="links"><a href="https://www.release.tdnet.info/inbs/I_main_00.html" target="_blank" rel="noopener noreferrer">TDnet 適時開示</a><a href="large-holdings.html">大口保有</a></div></section>
+<section><h2>決算・業績修正・増配の確認</h2><p>各カードから株探のニュース・会社情報と個別チャートを開けます。決算・適時開示は自動取得していません。公式の開示情報で確認してください。</p><div class="links"><a href="https://www.jpx.co.jp/listing/disclosure/index.html" target="_blank" rel="noopener noreferrer">TDnet 適時開示</a><a href="large-holdings.html">大口保有</a></div></section>
 <section><h2>計測ルール</h2><p>基準日と同日の実終値がない銘柄は欠損とし、翌日の価格で代用しません。最新の観測日・取得状況を表示し、29社の全件が同日で揃わない日はポートフォリオを集計しません。四季報独自の業績数値は掲載していません。投資推奨ではなく調査候補の定点観測です。</p></section></main>
 <script>
 "use strict";
