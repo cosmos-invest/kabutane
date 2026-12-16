@@ -102,13 +102,13 @@
 
     <section class="panel chart-panel margin-balance-panel margin-balance-empty analysis-stage" id="marginBalancePanel" data-stage="STEP 3 — 需給">
       <div class="section-heading margin-balance-heading">
-        <div><h2>信用需給（JPX週次）</h2><p>信用倍率だけでなく、<strong>信用買い残・信用売り残が前週から増えたか減ったか</strong>を確認します。日足チャートを動かすと、同じ期間の週次データへ連動します。<a href="learn.html#margin-balance">信用需給の見方</a></p></div>
+        <div><h2>信用需給（JPX公表）</h2><p>信用倍率だけでなく、<strong>信用買い残・信用売り残が前回公表から増えたか減ったか</strong>を確認します。日足チャートを動かすと、同じ期間の公表データへ連動します。<a href="learn.html#margin-balance">信用需給の見方</a></p></div>
         <span class="margin-balance-status" id="marginBalanceStatus">日足同期を準備中</span>
       </div>
       <div class="margin-balance-stats" id="marginBalanceStats"></div>
       <div class="margin-balance-chart-box"><canvas id="marginBalanceChart"></canvas></div>
-      <p class="margin-balance-summary" id="marginBalanceSummary">JPXの週次信用残高を読み込み、日足チャートの表示期間と同期します。</p>
-      <p class="margin-balance-note"><strong>分かること：</strong> 制度信用の買い残・売り残の週次変化。買い残は将来の返済売り、売り残は将来の買い戻しにつながる可能性があります。<strong>分からないこと：</strong> 機関投資家の空売り残高とは別の制度で、同じ数字ではありません。</p>
+      <p class="margin-balance-summary" id="marginBalanceSummary">JPXの信用残高を読み込み、日足チャートの表示期間と同期します。</p>
+      <p class="margin-balance-note"><strong>分かること：</strong> 一般信用・制度信用を合計した買い残・売り残の変化。買い残は将来の返済売り、売り残は将来の買い戻しにつながる可能性があります。<strong>分からないこと：</strong> 機関投資家の空売り残高とは別の制度で、同じ数字ではありません。</p>
       <p class="beginner-takeaway"><strong>ここで決めること</strong><span>株価の追い風を需給が支えているか、それとも買い残の重さが逆風になりそうか。</span></p>
     </section>
 

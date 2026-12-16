@@ -26,7 +26,7 @@ def main():
     rows=[
       item("全銘柄株価・観察レーダー",radar.get("price_date"),4,f"{core.get('daily_coverage','—')}/{core.get('core_count','—')}社"),
       item("全銘柄確定月足",max(confirmed,default=None),None,f"{sum(confirmed.values())}社の判定",monthly=True),
-      item("信用残高",margin.get("latest_date"),14,"週次データ"),
+      item("信用残高",margin.get("latest_date"),7,"日次公表・週単位評価"),
       item("大口保有",str(holder.get("generated_at") or "")[:10] or None,10,"収集日。提出日とは別"),
       item("旧月足ランキング",legacy.get("signal_month"),None,"旧判定月",monthly=True),
       item("ETF組入変化",str(etf.get("generated_at") or "")[:10] or None,4,f"{ef.get('available_count','—')}/{ef.get('active_target_count','—')}ファンド、取得エラー {ef.get('error_count','—')}件"),

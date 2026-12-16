@@ -26,9 +26,9 @@
 
   function formatChange(value) {
     const number = finite(value);
-    if (number === null) return "前週比 —";
+    if (number === null) return "前回公表比 —";
     const sign = number > 0 ? "+" : "";
-    return `前週比 ${sign}${Math.round(number).toLocaleString("ja-JP")}株`;
+    return `前回公表比 ${sign}${Math.round(number).toLocaleString("ja-JP")}株`;
   }
 
   function formatRatio(record) {
@@ -73,7 +73,7 @@
     const buyChange = finite(record.buy_change);
     const sellChange = finite(record.sell_change);
     const parts = [];
-    if (buyChange !== null) parts.push(`買い残は前週から${buyChange > 0 ? "増加" : buyChange < 0 ? "減少" : "横ばい"}`);
+    if (buyChange !== null) parts.push(`買い残は前回公表から${buyChange > 0 ? "増加" : buyChange < 0 ? "減少" : "横ばい"}`);
     if (sellChange !== null) parts.push(`売り残は${sellChange > 0 ? "増加" : sellChange < 0 ? "減少" : "横ばい"}`);
     const currentRatio = finite(record.ratio);
     const previousRatio = finite(previous?.ratio);
@@ -96,8 +96,8 @@
     if (!stats) return;
     const visibleRecords = recordsInRange(records, labels);
     if (!visibleRecords.length) {
-      stats.innerHTML = '<article class="margin-balance-no-range"><span>表示期間</span><strong>週次データなし</strong><small>日足を最新側へ移動すると確認できます</small></article>';
-      if (summary) summary.textContent = "現在の日足表示期間にはJPX週次信用残高がありません。信用残高は週次公表のため、日足のすべての日付に値があるわけではありません。";
+      stats.innerHTML = '<article class="margin-balance-no-range"><span>表示期間</span><strong>データなし</strong><small>日足を最新側へ移動すると確認できます</small></article>';
+      if (summary) summary.textContent = "現在の日足表示期間にはJPX信用残高がありません。欠損日は補間しません。";
       return;
     }
 
@@ -107,12 +107,12 @@
       ["信用買い残", formatShares(latest.buy_balance), formatChange(latest.buy_change)],
       ["信用売り残", formatShares(latest.sell_balance), formatChange(latest.sell_change)],
       ["信用倍率", formatRatio(latest), "買い残 ÷ 売り残"],
-      ["表示期間の基準日", latest.date, "JPX週末残高"],
+      ["表示期間の基準日", latest.date, "JPX信用残高"],
     ];
     stats.innerHTML = cards.map(([label, value, note]) => `
       <article><span>${label}</span><strong>${value}</strong><small>${note}</small></article>`).join("");
     if (summary) {
-      summary.textContent = `${trendText(latest, previous)} 日足チャートと同じ表示期間に同期しています。信用残高は週次データなので、日足の間は空白のままです。倍率の高低だけで判断せず、価格と出来高の流れと一緒に確認してください。`;
+      summary.textContent = `${trendText(latest, previous)} 日足チャートと同じ表示期間に同期しています。信用残高は実際の公表日の値だけを使用し、欠損日は補間しません。倍率の高低だけで判断せず、価格と出来高の流れと一緒に確認してください。`;
     }
   }
 
@@ -275,7 +275,7 @@
       },
     });
 
-    if (status) status.textContent = `JPX週次・全${records.length}週｜表示中${aligned.count}週・日足同期`;
+    if (status) status.textContent = `JPX公表・全${records.length}件｜表示中${aligned.count}件・日足同期`;
   }
 
   function syncToPriceRange(labels = currentPriceLabels()) {
@@ -293,16 +293,16 @@
   async function init() {
     if (!panel || !code || !/^[0-9A-Z]{4}$/.test(code)) return;
     try {
-      if (status) status.textContent = "JPX週次データを読込中…";
+      if (status) status.textContent = "JPX信用残高データを読込中…";
       const index = await fetchJson("data/margin/latest.json");
       if (index?.ready === false || !index?.latest_date) {
-        renderUnavailable("信用残高データは現在準備中です。JPX週次データの初回更新が完了すると自動で表示されます。", "準備中");
+        renderUnavailable("信用残高データは現在準備中です。JPX信用残高データの初回更新が完了すると自動で表示されます。", "準備中");
         return;
       }
       const shard = await fetchJson(`data/margin/${encodeURIComponent(code.slice(0, 2))}.json`);
       const records = Array.isArray(shard?.records?.[code]) ? shard.records[code].slice().sort((a, b) => String(a.date).localeCompare(String(b.date))) : [];
       if (!records.length) {
-        renderUnavailable("この銘柄のJPX週次信用残高は取得できていません。信用取引の対象外・新規掲載直後などの可能性があります。");
+        renderUnavailable("この銘柄のJPX信用残高は取得できていません。信用取引の対象外・新規掲載直後などの可能性があります。");
         return;
       }
       recordsCache = records;
@@ -314,7 +314,7 @@
       }
     } catch (error) {
       if (error.status === 404) {
-        renderUnavailable("この銘柄のJPX週次信用残高は取得できていません。対象外または初回データ更新前の可能性があります。");
+        renderUnavailable("この銘柄のJPX信用残高は取得できていません。対象外または初回データ更新前の可能性があります。");
       } else {
         renderUnavailable(`信用残高を読み込めませんでした（${String(error.message || error)}）。`);
       }

@@ -152,7 +152,7 @@ class MarginBalanceTests(unittest.TestCase):
             'new Array(labels.length).fill(null)',
             "spanGaps: true",
             'window.addEventListener("kabutane:detail-range-change"',
-            "表示中${aligned.count}週・日足同期",
+            "表示中${aligned.count}件・日足同期",
         ):
             self.assertIn(marker, margin)
         for marker in (
@@ -170,7 +170,7 @@ class MarginBalanceTests(unittest.TestCase):
         self.assertIn("基準日", learn)
         self.assertIn("倍率だけで良し悪しは決めません", learn)
         self.assertIn("日足チャートと表示期間を同期します", learn)
-        self.assertIn("週と週の間を日次データのように補間しません", learn)
+        self.assertIn("欠損日を補間しません", learn)
 
 
 if __name__ == "__main__":
