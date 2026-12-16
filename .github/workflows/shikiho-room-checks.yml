@@ -87,10 +87,7 @@ jobs:
               raise SystemExit("Answer date must stay fixed at 2026-08-31")
           for marker in (
               "四季報観察室｜2026年夏号",
-              "合言葉はこの記事に書いてあるよ",
-              "n07501f295da0",
               "2026-06-18",
-              "半角英数字",
               "shikiho-room.js",
               "shikiho-room.css",
           ):
@@ -99,11 +96,8 @@ jobs:
           for forbidden in ("プリクラ", "cosmos_summer"):
               if forbidden in js or forbidden in html:
                   raise SystemExit("Plain passphrase must not be embedded in the login source")
-          access = manifest.get("access") or {}
-          if set(access) & {"passphrase", "password", "plain_text"}:
-              raise SystemExit("Manifest must store only the passphrase hash")
-          if len(str(access.get("sha256") or "")) != 64:
-              raise SystemExit("Passphrase SHA-256 hash is missing")
+          if manifest.get("access") or not manifest.get("public_access") or 'id="shikihoGate"' in html:
+              raise SystemExit("Summer Shikiho room must be free and ungated")
           if performance.get("record_count") != 20 or performance.get("complete_count", 0) < 18:
               raise SystemExit(f"Preview data is incomplete: {performance.get('complete_count')}/20")
           suspicious = [row for row in performance.get("records", []) if row.get("return_pct") is not None and abs(float(row["return_pct"])) >= 200]

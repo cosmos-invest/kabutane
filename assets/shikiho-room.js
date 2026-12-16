@@ -3,13 +3,12 @@
 
   const MANIFEST_URL = "data/curated/shikiho-2026-summer.json";
   const PERFORMANCE_URL = "data/curated/shikiho-2026-summer-performance.json";
-  const STORAGE_KEY = "kabutane-shikiho-2026-summer-access-v1";
-  const SESSION_KEY = `${STORAGE_KEY}-session`;
   const state = { manifest: null, payload: null, tier: "ALL", sort: "rank", query: "" };
 
   const $ = (selector, root = document) => root.querySelector(selector);
   const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
   const finite = (value) => {
+    if (value === null || value === undefined || value === "") return null;
     const number = Number(value);
     return Number.isFinite(number) ? number : null;
   };
@@ -35,73 +34,6 @@
     const response = await fetch(`${url}?v=${Date.now()}`, { cache: "no-store" });
     if (!response.ok) throw new Error(`${url} の取得に失敗しました。`);
     return response.json();
-  }
-
-  async function sha256(text) {
-    const bytes = new TextEncoder().encode(text.normalize("NFKC"));
-    const digest = await crypto.subtle.digest("SHA-256", bytes);
-    return [...new Uint8Array(digest)].map((byte) => byte.toString(16).padStart(2, "0")).join("");
-  }
-
-  function hasAccess() {
-    if (sessionStorage.getItem(SESSION_KEY) === "1") return true;
-    try {
-      const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || "null");
-      if (saved?.expiresAt && Number(saved.expiresAt) > Date.now()) return true;
-      if (saved) localStorage.removeItem(STORAGE_KEY);
-    } catch {
-      localStorage.removeItem(STORAGE_KEY);
-    }
-    return false;
-  }
-
-  function rememberAccess(days) {
-    sessionStorage.setItem(SESSION_KEY, "1");
-    if (!days) return;
-    localStorage.setItem(STORAGE_KEY, JSON.stringify({ expiresAt: Date.now() + days * 86400000 }));
-  }
-
-  function forgetAccess() {
-    sessionStorage.removeItem(SESSION_KEY);
-    localStorage.removeItem(STORAGE_KEY);
-  }
-
-  function updateGateCopy() {
-    const manifest = state.manifest;
-    const noteLink = $("#shikihoNoteAccessLink");
-    const magazineLink = $("#shikihoMagazineLink");
-    if (noteLink) noteLink.href = manifest.note_access_url;
-    if (magazineLink) magazineLink.href = manifest.magazine_url;
-    $("#shikihoGateNotice").textContent = manifest.access?.notice || "note側のペイウォールを補助する簡易ゲートです。";
-  }
-
-  async function submitGate(event) {
-    event.preventDefault();
-    const input = $("#shikihoPassphrase");
-    const error = $("#shikihoGateError");
-    const button = $("#shikihoUnlockButton");
-    const phrase = input.value.trim();
-    if (!phrase) {
-      error.textContent = "合言葉を入力してね。";
-      input.focus();
-      return;
-    }
-    button.disabled = true;
-    button.textContent = "確認中…";
-    try {
-      const digest = await sha256(phrase);
-      if (digest !== state.manifest.access.sha256) {
-        error.textContent = "合言葉が違うみたい。全角カタカナで、もう一度確認してね。";
-        input.select();
-        return;
-      }
-      const days = $("#shikihoRemember").checked ? Number(state.manifest.access.remember_days || 30) : 0;
-      rememberAccess(days);
-      await openRoom();
-    } finally {
-      button.disabled = false;
-      button.textContent = "観察室へ入る";
-    }
   }
 
   function sparkline(points, width = 250, height = 66) {
@@ -227,17 +159,9 @@
       state.query = event.target.value;
       renderStocks();
     });
-    $("#shikihoLogout").addEventListener("click", () => {
-      forgetAccess();
-      $("#shikihoRoom").hidden = true;
-      $("#shikihoGate").hidden = false;
-      $("#shikihoPassphrase").value = "";
-      $("#shikihoPassphrase").focus();
-    });
   }
 
   async function openRoom() {
-    $("#shikihoGate").hidden = true;
     $("#shikihoRoom").hidden = false;
     $("#shikihoRoomStatus").textContent = "20社の成績を集計しています…";
     try {
@@ -259,17 +183,10 @@
   async function init() {
     try {
       state.manifest = await fetchJson(MANIFEST_URL);
-      updateGateCopy();
-      $("#shikihoGateForm").addEventListener("submit", submitGate);
-      $("#shikihoTogglePassword").addEventListener("click", () => {
-        const input = $("#shikihoPassphrase");
-        input.type = input.type === "password" ? "text" : "password";
-        $("#shikihoTogglePassword").textContent = input.type === "password" ? "表示" : "隠す";
-      });
       bindRoomControls();
-      if (hasAccess()) await openRoom();
+      await openRoom();
     } catch (error) {
-      $("#shikihoGateError").textContent = `観察室の準備情報を読み込めませんでした。${error.message}`;
+      $("#shikihoRoomStatus").textContent = `観察室の準備情報を読み込めませんでした。${error.message}`;
     }
   }
 

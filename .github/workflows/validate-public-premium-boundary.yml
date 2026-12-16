@@ -52,14 +52,14 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Validate public versus premium discovery boundary
+      - name: Validate beginner radar and free research tools
         run: |
           python -m py_compile scripts/public_core_radar.py
           python -m unittest tests.test_public_core_radar tests.test_public_stock_universe -v
           node --check assets/all-stocks.js
           node --check assets/core-detail-fallback.js
           node tests/test_core_detail_fallback.js
-      - name: Assert list hides GC while detail can show it
+      - name: Assert beginner list remains simple and research is free
         run: |
           ! grep -q 'value="GC"' all-stocks.html
           ! grep -q 'data-signal="GC"' all-stocks.html
@@ -71,7 +71,7 @@ jobs:
           grep -q 'ルーモフィルター' all-stocks.html
           grep -q 'エールフィルター' all-stocks.html
           grep -q '玄人向け設定' all-stocks.html
-          grep -q '暫定GCの「発見」はプレミアム専用' AGENTS.md
-          grep -q '個別銘柄ページは例外' AGENTS.md
+          grep -q '全機能無料公開' AGENTS.md
+          ! grep -q 'id="roomGate"' premium-supply-beta.html
           grep -q '暫定GC / DC' detail.html
           grep -q '暫定GC' premium-supply-beta.html
