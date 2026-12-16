@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex,nofollow,noarchive">
-  <title>かぶたね観察室</title>
+  <title>今日の観察室 | かぶたね</title>
   <link rel="stylesheet" href="assets/style.css?v=14">
   <link rel="stylesheet" href="assets/room-gate.css?v=1">
   <link rel="stylesheet" href="assets/premium-supply-beta.css?v=3">
@@ -12,7 +12,7 @@
   <link rel="stylesheet" href="assets/premium-research.css?v=1">
   <link rel="stylesheet" href="assets/premium-large-holdings.css?v=1">
 <link rel="stylesheet" href="assets/free-learning.css?v=1"><script src="assets/free-navigation.js?v=1" defer></script>
-</head>
+<link rel="stylesheet" href="assets/today-kabutane.css"><link rel="stylesheet" href="assets/free-learning.css?v=3"></head>
 <body class="premium-supply-beta-page">
   <div id="roomShell">
     <header class="site-header premium-header">
@@ -20,7 +20,7 @@
         <div>
           <a class="room-back-link" href="index.html">← かぶたねへ戻る</a>
           <p class="eyebrow">KABUTANE / OBSERVATION LAB</p>
-          <h1>かぶたね観察室</h1>
+          <h1>今日の観察室</h1>
           <p class="subtitle"><strong>暫定GC / GC接近</strong>、日足トレンド・出来高、JPX週次信用残高、EDINET大口保有、財務、検証履歴を同じ画面で観察します。</p>
         </div>
         <div class="header-meta room-header-actions">
@@ -39,7 +39,7 @@
       </section>
 
       <section class="panel" aria-label="観察室の使い方"><h2>観察室の使い方</h2><ol><li>まず下の3社から1社選ぶ。候補がない日には無理に選ばない。</li><li>暫定GC・出来高・信用残の変化を確認。月末まではシグナルが消えることもあります。</li><li>会社名を押して個別分析へ。損切りと利確を決め、<a href="replay-select.html">売買練習</a>で試す。</li><li>慣れたら全銘柄レーダーで条件を選び、5・20営業日後の検証成績を読む。</li></ol><p><a href="#premiumFinder">詳しいレーダーへ ↓</a>　<a href="learn.html#monthly-rsi">RSIの見方</a>　<a href="premium-etf-pcf.html">ETF組入変化</a></p></section>
-      <section class="panel premium-first-step" aria-labelledby="premiumFirstTitle">
+      <section class="panel kt-data-health" aria-labelledby="ktHealthTitle"><h2 id="ktHealthTitle">データの更新状況</h2><div id="ktHealthRows" role="status">確認中…</div><p id="ktHealthWarning" class="kt-tip" hidden></p><a href="data-health.html">詳しい点検結果 →</a></section><section class="panel premium-first-step" aria-labelledby="premiumFirstTitle">
         <div class="premium-first-heading">
           <div>
             <p class="eyebrow">YOUR FIRST 3 MINUTES</p>
@@ -67,7 +67,29 @@
         </div>
       </section>
 
-      <section class="panel premium-pcf-entry" aria-labelledby="premiumPcfTitle">
+      <details id="daily-changes" class="panel kt-observation-changes"><summary>📅 前回から変わったこと <span id="ktChangeCount"></span></summary><p class="kt-tip">従来の「今日の変化」です。判定月・比較日を確認してね。</p><div class="today-period"><span id="todayUpdatedAt"></span> <span id="todaySignalMonth"></span> <span id="comparisonLabel"></span> <span id="sourceStateLabel"></span></div><section class="today-summary" aria-label="今日の変化の概要">
+      <article class="panel"><span>変化イベント</span><strong id="summaryTotal">—</strong><small>前回比較</small></article>
+      <article class="panel important"><span>重要シグナル</span><strong id="summaryHigh">—</strong><small>正式・暫定クロス</small></article>
+      <article class="panel"><span>シグナル関連</span><strong id="summarySignal">—</strong><small>NEW / OUT / 暫定</small></article>
+      <article class="panel"><span>順位・値動き</span><strong id="summaryMarket">—</strong><small>補助的な変化</small></article>
+    </section><section class="panel today-events-panel" aria-labelledby="eventTitle">
+      <div class="today-heading-row">
+        <div>
+          <span class="today-kicker">DAILY DIFF EVENTS</span>
+          <h2 id="eventTitle">前回から変わったこと</h2>
+          <p id="eventLead">イベントを読み込んでいます…</p>
+        </div>
+        <div id="eventFilters" class="today-filters" role="group" aria-label="イベントの絞り込み">
+          <button type="button" class="active" data-filter="all" aria-pressed="true">すべて</button>
+          <button type="button" data-filter="signal" aria-pressed="false">シグナル</button>
+          <button type="button" data-filter="ranking" aria-pressed="false">順位</button>
+          <button type="button" data-filter="price" aria-pressed="false">値動き</button>
+          <button type="button" data-filter="performance" aria-pressed="false">成績</button>
+        </div>
+      </div>
+      <div id="eventList" class="today-event-list" aria-live="polite"></div>
+    </section><p>正式NEW / OUTは確定値、暫定GC / DCは月末未確定です。</p></details>
+<section class="panel premium-pcf-entry" aria-labelledby="premiumPcfTitle">
         <div>
           <p class="eyebrow">ACTIVE ETF PCF / DAILY</p>
           <h2 id="premiumPcfTitle">プロの組入変化を、調べるヒントに。</h2>
@@ -174,7 +196,7 @@
   </div>
 
   
-  <script src="assets/premium-supply-beta.js?v=4" defer></script>
+  <script src="assets/premium-supply-beta.js?v=5" defer></script>
   <script src="assets/premium-research.js?v=1" defer></script>
-</body>
+<script src="assets/today-kabutane.js?v=2" defer></script><script src="assets/data-health.js?v=1" defer></script></body>
 </html>

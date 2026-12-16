@@ -8,8 +8,9 @@ ROOT = Path(__file__).resolve().parents[1]
 
 class TodayKabutanePageTests(unittest.TestCase):
     def test_page_loads_event_assets_and_has_accessible_sections(self) -> None:
-        html = (ROOT / "today.html").read_text(encoding="utf-8")
-        self.assertIn('data-page="today"', html)
+        html = (ROOT / "premium-supply-beta.html").read_text(encoding="utf-8")
+        self.assertIn('id="daily-changes"', html)
+        self.assertIn('premium-supply-beta.html#daily-changes', (ROOT / "today.html").read_text(encoding="utf-8"))
         self.assertIn('id="eventFilters"', html)
         self.assertIn('id="eventList"', html)
         self.assertIn('assets/today-kabutane.css', html)

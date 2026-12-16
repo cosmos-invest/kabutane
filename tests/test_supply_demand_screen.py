@@ -42,16 +42,16 @@ class SupplyDemandScreenTests(unittest.TestCase):
         ]
         self.assertIsNone(score_history(history))
 
-    def test_hidden_beta_page_is_noindex_and_not_in_public_navigation(self) -> None:
+    def test_free_observation_page_is_noindex_and_in_navigation(self) -> None:
         premium = (ROOT / "premium-supply-beta.html").read_text(encoding="utf-8")
         script = (ROOT / "assets" / "premium-supply-beta.js").read_text(encoding="utf-8")
         self.assertIn('name="robots" content="noindex,nofollow,noarchive"', premium)
-        self.assertIn("ROOMメイト専用", premium)
+        self.assertNotIn('id="roomGate"', premium)
         self.assertIn("data/premium/opportunity-radar.json", script)
         self.assertIn("暫定GC", premium)
-        for public_page in ("index.html", "learn.html", "howto.html"):
+        for public_page in ("index.html", "research.html", "sitemap.html"):
             text = (ROOT / public_page).read_text(encoding="utf-8")
-            self.assertNotIn("premium-supply-beta.html", text, public_page)
+            self.assertIn("premium-supply-beta.html", text, public_page)
 
 
 if __name__ == "__main__":

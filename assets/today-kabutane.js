@@ -182,7 +182,8 @@ function renderEmpty() {
 function renderEvents() {
   const container = $("eventList");
   const rows = filteredEvents();
-  container.innerHTML = rows.length ? rows.map(renderEventCard).join("") : renderEmpty();
+  container.innerHTML = rows.length ? rows.slice(0,todayState.limit||30).map(renderEventCard).join("")+(rows.length>(todayState.limit||30)?`<button id="ktMoreEvents" type="button" class="button secondary">さらに表示（残り ${rows.length-(todayState.limit||30)}件）</button>`:"") : renderEmpty();
+  $("ktMoreEvents")?.addEventListener("click",()=>{todayState.limit=(todayState.limit||30)+30;renderEvents()});
   $("eventLead").textContent = todayState.filter === "all"
     ? `${(todayState.events?.summary?.event_count ?? rows.length).toLocaleString("ja-JP")}件の変化を重要度順に表示しています。`
     : `${CATEGORY_LABELS[todayState.filter] || todayState.filter}の変化を ${rows.length.toLocaleString("ja-JP")}件表示しています。`;
@@ -220,10 +221,11 @@ function setError(message) {
 }
 
 function bindFilters() {
-  document.querySelectorAll("[data-filter]").forEach((button) => {
+  document.querySelectorAll("#eventFilters [data-filter]").forEach((button) => {
     button.addEventListener("click", () => {
       todayState.filter = button.dataset.filter || "all";
-      document.querySelectorAll("[data-filter]").forEach((target) => {
+      todayState.limit=30;
+      document.querySelectorAll("#eventFilters [data-filter]").forEach((target) => {
         const active = target === button;
         target.classList.toggle("active", active);
         target.setAttribute("aria-pressed", String(active));
@@ -240,6 +242,8 @@ async function fetchJson(path) {
 }
 
 async function initToday() {
+  if(!$("eventList"))return;
+  const detail=document.getElementById("daily-changes");if(detail&&location.hash==="#daily-changes")detail.open=true;
   bindFilters();
   try {
     const [events, snapshot] = await Promise.all([
@@ -253,6 +257,7 @@ async function initToday() {
     }
     renderMeta();
     renderSummary();
+    const count=$("ktChangeCount");if(count)count.textContent=`（${events.summary?.event_count??0}件）`;
     renderEvents();
   } catch (error) {
     setError(error?.message || "データ読込に失敗しました。");

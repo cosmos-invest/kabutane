@@ -276,7 +276,7 @@
     if (!starterCards || !payload) return;
     renderPreviousReview();
     const candidates = (Array.isArray(payload.records) ? payload.records : [])
-      .filter((item) => ["GC", "NEAR_GC"].includes(item.provisional_status))
+      .filter((item) => item.price_date===payload.price_date && ["GC", "NEAR_GC"].includes(item.provisional_status))
       .sort((a, b) => (finite(b.priority_score) ?? 0) - (finite(a.priority_score) ?? 0) || String(a.code || "").localeCompare(String(b.code || ""), "ja"))
       .slice(0, 3);
     if (!candidates.length) {
@@ -415,6 +415,8 @@
       ]);
       if (!response.ok) throw new Error(`${response.status}`);
       payload = await response.json();
+      const valid = item => {const p=finite(item.current_price);return p!==null&&p>0&&p<=1000000&&item.quote_quality!=="review_required";};
+      payload.records=(payload.records||[]).filter(valid);
       if (holderResponse?.ok) {
         const holderPayload = await holderResponse.json();
         const latestByCode = new Map();

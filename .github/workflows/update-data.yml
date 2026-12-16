@@ -21,6 +21,8 @@ on:
       - "build_daily_events.py"
       - "validate_data_contract.py"
       - "validate_daily_derived_contract.py"
+      - "tests/test_beginner_journey.py"
+      - "tests/test_today_page.py"
       - "tests/test_logic.py"
       - "tests/test_tradingview_signal.py"
       - "tests/test_market_reports.py"

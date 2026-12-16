@@ -13,12 +13,12 @@ def read(path: str) -> str:
 class BeginnerJourneyTests(unittest.TestCase):
     def test_home_has_route_roles_and_hidden_advanced_entries(self):
         html = read("index.html")
-        self.assertIn("迷ったら、4つの問いを順番に", html)
-        for marker in ("値動きはどう？", "会社の体力は？", "需給は重くない？", "大口はなぜ動いた？"):
-            self.assertIn(marker, html)
-        self.assertIn('class="site-more-nav"', html)
-        self.assertIn('class="advanced-entry"', html)
-        self.assertIn("assets/beginner-journey.css?v=1", html)
+        self.assertIn('href="find.html"', html)
+        self.assertIn('href="sitemap.html"', html)
+        self.assertIn('href="practice.html"', html)
+        self.assertNotIn('id="candidateGrid"', html)
+        self.assertIn('id="candidateGrid"', read("find.html"))
+        self.assertIn("assets/free-learning.css", html)
 
     def test_detail_follows_four_stage_order(self):
         html = read("detail.html")
@@ -48,13 +48,14 @@ class BeginnerJourneyTests(unittest.TestCase):
             self.assertIn(marker, howto)
 
     def test_core_pages_share_journey_styles(self):
-        for page in ("index.html", "detail.html", "large-holdings.html", "learn.html", "howto.html", "all-stocks.html", "watchlist.html"):
+        for page in ("find.html", "detail.html", "large-holdings.html", "learn.html", "howto.html", "all-stocks.html", "watchlist.html"):
             self.assertIn("assets/beginner-journey.css?v=1", read(page), page)
 
     def test_pwa_promotes_beginner_route(self):
         sw = read("sw.js")
         manifest = json.loads(read("manifest.webmanifest"))
-        self.assertIn('kabutane-pwa-v30', sw)
+        self.assertRegex(sw, r'kabutane-pwa-v\d+')
+        self.assertIn("./sitemap.html", sw)
         self.assertIn("./assets/beginner-journey.css?v=1", sw)
         shortcuts = {item["name"]: item["url"] for item in manifest["shortcuts"]}
         self.assertEqual(shortcuts["はじめての使い方"], "./howto.html")
@@ -65,7 +66,7 @@ class BeginnerJourneyTests(unittest.TestCase):
         rules = read("AGENTS.md")
         all_stocks = read("all-stocks.html")
         detail = read("detail.html")
-        self.assertIn("暫定GCの「発見」はプレミアム専用", rules)
+        self.assertIn("全機能無料公開", rules)
         self.assertNotIn('value="GC"', all_stocks)
         self.assertIn("暫定GC / 暫定DC", detail)
 
