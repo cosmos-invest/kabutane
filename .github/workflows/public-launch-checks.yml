@@ -87,16 +87,11 @@ jobs:
               '"./assets/kabutane-world.css"',
               '"./assets/monthly-report.css"',
               '"./assets/monthly-strategy-v16.css"',
-              '"./monthly-strategy.html"',
           ):
               if marker not in sw:
                   raise SystemExit(f"PWA asset missing: {marker}")
-          for marker in (
-              "monthly-strategy.html",
-              "MONTHLY STRATEGY MEETING",
-              "monthly-strategy-v16.css",
-          ):
-              if marker not in deploy:
-                  raise SystemExit(f"Pages deployment marker missing: {marker}")
+          for route in ("backtest.html", "monthly-strategy.html", "monthly-report.html", "research.html"):
+              if f'"./{route}' in sw or f"test -f _site/{route}" in deploy:
+                  raise SystemExit(f"Retired page still required: {route}")
           print("Public launch experience validation passed")
           PY

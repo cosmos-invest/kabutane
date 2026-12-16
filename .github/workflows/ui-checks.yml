@@ -202,12 +202,12 @@ jobs:
           for marker in ("確定シグナルと暫定シグナル", "TradingViewでDCなのに"):
               if marker not in learn:
                   raise SystemExit(f"FAQ signal clarification is missing: {marker}")
-          for marker in ("進行中月の暫定値", "ランキング、月初レポート、確定ステータス"):
+          for marker in ("進行中月の暫定値", "ランキングや確定ステータス"):
               if marker not in method:
                   raise SystemExit(f"Signal method clarification is missing: {marker}")
           if "この銘柄が表示された理由" not in upgrades:
               raise SystemExit("Stock explanation missing")
-          for marker in ('href="ranking.html"', 'href="monthly-strategy.html"'):
+          for marker in ('href="ranking.html"', 'href="premium-supply-beta.html"'):
               if marker not in Path("sitemap.html").read_text(encoding="utf-8"):
                   raise SystemExit(f"Beginner upgrade is missing: {marker}")
           for marker in ("rank_change", "今月NEW", "節目接近"):
@@ -231,15 +231,15 @@ jobs:
               if '<base href="../">' not in Path(name).read_text(encoding="utf-8"):
                   raise SystemExit(f"Nested public route has no root base: {name}")
           for marker in (
-              '"./ranking/"', '"./ranking/index.html"', '"./monthly-report/"', '"./monthly-report/index.html"',
-              '"./monthly-strategy.html"', '"./assets/monthly-strategy-v16.css"',
+              '"./ranking/"', '"./ranking/index.html"',
+              '"./assets/monthly-strategy-v16.css"',
               '"./assets/provisional-monthly-rsi-core.js"', '"./assets/copy-audit.js"', "routeAlternatives",
           ):
               if marker not in service_worker:
                   raise SystemExit(f"Service worker route/cache item missing: {marker}")
-          for marker in ("monthly-strategy.html", "MONTHLY STRATEGY MEETING", "monthly-strategy-v16.css"):
-              if marker not in deploy:
-                  raise SystemExit(f"Pages deployment is missing: {marker}")
+          for route in ("backtest.html", "monthly-strategy.html", "monthly-report.html", "research.html"):
+              if f'"./{route}' in service_worker or f"test -f _site/{route}" in deploy:
+                  raise SystemExit(f"Retired page still required: {route}")
           if "python provisional_signal.py" not in daily_workflow:
               raise SystemExit("Daily provisional signal generator is not wired")
           if "build_market_reports.py --monthly" not in workflow:

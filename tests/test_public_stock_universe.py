@@ -52,7 +52,7 @@ class PublicStockUniverseTests(unittest.TestCase):
         self.assertIn("暫定GC", html)
         self.assertIn('GC: "暫定GC"', js)
         self.assertNotIn('id="roomGate"', html)
-        self.assertIn("premium-supply-beta.html", self.text("research.html"))
+        self.assertIn("premium-supply-beta.html", self.text("index.html"))
 
     def test_repository_product_rule_is_durable(self):
         rules = self.text("AGENTS.md")

@@ -88,11 +88,11 @@ async function checkRanking(page) {
   done();
 }
 
-async function checkMonthlyStrategy(page) {
-  const done = await openPage(page, "monthly-strategy.html");
-  await expect(page.locator("header h1")).toHaveText("月初作戦会議");
-  await expect.poll(() => page.locator("#monthlySummary > *").count(), { timeout: 20000 }).toBeGreaterThan(0);
-  await expect(page.locator("#reportMonth")).not.toContainText("—", { timeout: 20000 });
+async function checkDiscovery(page) {
+  const done = await openPage(page, "premium-supply-beta.html");
+  await expect(page.locator("header h1")).toHaveText("かぶたね発見レーダー");
+  await expect(page.locator('a[href="premium-etf-pcf.html"]').last()).toBeVisible();
+  await expect(page.locator('.kt-nav [data-kt-tab="observe"]')).toHaveAttribute("aria-current", "page");
   done();
 }
 
@@ -120,7 +120,7 @@ const criticalChecks = [
   ["home search", checkIndex],
   ["stock detail", checkDetail],
   ["ranking", checkRanking],
-  ["monthly strategy", checkMonthlyStrategy],
+  ["discovery", checkDiscovery],
   ["replay selection", checkReplaySelection],
   ["replay setup", checkReplaySetup],
 ];
@@ -141,7 +141,7 @@ for (const [name, check] of criticalChecks) {
   });
 }
 
-for (const route of ["backtest.html", "howto.html", "learn.html", "signal-method.html", "history.html", "monthly-report.html"]) {
+for (const route of ["howto.html", "learn.html", "signal-method.html", "history.html"]) {
   test(`desktop: ${route} loads without runtime errors`, async ({ page }) => {
     test.setTimeout(45000);
     await page.setViewportSize({ width: 1440, height: 900 });

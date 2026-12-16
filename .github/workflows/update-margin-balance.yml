@@ -32,7 +32,7 @@ on:
       - '.github/workflows/update-margin-balance.yml'
   schedule:
     # JPX daily report, weekdays at 17:30 JST.
-    - cron: '30 8 * * 1-5'
+    - cron: '30 8,12 * * 1-5'  # 17:30 and retry at 21:30 JST
   workflow_dispatch:
 
 permissions:
@@ -80,7 +80,7 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y poppler-utils
       - name: Fetch JPX daily margin balances
-        run: python scripts/update_margin_balance.py
+        run: python scripts/update_margin_balance.py --archive-dir archive/jpx-margin
       - name: Refresh all-listed labels before premium screening
         run: python update_universe.py
       - name: Build supply screen and combined premium radar
@@ -122,13 +122,13 @@ jobs:
       - name: Commit refreshed margin and premium data
         if: github.event_name != 'pull_request'
         run: |
-          if git diff --quiet -- data/margin data/premium && [ -z "$(git ls-files --others --exclude-standard data/margin data/premium)" ]; then
+          if git diff --quiet -- data/margin data/premium archive/jpx-margin && [ -z "$(git ls-files --others --exclude-standard data/margin data/premium archive/jpx-margin)" ]; then
             echo "No new JPX margin or premium screen data."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/margin data/premium
+          git add data/margin data/premium archive/jpx-margin
           git commit -m "data: update JPX margin balances and premium opportunity radar"
           git pull --rebase --autostash origin main
           git push origin HEAD:main

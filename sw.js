@@ -1,4 +1,4 @@
-const CACHE_VERSION = "kabutane-pwa-v37";
+const CACHE_VERSION = "kabutane-pwa-v38";
 const STATIC_CACHE = `${CACHE_VERSION}-static`;
 
 // These files are required for the detail page to boot. If even one cannot be
@@ -35,7 +35,6 @@ const OPTIONAL_ASSETS = [
   "./assets/free-learning.css?v=2",
   "./assets/free-navigation.js?v=2",
   "./practice.html",
-  "./research.html",
   "./shikiho.html",
   "./shikiho-spring-2027.html",
   "./premium-supply-beta.html",
@@ -47,7 +46,6 @@ const OPTIONAL_ASSETS = [
   "./monthly-dc.html",
   "./replay.html",
   "./replay-select.html",
-  "./backtest.html",
   "./howto.html",
   "./learn.html",
   "./watchlist.html",
@@ -56,11 +54,6 @@ const OPTIONAL_ASSETS = [
   "./ranking.html",
   "./ranking/",
   "./ranking/index.html",
-  "./monthly-strategy.html?v=16",
-  "./monthly-strategy.html",
-  "./monthly-report.html",
-  "./monthly-report/",
-  "./monthly-report/index.html",
   "./history.html",
   "./shikiho-summer-2026.html",
   "./data/curated/shikiho-2026-summer.json",
@@ -186,14 +179,6 @@ function routeAlternatives(url) {
   const pathname = url.pathname.replace(/\/+$/, "");
   if (pathname.endsWith("/ranking") || pathname.endsWith("/ranking.html")) {
     return ["./ranking.html", "./ranking/", "./ranking/index.html"];
-  }
-  if (
-    pathname.endsWith("/monthly-report") ||
-    pathname.endsWith("/monthly-report.html") ||
-    pathname.endsWith("/monthly-strategy") ||
-    pathname.endsWith("/monthly-strategy.html")
-  ) {
-    return ["./monthly-strategy.html?v=16", "./monthly-strategy.html", "./monthly-report.html", "./monthly-report/", "./monthly-report/index.html"];
   }
   if (pathname.endsWith("/shikiho-summer-2026") || pathname.endsWith("/shikiho-summer-2026.html")) {
     return ["./shikiho-summer-2026.html"];

@@ -9,6 +9,8 @@ Retain weekly history and assess consecutive weeks in the screening stage.
 from __future__ import annotations
 
 import argparse
+import gzip
+import hashlib
 import datetime as dt
 from html.parser import HTMLParser
 import json
@@ -259,11 +261,19 @@ def write_shards(
     output_dir: Path,
 ) -> dict:
     output_dir.mkdir(parents=True, exist_ok=True)
+    previous = output_dir / "latest.json"
+    old_index = json.loads(previous.read_text(encoding="utf-8")) if previous.exists() else {}
+    if not snapshots or max(day for day, _, _ in snapshots) < (old_index.get("latest_date") or ""):
+        raise ValueError("Refusing to roll back the latest JPX report")
+    reports = {item["date"]: item for item in old_index.get("reports", [])}
     touched: dict[str, dict[str, list[dict]]] = {}
-    source_files: list[dict[str, str | int]] = []
+
 
     for report_date, source_url, records in snapshots:
-        source_files.append({"date": report_date, "url": source_url, "issues": len(records)})
+        dt.date.fromisoformat(report_date)
+        if not records or any(row.get("date") != report_date for row in records.values()):
+            raise ValueError(f"Invalid JPX report: {report_date}")
+        reports[report_date] = {"date": report_date, "url": source_url, "issues": len(records)}
         for code, record in records.items():
             prefix = code[:2]
             touched.setdefault(prefix, {}).setdefault(code, []).append(record)
@@ -273,15 +283,18 @@ def write_shards(
     frequency = "daily" if daily else "weekly"
     total_codes: set[str] = set()
     changed_files = 0
+    # Replace complete reissued reports as a unit, including removed codes.
+    refreshed = {day for day, _, rows in snapshots if len(rows) >= 3000}
     for prefix, incoming_by_code in touched.items():
         path = output_dir / f"{prefix}.json"
-        existing = load_json(path, {})
+        existing = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
         existing_records = existing.get("records") if isinstance(existing, dict) else {}
         if not isinstance(existing_records, dict):
             existing_records = {}
         merged_records: dict[str, list[dict]] = {}
         for code in set(existing_records) | set(incoming_by_code):
-            merged = merge_history(existing_records.get(code, []), incoming_by_code.get(code, []))
+            prior = (row for row in existing_records.get(code, []) if row["date"] not in refreshed)
+            merged = merge_history(prior, incoming_by_code.get(code, []))
             if merged:
                 merged_records[code] = merged
                 total_codes.add(code)
@@ -306,7 +319,7 @@ def write_shards(
         "latest_date": latest_date,
         "covered_codes": len(total_codes),
         "latest_report_codes": sum(len(records) for day, _, records in snapshots if day == latest_date),
-        "reports": source_files,
+        "reports": [reports[day] for day in sorted(reports)],
     }
     if write_if_meaningfully_changed(output_dir / "latest.json", index, generated_at):
         changed_files += 1
@@ -314,7 +327,24 @@ def write_shards(
     return index
 
 
-def collect(output_dir: Path) -> dict:
+def archive_reports(snapshots, directory: Path) -> None:
+    """Retain each validated edition beyond the browser's 260-point window."""
+    for day, url, records in snapshots:
+        date = dt.date.fromisoformat(day)
+        if not records or any(row.get("date") != day for row in records.values()):
+            raise ValueError(f"Invalid archive date: {day}")
+        payload = {"date": day, "source_url": url, "records": records}
+        raw = json.dumps(payload, sort_keys=True, separators=(",", ":"), allow_nan=False).encode()
+        digest = hashlib.sha256(raw).hexdigest()[:16]
+        path = directory / str(date.year) / f"{day}-{digest}.json.gz"
+        path.parent.mkdir(parents=True, exist_ok=True)
+        if not path.exists():
+            path.write_bytes(gzip.compress(raw, mtime=0))
+        if gzip.decompress(path.read_bytes()) != raw:
+            raise ValueError(f"Archive verification failed: {day}")
+
+
+def collect(output_dir: Path, archive_dir: Path | None = None) -> dict:
     page_html = fetch_bytes(JPX_PAGE).decode("utf-8", errors="replace")
     listed = discover_recent_pdfs(page_html)
     if not listed:
@@ -371,6 +401,8 @@ def collect(output_dir: Path) -> dict:
         print(f"{report_date}: {len(records):,} issues")
 
     index = write_shards(snapshots, output_dir)
+    if archive_dir is not None:
+        archive_reports(snapshots, archive_dir)
     print(
         f"latest={index['latest_date']} reports={len(index['reports'])} "
         f"covered_codes={index['covered_codes']:,} changed_files={index['changed_files']}"
@@ -381,8 +413,9 @@ def collect(output_dir: Path) -> dict:
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--output-dir", default="data/margin", type=Path)
+    parser.add_argument("--archive-dir", type=Path)
     args = parser.parse_args()
-    collect(args.output_dir)
+    collect(args.output_dir, args.archive_dir)
     return 0
 
 

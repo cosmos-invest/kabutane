@@ -83,7 +83,7 @@
         <p>正式なNEW・CONTINUE・OUTは月末確定値だけで判定します。暫定値は最新日足までで計算した観察情報です。</p>
       </div>
       <div id="monthlySignalCards" class="monthly-signal-cards"></div>
-      <p class="monthly-signal-disclaimer">暫定GC・暫定DCは月末までに消える場合があります。ランキング、月初レポート、確定ステータスには反映しません。</p>`;
+      <p class="monthly-signal-disclaimer">暫定GC・暫定DCは月末までに消える場合があります。ランキングや確定ステータスには反映しません。</p>`;
     stats.insertAdjacentElement("afterend", panel);
     return panel;
   }

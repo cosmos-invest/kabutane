@@ -61,7 +61,7 @@ class SupplyDemandScreenTests(unittest.TestCase):
         self.assertNotIn('id="roomGate"', premium)
         self.assertIn("data/premium/opportunity-radar.json", script)
         self.assertIn("暫定GC", premium)
-        for public_page in ("index.html", "research.html", "sitemap.html"):
+        for public_page in ("index.html", "sitemap.html"):
             text = (ROOT / public_page).read_text(encoding="utf-8")
             self.assertIn("premium-supply-beta.html", text, public_page)
 

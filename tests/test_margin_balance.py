@@ -8,6 +8,7 @@ import unittest
 
 from scripts.update_margin_balance import (
     JPX_PAGE,
+    archive_reports,
     discover_recent_pdfs,
     merge_history,
     normalize_code,
@@ -95,6 +96,22 @@ class MarginBalanceTests(unittest.TestCase):
         merged = merge_history(existing, incoming)
         self.assertEqual([item["date"] for item in merged], ["2026-07-03", "2026-07-10", "2026-07-17"])
         self.assertEqual(merged[1]["buy_balance"], 3)
+
+    def test_archive_retains_revisions_and_rejects_rollback(self):
+        def sample(day, balance):
+            return [(day, "source", {"7203": {"date": day, "buy_balance": balance}})]
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            first = sample("2026-12-14", 100)
+            second = sample("2026-12-15", 120)
+            for batch in (first, second, second, sample("2026-12-15", 125)):
+                archive_reports(batch, root)
+                index = write_shards(batch, root)
+            self.assertEqual(len(list(root.rglob("*.json.gz"))), 3)
+            self.assertEqual(len(index["reports"]), 2)
+            with self.assertRaises(ValueError):
+                write_shards(first, root)
+            self.assertEqual(json.loads((root / "latest.json").read_text())["latest_date"], "2026-12-15")
 
     def test_writes_prefix_shards_and_latest_index(self):
         snapshots = [
