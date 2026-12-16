@@ -2,7 +2,7 @@ name: Deploy GitHub Pages
 
 on:
   workflow_run:
-    workflows: ["Update monthly RSI data", "Audit data quality", "Update JPX margin balance", "Update extended listed universe", "Update core universe data", "Update premium engine research", "Clean live quote data"]
+    workflows: ["Update monthly RSI data", "Audit data quality", "Update JPX margin balance", "Update extended listed universe", "Update core universe data", "Update premium engine research", "Clean live quote data", "Clean core quote data"]
     types: [completed]
   push:
     branches: ["main"]
@@ -53,6 +53,9 @@ jobs:
 
       - name: Quarantine invalid live quotes before publishing
         run: python clean_current_data.py
+
+      - name: Quarantine invalid core quotes before publishing
+        run: python clean_core_quotes.py
 
       - name: Validate current data contract
         run: python validate_data_contract.py

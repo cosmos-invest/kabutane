@@ -193,6 +193,7 @@ def build_row(row: dict[str, Any], supply: dict[str, Any] | None, large_event: d
 
 
 def build_payload() -> dict[str, Any]:
+    from quote_quality import valid_price
     recorded_at = datetime.now(timezone.utc).isoformat()
     radar = load_json(CORE_RADAR, {})
     supply_payload = load_json(SUPPLY_SCREEN, {})
@@ -210,6 +211,7 @@ def build_payload() -> dict[str, Any]:
     rows = [
         build_row(row, supply_map.get(str(row.get("code") or "")), large_map.get(str(row.get("code") or "")))
         for row in radar.get("records") or []
+        if valid_price(row.get("current_price"))
     ]
     rows.sort(key=lambda item: (-float(item.get("priority_score") or 0), str(item.get("code") or "")))
     for rank, item in enumerate(rows, start=1):

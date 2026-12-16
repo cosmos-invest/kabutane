@@ -174,6 +174,9 @@ def download_frames(tickers: list[str], period: str, interval: str, stage: str) 
             continue
         for ticker in symbols:
             frame = _split_frame(raw, ticker, len(symbols))
+            if not frame.empty:
+                from quote_quality import valid_bar
+                frame = frame.loc[frame.apply(valid_bar, axis=1)]
             if frame.empty:
                 errors.append({"ticker": ticker, "stage": stage, "message": "価格データなし"})
             else:
