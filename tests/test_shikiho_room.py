@@ -61,6 +61,8 @@ class ShikihoRoomTests(unittest.TestCase):
         self.assertEqual(metrics["phase"], "answered")
         self.assertEqual(metrics["performance_date"], "2026-08-31")
         self.assertEqual(metrics["return_pct"], 30.0)
+        self.assertEqual(metrics["path"][-1]["date"], metrics["performance_date"])
+        self.assertEqual(metrics["path"][-1]["return_pct"], metrics["return_pct"])
         self.assertEqual(metrics["latest_date"], "2026-09-01")
         self.assertEqual(metrics["latest_return_pct"], 50.0)
 

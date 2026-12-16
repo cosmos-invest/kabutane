@@ -154,7 +154,6 @@ def performance_metrics(
         raise ValueError("評価日時点の株価がありません。")
     scoring_timestamp, scoring_price = scoring
     score_window = close[(close.index >= baseline_timestamp) & (close.index <= scoring_timestamp)]
-    observation_window = close[(close.index >= baseline_timestamp) & (close.index <= observation_timestamp)]
     if score_window.empty:
         raise ValueError("評価期間の株価がありません。")
     score_returns = (score_window / baseline_price - 1.0) * 100.0
@@ -170,7 +169,7 @@ def performance_metrics(
     ]
     path = [
         {"date": timestamp.date().isoformat(), "return_pct": round_number(value, 4)}
-        for timestamp, value in ((observation_window / baseline_price - 1.0) * 100.0).items()
+        for timestamp, value in score_returns.items()
     ]
     return {
         "phase": "answered" if answered else "observing",
