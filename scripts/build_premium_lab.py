@@ -234,6 +234,7 @@ def build_payload() -> dict[str, Any]:
         "source_core_generated_at": radar.get("generated_at"),
         "price_date": max((str(item.get("price_date") or "") for item in rows), default="") or None,
         "margin_date": supply_payload.get("latest_date"),
+        "margin_eligible_codes": supply_payload.get("core_eligible_codes"),
         "core_count": int(radar.get("core_count") or len(rows)),
         "daily_coverage": int(radar.get("daily_coverage") or 0),
         "monthly_coverage": int(radar.get("monthly_coverage") or 0),

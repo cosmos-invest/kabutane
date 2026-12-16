@@ -7,6 +7,7 @@ import tempfile
 import unittest
 
 from scripts.update_margin_balance import (
+    JPX_PAGE,
     discover_recent_pdfs,
     merge_history,
     normalize_code,
@@ -65,6 +66,12 @@ class MarginBalanceTests(unittest.TestCase):
         self.assertIsNone(records["5942"]["ratio"])
         self.assertEqual(records["1234"]["sell_change"], -100)
         self.assertEqual(records["1234"]["ratio"], 291.33)
+
+    def test_daily_source_and_wrapped_name(self):
+        self.assertTrue(JPX_PAGE.endswith("/margin/01.html"))
+        text = ("JP3152640003 株数 Shs. 0 0 0.0% 465,400 ▲ 100 9.7%\n"
+                "42650 JP3152640003 金額 Val. 0 0 - 150,234,100 ▲ 234,200 -")
+        self.assertEqual(parse_report_text(text, "2026-12-14")["4265"]["buy_balance"], 465400)
 
     def test_daily_share_rows_skip_ratios_and_yen_rows(self):
         html = '<a href="/sample/20261214_mtall.pdf">12/14</a>'
