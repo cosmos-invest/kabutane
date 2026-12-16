@@ -35,3 +35,58 @@ body.kt-has-nav .premium-finder-panel .premium-controls input,body.kt-has-nav .p
 .kt-observation-changes{padding:16px;margin:16px 0}.kt-observation-changes>summary{font-weight:800;font-size:18px;cursor:pointer;min-height:44px}.kt-data-health{padding:16px;margin:12px 0}.kt-health-row{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid #e1e8e0;font-size:14px}.kt-health-row small{display:block;color:#627467;font-size:12px}.kt-health-ok{color:#276b48}.kt-health-warn{color:#935c13}.kt-health-na{color:#9a4040}.kt-health-row>span:last-child{text-align:right;flex-shrink:0}.kt-observation-changes .today-summary{margin:12px 0}@media(max-width:720px){.kt-observation-changes .today-summary{display:grid;grid-template-columns:1fr 1fr}.kt-data-health,.kt-observation-changes{padding:12px}}
 
 .kt-compact-home .kt-section:nth-of-type(2) .kt-card:first-child{grid-column:1/-1;min-height:70px}
+
+/* Shared reading and input defaults, leaving chart and replay tools compact. */
+.kt-has-nav :is(a,button,select,input,summary):focus-visible {
+  outline:3px solid #226b54;outline-offset:3px
+}
+.kt-has-nav main :is(p,li) {line-height:1.75}
+.kt-has-nav main :is(h1,h2,h3) {text-wrap:pretty;overflow-wrap:anywhere}
+.kt-has-nav main :is(input[type=search],select) {
+  font-size:1rem;min-height:44px;max-width:100%;box-sizing:border-box
+}
+.kt-has-nav .learn-table {width:100%;min-width:0;table-layout:fixed}
+.kt-has-nav .learn-table :is(th,td) {white-space:normal;overflow-wrap:anywhere}
+.kt-has-nav .learn-table th {width:33%}
+[data-edition] :is(.metrics,.shikiho-summary-grid) {
+  display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px
+}
+[data-edition] :is(.metrics article,.shikiho-summary-card,.stock,.shikiho-stock-card) {
+  background:#fff;border:1px solid var(--kt-border);border-radius:16px;
+  padding:16px;min-width:0;color:var(--kt-ink);overflow-wrap:anywhere
+}
+[data-edition] :is(.metrics,.shikiho-summary-grid) strong {
+  display:block;font-size:clamp(19px,3vw,26px);font-variant-numeric:tabular-nums
+}
+[data-edition] :is(#tiers,.shikiho-tier-tabs) {
+  display:flex;flex-wrap:wrap;gap:6px
+}
+[data-edition] :is(#tiers,.shikiho-tier-tabs) button {
+  min-width:44px;min-height:44px;border:1px solid var(--kt-border);border-radius:24px;
+  font-size:15px;padding:8px 13px;color:var(--kt-ink);background:var(--kt-soft)
+}
+[data-edition] :is(#tiers,.shikiho-tier-tabs) button[aria-pressed=true] {
+  background:var(--kt-leaf);color:white
+}
+[data-edition] :is(.tier,.shikiho-tier) {
+  display:inline-block;padding:5px 10px;border-radius:10px;font-size:14px;
+  color:#344d40;background:#e4f3ea
+}
+[data-edition] .tier-S {background:#fff0cc;color:#775011}
+[data-edition] :is(.tier-Ap,.tier-B) {background:#f1ebff;color:#654491}
+[data-edition] :is(#chart,#shikihoBasketChart) svg {
+  display:block;width:100%;max-width:740px;height:auto;margin:auto;font-size:15px;fill:#425e50
+}
+[data-edition] :is(.controls,.shikiho-controls) :is(input,select) {
+  border:1px solid #a2bbae;border-radius:10px;padding:8px;background:white;color:var(--kt-ink)
+}
+@media(max-width:720px){
+  [data-edition] :is(.metrics,.shikiho-summary-grid){grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  [data-edition] :is(.metrics article,.shikiho-summary-card){padding:10px}
+  [data-edition] :is(.controls,.shikiho-controls) label {width:100%;min-width:0}
+  [data-edition] :is(.controls,.shikiho-controls) :is(input,select){display:block;width:100%}
+  .kt-has-nav main :is(.button,button[type=submit]){min-height:44px}
+}
+.kt-has-nav .table-wrap {max-width:100%;overflow-x:auto}
+.kt-has-nav :is(.matrix-panel,.matrix-body){min-width:0;max-width:100%;box-sizing:border-box}
+.monthly-report-page .monthly-command-hero{overflow:clip}
