@@ -20,6 +20,22 @@ Code,Name,ISIN,Exchange,Currency,Shares Amount,Stock Price
 
 
 class EtfPcfTests(unittest.TestCase):
+    def test_sp_dated_bond_format_uses_reported_values_and_keeps_isins(self):
+        csv = b"""ETF Code,ETF Name,Cash & Others,Shares Outstanding,Fund Date,AUM
+2093,Bond sample,50,500,20261216,1000
+Code,Name,Isin,Exchange,Currency,Shares,Stock Price,Market Value
+Bond,Treasury,US123,,USD,200,99,198
+Bond,Treasury,US456,,USD,500,98,490
+Cash,JPY,,,JPY,0,0,50
+"""
+        result = pcf.enrich_snapshot(pcf.parse_pcf(csv, provider="S&P Global"), {})
+        self.assertEqual([row["id"] for row in result["holdings"]], ["US123", "US456"])
+        self.assertEqual(result["holdings"][0]["market_value"], 198)
+        self.assertEqual(result["cash_weight_pct"], 5)
+        self.assertFalse(result["domestic_equity"])
+        equity = pcf.parse_pcf(SAMPLE_CSV, provider="S&P Global")
+        self.assertEqual(equity["holdings"][0]["market_value"], 10000000)
+
     def test_discovers_active_rows_and_provider(self):
         html = b"""
         <table><tr><td>-</td><td>2080</td><td>PBR ETF <b>iNAV</b> Active</td>

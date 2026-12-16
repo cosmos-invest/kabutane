@@ -262,6 +262,15 @@ def decode_csv(content: bytes) -> str:
 
 def parse_pcf(content: bytes, source_url: str = "", provider: str = "") -> dict[str, Any]:
     rows = list(csv.reader(io.StringIO(decode_csv(content))))
+    # S&P Global uses Cash & Others and Shares in its dated files.
+    if provider == "S&P Global":
+        for row in rows:
+            if not row:
+                continue
+            first = compact_text(row[0]).lower()
+            if first in {"etf code", "code"}:
+                aliases = {"cash & others": "Fund Cash Component", "shares": "Shares Amount"}
+                row[:] = [aliases.get(compact_text(v).lower(), v) for v in row]
     metadata_header_index = next(
         (
             i
@@ -308,6 +317,8 @@ def parse_pcf(content: bytes, source_url: str = "", provider: str = "") -> dict[
             for index, key in enumerate(holding_headers)
             if key
         }
+        if provider == "S&P Global" and item.get("code", "").lower() == "cash":
+            continue  # already included in Cash & Others
         amount = finite(item.get("shares amount"))
         price = finite(item.get("stock price"))
         if amount is None:
@@ -326,7 +337,8 @@ def parse_pcf(content: bytes, source_url: str = "", provider: str = "") -> dict[
                 "currency": compact_text(item.get("currency")) or None,
                 "shares_amount": amount,
                 "stock_price": price,
-                "market_value": round(amount * price, 6) if price is not None else None,
+                "market_value": (finite(item.get("market value")) if provider == "S&P Global" and item.get("market value")
+                                 else round(amount * price, 6) if price is not None else None),
                 "units_per_million": round(amount / shares_outstanding * 1_000_000, 8),
             }
         )
@@ -339,6 +351,7 @@ def parse_pcf(content: bytes, source_url: str = "", provider: str = "") -> dict[
         "etf_name": compact_text(metadata.get("etf name")),
         "fund_date": fund_date,
         "fund_cash_component": finite(metadata.get("fund cash component")),
+        "reported_aum": finite(metadata.get("aum")),
         "shares_outstanding": shares_outstanding,
         "source_url": source_url,
         "source_provider": provider,
@@ -365,6 +378,12 @@ def enrich_snapshot(snapshot: dict[str, Any], stock_names: dict[str, str]) -> di
     )
     cash = finite(snapshot.get("fund_cash_component")) or 0.0
     denominator = total_jpy_value + cash if total_jpy_value + cash > 0 else total_jpy_value
+    if (snapshot.get("reported_aum") or 0) > 0:
+        denominator = snapshot["reported_aum"]
+    foreign_unpriced = any(row.get("currency") not in (None, "JPY") for row in holdings) and not snapshot.get("reported_aum")
+    if foreign_unpriced:
+        # No FX rates or reported JPY assets: the JPY subtotal is not the fund size.
+        denominator = 0.0
     domestic_value = 0.0
     reit_value = 0.0
     for row in holdings:
@@ -484,6 +503,8 @@ def snapshots_from_ice_archive(content: bytes, active_codes: set[str] | None = N
                 snapshot = parse_pcf(archive.read(member), ICE_ALL_ZIP_URL.format(name=Path(member).name), "ICE")
             except (KeyError, ValueError):
                 continue
+            if snapshot.get("etf_code") and snapshot["etf_code"] != code:
+                raise ValueError("PCF code mismatch")
             snapshot["etf_code"] = snapshot.get("etf_code") or code
             result[code] = snapshot
     return result
@@ -713,6 +734,23 @@ def validate_payload(payload: dict[str, Any]) -> None:
             raise ValueError(f"ETF PCF period status is invalid: {fund.get('code')}")
 
 
+def download_sp_pcf(code: str) -> tuple[bytes, str]:
+    today = datetime.now(timezone(timedelta(hours=9))).date()
+    for offset in range(7):
+        day = today - timedelta(days=offset)
+        if day.weekday() >= 5:
+            continue
+        url = f"https://api.ebs.ihsmarkit.com/inav/getfile?filename={code}_{day:%Y%m%d}.csv"
+        try:
+            content = download(url, 15, 0)
+            snapshot = parse_pcf(content, url, "S&P Global")
+        except (RuntimeError, ValueError, OSError):
+            continue
+        if snapshot["etf_code"] == code and snapshot["fund_date"] == day.isoformat():
+            return content, url
+    raise ValueError(f"{code}: no matching S&P daily PCF")
+
+
 def run_update(root: Path = ROOT, issues_bytes: bytes | None = None, database_bytes: bytes | None = None) -> dict[str, Any]:
     output_root = root / "data" / "premium" / "etf-pcf"
     issues_content = issues_bytes if issues_bytes is not None else download(JPX_ISSUES_URL)
@@ -763,7 +801,7 @@ def run_update(root: Path = ROOT, issues_bytes: bytes | None = None, database_by
     with concurrent.futures.ThreadPoolExecutor(max_workers=4) as executor:
         future_map = {
             executor.submit(download, url, 18, 0): record["code"]
-            for record, url, _provider in resolved
+            for record, url, _provider in resolved if _provider != "S&P Global"
         }
         for future in concurrent.futures.as_completed(future_map):
             code = future_map[future]
@@ -777,18 +815,25 @@ def run_update(root: Path = ROOT, issues_bytes: bytes | None = None, database_by
         fund_path = output_root / "funds" / f"{code}.json"
         previous = load_json(fund_path, None)
         try:
-            content = download_results.get(code)
+            if provider == "S&P Global":
+                content, url = download_sp_pcf(code)
+            else:
+                content = download_results.get(code)
             if isinstance(content, Exception):
                 raise content
             if not isinstance(content, bytes):
                 raise RuntimeError("PCF response was not received")
             snapshot = enrich_snapshot(parse_pcf(content, url, provider), stock_names)
+            if snapshot.get("etf_code") and snapshot["etf_code"] != code:
+                raise ValueError("PCF code mismatch")
+            if previous and (snapshot.get("fund_date") or "") < (previous.get("fund_date") or ""):
+                raise ValueError("PCF older than stored snapshot")
             snapshot["etf_code"] = snapshot.get("etf_code") or code
             snapshot["etf_name"] = record.get("name") or snapshot.get("etf_name")
             snapshot["sponsor"] = record.get("sponsor")
             snapshot["specialized"] = record.get("specialized") is True
             snapshot["derivative"] = record.get("derivative") is True
-            if previous and previous.get("source_sha256") == snapshot.get("source_sha256"):
+            if previous and previous.get("source_sha256") == snapshot.get("source_sha256") and previous.get("domestic_equity") == snapshot.get("domestic_equity"):
                 unchanged += 1
                 snapshot = previous
                 changes = list(previous.get("changes") or [])
