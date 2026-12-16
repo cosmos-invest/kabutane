@@ -7,7 +7,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: core-universe-refs/heads/main
+  group: market-data-writes
   cancel-in-progress: false
 jobs:
   clean:

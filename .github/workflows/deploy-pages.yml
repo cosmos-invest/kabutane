@@ -84,8 +84,13 @@ jobs:
           python -m pip install -r requirements.txt || true
           python build_shikiho_spring_2027.py
 
+      - name: Generate compact data health dashboard
+        run: python build_site_health.py
+
       - name: Verify public pages and PWA files
         run: |
+          test -f _site/data/site-health.json
+          node --check _site/assets/data-health.js
           test -f _site/practice.html
           test -f _site/research.html
           test -f _site/shikiho.html

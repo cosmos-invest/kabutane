@@ -302,8 +302,12 @@ jobs:
               raise SystemExit('dividend IR review queue count mismatch')
           if int(review.get('verified_anchor_count') or 0) < 11:
               raise SystemExit('dividend IR review queue lost verified-anchor provenance')
-          if len(premium.get('records') or []) != total:
-              raise SystemExit('premium radar must contain the full core universe')
+          from quote_quality import valid_price
+          valid_codes = {str(r.get('code')) for r in radar.get('records') or [] if valid_price(r.get('current_price'))}
+          premium_codes = {str(r.get('code')) for r in premium.get('records') or []}
+          if premium_codes != valid_codes or len(premium.get('records') or []) != len(premium_codes):
+              raise SystemExit('observation radar must contain each valid-price core stock exactly once')
+          print('Excluded from price-based observation:', total-len(valid_codes))
           if int(manifest.get('daily_coverage') or 0) / total < .90:
               raise SystemExit('daily coverage below 90%')
           if int(manifest.get('dividend_history_coverage') or 0) <= 0:
