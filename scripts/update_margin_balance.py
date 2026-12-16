@@ -1,14 +1,9 @@
 #!/usr/bin/env python3
-"""Fetch JPX end-of-week margin balances and store compact per-prefix shards.
+"""Fetch JPX issue-level margin balances and store compact per-prefix shards.
 
-Source:
-  https://www.jpx.co.jp/markets/statistics-equities/margin/01.html
-
-JPX publishes recent "銘柄別信用取引週末残高" PDFs. Each PDF contains total
-outstanding sales, weekly sales change, total outstanding purchases and weekly
-purchase change by issue. This collector intentionally uses the all-issue weekly
-publication rather than the limited daily publication so the UI can compare
-stocks on one consistent basis.
+Daily reports since 2026-09-28 are indexed on
+https://www.jpx.co.jp/markets/statistics-equities/margin/01.html.
+Retain weekly history and assess consecutive weeks in the screening stage.
 """
 
 from __future__ import annotations

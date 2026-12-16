@@ -132,7 +132,8 @@
     if (signal && signalMonth !== "—") signal.textContent = `確定判定 ${signalMonth}`;
     if (rankingDate && priceDate !== "—") {
       const comparison = freshState.ranking?.comparison_price_date || freshState.daily?.comparison_price_date;
-      rankingDate.textContent = comparison ? `最新日足 ${priceDate}｜比較 ${comparison}` : `最新日足 ${priceDate}`;
+      const rankingDay = freshState.ranking?.price_date || "—";
+      rankingDate.textContent = `判定月 ${freshState.ranking?.signal_month || signalMonth}｜株価 ${rankingDay}` + (comparison ? `｜比較 ${comparison}` : "");
     }
     if (reportMonth && signalMonth !== "—") {
       reportMonth.textContent = priceDate !== "—" ? `確定月 ${signalMonth}｜最新日足 ${priceDate}` : `確定月 ${signalMonth}`;

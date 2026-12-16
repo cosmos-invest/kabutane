@@ -31,8 +31,7 @@ on:
       - 'assets/premium-supply-beta.css'
       - '.github/workflows/update-margin-balance.yml'
   schedule:
-    # JPX usually publishes the weekly issue-level balance around 16:30 JST.
-    # Tue-Thu covers Japanese holiday shifts while duplicate data writes are suppressed.
+    # JPX daily report, weekdays at 17:30 JST.
     - cron: '30 8 * * 1-5'
   workflow_dispatch:
 
@@ -70,7 +69,7 @@ jobs:
           # PRs validate their own head. Scheduled/manual/push refreshes always
           # operate on a real main branch so the data commit can be pushed.
           ref: ${{ github.event_name == 'pull_request' && github.event.pull_request.head.sha || 'main' }}
-          fetch-depth: 0
+          fetch-depth: 2
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -131,5 +130,5 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/margin data/premium
           git commit -m "data: update JPX margin balances and premium opportunity radar"
-          git pull --rebase origin main
+          git pull --rebase --autostash origin main
           git push origin HEAD:main

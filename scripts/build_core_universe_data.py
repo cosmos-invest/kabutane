@@ -474,7 +474,10 @@ def build_core_data(stocks: list[dict[str, str]], *, output: Path, refresh_base:
             "corporate_events": corporate_events(daily.tail(OVERLAY_DAYS)),
         }
 
-        if refresh_base:
+        # A split can reprice the entire history, beyond the 25-day overlay.
+        split_in_overlay = any(e["type"] == "SPLIT" and e["ratio"] > 0
+                               for e in overlay_records[code]["corporate_events"])
+        if refresh_base or split_in_overlay:
             monthly_rows, events = monthly_chart_rows(completed)
             confirmed_status = signal.get("confirmed_status")
             confirmed_rsi = finite(signal.get("confirmed_rsi14"))
@@ -526,6 +529,21 @@ def build_core_data(stocks: list[dict[str, str]], *, output: Path, refresh_base:
         finance_bytes += write_json(output / "fundamentals" / f"{shard}.json", {"schema_version": 1, "generated_at": generated_at, "records": records})
 
     base_bytes = 0
+    if not refresh_base and base_records:
+        for shard, records in group_by_shard(base_records).items():
+            path = output / "charts" / f"{shard}.json"
+            if not path.exists():
+                raise RuntimeError(f"Split requires full chart rebuild: {shard}")
+            prior = json.loads(path.read_text(encoding="utf-8"))
+            for code, updated in records.items():
+                previous = prior["records"].get(code, {})
+                if len(updated["daily"]) < min(200, len(previous.get("daily", []))) or (previous.get("monthly") and not updated["monthly"]):
+                    raise RuntimeError(f"Incomplete split history for {code}")
+                prior["records"][code] = updated
+            write_json(path, prior)
+        base_bytes = sum(f.stat().st_size for f in (output/"charts").glob("*.json"))
+        if base_bytes > BASE_MAX_BYTES:
+            raise RuntimeError("Updated chart base exceeds size limit")
     if refresh_base:
         for shard, records in group_by_shard(base_records).items():
             base_bytes += write_json(output / "charts" / f"{shard}.json", {"schema_version": 1, "generated_at": generated_at, "period": DAILY_PERIOD, "records": records})
@@ -554,7 +572,7 @@ def build_core_data(stocks: list[dict[str, str]], *, output: Path, refresh_base:
             "radar": radar_bytes,
             "daily_overlay": overlay_bytes,
             "fundamentals": finance_bytes,
-            "chart_base": base_bytes if refresh_base else existing_manifest.get("bytes", {}).get("chart_base"),
+            "chart_base": base_bytes if refresh_base or base_records else existing_manifest.get("bytes", {}).get("chart_base"),
         },
         "errors": {
             "daily": len(daily_errors), "monthly": len(monthly_errors), "fundamentals": len(fundamental_errors),

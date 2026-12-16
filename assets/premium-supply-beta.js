@@ -323,17 +323,17 @@
       ["GC系 × 需給改善", `${Number(payload.early_supply_combo_count || 0).toLocaleString("ja-JP")}銘柄`],
       ["暫定DC", `${Number(counts.DC || 0).toLocaleString("ja-JP")}銘柄`],
       ["需給改善候補", `${Number(payload.supply_candidate_count || 0).toLocaleString("ja-JP")}銘柄`],
-      ["大口保有報告あり", `${Number(payload.large_holding_count || 0).toLocaleString("ja-JP")}銘柄`],
+      ["大口保有報告あり（収集 " + String(payload.large_holdings_generated_at || "").slice(0,10).replace(/[^0-9-]/g,"") + "）", `${Number(payload.large_holding_count || 0).toLocaleString("ja-JP")}銘柄`],
     ];
     summary.innerHTML = cards.map(([label, value]) => `<article><span>${label}</span><strong>${value}</strong></article>`).join("");
     if (date) date.textContent = `株価 ${payload.price_date || "—"} / 信用 ${payload.margin_date || "—"}`;
     if (coverage) {
       const total = Number(payload.core_count || 0);
-      const daily = Number(payload.daily_coverage || 0);
+      const daily = payload.records.filter(row => payload.price_date && row.price_date === payload.price_date).length;
       const monthly = Number(payload.monthly_coverage || 0);
       const finance = Number(payload.fundamentals_coverage || 0);
       const ratio = (value) => total ? `${value.toLocaleString("ja-JP")} / ${total.toLocaleString("ja-JP")}（${(value / total * 100).toFixed(1)}%）` : "—";
-      coverage.innerHTML = `<span>日足 ${ratio(daily)}</span><span>月足RSI ${ratio(monthly)}</span><span>財務 ${ratio(finance)}</span>`;
+      coverage.innerHTML = `<span>株価基準日一致 ${ratio(daily)}</span><span>月足RSI ${ratio(monthly)}</span><span>財務 ${ratio(finance)}</span>`;
     }
   }
 

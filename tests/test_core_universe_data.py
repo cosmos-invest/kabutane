@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import json
 import tempfile
 import unittest
 from pathlib import Path
@@ -13,6 +14,25 @@ from scripts import build_core_universe_data as core
 
 
 class CoreUniverseDataTests(unittest.TestCase):
+    def test_split_refreshes_only_affected_history_without_reapplying_ratio(self):
+        daily = pd.DataFrame({
+            "Open": [100, 102], "High": [105, 108], "Low": [98, 101],
+            "Close": [103, 107], "Volume": [1000, 1200], "Stock Splits": [0, 2],
+        }, index=pd.to_datetime(["2026-08-03", "2026-08-04"]))
+        stock = dict(code="5078", ticker="5078.T", name="sample", market="test", sector="test")
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp)/"charts"/"50.json"
+            other = {"daily": [["2026-08-03", 50, 50, 50, 50, 100]]}
+            core.write_json(path, {"records": {"5078": {"daily": []}, "5000": other}})
+            for _ in range(2):
+                with patch.object(core, "download_frames", side_effect=[({"5078.T": daily}, []), ({}, [])]), patch.object(
+                    core, "refresh_fundamentals", return_value=({}, [])
+                ):
+                    core.build_core_data([stock], output=Path(tmp), refresh_base=False, fundamentals_limit=0)
+                records = json.loads(path.read_text())["records"]
+                self.assertEqual(records["5078"]["daily"][0][4], 103)
+                self.assertEqual(records["5000"], other)
+
     def test_shard_key_uses_first_two_code_characters(self):
         self.assertEqual(core.shard_key("5243"), "52")
         self.assertEqual(core.shard_key("130A"), "13")

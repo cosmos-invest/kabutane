@@ -245,11 +245,11 @@
     const records = Array.isArray(payload.records) ? payload.records : [];
     const total = Number(payload.core_count || records.length || 0);
     const monthly = Number(payload.monthly_coverage || 0);
-    const daily = Number(payload.daily_coverage || 0);
     const dividendCoverage = Number(payload.dividend_history_coverage || 0);
     const priceDate = latestPriceDate(records);
+    const daily = records.filter(r => priceDate && r.price_date === priceDate && r.current_price > 0 && r.current_price <= 1000000).length;
     if (totalEl) totalEl.textContent = total.toLocaleString("ja-JP");
-    if (coverageEl) coverageEl.textContent = `日足 ${daily.toLocaleString("ja-JP")} / 月足RSI ${monthly.toLocaleString("ja-JP")}${dividendCoverage ? ` / 配当履歴 ${dividendCoverage.toLocaleString("ja-JP")}` : ""}`;
+    if (coverageEl) coverageEl.textContent = `株価基準日一致 ${daily.toLocaleString("ja-JP")} / 月足RSI ${monthly.toLocaleString("ja-JP")}${dividendCoverage ? ` / 配当履歴 ${dividendCoverage.toLocaleString("ja-JP")}` : ""}`;
     if (dataDateEl) dataDateEl.textContent = `株価 ${priceDate || "—"}`;
     renderGuideCounts(records);
 

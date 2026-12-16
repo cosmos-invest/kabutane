@@ -132,7 +132,7 @@ def compact_record(issue: dict[str, str], monthly: pd.DataFrame) -> dict[str, An
     rsi = finite(latest.get("monthly_rsi14"))
     average = finite(latest.get("monthly_rsi_ma5"))
     close = finite(latest.get("close"))
-    if close is None:
+    if close is None or close <= 0:
         return None
     return {
         **issue,
@@ -187,6 +187,7 @@ def build_scan(issues: list[dict[str, str]]) -> dict[str, Any]:
         "scope": "extended",
         "data_level": "monthly_only",
         "source": "JPX all-listed catalog + Yahoo Finance monthly prices",
+        "signal_month": max((r["latest_month"] for r in records), default=None),
         "requested": len(issues),
         "covered": len(records),
         "failed": len(failures),

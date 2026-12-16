@@ -161,6 +161,24 @@ class EdinetLargeHoldingsTests(unittest.TestCase):
             self.assertFalse((output / "99.json").exists())
             self.assertTrue((output / "12.json").exists())
 
+    def test_document_errors_do_not_look_like_empty_days(self):
+        day = date(2026, 12, 14)
+        for body in ({"metadata": {"status": "401"}},
+                     {"metadata": {"status": "200", "resultset": {"count": 1}}, "results": []}):
+            with patch.object(updater, "api_json", return_value=body), self.assertRaises(RuntimeError):
+                updater.documents_for_day(day, "test")
+
+    def test_failed_download_preserves_previous_snapshot(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "latest.json"
+            path.write_text('{"records":[]}', encoding="utf-8")
+            day = date(2026, 12, 14)
+            with patch.object(updater, "documents_for_day", return_value=[metadata("NEW")]), patch.object(
+                updater, "download_xbrl", side_effect=TimeoutError
+            ), self.assertRaises(RuntimeError):
+                updater.update(day, day, "test", Path(tmp))
+            self.assertEqual(path.read_text(), '{"records":[]}')
+
     def test_update_does_not_redownload_known_document(self):
         with tempfile.TemporaryDirectory() as directory:
             output = Path(directory)

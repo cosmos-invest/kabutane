@@ -285,7 +285,15 @@ def api_bytes(url: str) -> bytes:
 
 def documents_for_day(target: date, api_key: str) -> list[dict[str, Any]]:
     query = urlencode({"date": target.isoformat(), "type": 2, "Subscription-Key": api_key})
-    return list(api_json(f"{API_ROOT}/documents.json?{query}").get("results") or [])
+    response = api_json(f"{API_ROOT}/documents.json?{query}")
+    meta = response.get("metadata") or {}
+    rows = response.get("results")
+    if str(meta.get("status")) != "200" or not isinstance(rows, list):
+        raise RuntimeError(f"EDINET {target}: invalid document list")
+    count = (meta.get("resultset") or {}).get("count")
+    if count is not None and int(count) != len(rows):
+        raise RuntimeError(f"EDINET {target}: incomplete document list")
+    return rows
 
 
 def download_xbrl(doc_id: str, api_key: str) -> bytes:
@@ -427,6 +435,7 @@ def update(start: date, end: date, api_key: str, output_root: Path, rebuild: boo
     known_doc_ids = {str(item.get("doc_id")) for item in existing.get("records") or [] if item.get("doc_id")}
     incoming: list[dict[str, Any]] = []
     cached_count = 0
+    failed = []
     for target in date_range(start, end):
         documents = documents_for_day(target, api_key)
         candidates = [item for item in documents if is_large_holding_document(item)]
@@ -441,11 +450,14 @@ def update(start: date, end: date, api_key: str, output_root: Path, rebuild: boo
             try:
                 event = parse_event(metadata, download_xbrl(doc_id, api_key))
             except Exception as error:
-                print(f"  skip {doc_id}: {error}")
+                failed.append(doc_id)
+                print(f"  incomplete {doc_id}: {type(error).__name__}")
                 continue
             if event["security_code"]:
                 incoming.append(event)
                 known_doc_ids.add(doc_id)
+    if failed:
+        raise RuntimeError(f"EDINET: {len(failed)} incomplete documents, preserving last successful snapshot")
     if cached_count:
         print(f"Cached EDINET documents skipped: {cached_count}")
     return write_outputs(output_root, incoming, utc_now(), rebuild=rebuild)
@@ -466,7 +478,7 @@ def main() -> None:
     api_key = clean_text(os.environ.get("EDINET_API_KEY"), 300)
     if not api_key:
         raise SystemExit("EDINET_API_KEY is required. GitHub Actionsへ登録せず、ローカル環境変数で実行してください。")
-    end = args.to_date or date.today()
+    end = args.to_date or datetime.now(timezone(timedelta(hours=9))).date()
     start = args.from_date or end - timedelta(days=max(1, args.days) - 1)
     if start > end:
         raise SystemExit("--from-date must be on or before --to-date")

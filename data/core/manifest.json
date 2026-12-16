@@ -1,1 +1,46 @@
-{"schema_version":2,"generated_at":"2026-12-16T02:35:54.085423+00:00","scope":"TSE domestic common stocks: Prime, Standard, Growth","core_count":3689,"daily_coverage":3689,"monthly_coverage":3600,"fundamentals_coverage":3689,"chart_base_generated_at":"2026-12-03T14:25:41.744672+00:00","chart_period":"1y","overlay_days":25,"shard_rule":"first two characters of security code","bytes":{"radar":2901160,"daily_overlay":7242041,"fundamentals":3293605,"chart_base":53076317},"errors":{"daily":0,"monthly":0,"fundamentals":0},"dividend_history_schema_version":5,"dividend_history_coverage":2935,"dividend_history_basis":"fiscal_year_ex_date_with_calendar_fallback","dividend_history_event_source":"Yahoo Finance corporate actions via yfinance","dividend_history_transport_interval":"1mo","dividend_history_missing_event_policy":"unknown_not_zero","dividend_history_partial_event_policy":"cadence_shortfall_unknown","dividend_history_first_dividend_policy":"baseline_not_increase","dividend_fiscal_year_coverage":3686,"dividend_fiscal_calendar_source":"https://disclosure2dl.edinet-fsa.go.jp/searchdocument/codelist/Edinetcode.zip","dividend_history_max_years":50,"dividend_history_period":"max","dividend_history_download_errors":0,"dividend_history_fallback_count":0,"dividend_verified_streak_count":15,"dividend_streak_lower_bound_count":401,"dividend_history_gap_record_count":2684,"dividend_history_unknown_year_count":18420,"dividend_partial_event_record_count":1553,"dividend_partial_event_period_count":6354,"dividend_streak_review_required_count":0,"dividend_streak_extended_anchor_count":2}
+{
+  "schema_version": 2,
+  "generated_at": "2026-12-16T02:35:54.085423+00:00",
+  "scope": "TSE domestic common stocks: Prime, Standard, Growth",
+  "core_count": 3689,
+  "daily_coverage": 3689,
+  "monthly_coverage": 3600,
+  "fundamentals_coverage": 3689,
+  "chart_base_generated_at": "2026-12-03T14:25:41.744672+00:00",
+  "chart_period": "1y",
+  "overlay_days": 25,
+  "shard_rule": "first two characters of security code",
+  "bytes": {
+    "radar": 2901160,
+    "daily_overlay": 7242041,
+    "fundamentals": 3293605,
+    "chart_base": 53076405
+  },
+  "errors": {
+    "daily": 0,
+    "monthly": 0,
+    "fundamentals": 0
+  },
+  "dividend_history_schema_version": 5,
+  "dividend_history_coverage": 2935,
+  "dividend_history_basis": "fiscal_year_ex_date_with_calendar_fallback",
+  "dividend_history_event_source": "Yahoo Finance corporate actions via yfinance",
+  "dividend_history_transport_interval": "1mo",
+  "dividend_history_missing_event_policy": "unknown_not_zero",
+  "dividend_history_partial_event_policy": "cadence_shortfall_unknown",
+  "dividend_history_first_dividend_policy": "baseline_not_increase",
+  "dividend_fiscal_year_coverage": 3686,
+  "dividend_fiscal_calendar_source": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/codelist/Edinetcode.zip",
+  "dividend_history_max_years": 50,
+  "dividend_history_period": "max",
+  "dividend_history_download_errors": 0,
+  "dividend_history_fallback_count": 0,
+  "dividend_verified_streak_count": 15,
+  "dividend_streak_lower_bound_count": 401,
+  "dividend_history_gap_record_count": 2684,
+  "dividend_history_unknown_year_count": 18420,
+  "dividend_partial_event_record_count": 1553,
+  "dividend_partial_event_period_count": 6354,
+  "dividend_streak_review_required_count": 0,
+  "dividend_streak_extended_anchor_count": 2
+}
