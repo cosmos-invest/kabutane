@@ -76,7 +76,7 @@ class WatchlistUiTests(unittest.TestCase):
         builder = self.text("scripts/build_premium_lab.py")
         rules = self.text("AGENTS.md")
         research = self.text("scripts/premium_research.py")
-        self.assertIn("観察優先度の検証室", premium)
+        self.assertNotIn("観察優先度の検証室", premium)
         self.assertIn("ENGINE_VERSION", builder)
         self.assertIn("5営業日後", rules)
         self.assertIn("20営業日後", rules)

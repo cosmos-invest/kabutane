@@ -1,6 +1,8 @@
 const assert = require("node:assert/strict");
 const Viewport = require("../assets/detail-chart-viewport-core.js");
 
+assert.deepEqual(Viewport.verticalBounds([1410, 1436, 1381.8, 1342.4, null]), Viewport.verticalBounds([1410, 1436, 1381.8, 1342.4]));
+assert.equal(Viewport.finite(0), 0);
 assert.deepEqual(Viewport.normalizeRange(100, 90, 99, 12), { start: 88, end: 99, span: 12 });
 assert.deepEqual(Viewport.latestRange(100, 30, 12), { start: 70, end: 99, span: 30 });
 assert.deepEqual(Viewport.panRange({ start: 70, end: 99 }, -20, 100, 12), { start: 50, end: 79, span: 30 });

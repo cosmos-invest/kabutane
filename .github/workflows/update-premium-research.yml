@@ -40,7 +40,7 @@ jobs:
           python -m py_compile scripts/build_premium_lab.py scripts/premium_research.py tests/test_premium_lab.py tests/test_premium_research.py
           python -m unittest tests.test_premium_lab tests.test_premium_research -v
           node --check assets/premium-research.js
-          grep -q '観察優先度の検証室' premium-supply-beta.html
+          ! grep -q '観察優先度の検証室' premium-supply-beta.html
 
   update:
     if: >-

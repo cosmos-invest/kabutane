@@ -198,6 +198,8 @@ function chartTheme() {
 
 function commonOptions(theme) {
   return {
+    // Candles are drawn directly at the target coordinates. Keep lines in sync on every pan.
+    animation: false,
     responsive: true,
     maintainAspectRatio: false,
     interaction: { mode: "index", intersect: false },
@@ -278,9 +280,9 @@ function renderCharts(payload) {
           pointRadius: 0, pointHitRadius: 8,
           fill: !hasOhlc,
         },
-        { label: "SMA25", data: daily.map((row) => row.sma25), borderColor: "#f59e0b", borderWidth: 1.4, pointRadius: 0, spanGaps: true },
-        { label: "SMA75", data: daily.map((row) => row.sma75), borderColor: "#3b82f6", borderWidth: 1.4, pointRadius: 0, spanGaps: true },
-        { label: "SMA200", data: daily.map((row) => row.sma200), borderColor: "#a855f7", borderWidth: 1.7, pointRadius: 0, spanGaps: true },
+        { label: "SMA25", data: daily.map((row) => row.sma25), borderColor: "#f59e0b", borderWidth: 1.4, pointRadius: 0, spanGaps: false },
+        { label: "SMA75", data: daily.map((row) => row.sma75), borderColor: "#3b82f6", borderWidth: 1.4, pointRadius: 0, spanGaps: false },
+        { label: "SMA200", data: daily.map((row) => row.sma200), borderColor: "#a855f7", borderWidth: 1.7, pointRadius: 0, spanGaps: false },
         {
           type: "bar", label: "出来高", data: volumes, yAxisID: "volume",
           backgroundColor: daily.map((row) => finite(row.close) >= finite(row.open) ? "rgba(5,150,105,.28)" : "rgba(225,29,72,.24)"),
