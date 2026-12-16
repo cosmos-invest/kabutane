@@ -8,6 +8,7 @@ on:
     branches: ["main"]
     paths:
       - "**/*.html"
+      - "build_shikiho_spring_2027.py"
       - "manifest.webmanifest"
       - "sw.js"
       - "assets/**"
@@ -62,7 +63,7 @@ jobs:
           mkdir -p _site
           cp \
             index.html detail.html backtest.html replay.html replay-select.html howto.html learn.html signal-method.html \
-            ranking.html monthly-report.html monthly-strategy.html history.html shikiho-summer-2026.html today.html all-stocks.html monthly-dc.html watchlist.html \
+            ranking.html monthly-report.html monthly-strategy.html history.html shikiho-summer-2026.html shikiho-spring-2027.html today.html all-stocks.html monthly-dc.html watchlist.html \
             extended-universe.html premium-supply-beta.html premium-etf-pcf.html large-holdings.html \
             manifest.webmanifest sw.js .nojekyll result.csv out.csv stocks.csv \
             _site/
@@ -70,6 +71,11 @@ jobs:
           # Discovery of provisional GC stays ROOM-only. The public all-stock
           # page uses public-radar.json, so the raw batch radar is not published.
           rm -f _site/data/core/radar.json
+
+      - name: Build spring Shikiho observation data (best effort)
+        run: |
+          python -m pip install -r requirements.txt || true
+          python build_shikiho_spring_2027.py
 
       - name: Verify public pages and PWA files
         run: |
@@ -80,6 +86,9 @@ jobs:
           test -f _site/monthly-report.html
           test -f _site/monthly-strategy.html
           test -f _site/history.html
+          test -f _site/shikiho-spring-2027.html
+          test -f _site/data/curated/shikiho-2027-spring.json
+          test -f _site/data/curated/shikiho-2027-spring-performance.json
           test -f _site/shikiho-summer-2026.html
           test -f _site/today.html
           test -f _site/all-stocks.html
