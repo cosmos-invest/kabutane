@@ -1,131 +1,30 @@
 {
-  "generated_at": "2026-08-08T02:57:19.634111+00:00",
-  "source_generated_at": "2026-08-08T02:51:54.068745+00:00",
-  "signal_month": "2026-07",
+  "generated_at": "2026-12-16T03:07:08.804934+00:00",
+  "source_generated_at": "2026-12-16T03:06:01.038619+00:00",
+  "signal_month": "2026-11",
   "summary": {
-    "raw_error_count": 70,
-    "unique_error_tickers": 70,
-    "current_active_records": 1996,
+    "raw_error_count": 73,
+    "unique_error_tickers": 73,
+    "current_active_records": 768,
     "active_zero_fundamentals": 1
   },
   "by_stage": [
     {
       "stage": "monthly",
-      "count": 70
+      "count": 71
+    },
+    {
+      "stage": "daily",
+      "count": 2
     }
   ],
   "by_reason": [
     {
       "reason": "history_short",
       "label": "上場期間・履歴が短く計算期間不足",
-      "error_count": 70,
-      "unique_tickers": 70,
+      "error_count": 71,
+      "unique_tickers": 71,
       "samples": [
-        {
-          "ticker": "365A.T",
-          "code": "365A",
-          "name": "伊澤タオル",
-          "stage": "monthly",
-          "message": "RSI計算に必要な月足が不足"
-        },
-        {
-          "ticker": "366A.T",
-          "code": "366A",
-          "name": "ウェルネス・コミュニケーションズ",
-          "stage": "monthly",
-          "message": "RSI計算に必要な月足が不足"
-        },
-        {
-          "ticker": "3670.T",
-          "code": "3670",
-          "name": "協立情報通信",
-          "stage": "monthly",
-          "message": "RSI計算に必要な月足が不足"
-        },
-        {
-          "ticker": "367A.T",
-          "code": "367A",
-          "name": "プリモグローバルホールディングス",
-          "stage": "monthly",
-          "message": "RSI計算に必要な月足が不足"
-        },
-        {
-          "ticker": "368A.T",
-          "code": "368A",
-          "name": "北里",
-          "stage": "monthly",
-          "message": "RSI計算に必要な月足が不足"
-        },
-        {
-          "ticker": "369A.T",
-          "code": "369A",
-          "name": "エータイ",
-          "stage": "monthly",
-          "message": "RSI計算に必要な月足が不足"
-        },
-        {
-          "ticker": "372A.T",
-          "code": "372A",
-          "name": "レント",
-          "stage": "monthly",
-          "message": "RSI計算に必要な月足が不足"
-        },
-        {
-          "ticker": "373A.T",
-          "code": "373A",
-          "name": "リップス",
-          "stage": "monthly",
-          "message": "RSI計算に必要な月足が不足"
-        },
-        {
-          "ticker": "378A.T",
-          "code": "378A",
-          "name": "ヒット",
-          "stage": "monthly",
-          "message": "RSI計算に必要な月足が不足"
-        },
-        {
-          "ticker": "386A.T",
-          "code": "386A",
-          "name": "みのや",
-          "stage": "monthly",
-          "message": "RSI計算に必要な月足が不足"
-        },
-        {
-          "ticker": "387A.T",
-          "code": "387A",
-          "name": "フラー",
-          "stage": "monthly",
-          "message": "RSI計算に必要な月足が不足"
-        },
-        {
-          "ticker": "402A.T",
-          "code": "402A",
-          "name": "アクセルスペースホールディングス",
-          "stage": "monthly",
-          "message": "RSI計算に必要な月足が不足"
-        },
-        {
-          "ticker": "407A.T",
-          "code": "407A",
-          "name": "ＵＮＩＣＯＮホールディングス",
-          "stage": "monthly",
-          "message": "RSI計算に必要な月足が不足"
-        },
-        {
-          "ticker": "409A.T",
-          "code": "409A",
-          "name": "オリオンビール",
-          "stage": "monthly",
-          "message": "RSI計算に必要な月足が不足"
-        },
-        {
-          "ticker": "410A.T",
-          "code": "410A",
-          "name": "ＧＭＯコマース",
-          "stage": "monthly",
-          "message": "RSI計算に必要な月足が不足"
-        },
         {
           "ticker": "414A.T",
           "code": "414A",
@@ -230,6 +129,133 @@
           "name": "フィットクルー",
           "stage": "monthly",
           "message": "RSI計算に必要な月足が不足"
+        },
+        {
+          "ticker": "471A.T",
+          "code": "471A",
+          "name": "ＮＳグループ",
+          "stage": "monthly",
+          "message": "RSI計算に必要な月足が不足"
+        },
+        {
+          "ticker": "472A.T",
+          "code": "472A",
+          "name": "ミラティブ",
+          "stage": "monthly",
+          "message": "RSI計算に必要な月足が不足"
+        },
+        {
+          "ticker": "475A.T",
+          "code": "475A",
+          "name": "ギミック",
+          "stage": "monthly",
+          "message": "RSI計算に必要な月足が不足"
+        },
+        {
+          "ticker": "476A.T",
+          "code": "476A",
+          "name": "辻・本郷ＩＴコンサルティング",
+          "stage": "monthly",
+          "message": "RSI計算に必要な月足が不足"
+        },
+        {
+          "ticker": "477A.T",
+          "code": "477A",
+          "name": "スタートライン",
+          "stage": "monthly",
+          "message": "RSI計算に必要な月足が不足"
+        },
+        {
+          "ticker": "478A.T",
+          "code": "478A",
+          "name": "フツパー",
+          "stage": "monthly",
+          "message": "RSI計算に必要な月足が不足"
+        },
+        {
+          "ticker": "479A.T",
+          "code": "479A",
+          "name": "ＰＲＯＮＩ",
+          "stage": "monthly",
+          "message": "RSI計算に必要な月足が不足"
+        },
+        {
+          "ticker": "480A.T",
+          "code": "480A",
+          "name": "リブ・コンサルティング",
+          "stage": "monthly",
+          "message": "RSI計算に必要な月足が不足"
+        },
+        {
+          "ticker": "483A.T",
+          "code": "483A",
+          "name": "テラテクノロジー",
+          "stage": "monthly",
+          "message": "RSI計算に必要な月足が不足"
+        },
+        {
+          "ticker": "485A.T",
+          "code": "485A",
+          "name": "パワーエックス",
+          "stage": "monthly",
+          "message": "RSI計算に必要な月足が不足"
+        },
+        {
+          "ticker": "500A.T",
+          "code": "500A",
+          "name": "ＴＯブックス",
+          "stage": "monthly",
+          "message": "RSI計算に必要な月足が不足"
+        },
+        {
+          "ticker": "504A.T",
+          "code": "504A",
+          "name": "イノバセル",
+          "stage": "monthly",
+          "message": "RSI計算に必要な月足が不足"
+        },
+        {
+          "ticker": "505A.T",
+          "code": "505A",
+          "name": "ギークリー",
+          "stage": "monthly",
+          "message": "RSI計算に必要な月足が不足"
+        },
+        {
+          "ticker": "519A.T",
+          "code": "519A",
+          "name": "ベーシック",
+          "stage": "monthly",
+          "message": "RSI計算に必要な月足が不足"
+        },
+        {
+          "ticker": "520A.T",
+          "code": "520A",
+          "name": "ジェイファーマ",
+          "stage": "monthly",
+          "message": "RSI計算に必要な月足が不足"
+        }
+      ]
+    },
+    {
+      "reason": "price_missing",
+      "label": "価格データを取得できない",
+      "error_count": 2,
+      "unique_tickers": 2,
+      "samples": [
+        {
+          "ticker": "998405.T",
+          "code": "998405",
+          "name": "",
+          "stage": "daily",
+          "message": "価格データなし"
+        },
+        {
+          "ticker": "^TOPX",
+          "code": "^TOPX",
+          "name": "",
+          "stage": "daily",
+          "message": "価格データなし"
         }
       ]
     }
@@ -237,13 +263,17 @@
   "top_messages": [
     {
       "message": "RSI計算に必要な月足が不足",
-      "count": 70
+      "count": 71
+    },
+    {
+      "message": "価格データなし",
+      "count": 2
     }
   ],
   "active_zero_fundamental_samples": [
     {
-      "code": "2479",
-      "name": "ジェイテック"
+      "code": "4151",
+      "name": "協和キリン"
     }
   ]
 }
