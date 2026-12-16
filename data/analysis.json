@@ -10,13 +10,258 @@
   "validation_start_month": "2024-06",
   "benchmarks": {
     "TOPIX": {
-      "ticker": "998405.T",
+      "ticker": "^TOPX",
       "fallback_tickers": [
-        "^TOPX"
+        "998405.T",
+        "1306.T",
+        "1308.T",
+        "1348.T",
+        "1475.T"
       ],
-      "name": "TOPIX",
-      "source_ticker": null,
-      "returns": []
+      "name": "TOPIX連動ETF（代替）",
+      "source_ticker": "1308.T",
+      "is_proxy": true,
+      "price_basis": "株式分割・分配金を調整した価格系列",
+      "coverage_months": 59,
+      "expected_months": 59,
+      "returns": [
+        {
+          "month": "2022-01",
+          "return_pct": -4.92
+        },
+        {
+          "month": "2022-02",
+          "return_pct": -0.38
+        },
+        {
+          "month": "2022-03",
+          "return_pct": 4.19
+        },
+        {
+          "month": "2022-04",
+          "return_pct": -2.39
+        },
+        {
+          "month": "2022-05",
+          "return_pct": 0.76
+        },
+        {
+          "month": "2022-06",
+          "return_pct": -1.83
+        },
+        {
+          "month": "2022-07",
+          "return_pct": 3.62
+        },
+        {
+          "month": "2022-08",
+          "return_pct": 1.14
+        },
+        {
+          "month": "2022-09",
+          "return_pct": -5.53
+        },
+        {
+          "month": "2022-10",
+          "return_pct": 5.08
+        },
+        {
+          "month": "2022-11",
+          "return_pct": 2.85
+        },
+        {
+          "month": "2022-12",
+          "return_pct": -4.36
+        },
+        {
+          "month": "2023-01",
+          "return_pct": 4.28
+        },
+        {
+          "month": "2023-02",
+          "return_pct": 1.01
+        },
+        {
+          "month": "2023-03",
+          "return_pct": 1.77
+        },
+        {
+          "month": "2023-04",
+          "return_pct": 2.6
+        },
+        {
+          "month": "2023-05",
+          "return_pct": 3.51
+        },
+        {
+          "month": "2023-06",
+          "return_pct": 8.16
+        },
+        {
+          "month": "2023-07",
+          "return_pct": 0.93
+        },
+        {
+          "month": "2023-08",
+          "return_pct": 0.46
+        },
+        {
+          "month": "2023-09",
+          "return_pct": 0.67
+        },
+        {
+          "month": "2023-10",
+          "return_pct": -3.04
+        },
+        {
+          "month": "2023-11",
+          "return_pct": 5.24
+        },
+        {
+          "month": "2023-12",
+          "return_pct": -0.12
+        },
+        {
+          "month": "2024-01",
+          "return_pct": 7.81
+        },
+        {
+          "month": "2024-02",
+          "return_pct": 4.82
+        },
+        {
+          "month": "2024-03",
+          "return_pct": 4.45
+        },
+        {
+          "month": "2024-04",
+          "return_pct": -0.83
+        },
+        {
+          "month": "2024-05",
+          "return_pct": 1.19
+        },
+        {
+          "month": "2024-06",
+          "return_pct": 1.45
+        },
+        {
+          "month": "2024-07",
+          "return_pct": -0.32
+        },
+        {
+          "month": "2024-08",
+          "return_pct": -3.27
+        },
+        {
+          "month": "2024-09",
+          "return_pct": -1.3
+        },
+        {
+          "month": "2024-10",
+          "return_pct": 1.6
+        },
+        {
+          "month": "2024-11",
+          "return_pct": -0.61
+        },
+        {
+          "month": "2024-12",
+          "return_pct": 4.19
+        },
+        {
+          "month": "2025-01",
+          "return_pct": 0.38
+        },
+        {
+          "month": "2025-02",
+          "return_pct": -3.97
+        },
+        {
+          "month": "2025-03",
+          "return_pct": 0.14
+        },
+        {
+          "month": "2025-04",
+          "return_pct": 0.43
+        },
+        {
+          "month": "2025-05",
+          "return_pct": 5.11
+        },
+        {
+          "month": "2025-06",
+          "return_pct": 1.8
+        },
+        {
+          "month": "2025-07",
+          "return_pct": 3.41
+        },
+        {
+          "month": "2025-08",
+          "return_pct": 4.4
+        },
+        {
+          "month": "2025-09",
+          "return_pct": 3.04
+        },
+        {
+          "month": "2025-10",
+          "return_pct": 6.22
+        },
+        {
+          "month": "2025-11",
+          "return_pct": 1.36
+        },
+        {
+          "month": "2025-12",
+          "return_pct": 1.14
+        },
+        {
+          "month": "2026-01",
+          "return_pct": 4.72
+        },
+        {
+          "month": "2026-02",
+          "return_pct": 10.25
+        },
+        {
+          "month": "2026-03",
+          "return_pct": -10.38
+        },
+        {
+          "month": "2026-04",
+          "return_pct": 6.44
+        },
+        {
+          "month": "2026-05",
+          "return_pct": 6.03
+        },
+        {
+          "month": "2026-06",
+          "return_pct": 1.11
+        },
+        {
+          "month": "2026-07",
+          "return_pct": 0.51
+        },
+        {
+          "month": "2026-08",
+          "return_pct": 3.67
+        },
+        {
+          "month": "2026-09",
+          "return_pct": -0.14
+        },
+        {
+          "month": "2026-10",
+          "return_pct": -3.56
+        },
+        {
+          "month": "2026-11",
+          "return_pct": -1.97
+        }
+      ]
     },
     "NIKKEI225": {
       "ticker": "^N225",
@@ -266,8 +511,8 @@
     "cost_bps": 20,
     "signal_basis": "日足終値",
     "execution_basis": "シグナル翌営業日始値（始値欠損時は終値）",
-    "benchmark_key": "NIKKEI225",
-    "benchmark_name": "日経平均",
+    "benchmark_key": "TOPIX",
+    "benchmark_name": "TOPIX連動ETF（代替）",
     "periods": {
       "train": {
         "start": "2021-12",
@@ -299,8 +544,8 @@
                 "average_trade_pct": 4.87,
                 "win_rate_pct": 45.2,
                 "average_holding_months": 3.4,
-                "benchmark_return_pct": 33.64,
-                "benchmark_excess_pct": 29.95
+                "benchmark_return_pct": 47.95,
+                "benchmark_excess_pct": 15.64
               },
               "validation": {
                 "cumulative_return_pct": 19.36,
@@ -310,8 +555,8 @@
                 "average_trade_pct": 0.0,
                 "win_rate_pct": 32.8,
                 "average_holding_months": 2.8,
-                "benchmark_return_pct": 56.05,
-                "benchmark_excess_pct": -36.69
+                "benchmark_return_pct": 46.13,
+                "benchmark_excess_pct": -26.77
               },
               "all": {
                 "cumulative_return_pct": 99.64,
@@ -321,8 +566,8 @@
                 "average_trade_pct": 2.06,
                 "win_rate_pct": 38.0,
                 "average_holding_months": 3.0,
-                "benchmark_return_pct": 108.56,
-                "benchmark_excess_pct": -8.92
+                "benchmark_return_pct": 119.34,
+                "benchmark_excess_pct": -19.7
               }
             }
           },
@@ -339,8 +584,8 @@
                 "average_trade_pct": 1.05,
                 "win_rate_pct": 38.5,
                 "average_holding_months": 1.6,
-                "benchmark_return_pct": 33.64,
-                "benchmark_excess_pct": -4.85
+                "benchmark_return_pct": 47.95,
+                "benchmark_excess_pct": -19.16
               },
               "validation": {
                 "cumulative_return_pct": 8.49,
@@ -350,8 +595,8 @@
                 "average_trade_pct": -0.07,
                 "win_rate_pct": 32.8,
                 "average_holding_months": 1.5,
-                "benchmark_return_pct": 56.05,
-                "benchmark_excess_pct": -47.56
+                "benchmark_return_pct": 46.13,
+                "benchmark_excess_pct": -37.64
               },
               "all": {
                 "cumulative_return_pct": 43.45,
@@ -361,8 +606,8 @@
                 "average_trade_pct": 0.41,
                 "win_rate_pct": 35.2,
                 "average_holding_months": 1.5,
-                "benchmark_return_pct": 108.56,
-                "benchmark_excess_pct": -65.11
+                "benchmark_return_pct": 119.34,
+                "benchmark_excess_pct": -75.89
               }
             }
           },
@@ -379,8 +624,8 @@
                 "average_trade_pct": 3.9,
                 "win_rate_pct": 44.1,
                 "average_holding_months": 3.0,
-                "benchmark_return_pct": 33.64,
-                "benchmark_excess_pct": 25.07
+                "benchmark_return_pct": 47.95,
+                "benchmark_excess_pct": 10.76
               },
               "validation": {
                 "cumulative_return_pct": 15.31,
@@ -390,8 +635,8 @@
                 "average_trade_pct": 0.01,
                 "win_rate_pct": 32.4,
                 "average_holding_months": 2.4,
-                "benchmark_return_pct": 56.05,
-                "benchmark_excess_pct": -40.74
+                "benchmark_return_pct": 46.13,
+                "benchmark_excess_pct": -30.82
               },
               "all": {
                 "cumulative_return_pct": 85.14,
@@ -401,8 +646,8 @@
                 "average_trade_pct": 1.65,
                 "win_rate_pct": 37.3,
                 "average_holding_months": 2.7,
-                "benchmark_return_pct": 108.56,
-                "benchmark_excess_pct": -23.42
+                "benchmark_return_pct": 119.34,
+                "benchmark_excess_pct": -34.2
               }
             }
           },
@@ -419,8 +664,8 @@
                 "average_trade_pct": 2.43,
                 "win_rate_pct": 39.8,
                 "average_holding_months": 3.0,
-                "benchmark_return_pct": 33.64,
-                "benchmark_excess_pct": 19.48
+                "benchmark_return_pct": 47.95,
+                "benchmark_excess_pct": 5.17
               },
               "validation": {
                 "cumulative_return_pct": -2.43,
@@ -430,8 +675,8 @@
                 "average_trade_pct": -1.04,
                 "win_rate_pct": 31.4,
                 "average_holding_months": 2.4,
-                "benchmark_return_pct": 56.05,
-                "benchmark_excess_pct": -58.48
+                "benchmark_return_pct": 46.13,
+                "benchmark_excess_pct": -48.56
               },
               "all": {
                 "cumulative_return_pct": 53.35,
@@ -441,8 +686,8 @@
                 "average_trade_pct": 0.43,
                 "win_rate_pct": 34.9,
                 "average_holding_months": 2.7,
-                "benchmark_return_pct": 108.56,
-                "benchmark_excess_pct": -55.21
+                "benchmark_return_pct": 119.34,
+                "benchmark_excess_pct": -65.99
               }
             }
           },
@@ -459,8 +704,8 @@
                 "average_trade_pct": 4.39,
                 "win_rate_pct": 45.2,
                 "average_holding_months": 3.3,
-                "benchmark_return_pct": 33.64,
-                "benchmark_excess_pct": 30.82
+                "benchmark_return_pct": 47.95,
+                "benchmark_excess_pct": 16.51
               },
               "validation": {
                 "cumulative_return_pct": 15.15,
@@ -470,8 +715,8 @@
                 "average_trade_pct": -0.15,
                 "win_rate_pct": 32.4,
                 "average_holding_months": 2.7,
-                "benchmark_return_pct": 56.05,
-                "benchmark_excess_pct": -40.9
+                "benchmark_return_pct": 46.13,
+                "benchmark_excess_pct": -30.98
               },
               "all": {
                 "cumulative_return_pct": 91.08,
@@ -481,8 +726,8 @@
                 "average_trade_pct": 1.77,
                 "win_rate_pct": 37.8,
                 "average_holding_months": 3.0,
-                "benchmark_return_pct": 108.56,
-                "benchmark_excess_pct": -17.48
+                "benchmark_return_pct": 119.34,
+                "benchmark_excess_pct": -28.26
               }
             }
           },
@@ -499,8 +744,8 @@
                 "average_trade_pct": 1.57,
                 "win_rate_pct": 38.1,
                 "average_holding_months": 2.1,
-                "benchmark_return_pct": 33.64,
-                "benchmark_excess_pct": 6.28
+                "benchmark_return_pct": 47.95,
+                "benchmark_excess_pct": -8.03
               },
               "validation": {
                 "cumulative_return_pct": 7.86,
@@ -510,8 +755,8 @@
                 "average_trade_pct": 0.32,
                 "win_rate_pct": 32.8,
                 "average_holding_months": 1.9,
-                "benchmark_return_pct": 56.05,
-                "benchmark_excess_pct": -48.19
+                "benchmark_return_pct": 46.13,
+                "benchmark_excess_pct": -38.27
               },
               "all": {
                 "cumulative_return_pct": 58.1,
@@ -521,8 +766,8 @@
                 "average_trade_pct": 0.85,
                 "win_rate_pct": 35.1,
                 "average_holding_months": 2.0,
-                "benchmark_return_pct": 108.56,
-                "benchmark_excess_pct": -50.46
+                "benchmark_return_pct": 119.34,
+                "benchmark_excess_pct": -61.24
               }
             }
           },
@@ -539,8 +784,8 @@
                 "average_trade_pct": 1.22,
                 "win_rate_pct": 39.8,
                 "average_holding_months": 1.5,
-                "benchmark_return_pct": 33.64,
-                "benchmark_excess_pct": -7.81
+                "benchmark_return_pct": 47.95,
+                "benchmark_excess_pct": -22.12
               },
               "validation": {
                 "cumulative_return_pct": 7.98,
@@ -550,8 +795,8 @@
                 "average_trade_pct": -0.21,
                 "win_rate_pct": 34.1,
                 "average_holding_months": 1.4,
-                "benchmark_return_pct": 56.05,
-                "benchmark_excess_pct": -48.07
+                "benchmark_return_pct": 46.13,
+                "benchmark_excess_pct": -38.15
               },
               "all": {
                 "cumulative_return_pct": 43.31,
@@ -561,8 +806,8 @@
                 "average_trade_pct": 0.4,
                 "win_rate_pct": 36.5,
                 "average_holding_months": 1.4,
-                "benchmark_return_pct": 108.56,
-                "benchmark_excess_pct": -65.25
+                "benchmark_return_pct": 119.34,
+                "benchmark_excess_pct": -76.03
               }
             }
           },
@@ -579,8 +824,8 @@
                 "average_trade_pct": 1.55,
                 "win_rate_pct": 37.8,
                 "average_holding_months": 2.1,
-                "benchmark_return_pct": 33.64,
-                "benchmark_excess_pct": 5.29
+                "benchmark_return_pct": 47.95,
+                "benchmark_excess_pct": -9.02
               },
               "validation": {
                 "cumulative_return_pct": 8.53,
@@ -590,8 +835,8 @@
                 "average_trade_pct": 0.19,
                 "win_rate_pct": 32.6,
                 "average_holding_months": 1.9,
-                "benchmark_return_pct": 56.05,
-                "benchmark_excess_pct": -47.52
+                "benchmark_return_pct": 46.13,
+                "benchmark_excess_pct": -37.6
               },
               "all": {
                 "cumulative_return_pct": 58.27,
@@ -601,8 +846,8 @@
                 "average_trade_pct": 0.77,
                 "win_rate_pct": 34.8,
                 "average_holding_months": 1.9,
-                "benchmark_return_pct": 108.56,
-                "benchmark_excess_pct": -50.29
+                "benchmark_return_pct": 119.34,
+                "benchmark_excess_pct": -61.07
               }
             }
           },
@@ -619,8 +864,8 @@
                 "average_trade_pct": 2.14,
                 "win_rate_pct": 41.1,
                 "average_holding_months": 2.7,
-                "benchmark_return_pct": 33.64,
-                "benchmark_excess_pct": 11.96
+                "benchmark_return_pct": 47.95,
+                "benchmark_excess_pct": -2.35
               },
               "validation": {
                 "cumulative_return_pct": 16.88,
@@ -630,8 +875,8 @@
                 "average_trade_pct": 1.45,
                 "win_rate_pct": 35.3,
                 "average_holding_months": 2.1,
-                "benchmark_return_pct": 56.05,
-                "benchmark_excess_pct": -39.17
+                "benchmark_return_pct": 46.13,
+                "benchmark_excess_pct": -29.25
               },
               "all": {
                 "cumulative_return_pct": 71.04,
@@ -641,8 +886,8 @@
                 "average_trade_pct": 1.74,
                 "win_rate_pct": 37.8,
                 "average_holding_months": 2.3,
-                "benchmark_return_pct": 108.56,
-                "benchmark_excess_pct": -37.52
+                "benchmark_return_pct": 119.34,
+                "benchmark_excess_pct": -48.3
               }
             }
           },
@@ -659,8 +904,8 @@
                 "average_trade_pct": 1.64,
                 "win_rate_pct": 47.8,
                 "average_holding_months": 2.1,
-                "benchmark_return_pct": 33.64,
-                "benchmark_excess_pct": 5.4
+                "benchmark_return_pct": 47.95,
+                "benchmark_excess_pct": -8.91
               },
               "validation": {
                 "cumulative_return_pct": 9.93,
@@ -670,8 +915,8 @@
                 "average_trade_pct": 0.39,
                 "win_rate_pct": 38.0,
                 "average_holding_months": 1.8,
-                "benchmark_return_pct": 56.05,
-                "benchmark_excess_pct": -46.12
+                "benchmark_return_pct": 46.13,
+                "benchmark_excess_pct": -36.2
               },
               "all": {
                 "cumulative_return_pct": 53.25,
@@ -681,8 +926,8 @@
                 "average_trade_pct": 0.92,
                 "win_rate_pct": 42.1,
                 "average_holding_months": 1.9,
-                "benchmark_return_pct": 108.56,
-                "benchmark_excess_pct": -55.31
+                "benchmark_return_pct": 119.34,
+                "benchmark_excess_pct": -66.09
               }
             }
           }
