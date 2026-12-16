@@ -25,6 +25,14 @@ class SupplyDemandScreenTests(unittest.TestCase):
         self.assertGreater(result["ratio_reduction_pct"], 50)
         self.assertEqual(result["buy_down_steps"], 4)
 
+    def test_daily_rows_do_not_count_as_four_weeks(self):
+        rows=[{"date":f"2026-12-{d:02d}","buy_balance":100000-d*3000,"sell_balance":1000,"ratio":20,"frequency":"daily"} for d in (7,8,9,10,11)]
+        self.assertIsNone(score_history(rows))
+
+    def test_old_and_new_weeks_do_not_bridge_gap(self):
+        rows=[{"date":d,"buy_balance":100000-i*15000,"sell_balance":1000,"ratio":100-i*15} for i,d in enumerate(("2026-07-17","2026-07-24","2026-07-31","2026-12-11"))]
+        self.assertIsNone(score_history(rows))
+
     def test_requires_at_least_four_weeks(self) -> None:
         history = [
             {"date": "2026-07-10", "buy_balance": 100000, "sell_balance": 10000, "ratio": 10.0},

@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import csv
+from datetime import date
 import json
 import math
 from pathlib import Path
@@ -82,7 +83,24 @@ def clamp(value: float, minimum: float, maximum: float) -> float:
 
 
 def score_history(history: list[dict[str, Any]]) -> dict[str, Any] | None:
-    rows = history[-5:]
+    # Keep the weekly scoring horizon with daily input.
+    weekly = {}
+    for row in sorted(history, key=lambda r: str(r.get("date") or "")):
+        try:
+            d = date.fromisoformat(str(row.get("date") or ""))
+        except ValueError:
+            continue
+        iso = d.isocalendar()
+        weekly[(iso.year, iso.week)] = row
+    rows = list(weekly.values())[-5:]
+    # Keep only the contiguous recent run; never compare July with December.
+    for i in range(len(rows)-1, 0, -1):
+        if (date.fromisoformat(rows[i]["date"]) - date.fromisoformat(rows[i-1]["date"])).days > 10:
+            rows = rows[i:]
+            break
+    if len(rows) >= 2 and rows[-1].get("frequency") == "daily":
+        a, b = finite(rows[-1].get("buy_balance")), finite(rows[-2].get("buy_balance"))
+        rows[-1] = dict(rows[-1], buy_change=a-b) if a is not None and b is not None else rows[-1]
     if len(rows) < 4:
         return None
 
@@ -145,7 +163,7 @@ def score_history(history: list[dict[str, Any]]) -> dict[str, Any] | None:
 
     reasons: list[str] = []
     if buy_reduction_pct is not None and buy_reduction_pct > 0:
-        reasons.append(f"買い残が{len(rows)}週で{buy_reduction_pct:.1f}%減少")
+        reasons.append(f"買い残が{len(rows)}週の観測で{buy_reduction_pct:.1f}%減少")
     if ratio_reduction_pct is not None and ratio_reduction_pct > 0:
         reasons.append(f"信用倍率が{ratio_reduction_pct:.1f}%低下")
     if sell_change_pct is not None and sell_change_pct > 0:
@@ -174,13 +192,18 @@ def score_history(history: list[dict[str, Any]]) -> dict[str, Any] | None:
 def build_screen() -> dict[str, Any]:
     universe = load_universe()
     histories = load_margin_records()
+    index_path = MARGIN_DIR / "latest.json"
+    try:
+        latest_report = json.loads(index_path.read_text(encoding="utf-8")).get("latest_date")
+    except (OSError, ValueError):
+        latest_report = None
     candidates: list[dict[str, Any]] = []
     eligible = 0
     for code, history in histories.items():
         result = score_history(history)
         if len(history) >= 4:
             eligible += 1
-        if result is None:
+        if result is None or (latest_report and result.get("latest_date") != latest_report):
             continue
         meta = universe.get(code)
         if meta is None:
@@ -215,7 +238,7 @@ def build_screen() -> dict[str, Any]:
     return {
         "schema_version": 1,
         "kind": "premium_supply_demand_beta",
-        "source": "JPX 銘柄別信用取引週末残高",
+        "source": "JPX 銘柄別信用取引残高（週単位で評価）",
         "source_generated_at": margin_index.get("generated_at"),
         "latest_date": margin_index.get("latest_date"),
         "screened_codes": len(histories),

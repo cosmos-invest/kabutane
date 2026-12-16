@@ -33,7 +33,7 @@ on:
   schedule:
     # JPX usually publishes the weekly issue-level balance around 16:30 JST.
     # Tue-Thu covers Japanese holiday shifts while duplicate data writes are suppressed.
-    - cron: '10 8 * * 2-4'
+    - cron: '30 8 * * 1-5'
   workflow_dispatch:
 
 permissions:
@@ -80,7 +80,7 @@ jobs:
           pip install -r requirements.txt
           sudo apt-get update
           sudo apt-get install -y poppler-utils
-      - name: Fetch JPX weekly margin balances
+      - name: Fetch JPX daily margin balances
         run: python scripts/update_margin_balance.py
       - name: Refresh all-listed labels before premium screening
         run: python update_universe.py
@@ -98,8 +98,9 @@ jobs:
           import json
           from pathlib import Path
           index = json.loads(Path('data/margin/latest.json').read_text(encoding='utf-8'))
-          if not index.get('latest_date'):
-              raise SystemExit('latest_date is missing')
+          from datetime import date, timedelta
+          if not index.get('latest_date') or index.get('frequency') != 'daily' or date.fromisoformat(index['latest_date']) < date.today()-timedelta(days=7):
+              raise SystemExit('Daily margin data missing or stale')
           if int(index.get('covered_codes') or 0) < 1000:
               raise SystemExit(f"covered_codes is suspiciously low: {index.get('covered_codes')}")
           shard_count = len([p for p in Path('data/margin').glob('*.json') if p.name != 'latest.json'])

@@ -66,6 +66,18 @@ class MarginBalanceTests(unittest.TestCase):
         self.assertEqual(records["1234"]["sell_change"], -100)
         self.assertEqual(records["1234"]["ratio"], 291.33)
 
+    def test_daily_share_rows_skip_ratios_and_yen_rows(self):
+        html = '<a href="/sample/20261214_mtall.pdf">12/14</a>'
+        self.assertEqual(discover_recent_pdfs(html)[0][0], "2026-12-14")
+        txt = ("極洋 プライム 貸 13010 JP3257200000 株数 Shs. 1,600 300 0.0% 105,100 1,200 0.9% 0 0 1,600 300\n"
+               "KYOKUYO Prime Loan 13010 JP3257200000 金額 Val. 7,206,000 1,394,000 - 477,186,500 5,578,000 -\n"
+               "ETF 13060 JP3027630007 株数 Shs. 3,609,180 45,170 * 14,199,480 ▲ 353,530 * 35,900 ▲ 2,100")
+        rows = parse_report_text(txt, "2026-12-14")
+        self.assertEqual(rows["1301"]["buy_balance"], 105100)
+        self.assertEqual(rows["1301"]["sell_change"], 300)
+        self.assertEqual(rows["1306"]["buy_change"], -353530)
+        self.assertEqual(len(rows), 2)
+
     def test_normalizes_five_character_legacy_code(self):
         self.assertEqual(normalize_code("59420"), "5942")
         self.assertEqual(normalize_code("130A"), "130A")

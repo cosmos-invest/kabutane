@@ -2,7 +2,7 @@
 """Fetch JPX end-of-week margin balances and store compact per-prefix shards.
 
 Source:
-  https://www.jpx.co.jp/markets/statistics-equities/margin/05.html
+  https://www.jpx.co.jp/markets/statistics-equities/margin/01.html
 
 JPX publishes recent "銘柄別信用取引週末残高" PDFs. Each PDF contains total
 outstanding sales, weekly sales change, total outstanding purchases and weekly
@@ -28,13 +28,13 @@ from urllib.request import Request, urlopen
 
 JPX_PAGE = "https://www.jpx.co.jp/markets/statistics-equities/margin/05.html"
 USER_AGENT = "kabutane-margin-balance/1.0 (+https://github.com/cosmos-invest/kabutane)"
-PDF_NAME_RE = re.compile(r"syumatsu(?P<date>\d{8})\d*\.pdf", re.IGNORECASE)
+PDF_NAME_RE = re.compile(r"(?:syumatsu(?P<date>\d{8})\d*|(?P<daily_date>\d{8})_mtall)\.pdf", re.IGNORECASE)
 ROW_RE = re.compile(
     r"(?P<code>[0-9A-Z]{4,5})\s+(?P<isin>[A-Z]{2}[A-Z0-9]{10})\s+(?P<tail>.+)$"
 )
 NUMBER_RE = re.compile(r"(?P<negative>▲\s*)?(?P<number>\d[\d,]*)")
 MIN_RECORDS_PER_REPORT = 1000
-HISTORY_LIMIT = 104
+HISTORY_LIMIT = 260
 JST = dt.timezone(dt.timedelta(hours=9))
 
 
@@ -67,7 +67,7 @@ def discover_recent_pdfs(page_html: str, base_url: str = JPX_PAGE) -> list[tuple
         match = PDF_NAME_RE.search(filename)
         if not match:
             continue
-        date = dt.datetime.strptime(match.group("date"), "%Y%m%d").date().isoformat()
+        date = dt.datetime.strptime((match.group("date") or match.group("daily_date")), "%Y%m%d").date().isoformat()
         found[date] = absolute
     return sorted(found.items())
 
@@ -107,7 +107,7 @@ def recent_friday_pdf_candidates(
 
     parsed_url = urlparse(latest_url)
     latest_filename = Path(parsed_url.path).name
-    if not PDF_NAME_RE.search(latest_filename):
+    if not latest_filename.lower().startswith("syumatsu") or not PDF_NAME_RE.search(latest_filename):
         return []
 
     start = latest_date + dt.timedelta(days=1)
@@ -136,7 +136,34 @@ def parse_number(token: re.Match[str]) -> int:
     return -value if token.group("negative") else value
 
 
+# Daily format separates share quantities from yen values and inserts ratios.
+DAILY_ROW_RE = re.compile(r"(?P<code>[0-9A-Z]{4,5})\s+(?P<isin>[A-Z]{2}[A-Z0-9]{10})\s+株数\s*(?:Shs\.)?\s*(?P<tail>.+)$")
+DAILY_TOTAL_RE = re.compile(r"^\s*(?P<sell>\d[\d,]*)\s+(?P<sell_change>▲?\s*\d[\d,]*)\s+(?:\d+(?:\.\d+)?\s*%|\*|[-－―])\s+(?P<buy>\d[\d,]*)\s+(?P<buy_change>▲?\s*\d[\d,]*)\s+(?:\d+(?:\.\d+)?\s*%|\*|[-－―])(?:\s|$)")
+
+def parse_daily_report_text(text: str, report_date: str) -> dict:
+    records = {}
+    for line in text.splitlines():
+        match = DAILY_ROW_RE.search(line)
+        if not match:
+            continue
+        total = DAILY_TOTAL_RE.match(match.group("tail"))
+        if not total:
+            continue
+        code = normalize_code(match.group("code"))
+        if not re.fullmatch(r"[0-9A-Z]{4}", code):
+            continue
+        sell, sell_change, buy, buy_change = [
+            int(re.sub(r"\s+", "", total.group(k)).replace(",", "").replace("▲", "-"))
+            for k in ("sell", "sell_change", "buy", "buy_change")
+        ]
+        records[code] = {"date": report_date, "sell_balance": sell, "sell_change": sell_change,
+                         "buy_balance": buy, "buy_change": buy_change,
+                         "ratio": round(buy / sell, 2) if sell > 0 else None, "frequency": "daily"}
+    return records
+
 def parse_report_text(text: str, report_date: str) -> dict[str, dict[str, int | float | str | None]]:
+    if report_date >= "2026-09-28":
+        return parse_daily_report_text(text, report_date)
     records: dict[str, dict[str, int | float | str | None]] = {}
     for line in text.splitlines():
         match = ROW_RE.search(line)
@@ -238,6 +265,8 @@ def write_shards(
             touched.setdefault(prefix, {}).setdefault(code, []).append(record)
 
     generated_at = dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat()
+    daily = any(url.lower().endswith("_mtall.pdf") for _, url, _ in snapshots)
+    frequency = "daily" if daily else "weekly"
     total_codes: set[str] = set()
     changed_files = 0
     for prefix, incoming_by_code in touched.items():
@@ -254,9 +283,9 @@ def write_shards(
                 total_codes.add(code)
         payload = {
             "schema_version": 1,
-            "source": "JPX 銘柄別信用取引週末残高",
+            "source": "JPX 銘柄別信用取引残高",
             "source_url": JPX_PAGE,
-            "frequency": "weekly",
+            "frequency": frequency,
             "records": dict(sorted(merged_records.items())),
         }
         if write_if_meaningfully_changed(path, payload, generated_at, compact=True):
@@ -266,10 +295,10 @@ def write_shards(
     index = {
         "schema_version": 1,
         "ready": True,
-        "source": "JPX 銘柄別信用取引週末残高",
+        "source": "JPX 銘柄別信用取引残高",
         "source_url": JPX_PAGE,
-        "frequency": "weekly",
-        "publication_note": "毎週第2営業日（通常火曜）16:30頃にJPX掲載",
+        "frequency": frequency,
+        "publication_note": "営業日16:00頃にJPX掲載（2026年9月28日以降は日次）" if daily else "週次公表",
         "latest_date": latest_date,
         "covered_codes": len(total_codes),
         "reports": source_files,
@@ -284,11 +313,21 @@ def collect(output_dir: Path) -> dict:
     page_html = fetch_bytes(JPX_PAGE).decode("utf-8", errors="replace")
     listed = discover_recent_pdfs(page_html)
     if not listed:
-        raise RuntimeError("JPX weekly margin PDFs were not found on the source page")
+        raise RuntimeError("JPX issue-level margin PDFs were not found on the source page")
 
     pdfs_by_date = dict(listed)
     prefetched: dict[str, bytes] = {}
-    for report_date, url in recent_friday_pdf_candidates(listed):
+    # Bounded Friday backfill; unavailable official files remain gaps.
+    candidates = recent_friday_pdf_candidates(listed)
+    latest_date, latest_url = listed[-1]
+    if latest_url.lower().endswith("_mtall.pdf"):
+        anchor = dt.date.fromisoformat(latest_date)
+        friday = anchor - dt.timedelta(days=(anchor.weekday() - 4) % 7)
+        for i in range(5):
+            day = friday - dt.timedelta(days=7*i)
+            if day.isoformat() >= "2026-09-28":
+                candidates.append((day.isoformat(), latest_url.rsplit("/",1)[0]+f"/{day:%Y%m%d}_mtall.pdf"))
+    for report_date, url in candidates:
         if report_date in pdfs_by_date:
             continue
         try:
@@ -305,7 +344,7 @@ def collect(output_dir: Path) -> dict:
             continue
         pdfs_by_date[report_date] = url
         prefetched[url] = body
-        print(f"fallback discovered JPX weekly margin PDF: {report_date}")
+        print(f"fallback discovered JPX margin PDF: {report_date}")
 
     pdfs = sorted(pdfs_by_date.items())
     snapshots = []
@@ -313,6 +352,8 @@ def collect(output_dir: Path) -> dict:
         pdf_bytes = prefetched.pop(url, None) or fetch_bytes(url)
         text = pdf_to_text(pdf_bytes)
         records = parse_report_text(text, report_date)
+        if url.lower().endswith("_mtall.pdf") and len(records) < 3000:
+            raise RuntimeError(f"Daily PDF coverage too low: {report_date} {len(records)}")
         if len(records) < MIN_RECORDS_PER_REPORT:
             raise RuntimeError(
                 f"Parsed only {len(records)} issues from {report_date}; refusing to publish possibly corrupt data"
