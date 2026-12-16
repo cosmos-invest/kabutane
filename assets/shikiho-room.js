@@ -92,7 +92,7 @@
     const direction = -1; // Drawdowns are negative. Closest to zero first.
     return [...rows].sort((a, b) => {
       if (state.sort === "rank") {
-        const tierOrder = spring ? { S: 0, "A+": 1, A: 2 } : { S: 0, A: 1, B: 2 };
+        const tierOrder = spring ? { S: 0, "A+": 1, A: 2, "B+": 3 } : { S: 0, A: 1, B: 2 };
         return (tierOrder[a.tier] - tierOrder[b.tier]) || ((a.rank ?? 999) - (b.rank ?? 999)) || String(a.code).localeCompare(String(b.code));
       }
       const key = state.sort === "high" ? "high_return_pct" : state.sort === "drawdown" ? "max_drawdown_pct" : "return_pct";
@@ -124,6 +124,7 @@
         <div><h3>${escapeHtml(name)} <small>(${escapeHtml(row.code)})</small></h3>${official}<p>${escapeHtml(row.market || "市場区分—")}・${escapeHtml(row.sector || "セクター—")}</p></div>
         <strong class="shikiho-return ${performanceClass(row.return_pct)}">${pct(row.return_pct)}</strong>
       </header>
+      ${spring && row.initial_rank ? `<p class="shikiho-initial-rank">初回：${escapeHtml(row.initial_tier)}・${escapeHtml(String(row.initial_rank))}位</p>` : ""}
       ${row.thesis ? `<p class="shikiho-thesis">${escapeHtml(row.thesis)}</p>` : ""}
       <div class="shikiho-stock-body">
         <div class="shikiho-metrics">
@@ -200,7 +201,7 @@
     const last = basket.at(-1);
     const summaries = {};
     for (const tier of ["ALL","S","A+","A"]) {
-      const group = records.filter(r => tier === "ALL" || r.tier === tier);
+      const group = records.filter(r => tier === "ALL" || (r.initial_tier ?? r.tier) === tier);
       const values = group.map(r => r.path.find(p => p.date === last?.date)?.return_pct).filter(Number.isFinite).sort((a,b)=>a-b);
       if (!group.length || values.length !== group.length) continue;
       summaries[tier] = {average_return_pct:values.reduce((a,b)=>a+b,0)/values.length,
@@ -215,8 +216,8 @@
     const count = records.filter(r => finite(r.return_pct) !== null).length;
     $("#shikihoPhaseBadge").textContent = (status === "error" || !status ? "取得エラー" : last ? "観察中" : "共通日の計測待ち") + " " + count + "/29社";
     $("#shikihoSummaryGrid").innerHTML = ["ALL","S","A+","A"].map(tier => {
-      const size = records.filter(r=>tier==="ALL" || r.tier===tier).length;
-      const title = tier==="ALL" ? "全29社" : tier+"ランク "+size+"社";
+      const size = records.filter(r=>tier==="ALL" || (r.initial_tier ?? r.tier)===tier).length;
+      const title = tier==="ALL" ? "全29社" : "初回"+tier+"ランク "+size+"社";
       const stats = summaries[tier];
       return stats ? summaryCard(title, stats, "中央値 "+pct(stats.median_return_pct)) :
         `<article class="shikiho-summary-card"><span>${title}</span><strong>—</strong><small>計測待ち</small></article>`;
@@ -226,7 +227,9 @@
       "緑は29社の平均、紫はTOPIX連動ETF "+pct(last.benchmark_pct)+"。差は "+pct(last.return_pct-last.benchmark_pct)+"ポイント。"+
       (basket.length===1 ? "基準日のみのため、次の終値から線が伸びます。" : "") :
       "29社とTOPIX連動ETFが揃った日だけ集計します。";
-    $("#revisions").textContent = state.manifest.revisions.map(r=>r.date+" "+r.note).join(" ");
+    $("#revisions").replaceChildren(...state.manifest.revisions.map(r=>{const p=document.createElement("p");p.textContent=r.date+"｜"+r.note;return p;}));
+    const counts = $("#shikihoCurrentTiers");
+    if (counts) counts.textContent = ["S","A+","A","B+"].map(t=>t+" "+records.filter(r=>r.tier===t).length+"社").join(" ／ ");
     $("#copy").onclick = async () => {
       try {
         await navigator.clipboard.writeText(records.map(r=>r.code).join("\n"));
