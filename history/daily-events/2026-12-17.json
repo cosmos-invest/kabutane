@@ -1,22 +1,1380 @@
 {
   "schema_version": "kabutane_daily_events_v1",
-  "generated_at": "2026-12-17T08:06:33.535513+00:00",
+  "generated_at": "2026-12-17T17:31:43.926004+00:00",
   "snapshot_date": "2026-12-17",
   "previous_snapshot_date": "2026-12-16",
   "comparison_state": "compared",
   "signal_version": "tv_wilder_rsi14_sma5_v1",
   "signal_month": "2026-11",
   "summary": {
-    "event_count": 674,
-    "high_count": 0,
-    "medium_count": 30,
-    "low_count": 644,
-    "signal_count": 0,
+    "event_count": 658,
+    "high_count": 18,
+    "medium_count": 72,
+    "low_count": 568,
+    "signal_count": 60,
     "ranking_count": 569,
-    "price_count": 76,
+    "price_count": 0,
     "performance_count": 29
   },
   "events": [
+    {
+      "event_id": "2026-12-17:PROVISIONAL_DC:1379:714706587bd1",
+      "date": "2026-12-17",
+      "type": "PROVISIONAL_DC",
+      "category": "signal",
+      "severity": "high",
+      "priority": 92,
+      "code": "1379",
+      "ticker": "1379.T",
+      "name": "ホクト",
+      "market": "プライム",
+      "sector": "水産・農林業",
+      "title": "暫定DCを検出",
+      "detail": "当月途中の最新日足で試算した月足RSIが、正式判定と異なる側へ動いています。月末確定までは参考情報です。",
+      "before": {
+        "status": "CONTINUE",
+        "spread": 0.64
+      },
+      "after": {
+        "status": "DC",
+        "spread": -0.68,
+        "price_date": "2026-12-17"
+      }
+    },
+    {
+      "event_id": "2026-12-17:PROVISIONAL_DC:2003:73fa52a1f2b7",
+      "date": "2026-12-17",
+      "type": "PROVISIONAL_DC",
+      "category": "signal",
+      "severity": "high",
+      "priority": 92,
+      "code": "2003",
+      "ticker": "2003.T",
+      "name": "日東富士製粉",
+      "market": "スタンダード",
+      "sector": "食料品",
+      "title": "暫定DCを検出",
+      "detail": "当月途中の最新日足で試算した月足RSIが、正式判定と異なる側へ動いています。月末確定までは参考情報です。",
+      "before": {
+        "status": "CONTINUE",
+        "spread": 2.75
+      },
+      "after": {
+        "status": "DC",
+        "spread": -0.67,
+        "price_date": "2026-12-17"
+      }
+    },
+    {
+      "event_id": "2026-12-17:PROVISIONAL_DC:2175:cafbec1aa757",
+      "date": "2026-12-17",
+      "type": "PROVISIONAL_DC",
+      "category": "signal",
+      "severity": "high",
+      "priority": 92,
+      "code": "2175",
+      "ticker": "2175.T",
+      "name": "エス・エム・エス",
+      "market": "プライム",
+      "sector": "サービス業",
+      "title": "暫定DCを検出",
+      "detail": "当月途中の最新日足で試算した月足RSIが、正式判定と異なる側へ動いています。月末確定までは参考情報です。",
+      "before": {
+        "status": "CONTINUE",
+        "spread": 4.47
+      },
+      "after": {
+        "status": "DC",
+        "spread": -1.96,
+        "price_date": "2026-12-17"
+      }
+    },
+    {
+      "event_id": "2026-12-17:PROVISIONAL_DC:2464:5290b29b7b60",
+      "date": "2026-12-17",
+      "type": "PROVISIONAL_DC",
+      "category": "signal",
+      "severity": "high",
+      "priority": 92,
+      "code": "2464",
+      "ticker": "2464.T",
+      "name": "Ａｏｂａ‐ＢＢＴ",
+      "market": "スタンダード",
+      "sector": "サービス業",
+      "title": "暫定DCを検出",
+      "detail": "当月途中の最新日足で試算した月足RSIが、正式判定と異なる側へ動いています。月末確定までは参考情報です。",
+      "before": {
+        "status": "CONTINUE",
+        "spread": 0.02
+      },
+      "after": {
+        "status": "DC",
+        "spread": -0.56,
+        "price_date": "2026-12-17"
+      }
+    },
+    {
+      "event_id": "2026-12-17:PROVISIONAL_DC:2602:fbd997c6f9e7",
+      "date": "2026-12-17",
+      "type": "PROVISIONAL_DC",
+      "category": "signal",
+      "severity": "high",
+      "priority": 92,
+      "code": "2602",
+      "ticker": "2602.T",
+      "name": "日清オイリオグループ",
+      "market": "プライム",
+      "sector": "食料品",
+      "title": "暫定DCを検出",
+      "detail": "当月途中の最新日足で試算した月足RSIが、正式判定と異なる側へ動いています。月末確定までは参考情報です。",
+      "before": {
+        "status": "CONTINUE",
+        "spread": 0.58
+      },
+      "after": {
+        "status": "DC",
+        "spread": -0.77,
+        "price_date": "2026-12-17"
+      }
+    },
+    {
+      "event_id": "2026-12-17:PROVISIONAL_DC:3053:f5f53704a907",
+      "date": "2026-12-17",
+      "type": "PROVISIONAL_DC",
+      "category": "signal",
+      "severity": "high",
+      "priority": 92,
+      "code": "3053",
+      "ticker": "3053.T",
+      "name": "ペッパーフードサービス",
+      "market": "スタンダード",
+      "sector": "小売業",
+      "title": "暫定DCを検出",
+      "detail": "当月途中の最新日足で試算した月足RSIが、正式判定と異なる側へ動いています。月末確定までは参考情報です。",
+      "before": {
+        "status": "CONTINUE",
+        "spread": 0.26
+      },
+      "after": {
+        "status": "DC",
+        "spread": -0.1,
+        "price_date": "2026-12-17"
+      }
+    },
+    {
+      "event_id": "2026-12-17:PROVISIONAL_DC:3815:38b754eb1e2e",
+      "date": "2026-12-17",
+      "type": "PROVISIONAL_DC",
+      "category": "signal",
+      "severity": "high",
+      "priority": 92,
+      "code": "3815",
+      "ticker": "3815.T",
+      "name": "メディア工房",
+      "market": "グロース",
+      "sector": "情報・通信業",
+      "title": "暫定DCを検出",
+      "detail": "当月途中の最新日足で試算した月足RSIが、正式判定と異なる側へ動いています。月末確定までは参考情報です。",
+      "before": {
+        "status": "CONTINUE",
+        "spread": 0.5
+      },
+      "after": {
+        "status": "DC",
+        "spread": -0.44,
+        "price_date": "2026-12-17"
+      }
+    },
+    {
+      "event_id": "2026-12-17:PROVISIONAL_DC:4387:19fe7254cc6d",
+      "date": "2026-12-17",
+      "type": "PROVISIONAL_DC",
+      "category": "signal",
+      "severity": "high",
+      "priority": 92,
+      "code": "4387",
+      "ticker": "4387.T",
+      "name": "ＺＵＵ",
+      "market": "グロース",
+      "sector": "情報・通信業",
+      "title": "暫定DCを検出",
+      "detail": "当月途中の最新日足で試算した月足RSIが、正式判定と異なる側へ動いています。月末確定までは参考情報です。",
+      "before": {
+        "status": "CONTINUE",
+        "spread": 0.61
+      },
+      "after": {
+        "status": "DC",
+        "spread": -0.11,
+        "price_date": "2026-12-17"
+      }
+    },
+    {
+      "event_id": "2026-12-17:PROVISIONAL_DC:4615:391a42648a29",
+      "date": "2026-12-17",
+      "type": "PROVISIONAL_DC",
+      "category": "signal",
+      "severity": "high",
+      "priority": 92,
+      "code": "4615",
+      "ticker": "4615.T",
+      "name": "神東塗料",
+      "market": "スタンダード",
+      "sector": "化学",
+      "title": "暫定DCを検出",
+      "detail": "当月途中の最新日足で試算した月足RSIが、正式判定と異なる側へ動いています。月末確定までは参考情報です。",
+      "before": {
+        "status": "CONTINUE",
+        "spread": 4.73
+      },
+      "after": {
+        "status": "DC",
+        "spread": -1.7,
+        "price_date": "2026-12-17"
+      }
+    },
+    {
+      "event_id": "2026-12-17:PROVISIONAL_DC:4922:f4efad45aa2d",
+      "date": "2026-12-17",
+      "type": "PROVISIONAL_DC",
+      "category": "signal",
+      "severity": "high",
+      "priority": 92,
+      "code": "4922",
+      "ticker": "4922.T",
+      "name": "コーセーホールディングス",
+      "market": "プライム",
+      "sector": "化学",
+      "title": "暫定DCを検出",
+      "detail": "当月途中の最新日足で試算した月足RSIが、正式判定と異なる側へ動いています。月末確定までは参考情報です。",
+      "before": {
+        "status": "CONTINUE",
+        "spread": 0.39
+      },
+      "after": {
+        "status": "DC",
+        "spread": -0.28,
+        "price_date": "2026-12-17"
+      }
+    },
+    {
+      "event_id": "2026-12-17:PROVISIONAL_DC:4927:6ce43160b7b5",
+      "date": "2026-12-17",
+      "type": "PROVISIONAL_DC",
+      "category": "signal",
+      "severity": "high",
+      "priority": 92,
+      "code": "4927",
+      "ticker": "4927.T",
+      "name": "ポーラ・オルビスホールディングス",
+      "market": "プライム",
+      "sector": "化学",
+      "title": "暫定DCを検出",
+      "detail": "当月途中の最新日足で試算した月足RSIが、正式判定と異なる側へ動いています。月末確定までは参考情報です。",
+      "before": {
+        "status": "CONTINUE",
+        "spread": 1.01
+      },
+      "after": {
+        "status": "DC",
+        "spread": -0.06,
+        "price_date": "2026-12-17"
+      }
+    },
+    {
+      "event_id": "2026-12-17:PROVISIONAL_DC:6155:2e6bc487d892",
+      "date": "2026-12-17",
+      "type": "PROVISIONAL_DC",
+      "category": "signal",
+      "severity": "high",
+      "priority": 92,
+      "code": "6155",
+      "ticker": "6155.T",
+      "name": "高松機械工業",
+      "market": "スタンダード",
+      "sector": "機械",
+      "title": "暫定DCを検出",
+      "detail": "当月途中の最新日足で試算した月足RSIが、正式判定と異なる側へ動いています。月末確定までは参考情報です。",
+      "before": {
+        "status": "CONTINUE",
+        "spread": 1.01
+      },
+      "after": {
+        "status": "DC",
+        "spread": -0.75,
+        "price_date": "2026-12-17"
+      }
+    },
+    {
+      "event_id": "2026-12-17:PROVISIONAL_DC:6445:d58846737142",
+      "date": "2026-12-17",
+      "type": "PROVISIONAL_DC",
+      "category": "signal",
+      "severity": "high",
+      "priority": 92,
+      "code": "6445",
+      "ticker": "6445.T",
+      "name": "ジャノメ",
+      "market": "プライム",
+      "sector": "機械",
+      "title": "暫定DCを検出",
+      "detail": "当月途中の最新日足で試算した月足RSIが、正式判定と異なる側へ動いています。月末確定までは参考情報です。",
+      "before": {
+        "status": "CONTINUE",
+        "spread": 0.02
+      },
+      "after": {
+        "status": "DC",
+        "spread": -0.09,
+        "price_date": "2026-12-17"
+      }
+    },
+    {
+      "event_id": "2026-12-17:PROVISIONAL_DC:7942:824674a16a1c",
+      "date": "2026-12-17",
+      "type": "PROVISIONAL_DC",
+      "category": "signal",
+      "severity": "high",
+      "priority": 92,
+      "code": "7942",
+      "ticker": "7942.T",
+      "name": "ＪＳＰ",
+      "market": "プライム",
+      "sector": "化学",
+      "title": "暫定DCを検出",
+      "detail": "当月途中の最新日足で試算した月足RSIが、正式判定と異なる側へ動いています。月末確定までは参考情報です。",
+      "before": {
+        "status": "CONTINUE",
+        "spread": 0.33
+      },
+      "after": {
+        "status": "DC",
+        "spread": -0.04,
+        "price_date": "2026-12-17"
+      }
+    },
+    {
+      "event_id": "2026-12-17:PROVISIONAL_DC:8194:e7cdea7181d1",
+      "date": "2026-12-17",
+      "type": "PROVISIONAL_DC",
+      "category": "signal",
+      "severity": "high",
+      "priority": 92,
+      "code": "8194",
+      "ticker": "8194.T",
+      "name": "ライフコーポレーション",
+      "market": "プライム",
+      "sector": "小売業",
+      "title": "暫定DCを検出",
+      "detail": "当月途中の最新日足で試算した月足RSIが、正式判定と異なる側へ動いています。月末確定までは参考情報です。",
+      "before": {
+        "status": "CONTINUE",
+        "spread": 0.1
+      },
+      "after": {
+        "status": "DC",
+        "spread": -1.05,
+        "price_date": "2026-12-17"
+      }
+    },
+    {
+      "event_id": "2026-12-17:PROVISIONAL_DC:8218:14df7eb95413",
+      "date": "2026-12-17",
+      "type": "PROVISIONAL_DC",
+      "category": "signal",
+      "severity": "high",
+      "priority": 92,
+      "code": "8218",
+      "ticker": "8218.T",
+      "name": "コメリ",
+      "market": "プライム",
+      "sector": "小売業",
+      "title": "暫定DCを検出",
+      "detail": "当月途中の最新日足で試算した月足RSIが、正式判定と異なる側へ動いています。月末確定までは参考情報です。",
+      "before": {
+        "status": "CONTINUE",
+        "spread": 1.56
+      },
+      "after": {
+        "status": "DC",
+        "spread": -0.21,
+        "price_date": "2026-12-17"
+      }
+    },
+    {
+      "event_id": "2026-12-17:PROVISIONAL_DC:9007:6b2fd146697c",
+      "date": "2026-12-17",
+      "type": "PROVISIONAL_DC",
+      "category": "signal",
+      "severity": "high",
+      "priority": 92,
+      "code": "9007",
+      "ticker": "9007.T",
+      "name": "小田急電鉄",
+      "market": "プライム",
+      "sector": "陸運業",
+      "title": "暫定DCを検出",
+      "detail": "当月途中の最新日足で試算した月足RSIが、正式判定と異なる側へ動いています。月末確定までは参考情報です。",
+      "before": {
+        "status": "CONTINUE",
+        "spread": 0.51
+      },
+      "after": {
+        "status": "DC",
+        "spread": -0.02,
+        "price_date": "2026-12-17"
+      }
+    },
+    {
+      "event_id": "2026-12-17:PROVISIONAL_DC:9887:a7faaa3a8f06",
+      "date": "2026-12-17",
+      "type": "PROVISIONAL_DC",
+      "category": "signal",
+      "severity": "high",
+      "priority": 92,
+      "code": "9887",
+      "ticker": "9887.T",
+      "name": "松屋フーズホールディングス",
+      "market": "プライム",
+      "sector": "小売業",
+      "title": "暫定DCを検出",
+      "detail": "当月途中の最新日足で試算した月足RSIが、正式判定と異なる側へ動いています。月末確定までは参考情報です。",
+      "before": {
+        "status": "CONTINUE",
+        "spread": 0.03
+      },
+      "after": {
+        "status": "DC",
+        "spread": -0.5,
+        "price_date": "2026-12-17"
+      }
+    },
+    {
+      "event_id": "2026-12-17:PROVISIONAL_RECOVERY:150A:49db4739a755",
+      "date": "2026-12-17",
+      "type": "PROVISIONAL_RECOVERY",
+      "category": "signal",
+      "severity": "medium",
+      "priority": 82,
+      "code": "150A",
+      "ticker": "150A.T",
+      "name": "ＪＳＨ",
+      "market": "グロース",
+      "sector": "サービス業",
+      "title": "暫定シグナルが正式状態側へ回復",
+      "detail": "前回は正式判定と異なる暫定状態でしたが、最新日足では正式状態側へ戻りました。",
+      "before": {
+        "status": "DC",
+        "spread": -0.97
+      },
+      "after": {
+        "status": "CONTINUE",
+        "spread": 0.76
+      }
+    },
+    {
+      "event_id": "2026-12-17:PROVISIONAL_RECOVERY:1914:8ca090112f9f",
+      "date": "2026-12-17",
+      "type": "PROVISIONAL_RECOVERY",
+      "category": "signal",
+      "severity": "medium",
+      "priority": 82,
+      "code": "1914",
+      "ticker": "1914.T",
+      "name": "日本基礎技術",
+      "market": "スタンダード",
+      "sector": "建設業",
+      "title": "暫定シグナルが正式状態側へ回復",
+      "detail": "前回は正式判定と異なる暫定状態でしたが、最新日足では正式状態側へ戻りました。",
+      "before": {
+        "status": "DC",
+        "spread": -1.63
+      },
+      "after": {
+        "status": "CONTINUE",
+        "spread": 0.15
+      }
+    },
+    {
+      "event_id": "2026-12-17:PROVISIONAL_RECOVERY:2664:5514284b952d",
+      "date": "2026-12-17",
+      "type": "PROVISIONAL_RECOVERY",
+      "category": "signal",
+      "severity": "medium",
+      "priority": 82,
+      "code": "2664",
+      "ticker": "2664.T",
+      "name": "カワチ薬品",
+      "market": "プライム",
+      "sector": "小売業",
+      "title": "暫定シグナルが正式状態側へ回復",
+      "detail": "前回は正式判定と異なる暫定状態でしたが、最新日足では正式状態側へ戻りました。",
+      "before": {
+        "status": "DC",
+        "spread": -0.09
+      },
+      "after": {
+        "status": "CONTINUE",
+        "spread": 0.14
+      }
+    },
+    {
+      "event_id": "2026-12-17:PROVISIONAL_RECOVERY:3252:57d27b4ca01c",
+      "date": "2026-12-17",
+      "type": "PROVISIONAL_RECOVERY",
+      "category": "signal",
+      "severity": "medium",
+      "priority": 82,
+      "code": "3252",
+      "ticker": "3252.T",
+      "name": "地主",
+      "market": "プライム",
+      "sector": "不動産業",
+      "title": "暫定シグナルが正式状態側へ回復",
+      "detail": "前回は正式判定と異なる暫定状態でしたが、最新日足では正式状態側へ戻りました。",
+      "before": {
+        "status": "DC",
+        "spread": -0.16
+      },
+      "after": {
+        "status": "CONTINUE",
+        "spread": 0.33
+      }
+    },
+    {
+      "event_id": "2026-12-17:PROVISIONAL_RECOVERY:3569:8862b4b8bff7",
+      "date": "2026-12-17",
+      "type": "PROVISIONAL_RECOVERY",
+      "category": "signal",
+      "severity": "medium",
+      "priority": 82,
+      "code": "3569",
+      "ticker": "3569.T",
+      "name": "セーレン",
+      "market": "プライム",
+      "sector": "繊維製品",
+      "title": "暫定シグナルが正式状態側へ回復",
+      "detail": "前回は正式判定と異なる暫定状態でしたが、最新日足では正式状態側へ戻りました。",
+      "before": {
+        "status": "DC",
+        "spread": -0.14
+      },
+      "after": {
+        "status": "CONTINUE",
+        "spread": 0.07
+      }
+    },
+    {
+      "event_id": "2026-12-17:PROVISIONAL_RECOVERY:3692:c5a71218abb2",
+      "date": "2026-12-17",
+      "type": "PROVISIONAL_RECOVERY",
+      "category": "signal",
+      "severity": "medium",
+      "priority": 82,
+      "code": "3692",
+      "ticker": "3692.T",
+      "name": "ＦＦＲＩセキュリティ",
+      "market": "グロース",
+      "sector": "情報・通信業",
+      "title": "暫定シグナルが正式状態側へ回復",
+      "detail": "前回は正式判定と異なる暫定状態でしたが、最新日足では正式状態側へ戻りました。",
+      "before": {
+        "status": "DC",
+        "spread": -0.15
+      },
+      "after": {
+        "status": "CONTINUE",
+        "spread": 1.09
+      }
+    },
+    {
+      "event_id": "2026-12-17:PROVISIONAL_RECOVERY:3910:256c6a669b4f",
+      "date": "2026-12-17",
+      "type": "PROVISIONAL_RECOVERY",
+      "category": "signal",
+      "severity": "medium",
+      "priority": 82,
+      "code": "3910",
+      "ticker": "3910.T",
+      "name": "エムケイシステム",
+      "market": "スタンダード",
+      "sector": "情報・通信業",
+      "title": "暫定シグナルが正式状態側へ回復",
+      "detail": "前回は正式判定と異なる暫定状態でしたが、最新日足では正式状態側へ戻りました。",
+      "before": {
+        "status": "DC",
+        "spread": -0.22
+      },
+      "after": {
+        "status": "CONTINUE",
+        "spread": 2.77
+      }
+    },
+    {
+      "event_id": "2026-12-17:PROVISIONAL_RECOVERY:4174:9ba998e9c8c1",
+      "date": "2026-12-17",
+      "type": "PROVISIONAL_RECOVERY",
+      "category": "signal",
+      "severity": "medium",
+      "priority": 82,
+      "code": "4174",
+      "ticker": "4174.T",
+      "name": "アピリッツ",
+      "market": "スタンダード",
+      "sector": "情報・通信業",
+      "title": "暫定シグナルが正式状態側へ回復",
+      "detail": "前回は正式判定と異なる暫定状態でしたが、最新日足では正式状態側へ戻りました。",
+      "before": {
+        "status": "DC",
+        "spread": -2.52
+      },
+      "after": {
+        "status": "CONTINUE",
+        "spread": 1.61
+      }
+    },
+    {
+      "event_id": "2026-12-17:PROVISIONAL_RECOVERY:5142:ce2c1a91f791",
+      "date": "2026-12-17",
+      "type": "PROVISIONAL_RECOVERY",
+      "category": "signal",
+      "severity": "medium",
+      "priority": 82,
+      "code": "5142",
+      "ticker": "5142.T",
+      "name": "アキレス",
+      "market": "プライム",
+      "sector": "化学",
+      "title": "暫定シグナルが正式状態側へ回復",
+      "detail": "前回は正式判定と異なる暫定状態でしたが、最新日足では正式状態側へ戻りました。",
+      "before": {
+        "status": "DC",
+        "spread": -0.42
+      },
+      "after": {
+        "status": "CONTINUE",
+        "spread": 0.23
+      }
+    },
+    {
+      "event_id": "2026-12-17:PROVISIONAL_RECOVERY:6501:de02f51fe36a",
+      "date": "2026-12-17",
+      "type": "PROVISIONAL_RECOVERY",
+      "category": "signal",
+      "severity": "medium",
+      "priority": 82,
+      "code": "6501",
+      "ticker": "6501.T",
+      "name": "日立製作所",
+      "market": "プライム",
+      "sector": "電気機器",
+      "title": "暫定シグナルが正式状態側へ回復",
+      "detail": "前回は正式判定と異なる暫定状態でしたが、最新日足では正式状態側へ戻りました。",
+      "before": {
+        "status": "DC",
+        "spread": -1.06
+      },
+      "after": {
+        "status": "CONTINUE",
+        "spread": 0.66
+      }
+    },
+    {
+      "event_id": "2026-12-17:PROVISIONAL_RECOVERY:6730:570a590df86a",
+      "date": "2026-12-17",
+      "type": "PROVISIONAL_RECOVERY",
+      "category": "signal",
+      "severity": "medium",
+      "priority": 82,
+      "code": "6730",
+      "ticker": "6730.T",
+      "name": "アクセル",
+      "market": "スタンダード",
+      "sector": "電気機器",
+      "title": "暫定シグナルが正式状態側へ回復",
+      "detail": "前回は正式判定と異なる暫定状態でしたが、最新日足では正式状態側へ戻りました。",
+      "before": {
+        "status": "DC",
+        "spread": -0.36
+      },
+      "after": {
+        "status": "CONTINUE",
+        "spread": 0.18
+      }
+    },
+    {
+      "event_id": "2026-12-17:PROVISIONAL_RECOVERY:6807:0ff48cf2d361",
+      "date": "2026-12-17",
+      "type": "PROVISIONAL_RECOVERY",
+      "category": "signal",
+      "severity": "medium",
+      "priority": 82,
+      "code": "6807",
+      "ticker": "6807.T",
+      "name": "日本航空電子工業",
+      "market": "プライム",
+      "sector": "電気機器",
+      "title": "暫定シグナルが正式状態側へ回復",
+      "detail": "前回は正式判定と異なる暫定状態でしたが、最新日足では正式状態側へ戻りました。",
+      "before": {
+        "status": "DC",
+        "spread": -1.52
+      },
+      "after": {
+        "status": "CONTINUE",
+        "spread": 0.2
+      }
+    },
+    {
+      "event_id": "2026-12-17:PROVISIONAL_RECOVERY:7097:7cac238a3eab",
+      "date": "2026-12-17",
+      "type": "PROVISIONAL_RECOVERY",
+      "category": "signal",
+      "severity": "medium",
+      "priority": 82,
+      "code": "7097",
+      "ticker": "7097.T",
+      "name": "さくらさくプラス",
+      "market": "グロース",
+      "sector": "サービス業",
+      "title": "暫定シグナルが正式状態側へ回復",
+      "detail": "前回は正式判定と異なる暫定状態でしたが、最新日足では正式状態側へ戻りました。",
+      "before": {
+        "status": "DC",
+        "spread": -0.49
+      },
+      "after": {
+        "status": "CONTINUE",
+        "spread": 0.12
+      }
+    },
+    {
+      "event_id": "2026-12-17:PROVISIONAL_RECOVERY:7191:315a864716f8",
+      "date": "2026-12-17",
+      "type": "PROVISIONAL_RECOVERY",
+      "category": "signal",
+      "severity": "medium",
+      "priority": 82,
+      "code": "7191",
+      "ticker": "7191.T",
+      "name": "イントラスト",
+      "market": "スタンダード",
+      "sector": "その他金融業",
+      "title": "暫定シグナルが正式状態側へ回復",
+      "detail": "前回は正式判定と異なる暫定状態でしたが、最新日足では正式状態側へ戻りました。",
+      "before": {
+        "status": "DC",
+        "spread": -0.08
+      },
+      "after": {
+        "status": "CONTINUE",
+        "spread": 0.22
+      }
+    },
+    {
+      "event_id": "2026-12-17:PROVISIONAL_RECOVERY:7343:7939b9319083",
+      "date": "2026-12-17",
+      "type": "PROVISIONAL_RECOVERY",
+      "category": "signal",
+      "severity": "medium",
+      "priority": 82,
+      "code": "7343",
+      "ticker": "7343.T",
+      "name": "ブロードマインド",
+      "market": "グロース",
+      "sector": "保険業",
+      "title": "暫定シグナルが正式状態側へ回復",
+      "detail": "前回は正式判定と異なる暫定状態でしたが、最新日足では正式状態側へ戻りました。",
+      "before": {
+        "status": "DC",
+        "spread": -1.0
+      },
+      "after": {
+        "status": "CONTINUE",
+        "spread": 0.03
+      }
+    },
+    {
+      "event_id": "2026-12-17:PROVISIONAL_RECOVERY:7357:0263a64872b2",
+      "date": "2026-12-17",
+      "type": "PROVISIONAL_RECOVERY",
+      "category": "signal",
+      "severity": "medium",
+      "priority": 82,
+      "code": "7357",
+      "ticker": "7357.T",
+      "name": "ジオコード",
+      "market": "スタンダード",
+      "sector": "サービス業",
+      "title": "暫定シグナルが正式状態側へ回復",
+      "detail": "前回は正式判定と異なる暫定状態でしたが、最新日足では正式状態側へ戻りました。",
+      "before": {
+        "status": "DC",
+        "spread": -1.07
+      },
+      "after": {
+        "status": "CONTINUE",
+        "spread": 0.3
+      }
+    },
+    {
+      "event_id": "2026-12-17:PROVISIONAL_RECOVERY:7951:679b30d620c6",
+      "date": "2026-12-17",
+      "type": "PROVISIONAL_RECOVERY",
+      "category": "signal",
+      "severity": "medium",
+      "priority": 82,
+      "code": "7951",
+      "ticker": "7951.T",
+      "name": "ヤマハ",
+      "market": "プライム",
+      "sector": "その他製品",
+      "title": "暫定シグナルが正式状態側へ回復",
+      "detail": "前回は正式判定と異なる暫定状態でしたが、最新日足では正式状態側へ戻りました。",
+      "before": {
+        "status": "DC",
+        "spread": -0.07
+      },
+      "after": {
+        "status": "CONTINUE",
+        "spread": 0.67
+      }
+    },
+    {
+      "event_id": "2026-12-17:PROVISIONAL_RECOVERY:7974:3890ca9dd5ae",
+      "date": "2026-12-17",
+      "type": "PROVISIONAL_RECOVERY",
+      "category": "signal",
+      "severity": "medium",
+      "priority": 82,
+      "code": "7974",
+      "ticker": "7974.T",
+      "name": "任天堂",
+      "market": "プライム",
+      "sector": "その他製品",
+      "title": "暫定シグナルが正式状態側へ回復",
+      "detail": "前回は正式判定と異なる暫定状態でしたが、最新日足では正式状態側へ戻りました。",
+      "before": {
+        "status": "DC",
+        "spread": -0.59
+      },
+      "after": {
+        "status": "CONTINUE",
+        "spread": 0.24
+      }
+    },
+    {
+      "event_id": "2026-12-17:PROVISIONAL_RECOVERY:9346:127ddcf9c1d3",
+      "date": "2026-12-17",
+      "type": "PROVISIONAL_RECOVERY",
+      "category": "signal",
+      "severity": "medium",
+      "priority": 82,
+      "code": "9346",
+      "ticker": "9346.T",
+      "name": "ココルポート",
+      "market": "グロース",
+      "sector": "サービス業",
+      "title": "暫定シグナルが正式状態側へ回復",
+      "detail": "前回は正式判定と異なる暫定状態でしたが、最新日足では正式状態側へ戻りました。",
+      "before": {
+        "status": "DC",
+        "spread": -0.13
+      },
+      "after": {
+        "status": "CONTINUE",
+        "spread": 0.12
+      }
+    },
+    {
+      "event_id": "2026-12-17:PROVISIONAL_RECOVERY:9351:f66ceb11c1df",
+      "date": "2026-12-17",
+      "type": "PROVISIONAL_RECOVERY",
+      "category": "signal",
+      "severity": "medium",
+      "priority": 82,
+      "code": "9351",
+      "ticker": "9351.T",
+      "name": "東洋埠頭",
+      "market": "スタンダード",
+      "sector": "倉庫・運輸関連業",
+      "title": "暫定シグナルが正式状態側へ回復",
+      "detail": "前回は正式判定と異なる暫定状態でしたが、最新日足では正式状態側へ戻りました。",
+      "before": {
+        "status": "DC",
+        "spread": -0.26
+      },
+      "after": {
+        "status": "CONTINUE",
+        "spread": 0.11
+      }
+    },
+    {
+      "event_id": "2026-12-17:PROVISIONAL_RECOVERY:9532:b0f4f8d94d48",
+      "date": "2026-12-17",
+      "type": "PROVISIONAL_RECOVERY",
+      "category": "signal",
+      "severity": "medium",
+      "priority": 82,
+      "code": "9532",
+      "ticker": "9532.T",
+      "name": "大阪瓦斯",
+      "market": "プライム",
+      "sector": "電気・ガス業",
+      "title": "暫定シグナルが正式状態側へ回復",
+      "detail": "前回は正式判定と異なる暫定状態でしたが、最新日足では正式状態側へ戻りました。",
+      "before": {
+        "status": "DC",
+        "spread": -0.26
+      },
+      "after": {
+        "status": "CONTINUE",
+        "spread": 0.82
+      }
+    },
+    {
+      "event_id": "2026-12-17:PROVISIONAL_RECOVERY:9843:b0bcac6fc130",
+      "date": "2026-12-17",
+      "type": "PROVISIONAL_RECOVERY",
+      "category": "signal",
+      "severity": "medium",
+      "priority": 82,
+      "code": "9843",
+      "ticker": "9843.T",
+      "name": "ニトリホールディングス",
+      "market": "プライム",
+      "sector": "小売業",
+      "title": "暫定シグナルが正式状態側へ回復",
+      "detail": "前回は正式判定と異なる暫定状態でしたが、最新日足では正式状態側へ戻りました。",
+      "before": {
+        "status": "DC",
+        "spread": -0.28
+      },
+      "after": {
+        "status": "CONTINUE",
+        "spread": 0.08
+      }
+    },
+    {
+      "event_id": "2026-12-17:RSI_NEAR_CROSS:1914:ba083fe21495",
+      "date": "2026-12-17",
+      "type": "RSI_NEAR_CROSS",
+      "category": "signal",
+      "severity": "medium",
+      "priority": 76,
+      "code": "1914",
+      "ticker": "1914.T",
+      "name": "日本基礎技術",
+      "market": "スタンダード",
+      "sector": "建設業",
+      "title": "月足RSIがクロス接近",
+      "detail": "暫定月足RSI14と5か月MAの差が 0.15pt まで縮まりました。",
+      "before": {
+        "spread": -1.63
+      },
+      "after": {
+        "spread": 0.15
+      }
+    },
+    {
+      "event_id": "2026-12-17:RSI_NEAR_CROSS:2001:756e342fdff9",
+      "date": "2026-12-17",
+      "type": "RSI_NEAR_CROSS",
+      "category": "signal",
+      "severity": "medium",
+      "priority": 76,
+      "code": "2001",
+      "ticker": "2001.T",
+      "name": "ニップン",
+      "market": "プライム",
+      "sector": "食料品",
+      "title": "月足RSIがクロス接近",
+      "detail": "暫定月足RSI14と5か月MAの差が 0.24pt まで縮まりました。",
+      "before": {
+        "spread": 1.54
+      },
+      "after": {
+        "spread": 0.24
+      }
+    },
+    {
+      "event_id": "2026-12-17:RSI_NEAR_CROSS:2924:bbbd001c193d",
+      "date": "2026-12-17",
+      "type": "RSI_NEAR_CROSS",
+      "category": "signal",
+      "severity": "medium",
+      "priority": 76,
+      "code": "2924",
+      "ticker": "2924.T",
+      "name": "イフジ産業",
+      "market": "スタンダード",
+      "sector": "食料品",
+      "title": "月足RSIがクロス接近",
+      "detail": "暫定月足RSI14と5か月MAの差が 0.57pt まで縮まりました。",
+      "before": {
+        "spread": 1.43
+      },
+      "after": {
+        "spread": 0.57
+      }
+    },
+    {
+      "event_id": "2026-12-17:RSI_NEAR_CROSS:3187:e8c162a488fb",
+      "date": "2026-12-17",
+      "type": "RSI_NEAR_CROSS",
+      "category": "signal",
+      "severity": "medium",
+      "priority": 76,
+      "code": "3187",
+      "ticker": "3187.T",
+      "name": "ミラタップ",
+      "market": "グロース",
+      "sector": "小売業",
+      "title": "月足RSIがクロス接近",
+      "detail": "暫定月足RSI14と5か月MAの差が 0.59pt まで縮まりました。",
+      "before": {
+        "spread": 1.26
+      },
+      "after": {
+        "spread": 0.59
+      }
+    },
+    {
+      "event_id": "2026-12-17:RSI_NEAR_CROSS:3426:3377dd4439b7",
+      "date": "2026-12-17",
+      "type": "RSI_NEAR_CROSS",
+      "category": "signal",
+      "severity": "medium",
+      "priority": 76,
+      "code": "3426",
+      "ticker": "3426.T",
+      "name": "アトムリビンテック",
+      "market": "スタンダード",
+      "sector": "金属製品",
+      "title": "月足RSIがクロス接近",
+      "detail": "暫定月足RSI14と5か月MAの差が 0.72pt まで縮まりました。",
+      "before": {
+        "spread": 2.03
+      },
+      "after": {
+        "spread": 0.72
+      }
+    },
+    {
+      "event_id": "2026-12-17:RSI_NEAR_CROSS:3490:b5984f82b8ff",
+      "date": "2026-12-17",
+      "type": "RSI_NEAR_CROSS",
+      "category": "signal",
+      "severity": "medium",
+      "priority": 76,
+      "code": "3490",
+      "ticker": "3490.T",
+      "name": "アズ企画設計",
+      "market": "スタンダード",
+      "sector": "不動産業",
+      "title": "月足RSIがクロス接近",
+      "detail": "暫定月足RSI14と5か月MAの差が 0.82pt まで縮まりました。",
+      "before": {
+        "spread": 1.17
+      },
+      "after": {
+        "spread": 0.82
+      }
+    },
+    {
+      "event_id": "2026-12-17:RSI_NEAR_CROSS:4118:766c86127ec0",
+      "date": "2026-12-17",
+      "type": "RSI_NEAR_CROSS",
+      "category": "signal",
+      "severity": "medium",
+      "priority": 76,
+      "code": "4118",
+      "ticker": "4118.T",
+      "name": "カネカ",
+      "market": "プライム",
+      "sector": "化学",
+      "title": "月足RSIがクロス接近",
+      "detail": "暫定月足RSI14と5か月MAの差が 0.96pt まで縮まりました。",
+      "before": {
+        "spread": 1.02
+      },
+      "after": {
+        "spread": 0.96
+      }
+    },
+    {
+      "event_id": "2026-12-17:RSI_NEAR_CROSS:4845:0dbd9220f95e",
+      "date": "2026-12-17",
+      "type": "RSI_NEAR_CROSS",
+      "category": "signal",
+      "severity": "medium",
+      "priority": 76,
+      "code": "4845",
+      "ticker": "4845.T",
+      "name": "スカラ",
+      "market": "スタンダード",
+      "sector": "情報・通信業",
+      "title": "月足RSIがクロス接近",
+      "detail": "暫定月足RSI14と5か月MAの差が 0.10pt まで縮まりました。",
+      "before": {
+        "spread": 1.12
+      },
+      "after": {
+        "spread": 0.1
+      }
+    },
+    {
+      "event_id": "2026-12-17:RSI_NEAR_CROSS:4972:871000f45df4",
+      "date": "2026-12-17",
+      "type": "RSI_NEAR_CROSS",
+      "category": "signal",
+      "severity": "medium",
+      "priority": 76,
+      "code": "4972",
+      "ticker": "4972.T",
+      "name": "綜研化学",
+      "market": "スタンダード",
+      "sector": "化学",
+      "title": "月足RSIがクロス接近",
+      "detail": "暫定月足RSI14と5か月MAの差が 0.39pt まで縮まりました。",
+      "before": {
+        "spread": 2.22
+      },
+      "after": {
+        "spread": 0.39
+      }
+    },
+    {
+      "event_id": "2026-12-17:RSI_NEAR_CROSS:5271:5578655ed173",
+      "date": "2026-12-17",
+      "type": "RSI_NEAR_CROSS",
+      "category": "signal",
+      "severity": "medium",
+      "priority": 76,
+      "code": "5271",
+      "ticker": "5271.T",
+      "name": "トーヨーアサノ",
+      "market": "スタンダード",
+      "sector": "ガラス・土石製品",
+      "title": "月足RSIがクロス接近",
+      "detail": "暫定月足RSI14と5か月MAの差が 0.92pt まで縮まりました。",
+      "before": {
+        "spread": 1.22
+      },
+      "after": {
+        "spread": 0.92
+      }
+    },
+    {
+      "event_id": "2026-12-17:RSI_NEAR_CROSS:5867:e651edffb623",
+      "date": "2026-12-17",
+      "type": "RSI_NEAR_CROSS",
+      "category": "signal",
+      "severity": "medium",
+      "priority": 76,
+      "code": "5867",
+      "ticker": "5867.T",
+      "name": "エスネットワークス",
+      "market": "グロース",
+      "sector": "サービス業",
+      "title": "月足RSIがクロス接近",
+      "detail": "暫定月足RSI14と5か月MAの差が 0.61pt まで縮まりました。",
+      "before": {
+        "spread": 1.31
+      },
+      "after": {
+        "spread": 0.61
+      }
+    },
+    {
+      "event_id": "2026-12-17:RSI_NEAR_CROSS:6501:8d702b2dfd5b",
+      "date": "2026-12-17",
+      "type": "RSI_NEAR_CROSS",
+      "category": "signal",
+      "severity": "medium",
+      "priority": 76,
+      "code": "6501",
+      "ticker": "6501.T",
+      "name": "日立製作所",
+      "market": "プライム",
+      "sector": "電気機器",
+      "title": "月足RSIがクロス接近",
+      "detail": "暫定月足RSI14と5か月MAの差が 0.66pt まで縮まりました。",
+      "before": {
+        "spread": -1.06
+      },
+      "after": {
+        "spread": 0.66
+      }
+    },
+    {
+      "event_id": "2026-12-17:RSI_NEAR_CROSS:6807:bf6bdbf09c98",
+      "date": "2026-12-17",
+      "type": "RSI_NEAR_CROSS",
+      "category": "signal",
+      "severity": "medium",
+      "priority": 76,
+      "code": "6807",
+      "ticker": "6807.T",
+      "name": "日本航空電子工業",
+      "market": "プライム",
+      "sector": "電気機器",
+      "title": "月足RSIがクロス接近",
+      "detail": "暫定月足RSI14と5か月MAの差が 0.20pt まで縮まりました。",
+      "before": {
+        "spread": -1.52
+      },
+      "after": {
+        "spread": 0.2
+      }
+    },
+    {
+      "event_id": "2026-12-17:RSI_NEAR_CROSS:6943:d4cd8b60f975",
+      "date": "2026-12-17",
+      "type": "RSI_NEAR_CROSS",
+      "category": "signal",
+      "severity": "medium",
+      "priority": 76,
+      "code": "6943",
+      "ticker": "6943.T",
+      "name": "ＮＫＫスイッチズ",
+      "market": "スタンダード",
+      "sector": "電気機器",
+      "title": "月足RSIがクロス接近",
+      "detail": "暫定月足RSI14と5か月MAの差が 0.95pt まで縮まりました。",
+      "before": {
+        "spread": 5.5
+      },
+      "after": {
+        "spread": 0.95
+      }
+    },
+    {
+      "event_id": "2026-12-17:RSI_NEAR_CROSS:7267:2fa5945d521f",
+      "date": "2026-12-17",
+      "type": "RSI_NEAR_CROSS",
+      "category": "signal",
+      "severity": "medium",
+      "priority": 76,
+      "code": "7267",
+      "ticker": "7267.T",
+      "name": "本田技研工業",
+      "market": "プライム",
+      "sector": "輸送用機器",
+      "title": "月足RSIがクロス接近",
+      "detail": "暫定月足RSI14と5か月MAの差が 0.17pt まで縮まりました。",
+      "before": {
+        "spread": 1.12
+      },
+      "after": {
+        "spread": 0.17
+      }
+    },
+    {
+      "event_id": "2026-12-17:RSI_NEAR_CROSS:7296:4e785bf36c94",
+      "date": "2026-12-17",
+      "type": "RSI_NEAR_CROSS",
+      "category": "signal",
+      "severity": "medium",
+      "priority": 76,
+      "code": "7296",
+      "ticker": "7296.T",
+      "name": "エフ・シー・シー",
+      "market": "プライム",
+      "sector": "輸送用機器",
+      "title": "月足RSIがクロス接近",
+      "detail": "暫定月足RSI14と5か月MAの差が 0.93pt まで縮まりました。",
+      "before": {
+        "spread": 1.06
+      },
+      "after": {
+        "spread": 0.93
+      }
+    },
+    {
+      "event_id": "2026-12-17:RSI_NEAR_CROSS:7357:fe0126a095b3",
+      "date": "2026-12-17",
+      "type": "RSI_NEAR_CROSS",
+      "category": "signal",
+      "severity": "medium",
+      "priority": 76,
+      "code": "7357",
+      "ticker": "7357.T",
+      "name": "ジオコード",
+      "market": "スタンダード",
+      "sector": "サービス業",
+      "title": "月足RSIがクロス接近",
+      "detail": "暫定月足RSI14と5か月MAの差が 0.30pt まで縮まりました。",
+      "before": {
+        "spread": -1.07
+      },
+      "after": {
+        "spread": 0.3
+      }
+    },
+    {
+      "event_id": "2026-12-17:RSI_NEAR_CROSS:8255:ba843c70b84c",
+      "date": "2026-12-17",
+      "type": "RSI_NEAR_CROSS",
+      "category": "signal",
+      "severity": "medium",
+      "priority": 76,
+      "code": "8255",
+      "ticker": "8255.T",
+      "name": "アクシアル　リテイリング",
+      "market": "プライム",
+      "sector": "小売業",
+      "title": "月足RSIがクロス接近",
+      "detail": "暫定月足RSI14と5か月MAの差が 0.53pt まで縮まりました。",
+      "before": {
+        "spread": 1.17
+      },
+      "after": {
+        "spread": 0.53
+      }
+    },
+    {
+      "event_id": "2026-12-17:RSI_NEAR_CROSS:9173:f481a3f2eb12",
+      "date": "2026-12-17",
+      "type": "RSI_NEAR_CROSS",
+      "category": "signal",
+      "severity": "medium",
+      "priority": 76,
+      "code": "9173",
+      "ticker": "9173.T",
+      "name": "東海汽船",
+      "market": "スタンダード",
+      "sector": "海運業",
+      "title": "月足RSIがクロス接近",
+      "detail": "暫定月足RSI14と5か月MAの差が 0.43pt まで縮まりました。",
+      "before": {
+        "spread": 1.23
+      },
+      "after": {
+        "spread": 0.43
+      }
+    },
+    {
+      "event_id": "2026-12-17:RSI_NEAR_CROSS:9823:0b2a203293ad",
+      "date": "2026-12-17",
+      "type": "RSI_NEAR_CROSS",
+      "category": "signal",
+      "severity": "medium",
+      "priority": 76,
+      "code": "9823",
+      "ticker": "9823.T",
+      "name": "マミーマートホールディングス",
+      "market": "スタンダード",
+      "sector": "小売業",
+      "title": "月足RSIがクロス接近",
+      "detail": "暫定月足RSI14と5か月MAの差が 0.87pt まで縮まりました。",
+      "before": {
+        "spread": 1.02
+      },
+      "after": {
+        "spread": 0.87
+      }
+    },
     {
       "event_id": "2026-12-17:TOP10_ENTRY:4847:d5eb6e9446b3",
       "date": "2026-12-17",
@@ -13170,1450 +14528,6 @@
       "after": {
         "rank": 466,
         "move": 7
-      }
-    },
-    {
-      "event_id": "2026-12-17:PRICE_MOVE:147A:c6b81b3602aa",
-      "date": "2026-12-17",
-      "type": "PRICE_MOVE",
-      "category": "price",
-      "severity": "low",
-      "priority": 50,
-      "code": "147A",
-      "ticker": "147A.T",
-      "name": "ソラコム",
-      "market": "グロース",
-      "sector": "情報・通信業",
-      "title": "当日3.5%上昇",
-      "detail": "最新の日次騰落率が +3.55% です。",
-      "after": {
-        "daily_change_pct": 3.55,
-        "current_price": 1108.0
-      }
-    },
-    {
-      "event_id": "2026-12-17:PRICE_MOVE:150A:954aeee8b7f8",
-      "date": "2026-12-17",
-      "type": "PRICE_MOVE",
-      "category": "price",
-      "severity": "low",
-      "priority": 50,
-      "code": "150A",
-      "ticker": "150A.T",
-      "name": "ＪＳＨ",
-      "market": "グロース",
-      "sector": "サービス業",
-      "title": "当日6.6%上昇",
-      "detail": "最新の日次騰落率が +6.64% です。",
-      "after": {
-        "daily_change_pct": 6.64,
-        "current_price": 787.0
-      }
-    },
-    {
-      "event_id": "2026-12-17:PRICE_MOVE:153A:359a43c93f52",
-      "date": "2026-12-17",
-      "type": "PRICE_MOVE",
-      "category": "price",
-      "severity": "low",
-      "priority": 50,
-      "code": "153A",
-      "ticker": "153A.T",
-      "name": "カウリス",
-      "market": "グロース",
-      "sector": "情報・通信業",
-      "title": "当日11.2%上昇",
-      "detail": "最新の日次騰落率が +11.16% です。",
-      "after": {
-        "daily_change_pct": 11.16,
-        "current_price": 2650.0
-      }
-    },
-    {
-      "event_id": "2026-12-17:PRICE_MOVE:192A:ad0004d12fc6",
-      "date": "2026-12-17",
-      "type": "PRICE_MOVE",
-      "category": "price",
-      "severity": "low",
-      "priority": 50,
-      "code": "192A",
-      "ticker": "192A.T",
-      "name": "インテグループ",
-      "market": "グロース",
-      "sector": "サービス業",
-      "title": "当日3.4%上昇",
-      "detail": "最新の日次騰落率が +3.35% です。",
-      "after": {
-        "daily_change_pct": 3.35,
-        "current_price": 1357.0
-      }
-    },
-    {
-      "event_id": "2026-12-17:PRICE_MOVE:1961:f31a7f535d7e",
-      "date": "2026-12-17",
-      "type": "PRICE_MOVE",
-      "category": "price",
-      "severity": "low",
-      "priority": 50,
-      "code": "1961",
-      "ticker": "1961.T",
-      "name": "三機工業",
-      "market": "プライム",
-      "sector": "建設業",
-      "title": "当日4.0%上昇",
-      "detail": "最新の日次騰落率が +4.04% です。",
-      "after": {
-        "daily_change_pct": 4.04,
-        "current_price": 2753.0
-      }
-    },
-    {
-      "event_id": "2026-12-17:PRICE_MOVE:2138:b291c2dae421",
-      "date": "2026-12-17",
-      "type": "PRICE_MOVE",
-      "category": "price",
-      "severity": "low",
-      "priority": 50,
-      "code": "2138",
-      "ticker": "2138.T",
-      "name": "クルーズ",
-      "market": "スタンダード",
-      "sector": "情報・通信業",
-      "title": "当日5.6%上昇",
-      "detail": "最新の日次騰落率が +5.59% です。",
-      "after": {
-        "daily_change_pct": 5.59,
-        "current_price": 472.0
-      }
-    },
-    {
-      "event_id": "2026-12-17:PRICE_MOVE:2175:b9a980df1d6f",
-      "date": "2026-12-17",
-      "type": "PRICE_MOVE",
-      "category": "price",
-      "severity": "low",
-      "priority": 50,
-      "code": "2175",
-      "ticker": "2175.T",
-      "name": "エス・エム・エス",
-      "market": "プライム",
-      "sector": "サービス業",
-      "title": "当日13.0%下落",
-      "detail": "最新の日次騰落率が -13.04% です。",
-      "after": {
-        "daily_change_pct": -13.04,
-        "current_price": 2580.0
-      }
-    },
-    {
-      "event_id": "2026-12-17:PRICE_MOVE:219A:055e3709a4ea",
-      "date": "2026-12-17",
-      "type": "PRICE_MOVE",
-      "category": "price",
-      "severity": "low",
-      "priority": 50,
-      "code": "219A",
-      "ticker": "219A.T",
-      "name": "Ｈｅａｒｔｓｅｅｄ",
-      "market": "グロース",
-      "sector": "医薬品",
-      "title": "当日4.1%上昇",
-      "detail": "最新の日次騰落率が +4.11% です。",
-      "after": {
-        "daily_change_pct": 4.11,
-        "current_price": 2760.0
-      }
-    },
-    {
-      "event_id": "2026-12-17:PRICE_MOVE:2216:b05a1819b502",
-      "date": "2026-12-17",
-      "type": "PRICE_MOVE",
-      "category": "price",
-      "severity": "low",
-      "priority": 50,
-      "code": "2216",
-      "ticker": "2216.T",
-      "name": "カンロ",
-      "market": "スタンダード",
-      "sector": "食料品",
-      "title": "当日4.4%下落",
-      "detail": "最新の日次騰落率が -4.44% です。",
-      "after": {
-        "daily_change_pct": -4.44,
-        "current_price": 1720.0
-      }
-    },
-    {
-      "event_id": "2026-12-17:PRICE_MOVE:2326:5c836a89a06f",
-      "date": "2026-12-17",
-      "type": "PRICE_MOVE",
-      "category": "price",
-      "severity": "low",
-      "priority": 50,
-      "code": "2326",
-      "ticker": "2326.T",
-      "name": "デジタルアーツ",
-      "market": "プライム",
-      "sector": "情報・通信業",
-      "title": "当日4.2%上昇",
-      "detail": "最新の日次騰落率が +4.15% です。",
-      "after": {
-        "daily_change_pct": 4.15,
-        "current_price": 7030.0
-      }
-    },
-    {
-      "event_id": "2026-12-17:PRICE_MOVE:2612:65894bc75abc",
-      "date": "2026-12-17",
-      "type": "PRICE_MOVE",
-      "category": "price",
-      "severity": "low",
-      "priority": 50,
-      "code": "2612",
-      "ticker": "2612.T",
-      "name": "かどや製油",
-      "market": "スタンダード",
-      "sector": "食料品",
-      "title": "当日6.1%上昇",
-      "detail": "最新の日次騰落率が +6.07% です。",
-      "after": {
-        "daily_change_pct": 6.07,
-        "current_price": 3410.0
-      }
-    },
-    {
-      "event_id": "2026-12-17:PRICE_MOVE:2705:84462b9e8944",
-      "date": "2026-12-17",
-      "type": "PRICE_MOVE",
-      "category": "price",
-      "severity": "low",
-      "priority": 50,
-      "code": "2705",
-      "ticker": "2705.T",
-      "name": "大戸屋ホールディングス",
-      "market": "スタンダード",
-      "sector": "小売業",
-      "title": "当日4.0%上昇",
-      "detail": "最新の日次騰落率が +4.05% です。",
-      "after": {
-        "daily_change_pct": 4.05,
-        "current_price": 12580.0
-      }
-    },
-    {
-      "event_id": "2026-12-17:PRICE_MOVE:2910:12d4cb96a2c2",
-      "date": "2026-12-17",
-      "type": "PRICE_MOVE",
-      "category": "price",
-      "severity": "low",
-      "priority": 50,
-      "code": "2910",
-      "ticker": "2910.T",
-      "name": "ロック・フィールド",
-      "market": "プライム",
-      "sector": "食料品",
-      "title": "当日3.1%下落",
-      "detail": "最新の日次騰落率が -3.09% です。",
-      "after": {
-        "daily_change_pct": -3.09,
-        "current_price": 1503.0
-      }
-    },
-    {
-      "event_id": "2026-12-17:PRICE_MOVE:3042:fd5ae1ef9b18",
-      "date": "2026-12-17",
-      "type": "PRICE_MOVE",
-      "category": "price",
-      "severity": "low",
-      "priority": 50,
-      "code": "3042",
-      "ticker": "3042.T",
-      "name": "セキュアヴェイル",
-      "market": "スタンダード",
-      "sector": "情報・通信業",
-      "title": "当日4.4%上昇",
-      "detail": "最新の日次騰落率が +4.43% です。",
-      "after": {
-        "daily_change_pct": 4.43,
-        "current_price": 730.0
-      }
-    },
-    {
-      "event_id": "2026-12-17:PRICE_MOVE:338A:b2d870fb7d27",
-      "date": "2026-12-17",
-      "type": "PRICE_MOVE",
-      "category": "price",
-      "severity": "low",
-      "priority": 50,
-      "code": "338A",
-      "ticker": "338A.T",
-      "name": "ＺｅｎｍｕＴｅｃｈ",
-      "market": "グロース",
-      "sector": "情報・通信業",
-      "title": "当日4.7%上昇",
-      "detail": "最新の日次騰落率が +4.65% です。",
-      "after": {
-        "daily_change_pct": 4.65,
-        "current_price": 3935.0
-      }
-    },
-    {
-      "event_id": "2026-12-17:PRICE_MOVE:3542:1a845ea1bcb9",
-      "date": "2026-12-17",
-      "type": "PRICE_MOVE",
-      "category": "price",
-      "severity": "low",
-      "priority": 50,
-      "code": "3542",
-      "ticker": "3542.T",
-      "name": "ベガコーポレーション",
-      "market": "グロース",
-      "sector": "小売業",
-      "title": "当日4.8%下落",
-      "detail": "最新の日次騰落率が -4.78% です。",
-      "after": {
-        "daily_change_pct": -4.78,
-        "current_price": 1376.0
-      }
-    },
-    {
-      "event_id": "2026-12-17:PRICE_MOVE:3560:6cbd3f0246ee",
-      "date": "2026-12-17",
-      "type": "PRICE_MOVE",
-      "category": "price",
-      "severity": "low",
-      "priority": 50,
-      "code": "3560",
-      "ticker": "3560.T",
-      "name": "ほぼ日",
-      "market": "スタンダード",
-      "sector": "小売業",
-      "title": "当日7.3%上昇",
-      "detail": "最新の日次騰落率が +7.29% です。",
-      "after": {
-        "daily_change_pct": 7.29,
-        "current_price": 6180.0
-      }
-    },
-    {
-      "event_id": "2026-12-17:PRICE_MOVE:3624:352eb65505d5",
-      "date": "2026-12-17",
-      "type": "PRICE_MOVE",
-      "category": "price",
-      "severity": "low",
-      "priority": 50,
-      "code": "3624",
-      "ticker": "3624.T",
-      "name": "アクセルマーク",
-      "market": "グロース",
-      "sector": "情報・通信業",
-      "title": "当日4.9%上昇",
-      "detail": "最新の日次騰落率が +4.88% です。",
-      "after": {
-        "daily_change_pct": 4.88,
-        "current_price": 172.0
-      }
-    },
-    {
-      "event_id": "2026-12-17:PRICE_MOVE:3652:72e9251b89a2",
-      "date": "2026-12-17",
-      "type": "PRICE_MOVE",
-      "category": "price",
-      "severity": "low",
-      "priority": 50,
-      "code": "3652",
-      "ticker": "3652.T",
-      "name": "ディジタルメディアプロフェッショナル",
-      "market": "グロース",
-      "sector": "情報・通信業",
-      "title": "当日10.7%上昇",
-      "detail": "最新の日次騰落率が +10.70% です。",
-      "after": {
-        "daily_change_pct": 10.7,
-        "current_price": 3465.0
-      }
-    },
-    {
-      "event_id": "2026-12-17:PRICE_MOVE:3692:5301a7137610",
-      "date": "2026-12-17",
-      "type": "PRICE_MOVE",
-      "category": "price",
-      "severity": "low",
-      "priority": 50,
-      "code": "3692",
-      "ticker": "3692.T",
-      "name": "ＦＦＲＩセキュリティ",
-      "market": "グロース",
-      "sector": "情報・通信業",
-      "title": "当日5.9%上昇",
-      "detail": "最新の日次騰落率が +5.93% です。",
-      "after": {
-        "daily_change_pct": 5.93,
-        "current_price": 7320.0
-      }
-    },
-    {
-      "event_id": "2026-12-17:PRICE_MOVE:3697:cc3a10c99a52",
-      "date": "2026-12-17",
-      "type": "PRICE_MOVE",
-      "category": "price",
-      "severity": "low",
-      "priority": 50,
-      "code": "3697",
-      "ticker": "3697.T",
-      "name": "ＳＨＩＦＴ",
-      "market": "プライム",
-      "sector": "情報・通信業",
-      "title": "当日6.5%上昇",
-      "detail": "最新の日次騰落率が +6.48% です。",
-      "after": {
-        "daily_change_pct": 6.48,
-        "current_price": 1192.0
-      }
-    },
-    {
-      "event_id": "2026-12-17:PRICE_MOVE:3733:d93dbaf2246d",
-      "date": "2026-12-17",
-      "type": "PRICE_MOVE",
-      "category": "price",
-      "severity": "low",
-      "priority": 50,
-      "code": "3733",
-      "ticker": "3733.T",
-      "name": "ソフトウェア・サービス",
-      "market": "スタンダード",
-      "sector": "情報・通信業",
-      "title": "当日4.0%下落",
-      "detail": "最新の日次騰落率が -4.02% です。",
-      "after": {
-        "daily_change_pct": -4.02,
-        "current_price": 13370.0
-      }
-    },
-    {
-      "event_id": "2026-12-17:PRICE_MOVE:3910:78acd3743032",
-      "date": "2026-12-17",
-      "type": "PRICE_MOVE",
-      "category": "price",
-      "severity": "low",
-      "priority": 50,
-      "code": "3910",
-      "ticker": "3910.T",
-      "name": "エムケイシステム",
-      "market": "スタンダード",
-      "sector": "情報・通信業",
-      "title": "当日4.2%上昇",
-      "detail": "最新の日次騰落率が +4.17% です。",
-      "after": {
-        "daily_change_pct": 4.17,
-        "current_price": 325.0
-      }
-    },
-    {
-      "event_id": "2026-12-17:PRICE_MOVE:3911:557a9f6fd311",
-      "date": "2026-12-17",
-      "type": "PRICE_MOVE",
-      "category": "price",
-      "severity": "low",
-      "priority": 50,
-      "code": "3911",
-      "ticker": "3911.T",
-      "name": "Ａｉｍｉｎｇ",
-      "market": "スタンダード",
-      "sector": "情報・通信業",
-      "title": "当日3.1%下落",
-      "detail": "最新の日次騰落率が -3.06% です。",
-      "after": {
-        "daily_change_pct": -3.06,
-        "current_price": 190.0
-      }
-    },
-    {
-      "event_id": "2026-12-17:PRICE_MOVE:3922:317562bcf3d4",
-      "date": "2026-12-17",
-      "type": "PRICE_MOVE",
-      "category": "price",
-      "severity": "low",
-      "priority": 50,
-      "code": "3922",
-      "ticker": "3922.T",
-      "name": "ＰＲ　ＴＩＭＥＳ",
-      "market": "プライム",
-      "sector": "情報・通信業",
-      "title": "当日5.7%上昇",
-      "detail": "最新の日次騰落率が +5.67% です。",
-      "after": {
-        "daily_change_pct": 5.67,
-        "current_price": 2366.0
-      }
-    },
-    {
-      "event_id": "2026-12-17:PRICE_MOVE:3926:b6b0baa15e45",
-      "date": "2026-12-17",
-      "type": "PRICE_MOVE",
-      "category": "price",
-      "severity": "low",
-      "priority": 50,
-      "code": "3926",
-      "ticker": "3926.T",
-      "name": "オープンドア",
-      "market": "スタンダード",
-      "sector": "情報・通信業",
-      "title": "当日3.3%上昇",
-      "detail": "最新の日次騰落率が +3.33% です。",
-      "after": {
-        "daily_change_pct": 3.33,
-        "current_price": 434.0
-      }
-    },
-    {
-      "event_id": "2026-12-17:PRICE_MOVE:3947:ad1681423eed",
-      "date": "2026-12-17",
-      "type": "PRICE_MOVE",
-      "category": "price",
-      "severity": "low",
-      "priority": 50,
-      "code": "3947",
-      "ticker": "3947.T",
-      "name": "ダイナパック",
-      "market": "スタンダード",
-      "sector": "パルプ・紙",
-      "title": "当日3.4%上昇",
-      "detail": "最新の日次騰落率が +3.41% です。",
-      "after": {
-        "daily_change_pct": 3.41,
-        "current_price": 2914.0
-      }
-    },
-    {
-      "event_id": "2026-12-17:PRICE_MOVE:3967:815687de38e1",
-      "date": "2026-12-17",
-      "type": "PRICE_MOVE",
-      "category": "price",
-      "severity": "low",
-      "priority": 50,
-      "code": "3967",
-      "ticker": "3967.T",
-      "name": "エルテス",
-      "market": "グロース",
-      "sector": "情報・通信業",
-      "title": "当日6.0%上昇",
-      "detail": "最新の日次騰落率が +6.04% です。",
-      "after": {
-        "daily_change_pct": 6.04,
-        "current_price": 737.0
-      }
-    },
-    {
-      "event_id": "2026-12-17:PRICE_MOVE:3968:9b2c8c91ca3f",
-      "date": "2026-12-17",
-      "type": "PRICE_MOVE",
-      "category": "price",
-      "severity": "low",
-      "priority": 50,
-      "code": "3968",
-      "ticker": "3968.T",
-      "name": "セグエグループ",
-      "market": "プライム",
-      "sector": "情報・通信業",
-      "title": "当日5.9%上昇",
-      "detail": "最新の日次騰落率が +5.86% です。",
-      "after": {
-        "daily_change_pct": 5.86,
-        "current_price": 976.0
-      }
-    },
-    {
-      "event_id": "2026-12-17:PRICE_MOVE:4044:86f75d1ee228",
-      "date": "2026-12-17",
-      "type": "PRICE_MOVE",
-      "category": "price",
-      "severity": "low",
-      "priority": 50,
-      "code": "4044",
-      "ticker": "4044.T",
-      "name": "セントラル硝子",
-      "market": "プライム",
-      "sector": "化学",
-      "title": "当日3.1%上昇",
-      "detail": "最新の日次騰落率が +3.09% です。",
-      "after": {
-        "daily_change_pct": 3.09,
-        "current_price": 5000.0
-      }
-    },
-    {
-      "event_id": "2026-12-17:PRICE_MOVE:4063:e78fa7d24f94",
-      "date": "2026-12-17",
-      "type": "PRICE_MOVE",
-      "category": "price",
-      "severity": "low",
-      "priority": 50,
-      "code": "4063",
-      "ticker": "4063.T",
-      "name": "信越化学工業",
-      "market": "プライム",
-      "sector": "化学",
-      "title": "当日4.4%上昇",
-      "detail": "最新の日次騰落率が +4.39% です。",
-      "after": {
-        "daily_change_pct": 4.39,
-        "current_price": 5589.0
-      }
-    },
-    {
-      "event_id": "2026-12-17:PRICE_MOVE:4088:b0af0bf87bec",
-      "date": "2026-12-17",
-      "type": "PRICE_MOVE",
-      "category": "price",
-      "severity": "low",
-      "priority": 50,
-      "code": "4088",
-      "ticker": "4088.T",
-      "name": "エア・ウォーター",
-      "market": "プライム",
-      "sector": "化学",
-      "title": "当日5.0%下落",
-      "detail": "最新の日次騰落率が -4.99% です。",
-      "after": {
-        "daily_change_pct": -4.99,
-        "current_price": 2837.0
-      }
-    },
-    {
-      "event_id": "2026-12-17:PRICE_MOVE:4124:43075bf88ad4",
-      "date": "2026-12-17",
-      "type": "PRICE_MOVE",
-      "category": "price",
-      "severity": "low",
-      "priority": 50,
-      "code": "4124",
-      "ticker": "4124.T",
-      "name": "大阪油化工業",
-      "market": "スタンダード",
-      "sector": "化学",
-      "title": "当日4.0%下落",
-      "detail": "最新の日次騰落率が -3.98% です。",
-      "after": {
-        "daily_change_pct": -3.98,
-        "current_price": 4225.0
-      }
-    },
-    {
-      "event_id": "2026-12-17:PRICE_MOVE:4174:497132875020",
-      "date": "2026-12-17",
-      "type": "PRICE_MOVE",
-      "category": "price",
-      "severity": "low",
-      "priority": 50,
-      "code": "4174",
-      "ticker": "4174.T",
-      "name": "アピリッツ",
-      "market": "スタンダード",
-      "sector": "情報・通信業",
-      "title": "当日10.2%上昇",
-      "detail": "最新の日次騰落率が +10.18% です。",
-      "after": {
-        "daily_change_pct": 10.18,
-        "current_price": 1082.0
-      }
-    },
-    {
-      "event_id": "2026-12-17:PRICE_MOVE:4180:9961ad536b11",
-      "date": "2026-12-17",
-      "type": "PRICE_MOVE",
-      "category": "price",
-      "severity": "low",
-      "priority": 50,
-      "code": "4180",
-      "ticker": "4180.T",
-      "name": "Ａｐｐｉｅｒ　Ｇｒｏｕｐ",
-      "market": "プライム",
-      "sector": "情報・通信業",
-      "title": "当日3.5%上昇",
-      "detail": "最新の日次騰落率が +3.45% です。",
-      "after": {
-        "daily_change_pct": 3.45,
-        "current_price": 1319.0
-      }
-    },
-    {
-      "event_id": "2026-12-17:PRICE_MOVE:4258:f7aae34d5142",
-      "date": "2026-12-17",
-      "type": "PRICE_MOVE",
-      "category": "price",
-      "severity": "low",
-      "priority": 50,
-      "code": "4258",
-      "ticker": "4258.T",
-      "name": "網屋",
-      "market": "グロース",
-      "sector": "情報・通信業",
-      "title": "当日5.0%上昇",
-      "detail": "最新の日次騰落率が +4.96% です。",
-      "after": {
-        "daily_change_pct": 4.96,
-        "current_price": 8460.0
-      }
-    },
-    {
-      "event_id": "2026-12-17:PRICE_MOVE:4343:351d620c66c7",
-      "date": "2026-12-17",
-      "type": "PRICE_MOVE",
-      "category": "price",
-      "severity": "low",
-      "priority": 50,
-      "code": "4343",
-      "ticker": "4343.T",
-      "name": "イオンファンタジー",
-      "market": "プライム",
-      "sector": "サービス業",
-      "title": "当日3.3%上昇",
-      "detail": "最新の日次騰落率が +3.26% です。",
-      "after": {
-        "daily_change_pct": 3.26,
-        "current_price": 3485.0
-      }
-    },
-    {
-      "event_id": "2026-12-17:PRICE_MOVE:4418:c530de895c02",
-      "date": "2026-12-17",
-      "type": "PRICE_MOVE",
-      "category": "price",
-      "severity": "low",
-      "priority": 50,
-      "code": "4418",
-      "ticker": "4418.T",
-      "name": "ＪＤＳＣ",
-      "market": "グロース",
-      "sector": "情報・通信業",
-      "title": "当日3.0%上昇",
-      "detail": "最新の日次騰落率が +3.05% です。",
-      "after": {
-        "daily_change_pct": 3.05,
-        "current_price": 1115.0
-      }
-    },
-    {
-      "event_id": "2026-12-17:PRICE_MOVE:4422:03add6528c51",
-      "date": "2026-12-17",
-      "type": "PRICE_MOVE",
-      "category": "price",
-      "severity": "low",
-      "priority": 50,
-      "code": "4422",
-      "ticker": "4422.T",
-      "name": "ＶＡＬＵＥＮＥＸ",
-      "market": "グロース",
-      "sector": "情報・通信業",
-      "title": "当日17.4%上昇",
-      "detail": "最新の日次騰落率が +17.39% です。",
-      "after": {
-        "daily_change_pct": 17.39,
-        "current_price": 540.0
-      }
-    },
-    {
-      "event_id": "2026-12-17:PRICE_MOVE:4434:b7400c74b360",
-      "date": "2026-12-17",
-      "type": "PRICE_MOVE",
-      "category": "price",
-      "severity": "low",
-      "priority": 50,
-      "code": "4434",
-      "ticker": "4434.T",
-      "name": "サーバーワークス",
-      "market": "スタンダード",
-      "sector": "情報・通信業",
-      "title": "当日3.2%上昇",
-      "detail": "最新の日次騰落率が +3.16% です。",
-      "after": {
-        "daily_change_pct": 3.16,
-        "current_price": 3265.0
-      }
-    },
-    {
-      "event_id": "2026-12-17:PRICE_MOVE:4439:9f2b1b40809e",
-      "date": "2026-12-17",
-      "type": "PRICE_MOVE",
-      "category": "price",
-      "severity": "low",
-      "priority": 50,
-      "code": "4439",
-      "ticker": "4439.T",
-      "name": "東名",
-      "market": "スタンダード",
-      "sector": "情報・通信業",
-      "title": "当日4.6%下落",
-      "detail": "最新の日次騰落率が -4.57% です。",
-      "after": {
-        "daily_change_pct": -4.57,
-        "current_price": 1253.0
-      }
-    },
-    {
-      "event_id": "2026-12-17:PRICE_MOVE:4552:7c0efae182df",
-      "date": "2026-12-17",
-      "type": "PRICE_MOVE",
-      "category": "price",
-      "severity": "low",
-      "priority": 50,
-      "code": "4552",
-      "ticker": "4552.T",
-      "name": "ＪＣＲファーマ",
-      "market": "プライム",
-      "sector": "医薬品",
-      "title": "当日4.0%上昇",
-      "detail": "最新の日次騰落率が +4.04% です。",
-      "after": {
-        "daily_change_pct": 4.04,
-        "current_price": 566.0
-      }
-    },
-    {
-      "event_id": "2026-12-17:PRICE_MOVE:4579:3cc6356a2d1d",
-      "date": "2026-12-17",
-      "type": "PRICE_MOVE",
-      "category": "price",
-      "severity": "low",
-      "priority": 50,
-      "code": "4579",
-      "ticker": "4579.T",
-      "name": "ラクオリア創薬",
-      "market": "グロース",
-      "sector": "医薬品",
-      "title": "当日8.6%上昇",
-      "detail": "最新の日次騰落率が +8.55% です。",
-      "after": {
-        "daily_change_pct": 8.55,
-        "current_price": 851.0
-      }
-    },
-    {
-      "event_id": "2026-12-17:PRICE_MOVE:4583:079a3e9dec7d",
-      "date": "2026-12-17",
-      "type": "PRICE_MOVE",
-      "category": "price",
-      "severity": "low",
-      "priority": 50,
-      "code": "4583",
-      "ticker": "4583.T",
-      "name": "カイオム・バイオサイエンス",
-      "market": "グロース",
-      "sector": "医薬品",
-      "title": "当日3.4%上昇",
-      "detail": "最新の日次騰落率が +3.39% です。",
-      "after": {
-        "daily_change_pct": 3.39,
-        "current_price": 61.0
-      }
-    },
-    {
-      "event_id": "2026-12-17:PRICE_MOVE:4586:312492d77a3b",
-      "date": "2026-12-17",
-      "type": "PRICE_MOVE",
-      "category": "price",
-      "severity": "low",
-      "priority": 50,
-      "code": "4586",
-      "ticker": "4586.T",
-      "name": "メドレックス",
-      "market": "スタンダード",
-      "sector": "医薬品",
-      "title": "当日45.0%上昇",
-      "detail": "最新の日次騰落率が +45.05% です。",
-      "after": {
-        "daily_change_pct": 45.05,
-        "current_price": 161.0
-      }
-    },
-    {
-      "event_id": "2026-12-17:PRICE_MOVE:4587:bf7d55a22fb7",
-      "date": "2026-12-17",
-      "type": "PRICE_MOVE",
-      "category": "price",
-      "severity": "low",
-      "priority": 50,
-      "code": "4587",
-      "ticker": "4587.T",
-      "name": "ペプチドリーム",
-      "market": "プライム",
-      "sector": "医薬品",
-      "title": "当日12.1%上昇",
-      "detail": "最新の日次騰落率が +12.13% です。",
-      "after": {
-        "daily_change_pct": 12.13,
-        "current_price": 952.0
-      }
-    },
-    {
-      "event_id": "2026-12-17:PRICE_MOVE:4598:7ea787039e08",
-      "date": "2026-12-17",
-      "type": "PRICE_MOVE",
-      "category": "price",
-      "severity": "low",
-      "priority": 50,
-      "code": "4598",
-      "ticker": "4598.T",
-      "name": "Ｄｅｌｔａ－Ｆｌｙ　Ｐｈａｒｍａ",
-      "market": "グロース",
-      "sector": "医薬品",
-      "title": "当日17.8%上昇",
-      "detail": "最新の日次騰落率が +17.82% です。",
-      "after": {
-        "daily_change_pct": 17.82,
-        "current_price": 119.0
-      }
-    },
-    {
-      "event_id": "2026-12-17:PRICE_MOVE:4615:8f37c9b63768",
-      "date": "2026-12-17",
-      "type": "PRICE_MOVE",
-      "category": "price",
-      "severity": "low",
-      "priority": 50,
-      "code": "4615",
-      "ticker": "4615.T",
-      "name": "神東塗料",
-      "market": "スタンダード",
-      "sector": "化学",
-      "title": "当日4.0%下落",
-      "detail": "最新の日次騰落率が -4.00% です。",
-      "after": {
-        "daily_change_pct": -4.0,
-        "current_price": 144.0
-      }
-    },
-    {
-      "event_id": "2026-12-17:PRICE_MOVE:4635:0388a98e6972",
-      "date": "2026-12-17",
-      "type": "PRICE_MOVE",
-      "category": "price",
-      "severity": "low",
-      "priority": 50,
-      "code": "4635",
-      "ticker": "4635.T",
-      "name": "東京インキ",
-      "market": "スタンダード",
-      "sector": "化学",
-      "title": "当日3.5%上昇",
-      "detail": "最新の日次騰落率が +3.51% です。",
-      "after": {
-        "daily_change_pct": 3.51,
-        "current_price": 2682.0
-      }
-    },
-    {
-      "event_id": "2026-12-17:PRICE_MOVE:4840:5cba0f7cd296",
-      "date": "2026-12-17",
-      "type": "PRICE_MOVE",
-      "category": "price",
-      "severity": "low",
-      "priority": 50,
-      "code": "4840",
-      "ticker": "4840.T",
-      "name": "トライアイズ",
-      "market": "スタンダード",
-      "sector": "サービス業",
-      "title": "当日3.6%下落",
-      "detail": "最新の日次騰落率が -3.59% です。",
-      "after": {
-        "daily_change_pct": -3.59,
-        "current_price": 699.0
-      }
-    },
-    {
-      "event_id": "2026-12-17:PRICE_MOVE:4847:c7bb2fda02fb",
-      "date": "2026-12-17",
-      "type": "PRICE_MOVE",
-      "category": "price",
-      "severity": "low",
-      "priority": 50,
-      "code": "4847",
-      "ticker": "4847.T",
-      "name": "インテリジェント　ウェイブ",
-      "market": "プライム",
-      "sector": "情報・通信業",
-      "title": "当日23.5%上昇",
-      "detail": "最新の日次騰落率が +23.46% です。",
-      "after": {
-        "daily_change_pct": 23.46,
-        "current_price": 2631.0
-      }
-    },
-    {
-      "event_id": "2026-12-17:PRICE_MOVE:4884:7a614bf02f46",
-      "date": "2026-12-17",
-      "type": "PRICE_MOVE",
-      "category": "price",
-      "severity": "low",
-      "priority": 50,
-      "code": "4884",
-      "ticker": "4884.T",
-      "name": "クリングルファーマ",
-      "market": "グロース",
-      "sector": "医薬品",
-      "title": "当日4.2%上昇",
-      "detail": "最新の日次騰落率が +4.20% です。",
-      "after": {
-        "daily_change_pct": 4.2,
-        "current_price": 694.0
-      }
-    },
-    {
-      "event_id": "2026-12-17:PRICE_MOVE:4888:ce93c92db50c",
-      "date": "2026-12-17",
-      "type": "PRICE_MOVE",
-      "category": "price",
-      "severity": "low",
-      "priority": 50,
-      "code": "4888",
-      "ticker": "4888.T",
-      "name": "ステラファーマ",
-      "market": "グロース",
-      "sector": "医薬品",
-      "title": "当日8.4%上昇",
-      "detail": "最新の日次騰落率が +8.43% です。",
-      "after": {
-        "daily_change_pct": 8.43,
-        "current_price": 450.0
-      }
-    },
-    {
-      "event_id": "2026-12-17:PRICE_MOVE:4891:ca8648889cf5",
-      "date": "2026-12-17",
-      "type": "PRICE_MOVE",
-      "category": "price",
-      "severity": "low",
-      "priority": 50,
-      "code": "4891",
-      "ticker": "4891.T",
-      "name": "ティムス",
-      "market": "グロース",
-      "sector": "医薬品",
-      "title": "当日5.7%上昇",
-      "detail": "最新の日次騰落率が +5.67% です。",
-      "after": {
-        "daily_change_pct": 5.67,
-        "current_price": 149.0
-      }
-    },
-    {
-      "event_id": "2026-12-17:PRICE_MOVE:5136:39c6a51f00ca",
-      "date": "2026-12-17",
-      "type": "PRICE_MOVE",
-      "category": "price",
-      "severity": "low",
-      "priority": 50,
-      "code": "5136",
-      "ticker": "5136.T",
-      "name": "ｔｒｉｐｌａ",
-      "market": "グロース",
-      "sector": "情報・通信業",
-      "title": "当日5.1%上昇",
-      "detail": "最新の日次騰落率が +5.12% です。",
-      "after": {
-        "daily_change_pct": 5.12,
-        "current_price": 2445.0
-      }
-    },
-    {
-      "event_id": "2026-12-17:PRICE_MOVE:5138:178f56df3efb",
-      "date": "2026-12-17",
-      "type": "PRICE_MOVE",
-      "category": "price",
-      "severity": "low",
-      "priority": 50,
-      "code": "5138",
-      "ticker": "5138.T",
-      "name": "Ｒｅｂａｓｅ",
-      "market": "グロース",
-      "sector": "情報・通信業",
-      "title": "当日3.7%下落",
-      "detail": "最新の日次騰落率が -3.74% です。",
-      "after": {
-        "daily_change_pct": -3.74,
-        "current_price": 566.0
-      }
-    },
-    {
-      "event_id": "2026-12-17:PRICE_MOVE:5242:80444ea1c366",
-      "date": "2026-12-17",
-      "type": "PRICE_MOVE",
-      "category": "price",
-      "severity": "low",
-      "priority": 50,
-      "code": "5242",
-      "ticker": "5242.T",
-      "name": "アイズ",
-      "market": "グロース",
-      "sector": "情報・通信業",
-      "title": "当日20.2%下落",
-      "detail": "最新の日次騰落率が -20.18% です。",
-      "after": {
-        "daily_change_pct": -20.18,
-        "current_price": 1503.0
-      }
-    },
-    {
-      "event_id": "2026-12-17:PRICE_MOVE:6145:09bc873a06e7",
-      "date": "2026-12-17",
-      "type": "PRICE_MOVE",
-      "category": "price",
-      "severity": "low",
-      "priority": 50,
-      "code": "6145",
-      "ticker": "6145.T",
-      "name": "ＮＩＴＴＯＫＵ",
-      "market": "スタンダード",
-      "sector": "機械",
-      "title": "当日3.0%上昇",
-      "detail": "最新の日次騰落率が +3.01% です。",
-      "after": {
-        "daily_change_pct": 3.01,
-        "current_price": 5480.0
-      }
-    },
-    {
-      "event_id": "2026-12-17:PRICE_MOVE:6228:c821b9ae9f1f",
-      "date": "2026-12-17",
-      "type": "PRICE_MOVE",
-      "category": "price",
-      "severity": "low",
-      "priority": 50,
-      "code": "6228",
-      "ticker": "6228.T",
-      "name": "ジェイ・イー・ティ",
-      "market": "スタンダード",
-      "sector": "機械",
-      "title": "当日4.6%上昇",
-      "detail": "最新の日次騰落率が +4.58% です。",
-      "after": {
-        "daily_change_pct": 4.58,
-        "current_price": 708.0
-      }
-    },
-    {
-      "event_id": "2026-12-17:PRICE_MOVE:6501:e9ad2541e8f2",
-      "date": "2026-12-17",
-      "type": "PRICE_MOVE",
-      "category": "price",
-      "severity": "low",
-      "priority": 50,
-      "code": "6501",
-      "ticker": "6501.T",
-      "name": "日立製作所",
-      "market": "プライム",
-      "sector": "電気機器",
-      "title": "当日3.8%上昇",
-      "detail": "最新の日次騰落率が +3.80% です。",
-      "after": {
-        "daily_change_pct": 3.8,
-        "current_price": 5599.0
-      }
-    },
-    {
-      "event_id": "2026-12-17:PRICE_MOVE:6555:c0bb59f7804c",
-      "date": "2026-12-17",
-      "type": "PRICE_MOVE",
-      "category": "price",
-      "severity": "low",
-      "priority": 50,
-      "code": "6555",
-      "ticker": "6555.T",
-      "name": "ＭＳ＆Ｃｏｎｓｕｌｔｉｎｇ",
-      "market": "スタンダード",
-      "sector": "サービス業",
-      "title": "当日5.0%上昇",
-      "detail": "最新の日次騰落率が +5.01% です。",
-      "after": {
-        "daily_change_pct": 5.01,
-        "current_price": 524.0
-      }
-    },
-    {
-      "event_id": "2026-12-17:PRICE_MOVE:6721:80ced6254d62",
-      "date": "2026-12-17",
-      "type": "PRICE_MOVE",
-      "category": "price",
-      "severity": "low",
-      "priority": 50,
-      "code": "6721",
-      "ticker": "6721.T",
-      "name": "ウインテスト",
-      "market": "スタンダード",
-      "sector": "電気機器",
-      "title": "当日9.5%下落",
-      "detail": "最新の日次騰落率が -9.46% です。",
-      "after": {
-        "daily_change_pct": -9.46,
-        "current_price": 134.0
-      }
-    },
-    {
-      "event_id": "2026-12-17:PRICE_MOVE:6736:e52b8f31a422",
-      "date": "2026-12-17",
-      "type": "PRICE_MOVE",
-      "category": "price",
-      "severity": "low",
-      "priority": 50,
-      "code": "6736",
-      "ticker": "6736.T",
-      "name": "サン電子",
-      "market": "スタンダード",
-      "sector": "電気機器",
-      "title": "当日3.5%上昇",
-      "detail": "最新の日次騰落率が +3.51% です。",
-      "after": {
-        "daily_change_pct": 3.51,
-        "current_price": 11220.0
-      }
-    },
-    {
-      "event_id": "2026-12-17:PRICE_MOVE:6776:266e09f818e1",
-      "date": "2026-12-17",
-      "type": "PRICE_MOVE",
-      "category": "price",
-      "severity": "low",
-      "priority": 50,
-      "code": "6776",
-      "ticker": "6776.T",
-      "name": "天昇電気工業",
-      "market": "スタンダード",
-      "sector": "化学",
-      "title": "当日4.6%上昇",
-      "detail": "最新の日次騰落率が +4.63% です。",
-      "after": {
-        "daily_change_pct": 4.63,
-        "current_price": 339.0
-      }
-    },
-    {
-      "event_id": "2026-12-17:PRICE_MOVE:6794:6d48e0cce22b",
-      "date": "2026-12-17",
-      "type": "PRICE_MOVE",
-      "category": "price",
-      "severity": "low",
-      "priority": 50,
-      "code": "6794",
-      "ticker": "6794.T",
-      "name": "フォスター電機",
-      "market": "プライム",
-      "sector": "電気機器",
-      "title": "当日3.1%上昇",
-      "detail": "最新の日次騰落率が +3.14% です。",
-      "after": {
-        "daily_change_pct": 3.14,
-        "current_price": 4600.0
-      }
-    },
-    {
-      "event_id": "2026-12-17:PRICE_MOVE:6807:dafe54369505",
-      "date": "2026-12-17",
-      "type": "PRICE_MOVE",
-      "category": "price",
-      "severity": "low",
-      "priority": 50,
-      "code": "6807",
-      "ticker": "6807.T",
-      "name": "日本航空電子工業",
-      "market": "プライム",
-      "sector": "電気機器",
-      "title": "当日3.8%上昇",
-      "detail": "最新の日次騰落率が +3.78% です。",
-      "after": {
-        "daily_change_pct": 3.78,
-        "current_price": 2523.0
-      }
-    },
-    {
-      "event_id": "2026-12-17:PRICE_MOVE:6943:1e45dd3eb568",
-      "date": "2026-12-17",
-      "type": "PRICE_MOVE",
-      "category": "price",
-      "severity": "low",
-      "priority": 50,
-      "code": "6943",
-      "ticker": "6943.T",
-      "name": "ＮＫＫスイッチズ",
-      "market": "スタンダード",
-      "sector": "電気機器",
-      "title": "当日4.0%下落",
-      "detail": "最新の日次騰落率が -4.00% です。",
-      "after": {
-        "daily_change_pct": -4.0,
-        "current_price": 6720.0
-      }
-    },
-    {
-      "event_id": "2026-12-17:PRICE_MOVE:7064:b51601c5dd96",
-      "date": "2026-12-17",
-      "type": "PRICE_MOVE",
-      "category": "price",
-      "severity": "low",
-      "priority": 50,
-      "code": "7064",
-      "ticker": "7064.T",
-      "name": "ハウテレビジョン",
-      "market": "スタンダード",
-      "sector": "サービス業",
-      "title": "当日5.3%下落",
-      "detail": "最新の日次騰落率が -5.29% です。",
-      "after": {
-        "daily_change_pct": -5.29,
-        "current_price": 734.0
-      }
-    },
-    {
-      "event_id": "2026-12-17:PRICE_MOVE:7422:d233353368cb",
-      "date": "2026-12-17",
-      "type": "PRICE_MOVE",
-      "category": "price",
-      "severity": "low",
-      "priority": 50,
-      "code": "7422",
-      "ticker": "7422.T",
-      "name": "東邦レマック",
-      "market": "スタンダード",
-      "sector": "卸売業",
-      "title": "当日7.5%下落",
-      "detail": "最新の日次騰落率が -7.50% です。",
-      "after": {
-        "daily_change_pct": -7.5,
-        "current_price": 506.0
-      }
-    },
-    {
-      "event_id": "2026-12-17:PRICE_MOVE:7859:4c53fc6dfe38",
-      "date": "2026-12-17",
-      "type": "PRICE_MOVE",
-      "category": "price",
-      "severity": "low",
-      "priority": 50,
-      "code": "7859",
-      "ticker": "7859.T",
-      "name": "アルメディオ",
-      "market": "スタンダード",
-      "sector": "その他製品",
-      "title": "当日6.4%上昇",
-      "detail": "最新の日次騰落率が +6.42% です。",
-      "after": {
-        "daily_change_pct": 6.42,
-        "current_price": 282.0
-      }
-    },
-    {
-      "event_id": "2026-12-17:PRICE_MOVE:8131:c2c0ca8e5027",
-      "date": "2026-12-17",
-      "type": "PRICE_MOVE",
-      "category": "price",
-      "severity": "low",
-      "priority": 50,
-      "code": "8131",
-      "ticker": "8131.T",
-      "name": "ミツウロコグループホールディングス",
-      "market": "スタンダード",
-      "sector": "卸売業",
-      "title": "当日3.0%下落",
-      "detail": "最新の日次騰落率が -3.04% です。",
-      "after": {
-        "daily_change_pct": -3.04,
-        "current_price": 2393.0
-      }
-    },
-    {
-      "event_id": "2026-12-17:PRICE_MOVE:8237:02d79e6ac2fc",
-      "date": "2026-12-17",
-      "type": "PRICE_MOVE",
-      "category": "price",
-      "severity": "low",
-      "priority": 50,
-      "code": "8237",
-      "ticker": "8237.T",
-      "name": "松屋",
-      "market": "プライム",
-      "sector": "小売業",
-      "title": "当日7.7%上昇",
-      "detail": "最新の日次騰落率が +7.68% です。",
-      "after": {
-        "daily_change_pct": 7.68,
-        "current_price": 3210.0
-      }
-    },
-    {
-      "event_id": "2026-12-17:PRICE_MOVE:9166:0c985e608105",
-      "date": "2026-12-17",
-      "type": "PRICE_MOVE",
-      "category": "price",
-      "severity": "low",
-      "priority": 50,
-      "code": "9166",
-      "ticker": "9166.T",
-      "name": "ＧＥＮＤＡ",
-      "market": "グロース",
-      "sector": "サービス業",
-      "title": "当日5.1%上昇",
-      "detail": "最新の日次騰落率が +5.10% です。",
-      "after": {
-        "daily_change_pct": 5.1,
-        "current_price": 433.0
-      }
-    },
-    {
-      "event_id": "2026-12-17:PRICE_MOVE:9236:52c13772650d",
-      "date": "2026-12-17",
-      "type": "PRICE_MOVE",
-      "category": "price",
-      "severity": "low",
-      "priority": 50,
-      "code": "9236",
-      "ticker": "9236.T",
-      "name": "ジャパンＭ＆Ａソリューション",
-      "market": "グロース",
-      "sector": "サービス業",
-      "title": "当日3.1%上昇",
-      "detail": "最新の日次騰落率が +3.12% です。",
-      "after": {
-        "daily_change_pct": 3.12,
-        "current_price": 1685.0
-      }
-    },
-    {
-      "event_id": "2026-12-17:PRICE_MOVE:9237:25bf956b15ca",
-      "date": "2026-12-17",
-      "type": "PRICE_MOVE",
-      "category": "price",
-      "severity": "low",
-      "priority": 50,
-      "code": "9237",
-      "ticker": "9237.T",
-      "name": "笑美面",
-      "market": "グロース",
-      "sector": "サービス業",
-      "title": "当日14.6%下落",
-      "detail": "最新の日次騰落率が -14.64% です。",
-      "after": {
-        "daily_change_pct": -14.64,
-        "current_price": 653.0
-      }
-    },
-    {
-      "event_id": "2026-12-17:PRICE_MOVE:9380:edb4a87dce59",
-      "date": "2026-12-17",
-      "type": "PRICE_MOVE",
-      "category": "price",
-      "severity": "low",
-      "priority": 50,
-      "code": "9380",
-      "ticker": "9380.T",
-      "name": "東海運",
-      "market": "スタンダード",
-      "sector": "倉庫・運輸関連業",
-      "title": "当日3.5%上昇",
-      "detail": "最新の日次騰落率が +3.54% です。",
-      "after": {
-        "daily_change_pct": 3.54,
-        "current_price": 497.0
       }
     }
   ],
