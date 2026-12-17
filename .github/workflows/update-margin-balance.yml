@@ -31,7 +31,8 @@ on:
       - 'assets/premium-supply-beta.css'
       - '.github/workflows/update-margin-balance.yml'
   schedule:
-    # JPX daily report, weekdays at 17:30 JST.
+    # JPX usually posts the preceding trading day's application balances around 16:00 JST.
+    - cron: '17 7 * * 1-5'  # 16:17 JST, after publication
     - cron: '30 8,12 * * 1-5'  # 17:30 and retry at 21:30 JST
   workflow_dispatch:
 
