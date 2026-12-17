@@ -4,6 +4,7 @@ on:
   pull_request:
     paths:
       - 'scripts/build_premium_lab.py'
+      - 'scripts/margin_mtf.py'
       - 'scripts/premium_research.py'
       - 'assets/premium-research.js'
       - 'assets/premium-research.css'
@@ -38,7 +39,7 @@ jobs:
       - name: Validate premium engine research
         run: |
           python -m py_compile scripts/build_premium_lab.py scripts/premium_research.py tests/test_premium_lab.py tests/test_premium_research.py
-          python -m unittest tests.test_premium_lab tests.test_premium_research -v
+          python -m unittest tests.test_premium_lab tests.test_premium_research tests.test_margin_mtf -v
           node --check assets/premium-research.js
           ! grep -q '観察優先度の検証室' premium-supply-beta.html
 

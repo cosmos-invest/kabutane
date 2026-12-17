@@ -6,6 +6,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
+from scripts import margin_mtf
 from scripts.public_core_radar import write_public_radar
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -213,6 +214,7 @@ def build_payload() -> dict[str, Any]:
         for row in radar.get("records") or []
         if valid_price(row.get("current_price"))
     ]
+    margin_mtf.attach(rows, ROOT / "data", supply_payload.get("latest_date"))
     rows.sort(key=lambda item: (-float(item.get("priority_score") or 0), str(item.get("code") or "")))
     for rank, item in enumerate(rows, start=1):
         item["priority_rank"] = rank
@@ -229,6 +231,7 @@ def build_payload() -> dict[str, Any]:
         "kind": "kabutane_premium_opportunity_radar",
         "engine_version": ENGINE_VERSION,
         "score_caps": SCORE_CAPS,
+        "margin_mtf_version": margin_mtf.VERSION,
         "generated_at": recorded_at,
         "recorded_at": recorded_at,
         "source_core_generated_at": radar.get("generated_at"),

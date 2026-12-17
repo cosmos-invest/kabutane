@@ -70,6 +70,11 @@
 
   function supplyPass(item, filter) {
     if (filter === "all") return true;
+    const m = item.margin_mtf;
+    if (filter === "down") return m?.buy_5d < 0;
+    if (filter === "up") return m?.buy_5d > 0;
+    if (filter === "both") return m?.buy_5d < 0 && m?.buy_4w < 0;
+    if (filter === "turn") return m?.buy_5d < 0 && m?.buy_4w > 0;
     if (filter === "yes") return finite(item.supply_score) !== null;
     const rank = { S: 3, A: 2, B: 1 };
     return (rank[item.supply_grade] || 0) >= (rank[filter] || 0);
@@ -101,7 +106,7 @@
       if (filters.market !== "all" && !String(item.market || "").includes(filters.market)) return false;
       if (!supplyPass(item, filters.supply)) return false;
       if (filters.query) {
-        const haystack = `${item.code || ""} ${escapeHtml(item.name)} ${item.market || ""} ${item.sector || ""}`.toLowerCase();
+        const haystack = `${item.code || ""} ${item.name || ""} ${item.market || ""} ${item.sector || ""}`.toLowerCase();
         if (!haystack.includes(filters.query)) return false;
       }
       return true;
@@ -121,10 +126,17 @@
     const age = (Date.parse(payload.price_date) - Date.parse(payload.margin_date)) / 86400000;
     const stale = !Number.isFinite(age) || age < 0 || age > 14;
     const waiting = !(payload.margin_eligible_codes > 0);
+    const active = payload.records.some(r => r.margin_mtf?.buy_5d != null);
+    const weekly = payload.records.some(r => r.margin_mtf?.buy_4w != null);
     const note = stale ? "信用残高の更新を確認中・点数は参考値" :
-      waiting ? "需給は連続4週分を待っています（加点なし）" : "信用残高 " + payload.margin_date;
+      "信用残高 " + (payload.margin_date || "—") + (waiting ? "（週次の加点待ち）" : "");
     date.textContent = "株価 " + (payload.price_date || "—") + " ｜ " + note;
-    supply.closest("label").hidden = stale || waiting;
+    supply.closest("label").hidden = stale || (waiting && !active);
+    for (const option of supply.options) {
+      const v = option.value;
+      option.hidden = ["both","turn"].includes(v) ? !weekly :
+        ["up","down"].includes(v) ? !active : v !== "all" && waiting;
+    }
     sort.querySelector('[value="supply"]').disabled = stale || waiting;
     document.querySelector('[data-premium-mode="combo"]').hidden = stale || waiting;
   }
@@ -136,6 +148,31 @@
   }
 
   function renderSupply(item) {
+    const m = item.margin_mtf;
+    if (!m) return payload.margin_eligible_codes > 0 ? renderLegacySupply(item) : "日次データ待ち";
+    const day = m.buy_5d, week = m.buy_4w;
+    let trend = "比較待ち";
+    if (day != null) {
+      trend = day < 0 ? "買い残減少" : day > 0 ? "買い残増加" : "買い残横ばい";
+      if (day * week > 0) trend += "（日・週とも）";
+      if (day * week < 0) trend = day < 0 ? "週は増加、直近は減少" : "週は減少、直近は増加";
+    }
+    const detail = [
+      ["前日比",m.buy_1d], ["3営業日前比",m.buy_3d], ["5営業日前比",day],
+      ["週次・4週分",week], ["週次・13週分",m.buy_13w]
+    ].map(([label,v]) => `<span>${label} ${v == null ? "比較待ち" : signed(v)}</span>`).join("");
+    return `<div class="mtf-balance"><strong>${trend}</strong>
+      <span>買い残 ${number(m.buy)}株</span>${detail}
+      <details><summary>売り残・出来高との比較</summary>
+        <p>売り残 ${number(m.sell)}株（5日比 ${signed(m.sell_5d)}）<br>
+        信用倍率 ${m.ratio == null ? "算出不可" : number(m.ratio)+"倍"}（5日比 ${signed(m.ratio_5d)}）<br>
+        株価の5日比 ${signed(m.price_5d)}<br>
+        ${m.volume_days == null ? "平均出来高との比較待ち" : "買い残は平均出来高の"+number(m.volume_days)+"日分"}</p>
+        <a href="learn.html#premium-research">数字の読み方</a>
+      </details>${payload.margin_eligible_codes > 0 ? renderLegacySupply(item) : ""}</div>`;
+  }
+
+  function renderLegacySupply(item) {
     if (!(payload.margin_eligible_codes > 0)) return "評価待ち";
     if (finite(item.supply_score) === null) return '<span class="muted">改善条件外 / データなし</span>';
     return `<div class="premium-supply-cell"><strong class="supply-grade">${item.supply_grade || "B"} ${number(item.supply_score, 1)}</strong><span>買い残 ${item.buy_reduction_pct === null ? "—" : `${number(item.buy_reduction_pct, 1)}%減`}</span><span>倍率 ${item.ratio_reduction_pct === null ? "—" : `${number(item.ratio_reduction_pct, 1)}%改善`}</span></div>`;
@@ -160,6 +197,7 @@
         <td><span class="signal-chip ${signalClass(item.provisional_status)}">${signalLabel(item.provisional_status)}</span><small>確定 ${item.confirmed_status || "—"} / ${item.confirmed_month || "—"}</small></td>
         <td><a class="premium-stock-link" href="${detailHref(item)}"><span class="market-mark ${marketClass(item.market)}">${marketLabel(item.market)}</span>${item.code || "—"} ${escapeHtml(item.name)}<small>${item.market || ""}</small></a></td>
         <td><strong>${number(item.current_price)}円</strong><small>${item.price_date || "—"}</small>
+          ${item.margin_mtf?.buy_5d != null ? `<small class="mtf-preview">買い残5日比 ${signed(item.margin_mtf.buy_5d)}</small>` : ""}
           <button type="button" class="radar-toggle" aria-expanded="false">詳しく見る</button></td>
         <td><strong>${number(item.monthly_rsi14, 1)}</strong><span>MA5 ${number(item.monthly_rsi_ma5, 1)}</span><small class="${finite(item.monthly_rsi_spread) >= 0 ? "positive" : "negative"}">差 ${signed(item.monthly_rsi_spread, "pt", 1)}</small></td>
         <td><div class="premium-mini-list">${dailySignals.map((value) => `<span>${value}</span>`).join("")}</div></td>

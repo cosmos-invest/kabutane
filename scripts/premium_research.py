@@ -11,6 +11,7 @@ from datetime import date, datetime, timezone
 from pathlib import Path
 from typing import Any
 from zoneinfo import ZoneInfo
+from scripts.margin_mtf import VERSION as MTF_VERSION
 
 ROOT = Path(__file__).resolve().parents[1]
 PREMIUM_RADAR = ROOT / "data" / "premium" / "opportunity-radar.json"
@@ -105,6 +106,9 @@ def compact_snapshot(payload: dict[str, Any]) -> dict[str, Any]:
             rounded(components.get("finance"), 2),
             str(row.get("provisional_status") or "UNKNOWN"),
         ])
+        mtf = row.get("margin_mtf")
+        if mtf and payload.get("margin_mtf_version") == MTF_VERSION:
+            rows[-1].append([MTF_VERSION, mtf["date"], mtf["points"]])
     rows = [row for row in rows if row[0] and row[2] is not None]
     rows.sort(key=lambda item: (-(item[3] or 0), item[0]))
     snapshot = {
@@ -204,6 +208,7 @@ def observation_rows(snapshot: dict[str, Any]) -> list[dict[str, Any]]:
                 "supply": finite(row[6]) or 0.0,
                 "finance": finite(row[7]) or 0.0,
             },
+            "mtf": row[9][2] if len(row) > 9 and row[9][0] == MTF_VERSION else {},
             "status": str(row[8] or "UNKNOWN"),
         })
     return result
@@ -548,6 +553,24 @@ def experiment_is_mature(values: dict[str, Any]) -> bool:
     return int(result5.get("cohorts") or 0) >= 20 and int(result20.get("cohorts") or 0) >= 12
 
 
+def paired_mtf(rows, returns, weekly):
+    # Equal universe and identical outcome dates for both portfolios.
+    required = {"daily", "volume", "price"}
+    if weekly:
+        required.add("weekly")
+    available = [r for r in rows if required <= r["mtf"].keys()]
+    if len(available) < 20:
+        return None
+    def score(r):
+        return sum(r["components"][k] for k in ("signal", "trend_volume", "finance")) + sum(r["mtf"][k] for k in required)
+    alternative = sorted(available, key=lambda r: (-score(r), r["code"]))[:20]
+    current = selected_returns(available[:20], returns, require_complete=True)
+    trial = selected_returns(alternative, returns, require_complete=True)
+    if current and trial:
+        return statistics.fmean(current), statistics.fmean(trial)
+    return None
+
+
 def eligible_challenger_names(experiment_result: dict[str, dict[str, Any]]) -> list[str]:
     return [name for name, values in experiment_result.items() if name != "baseline" and experiment_is_mature(values)]
 
@@ -569,6 +592,7 @@ def evaluate(history_root: Path | None = None, core_root: Path | None = None, pr
     portfolio_result: dict[str, dict[str, Any]] = {spec: {} for spec in specs}
     bucket_defs = [(0, 49.999), (50, 59.999), (60, 69.999), (70, 79.999), (80, 89.999), (90, 100.001)]
     bucket_result: dict[str, dict[str, Any]] = {}
+    paired_results = {}
     experiment_result: dict[str, dict[str, Any]] = {name: {} for name in WEIGHT_EXPERIMENTS}
     mature_counts = {"5d": 0, "20d": 0}
     cohort_coverages: dict[str, list[float]] = {"5d": [], "20d": []}
@@ -579,6 +603,7 @@ def evaluate(history_root: Path | None = None, core_root: Path | None = None, pr
         bucket_returns: dict[str, list[float]] = defaultdict(list)
         experiment_cohort_returns: dict[str, list[float]] = defaultdict(list)
         experiment_excess_returns: dict[str, list[float]] = defaultdict(list)
+        pairs = {"daily_18": [], "daily_weekly_26": []}
         matured = 0
         for snapshot in cohorts:
             snapshot_id = str(snapshot.get("snapshot_id") or "")
@@ -593,6 +618,10 @@ def evaluate(history_root: Path | None = None, core_root: Path | None = None, pr
             cohort_coverages[horizon_name].append(coverage)
             matured += 1
             baseline_mean = statistics.fmean(baseline)
+            for key in pairs:
+                result = paired_mtf(rows, returns_by_code, key == "daily_weekly_26")
+                if result:
+                    pairs[key].append(result)
             for spec in specs:
                 selected = portfolio_members(rows, spec)
                 values = selected_returns(selected, returns_by_code, require_complete=spec.startswith("top"))
@@ -616,6 +645,11 @@ def evaluate(history_root: Path | None = None, core_root: Path | None = None, pr
                 mean_value = statistics.fmean(values)
                 experiment_cohort_returns[name].append(mean_value)
                 experiment_excess_returns[name].append(mean_value - baseline_mean)
+        paired_results[horizon_name] = {
+            key: {"cohorts": len(values), "current": metric([a for a,b in values]),
+                  "trial": metric([b for a,b in values]), "difference_pp": metric([b-a for a,b in values])}
+            for key, values in pairs.items()
+        }
         mature_counts[horizon_name] = matured
         for spec in specs:
             base = metric(spec_position_returns[spec]); cohort = metric(spec_cohort_returns[spec]); excess = metric(spec_excess_returns[spec])
@@ -651,7 +685,7 @@ def evaluate(history_root: Path | None = None, core_root: Path | None = None, pr
     coverage_summary = {key: round(statistics.fmean(values) * 100, 2) if values else None for key, values in cohort_coverages.items()}
     outcome_counts = defaultdict(int)
     for value in outcome_index.values(): outcome_counts[str(value.get("reason") or "unknown")] += 1
-    return {"schema_version": 3, "kind": "premium_engine_research_summary", "engine_version": engine_version, "history_start": history_start, "latest_snapshot": latest_snapshot, "snapshot_count": len(snapshots), "snapshot_day_count": len(dated_snapshots), "weekly_cohort_count": len(cohorts), "mature_cohorts": mature_counts, "mean_outcome_coverage_pct": coverage_summary, "outcome_counts": dict(outcome_counts), "newly_finalized": finalization, "recommendation_ready": recommendation_ready, "best_challenger": best_experiment, "eligible_challengers": eligible_experiments, "guardrail": "本番の観察優先度は自動変更しません。各challenger自身の完全なTop20週次コホートを蓄積し、5営業日後20週・20営業日後12週がそろってから研究候補を提示します。成熟した将来リターンは別のoutcome台帳へ固定し、後日のユニバース変更や1年価格窓の更新で再計算しません。", "latest_movers": movers, "portfolios": portfolio_result, "score_buckets": bucket_result, "weight_experiments": experiment_result}
+    return {"schema_version": 3, "kind": "premium_engine_research_summary", "margin_trials": {MTF_VERSION: paired_results}, "engine_version": engine_version, "history_start": history_start, "latest_snapshot": latest_snapshot, "snapshot_count": len(snapshots), "snapshot_day_count": len(dated_snapshots), "weekly_cohort_count": len(cohorts), "mature_cohorts": mature_counts, "mean_outcome_coverage_pct": coverage_summary, "outcome_counts": dict(outcome_counts), "newly_finalized": finalization, "recommendation_ready": recommendation_ready, "best_challenger": best_experiment, "eligible_challengers": eligible_experiments, "guardrail": "本番の観察優先度は自動変更しません。各challenger自身の完全なTop20週次コホートを蓄積し、5営業日後20週・20営業日後12週がそろってから研究候補を提示します。成熟した将来リターンは別のoutcome台帳へ固定し、後日のユニバース変更や1年価格窓の更新で再計算しません。", "latest_movers": movers, "portfolios": portfolio_result, "score_buckets": bucket_result, "weight_experiments": experiment_result}
 
 
 def run(payload_path: Path = PREMIUM_RADAR, history_root: Path | None = None, summary_path: Path = SUMMARY_PATH, core_root: Path | None = None, outcomes_root: Path | None = None, split_archive_path: Path | None = None) -> dict[str, Any]:
