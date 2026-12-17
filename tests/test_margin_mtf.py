@@ -43,3 +43,12 @@ class MarginMTFTests(unittest.TestCase):
         self.assertIsNone(paired_mtf(rows,values,False))
         del payload["margin_mtf_version"]
         self.assertTrue(all(not r["mtf"] for r in observation_rows(compact_snapshot(payload))))
+
+    def test_replaces_weekly_bonus_and_retains_comparator(self):
+        from scripts.build_premium_lab import combine_priority
+        item = dict(priority_score=83, score_components=dict(signal=41,trend_volume=12,finance=4,supply=26),
+                    margin_mtf=dict(points=dict(daily=8,price=6,volume=4)))
+        combine_priority(item)
+        self.assertEqual(item["priority_score"],75)
+        self.assertEqual(item["legacy_priority_score"],83)
+        self.assertEqual(item["score_components"]["supply"],18)

@@ -7,7 +7,7 @@
   <title>かぶたね発見レーダー | かぶたね</title>
   <link rel="stylesheet" href="assets/style.css?v=14">
   <link rel="stylesheet" href="assets/room-gate.css?v=1">
-  <link rel="stylesheet" href="assets/premium-supply-beta.css?v=4">
+  <link rel="stylesheet" href="assets/premium-supply-beta.css?v=5">
 <link rel="stylesheet" href="assets/today-kabutane.css"><link rel="stylesheet" href="assets/free-learning.css?v=3"><script src="assets/free-navigation.js?v=2" defer></script></head>
 <body class="premium-supply-beta-page">
   <div id="roomShell">
@@ -28,7 +28,7 @@
         <details class="kt-method"><summary>観察点と暫定シグナルの見方</summary>
           <p>月足の動き44点、日足と出来高20点、信用需給26点、財務10点の合計です。需給の評価待ちは加点せず、100点満点のまま表示します。点数は調べる順番の目安で、買い推奨ではありません。</p>
           <p>暫定GCは月足RSIが平均線を上抜けた状態、暫定DCは下抜けた状態です。月末までに変わることがあります。</p>
-          <p>信用残高は前日・3営業日前・5営業日前と比較します。日次と週次の試算は観察点に含めません。</p>
+          <p>信用残高は前日・3営業日前・5営業日前と比較します。日次8点、株価との関係6点、出来高との比較4点、週次8点を観察点に含めます。</p>
           <a href="learn.html#premium-research">詳しい見方</a>
         </details>
         <div class="premium-quick-filters" role="group" aria-label="すぐ見る">
@@ -43,13 +43,13 @@
           <label>途中判定<select id="premiumSignal"><option value="all">すべて</option><option value="GC">暫定GC</option><option value="NEAR_GC">GC接近</option><option value="CONTINUE">暫定継続</option><option value="DC">暫定DC</option><option value="OUT">OUT側</option></select></label>
           <label>市場<select id="premiumMarket"><option value="all">3市場すべて</option><option value="プライム">プライム</option><option value="スタンダード">スタンダード</option><option value="グロース">グロース</option></select></label>
           <label>信用需給<select id="premiumSupply"><option value="all">問わない</option><option value="down">買い残減少（5日）</option><option value="up">買い残増加（5日）</option><option value="both">日・週とも減少</option><option value="turn">週は増・日は減</option><option value="yes">改善候補のみ</option><option value="S">Sのみ</option><option value="A">A以上</option></select></label>
-          <label>並び順<select id="premiumSort"><option value="priority">観察優先度</option><option value="spread">月足RSI差</option><option value="volume">出来高変化</option><option value="supply">需給改善度</option><option value="code">コード</option></select></label>
+          <label>並び順<select id="premiumSort"><option value="priority">観察優先度</option><option value="spread">月足RSI差</option><option value="volume">出来高変化</option><option value="supply">信用需給の点数</option><option value="code">コード</option></select></label>
         </div>
         <p id="radarCount" aria-live="polite"></p>
         <div class="premium-table-wrap">
           <table class="premium-table">
             <thead>
-              <tr><th>観察</th><th>途中判定</th><th>銘柄</th><th>現在値</th><th>月足RSI</th><th>日足・出来高</th><th>信用需給</th><th>財務</th><th>理由</th></tr>
+              <tr><th>観察点</th><th>銘柄</th><th>現在値</th><th>途中判定</th><th>買い残5日比</th><th>内訳</th></tr>
             </thead>
             <tbody id="premiumRows"></tbody>
           </table>
@@ -85,6 +85,6 @@
   </div>
 
 
-  <script src="assets/premium-supply-beta.js?v=7" defer></script>
+  <script src="assets/premium-supply-beta.js?v=8" defer></script>
   <script src="assets/today-kabutane.js?v=2" defer></script>
 </body></html>

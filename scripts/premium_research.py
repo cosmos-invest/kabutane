@@ -20,7 +20,7 @@ HISTORY_ROOT = RESEARCH_ROOT / "history"
 OUTCOMES_ROOT = RESEARCH_ROOT / "outcomes"
 SUMMARY_PATH = RESEARCH_ROOT / "summary.json"
 SPLIT_ARCHIVE_ROOT = RESEARCH_ROOT / "split-events"
-ENGINE_VERSION = "priority_v1_44_20_26_10"
+ENGINE_VERSION = "priority_v2_margin_mtf_44_20_26_10"
 TOKYO = ZoneInfo("Asia/Tokyo")
 COMPONENT_MAX = {"signal": 44.0, "trend_volume": 20.0, "supply": 26.0, "finance": 10.0}
 HORIZONS = {"5d": 5, "20d": 20}
@@ -109,6 +109,7 @@ def compact_snapshot(payload: dict[str, Any]) -> dict[str, Any]:
         mtf = row.get("margin_mtf")
         if mtf and payload.get("margin_mtf_version") == MTF_VERSION:
             rows[-1].append([MTF_VERSION, mtf["date"], mtf["points"]])
+            rows[-1].append(row.get("legacy_priority_score"))
     rows = [row for row in rows if row[0] and row[2] is not None]
     rows.sort(key=lambda item: (-(item[3] or 0), item[0]))
     snapshot = {
@@ -208,6 +209,7 @@ def observation_rows(snapshot: dict[str, Any]) -> list[dict[str, Any]]:
                 "supply": finite(row[6]) or 0.0,
                 "finance": finite(row[7]) or 0.0,
             },
+            "legacy_score": finite(row[10]) if len(row) > 10 else None,
             "mtf": row[9][2] if len(row) > 9 and row[9][0] == MTF_VERSION else {},
             "status": str(row[8] or "UNKNOWN"),
         })
@@ -564,7 +566,8 @@ def paired_mtf(rows, returns, weekly):
     def score(r):
         return sum(r["components"][k] for k in ("signal", "trend_volume", "finance")) + sum(r["mtf"][k] for k in required)
     alternative = sorted(available, key=lambda r: (-score(r), r["code"]))[:20]
-    current = selected_returns(available[:20], returns, require_complete=True)
+    original = sorted(available, key=lambda r: (-(r["legacy_score"] if r.get("legacy_score") is not None else r["score"]), r["code"]))
+    current = selected_returns(original[:20], returns, require_complete=True)
     trial = selected_returns(alternative, returns, require_complete=True)
     if current and trial:
         return statistics.fmean(current), statistics.fmean(trial)

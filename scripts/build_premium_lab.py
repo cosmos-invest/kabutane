@@ -14,7 +14,7 @@ CORE_RADAR = ROOT / "data" / "core" / "radar.json"
 SUPPLY_SCREEN = ROOT / "data" / "premium" / "supply-demand-screen.json"
 LARGE_HOLDINGS = ROOT / "data" / "large-holdings" / "latest.json"
 OUTPUT = ROOT / "data" / "premium" / "opportunity-radar.json"
-ENGINE_VERSION = "priority_v1_44_20_26_10"
+ENGINE_VERSION = "priority_v2_margin_mtf_44_20_26_10"
 SCORE_CAPS = {"signal": 44, "trend_volume": 20, "supply": 26, "finance": 10}
 
 
@@ -193,6 +193,15 @@ def build_row(row: dict[str, Any], supply: dict[str, Any] | None, large_event: d
     }
 
 
+def combine_priority(item):
+    """Replace, never stack, the historical weekly component."""
+    item["legacy_priority_score"] = item["priority_score"]
+    detail = item.get("margin_mtf") or {}
+    parts = item["score_components"]
+    parts["supply"] = sum(detail.get("points", {}).values())
+    item["priority_score"] = round(sum(parts.values()), 1)
+
+
 def build_payload() -> dict[str, Any]:
     from quote_quality import valid_price
     recorded_at = datetime.now(timezone.utc).isoformat()
@@ -215,6 +224,8 @@ def build_payload() -> dict[str, Any]:
         if valid_price(row.get("current_price"))
     ]
     margin_mtf.attach(rows, ROOT / "data", supply_payload.get("latest_date"))
+    for item in rows:
+        combine_priority(item)
     rows.sort(key=lambda item: (-float(item.get("priority_score") or 0), str(item.get("code") or "")))
     for rank, item in enumerate(rows, start=1):
         item["priority_rank"] = rank
@@ -247,7 +258,7 @@ def build_payload() -> dict[str, Any]:
         "early_supply_combo_count": composite,
         "large_holding_count": sum(item.get("large_holding") is not None for item in rows),
         "large_holdings_generated_at": large_payload.get("generated_at"),
-        "notice": "観察優先度は買い推奨ではありません。暫定月足RSI・日足トレンド/出来高・JPX週次信用残高・取得済み財務を同じ画面で比較するためのβ指標です。EDINET大口保有は参考表示のみで、観察優先度へ加点しません。",
+        "notice": "観察優先度は買い推奨ではありません。暫定月足RSI・日足トレンド/出来高・JPX日次・週次信用残高・取得済み財務を同じ画面で比較するためのβ指標です。EDINET大口保有は参考表示のみで、観察優先度へ加点しません。",
         "records": rows,
     }
 

@@ -14,34 +14,34 @@
   #premiumFinder .premium-controls {grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
   #premiumFinder .premium-controls :is(input,select) {width:100%;min-width:0;font-size:16px}
 }
-.radar-toggle {display:none}
-@media(max-width:760px) {
-  #premiumFinder .premium-table-wrap {border:0;overflow:visible}
-  #premiumFinder .premium-table,#premiumFinder tbody {display:block;min-width:0;width:100%}
-  #premiumFinder thead {display:none}
-  #premiumRows tr {display:grid;grid-template-columns:1fr auto;align-items:center;border:1px solid #dae8dd;border-radius:14px;padding:12px;margin:0 0 10px;gap:8px}
-  #premiumRows tr td {min-width:0;white-space:normal;overflow-wrap:anywhere;font-size:14px;border:none;padding:0}
-  #premiumRows tr td:nth-child(3) {grid-area:1/1}
-  #premiumRows tr td:first-child {grid-area:1/2;text-align:right}
-  #premiumRows tr td:first-child::before {content:"観察点 ";font-size:12px}
-  #premiumRows tr td:first-child>* {display:inline}
-  #premiumRows tr td:nth-child(2) {grid-area:2/1}
-  #premiumRows tr td:nth-child(4) {grid-area:2/2;text-align:right}
-  #premiumRows .premium-stock-link {font-size:15px;white-space:normal}
-  #premiumRows .radar-toggle {display:block;margin:4px 0 0 auto;background:#edf6ef;color:#20573d;border:0;border-radius:10px;padding:10px 12px;min-height:44px}
-  #premiumRows tr td:nth-child(n+5) {display:none;grid-column:1/-1;border-top:1px solid #e2eee6;padding-top:7px}
-  #premiumRows tr.expanded td:nth-child(n+5) {display:block}
-  #premiumRows tr td:nth-child(n+5)::before {font-weight:700;color:#20573d}
-  #premiumRows td:nth-child(5)::before {content:"月足RSI "}
-  #premiumRows td:nth-child(6)::before {content:"日足と出来高 "}
-  #premiumRows td:nth-child(7)::before {content:"信用需給 "}
-  #premiumRows td:nth-child(8)::before {content:"財務 "}
-  #premiumRows td:nth-child(9)::before {content:"観察の理由 "}
-}
-
 .mtf-balance {display:grid;gap:4px;min-width:158px;line-height:1.6;color:#294837;white-space:normal}
 .mtf-balance summary {cursor:pointer;font-weight:700;padding:8px 0;color:#1c6247}
 .mtf-balance p {margin:0 0 6px}
 
-#premiumRows .mtf-preview {color:#315845;font-size:12px}
-@media(min-width:761px){#premiumRows .mtf-preview {display:none}}
+#premiumFinder .premium-table {min-width:0;width:100%;font-variant-numeric:tabular-nums}
+#premiumFinder .premium-table th {font-size:13px;white-space:nowrap}
+#premiumRows .radar-line td {font-size:14px;padding:6px 9px;vertical-align:middle;line-height:1.35;white-space:nowrap}
+#premiumRows .radar-line td:nth-child(2) {white-space:normal;overflow-wrap:anywhere}
+#premiumRows .radar-line td:first-child small {display:inline}
+#premiumRows .premium-stock-link {display:block;font-size:14px;color:#20553f}
+#premiumRows .priority-score {font-size:18px}
+#premiumRows .radar-toggle {min-height:40px;border:0;border-radius:10px;background:#edf6ef;color:#174c35;padding:6px 12px;cursor:pointer;font-weight:700}
+#premiumRows .radar-detail td {white-space:normal;background:#f5faf6;color:#294837;padding:14px;font-size:14px}
+.radar-columns {display:grid;gap:15px;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr))}
+.radar-mobile-label {display:none!important}
+@media(max-width:760px){
+  #premiumFinder .premium-table-wrap {border:0;overflow:visible}
+  #premiumFinder .premium-table,#premiumFinder tbody {display:block}
+  #premiumFinder thead {display:none}
+  #premiumRows .radar-line {display:grid;grid-template-columns:minmax(0,1fr) auto auto;align-items:center;gap:4px 8px;padding:9px 4px;border-bottom:1px solid #dbe7df}
+  #premiumRows .radar-line td {border:0;padding:0;font-size:13px;min-width:0}
+  #premiumRows .radar-line td:first-child {grid-area:1/3;text-align:center}
+  #premiumRows .radar-line td:nth-child(2) {grid-area:1/1}
+  #premiumRows .radar-line td:nth-child(3) {grid-area:1/2;text-align:right}
+  #premiumRows .radar-line td:nth-child(4) {grid-area:2/2}
+  #premiumRows .radar-line td:nth-child(5) {grid-area:2/1;white-space:normal}
+  #premiumRows .radar-line td:nth-child(6) {grid-area:2/3}
+  #premiumRows .radar-mobile-label {display:inline!important}
+  #premiumRows .radar-detail,#premiumRows .radar-detail td {display:block}
+  #premiumRows .radar-toggle {padding:5px 8px;min-height:44px}
+}

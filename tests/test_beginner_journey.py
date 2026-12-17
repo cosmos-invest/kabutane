@@ -76,7 +76,7 @@ class BeginnerJourneyTests(unittest.TestCase):
             self.assertIn(key, html)
         for key in ("premiumStarterCards", "premiumPreviousReview", "premium-research.js", "ktHealthRows", "premiumLargeHolder"):
             self.assertNotIn(key, html)
-        self.assertIn("最大74点", read("learn.html"))
+        self.assertIn("最大92点", read("learn.html"))
         self.assertIn("買わずに観察を続けることも前進", read("learn.html"))
 
 
