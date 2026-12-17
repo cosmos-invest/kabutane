@@ -2,7 +2,7 @@
   "code": "7422",
   "ticker": "7422.T",
   "name": "東邦レマック",
-  "generated_at": "2026-12-16T09:34:33.858162+00:00",
+  "generated_at": "2026-12-17T08:03:16.179311+00:00",
   "record": {
     "code": "7422",
     "ticker": "7422.T",
@@ -19,7 +19,7 @@
     "gc_price": 518.0,
     "signal_month_close": 484.0,
     "period_price": 484.0,
-    "return_since_gc_pct": 5.6,
+    "return_since_gc_pct": -2.32,
     "sma25": 401.92,
     "sma75": 381.15,
     "sma200": 423.17,
@@ -45,8 +45,8 @@
     "mvp_signal": true,
     "cosmos_focus": false,
     "cosmos_focus_type": null,
-    "current_price": 547.0,
-    "change_from_signal_month_pct": 13.02,
+    "current_price": 506.0,
+    "change_from_signal_month_pct": 4.55,
     "per": 193.75,
     "forward_per": null,
     "pbr": 0.48,
@@ -11037,6 +11037,21 @@
       "rsi5": 53.57,
       "monthly_rsi14": 53.57,
       "monthly_rsi_ma5": 50.62
+    },
+    {
+      "date": "2026-12-17",
+      "open": 511.0,
+      "high": 520.0,
+      "low": 503.0,
+      "close": 506.0,
+      "volume": 19100.0,
+      "sma25": 515.0,
+      "sma75": 484.56,
+      "sma200": 428.06,
+      "rsi14": 50.62,
+      "rsi5": 53.57,
+      "monthly_rsi14": 53.57,
+      "monthly_rsi_ma5": 50.62
     }
   ],
   "cross_events": [
@@ -11156,6 +11171,12 @@
     },
     {
       "date": "2026-06-18",
+      "type": "DIVIDEND",
+      "label": "配当",
+      "detail": "1株 5.7円"
+    },
+    {
+      "date": "2026-12-17",
       "type": "DIVIDEND",
       "label": "配当",
       "detail": "1株 5.7円"
@@ -11381,9 +11402,9 @@
       "start_month": "2026-09",
       "start_price": 518.0,
       "end_month": null,
-      "end_price": 547.0,
+      "end_price": 506.0,
       "status": "ACTIVE",
-      "return_pct": 5.6,
+      "return_pct": -2.32,
       "max_return_pct": 0.39,
       "min_return_pct": -6.56,
       "duration_months": 3
