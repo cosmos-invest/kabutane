@@ -1,18 +1,18 @@
 {
   "schema_version": "kabutane_daily_events_v1",
-  "generated_at": "2026-12-17T17:31:43.926004+00:00",
+  "generated_at": "2026-12-18T17:16:12.851902+00:00",
   "snapshot_date": "2026-12-17",
   "previous_snapshot_date": "2026-12-16",
   "comparison_state": "compared",
   "signal_version": "tv_wilder_rsi14_sma5_v1",
   "signal_month": "2026-11",
   "summary": {
-    "event_count": 658,
-    "high_count": 18,
-    "medium_count": 72,
-    "low_count": 568,
-    "signal_count": 60,
-    "ranking_count": 569,
+    "event_count": 662,
+    "high_count": 19,
+    "medium_count": 74,
+    "low_count": 569,
+    "signal_count": 63,
+    "ranking_count": 570,
     "price_count": 0,
     "performance_count": 29
   },
@@ -134,6 +134,30 @@
       "after": {
         "status": "DC",
         "spread": -0.77,
+        "price_date": "2026-12-17"
+      }
+    },
+    {
+      "event_id": "2026-12-17:PROVISIONAL_DC:2668:95f2f9da9760",
+      "date": "2026-12-17",
+      "type": "PROVISIONAL_DC",
+      "category": "signal",
+      "severity": "high",
+      "priority": 92,
+      "code": "2668",
+      "ticker": "2668.T",
+      "name": "タビオ",
+      "market": "スタンダード",
+      "sector": "卸売業",
+      "title": "暫定DCを検出",
+      "detail": "当月途中の最新日足で試算した月足RSIが、正式判定と異なる側へ動いています。月末確定までは参考情報です。",
+      "before": {
+        "status": "CONTINUE",
+        "spread": 0.2
+      },
+      "after": {
+        "status": "DC",
+        "spread": -0.59,
         "price_date": "2026-12-17"
       }
     },
@@ -864,6 +888,29 @@
       }
     },
     {
+      "event_id": "2026-12-17:PROVISIONAL_RECOVERY:8225:6e08c9fb3b6d",
+      "date": "2026-12-17",
+      "type": "PROVISIONAL_RECOVERY",
+      "category": "signal",
+      "severity": "medium",
+      "priority": 82,
+      "code": "8225",
+      "ticker": "8225.T",
+      "name": "タカチホ",
+      "market": "スタンダード",
+      "sector": "卸売業",
+      "title": "暫定シグナルが正式状態側へ回復",
+      "detail": "前回は正式判定と異なる暫定状態でしたが、最新日足では正式状態側へ戻りました。",
+      "before": {
+        "status": "DC",
+        "spread": -0.1
+      },
+      "after": {
+        "status": "CONTINUE",
+        "spread": 0.72
+      }
+    },
+    {
       "event_id": "2026-12-17:PROVISIONAL_RECOVERY:9346:127ddcf9c1d3",
       "date": "2026-12-17",
       "type": "PROVISIONAL_RECOVERY",
@@ -995,6 +1042,27 @@
       },
       "after": {
         "spread": 0.24
+      }
+    },
+    {
+      "event_id": "2026-12-17:RSI_NEAR_CROSS:220A:d5817580ba46",
+      "date": "2026-12-17",
+      "type": "RSI_NEAR_CROSS",
+      "category": "signal",
+      "severity": "medium",
+      "priority": 76,
+      "code": "220A",
+      "ticker": "220A.T",
+      "name": "Ｆａｂｅｒ　Ｃｏｍｐａｎｙ",
+      "market": "スタンダード",
+      "sector": "情報・通信業",
+      "title": "月足RSIがクロス接近",
+      "detail": "暫定月足RSI14と5か月MAの差が 0.94pt まで縮まりました。",
+      "before": {
+        "spread": 1.23
+      },
+      "after": {
+        "spread": 0.94
       }
     },
     {
@@ -2211,7 +2279,7 @@
       }
     },
     {
-      "event_id": "2026-12-17:RANK_MOVE:1780:a62418430f1e",
+      "event_id": "2026-12-17:RANK_MOVE:1780:6b7d3069c88b",
       "date": "2026-12-17",
       "type": "RANK_MOVE",
       "category": "ranking",
@@ -2223,13 +2291,13 @@
       "market": "プライム",
       "sector": "建設業",
       "title": "順位が低下",
-      "detail": "GC後リターン順位が 469位 → 565位（96位変動）。",
+      "detail": "GC後リターン順位が 469位 → 564位（95位変動）。",
       "before": {
         "rank": 469
       },
       "after": {
-        "rank": 565,
-        "move": -96
+        "rank": 564,
+        "move": -95
       }
     },
     {
@@ -2321,7 +2389,7 @@
       }
     },
     {
-      "event_id": "2026-12-17:RANK_MOVE:1853:8226d6af7b24",
+      "event_id": "2026-12-17:RANK_MOVE:1853:b4f097314819",
       "date": "2026-12-17",
       "type": "RANK_MOVE",
       "category": "ranking",
@@ -2333,13 +2401,13 @@
       "market": "スタンダード",
       "sector": "建設業",
       "title": "順位が低下",
-      "detail": "GC後リターン順位が 579位 → 594位（15位変動）。",
+      "detail": "GC後リターン順位が 579位 → 593位（14位変動）。",
       "before": {
         "rank": 579
       },
       "after": {
-        "rank": 594,
-        "move": -15
+        "rank": 593,
+        "move": -14
       }
     },
     {
@@ -2409,7 +2477,7 @@
       }
     },
     {
-      "event_id": "2026-12-17:RANK_MOVE:1878:83b469b2ddae",
+      "event_id": "2026-12-17:RANK_MOVE:1878:da55e3913f89",
       "date": "2026-12-17",
       "type": "RANK_MOVE",
       "category": "ranking",
@@ -2421,13 +2489,13 @@
       "market": "プライム",
       "sector": "不動産業",
       "title": "順位が低下",
-      "detail": "GC後リターン順位が 538位 → 562位（24位変動）。",
+      "detail": "GC後リターン順位が 538位 → 561位（23位変動）。",
       "before": {
         "rank": 538
       },
       "after": {
-        "rank": 562,
-        "move": -24
+        "rank": 561,
+        "move": -23
       }
     },
     {
@@ -2475,7 +2543,7 @@
       }
     },
     {
-      "event_id": "2026-12-17:RANK_MOVE:1921:b11c5b77ae7b",
+      "event_id": "2026-12-17:RANK_MOVE:1921:6dd653fcf015",
       "date": "2026-12-17",
       "type": "RANK_MOVE",
       "category": "ranking",
@@ -2487,13 +2555,13 @@
       "market": "スタンダード",
       "sector": "建設業",
       "title": "順位が上昇",
-      "detail": "GC後リターン順位が 584位 → 561位（23位変動）。",
+      "detail": "GC後リターン順位が 584位 → 560位（24位変動）。",
       "before": {
         "rank": 584
       },
       "after": {
-        "rank": 561,
-        "move": 23
+        "rank": 560,
+        "move": 24
       }
     },
     {
@@ -3003,6 +3071,28 @@
       }
     },
     {
+      "event_id": "2026-12-17:RANK_MOVE:220A:c80e1a9d2037",
+      "date": "2026-12-17",
+      "type": "RANK_MOVE",
+      "category": "ranking",
+      "severity": "low",
+      "priority": 55,
+      "code": "220A",
+      "ticker": "220A.T",
+      "name": "Ｆａｂｅｒ　Ｃｏｍｐａｎｙ",
+      "market": "スタンダード",
+      "sector": "情報・通信業",
+      "title": "順位が低下",
+      "detail": "GC後リターン順位が 541位 → 565位（24位変動）。",
+      "before": {
+        "rank": 541
+      },
+      "after": {
+        "rank": 565,
+        "move": -24
+      }
+    },
+    {
       "event_id": "2026-12-17:RANK_MOVE:2212:6fabe4255772",
       "date": "2026-12-17",
       "type": "RANK_MOVE",
@@ -3135,28 +3225,6 @@
       }
     },
     {
-      "event_id": "2026-12-17:RANK_MOVE:2268:c02a8ce6d640",
-      "date": "2026-12-17",
-      "type": "RANK_MOVE",
-      "category": "ranking",
-      "severity": "low",
-      "priority": 55,
-      "code": "2268",
-      "ticker": "2268.T",
-      "name": "Ｂ－Ｒ　サーティワン　アイスクリーム",
-      "market": "スタンダード",
-      "sector": "食料品",
-      "title": "順位が低下",
-      "detail": "GC後リターン順位が 546位 → 551位（5位変動）。",
-      "before": {
-        "rank": 546
-      },
-      "after": {
-        "rank": 551,
-        "move": -5
-      }
-    },
-    {
       "event_id": "2026-12-17:RANK_MOVE:2269:07d851b720c4",
       "date": "2026-12-17",
       "type": "RANK_MOVE",
@@ -3201,7 +3269,7 @@
       }
     },
     {
-      "event_id": "2026-12-17:RANK_MOVE:2303:789625274648",
+      "event_id": "2026-12-17:RANK_MOVE:2303:adaf22519cb4",
       "date": "2026-12-17",
       "type": "RANK_MOVE",
       "category": "ranking",
@@ -3213,13 +3281,13 @@
       "market": "スタンダード",
       "sector": "情報・通信業",
       "title": "順位が低下",
-      "detail": "GC後リターン順位が 523位 → 529位（6位変動）。",
+      "detail": "GC後リターン順位が 523位 → 528位（5位変動）。",
       "before": {
         "rank": 523
       },
       "after": {
-        "rank": 529,
-        "move": -6
+        "rank": 528,
+        "move": -5
       }
     },
     {
@@ -3333,7 +3401,7 @@
       }
     },
     {
-      "event_id": "2026-12-17:RANK_MOVE:2432:26ed78ff0dec",
+      "event_id": "2026-12-17:RANK_MOVE:2432:7560cdead932",
       "date": "2026-12-17",
       "type": "RANK_MOVE",
       "category": "ranking",
@@ -3345,13 +3413,13 @@
       "market": "プライム",
       "sector": "情報・通信業",
       "title": "順位が低下",
-      "detail": "GC後リターン順位が 595位 → 621位（26位変動）。",
+      "detail": "GC後リターン順位が 595位 → 622位（27位変動）。",
       "before": {
         "rank": 595
       },
       "after": {
-        "rank": 621,
-        "move": -26
+        "rank": 622,
+        "move": -27
       }
     },
     {
@@ -3421,7 +3489,7 @@
       }
     },
     {
-      "event_id": "2026-12-17:RANK_MOVE:2480:7cf0b6a98f3e",
+      "event_id": "2026-12-17:RANK_MOVE:2480:b207c31a3176",
       "date": "2026-12-17",
       "type": "RANK_MOVE",
       "category": "ranking",
@@ -3433,13 +3501,13 @@
       "market": "スタンダード",
       "sector": "情報・通信業",
       "title": "順位が低下",
-      "detail": "GC後リターン順位が 582位 → 592位（10位変動）。",
+      "detail": "GC後リターン順位が 582位 → 594位（12位変動）。",
       "before": {
         "rank": 582
       },
       "after": {
-        "rank": 592,
-        "move": -10
+        "rank": 594,
+        "move": -12
       }
     },
     {
@@ -3531,7 +3599,7 @@
       }
     },
     {
-      "event_id": "2026-12-17:RANK_MOVE:2503:8f091e572553",
+      "event_id": "2026-12-17:RANK_MOVE:2503:e6c734a7bf68",
       "date": "2026-12-17",
       "type": "RANK_MOVE",
       "category": "ranking",
@@ -3543,13 +3611,13 @@
       "market": "プライム",
       "sector": "食料品",
       "title": "順位が上昇",
-      "detail": "GC後リターン順位が 674位 → 653位（21位変動）。",
+      "detail": "GC後リターン順位が 674位 → 654位（20位変動）。",
       "before": {
         "rank": 674
       },
       "after": {
-        "rank": 653,
-        "move": 21
+        "rank": 654,
+        "move": 20
       }
     },
     {
@@ -3729,7 +3797,7 @@
       }
     },
     {
-      "event_id": "2026-12-17:RANK_MOVE:2668:fd01878c9a5b",
+      "event_id": "2026-12-17:RANK_MOVE:2668:eb1b6563ca2b",
       "date": "2026-12-17",
       "type": "RANK_MOVE",
       "category": "ranking",
@@ -3741,13 +3809,13 @@
       "market": "スタンダード",
       "sector": "卸売業",
       "title": "順位が低下",
-      "detail": "GC後リターン順位が 517位 → 524位（7位変動）。",
+      "detail": "GC後リターン順位が 517位 → 534位（17位変動）。",
       "before": {
         "rank": 517
       },
       "after": {
-        "rank": 524,
-        "move": -7
+        "rank": 534,
+        "move": -17
       }
     },
     {
@@ -3839,7 +3907,7 @@
       }
     },
     {
-      "event_id": "2026-12-17:RANK_MOVE:2796:6861f1b21cd2",
+      "event_id": "2026-12-17:RANK_MOVE:2796:e6752a983a70",
       "date": "2026-12-17",
       "type": "RANK_MOVE",
       "category": "ranking",
@@ -3851,13 +3919,13 @@
       "market": "スタンダード",
       "sector": "小売業",
       "title": "順位が上昇",
-      "detail": "GC後リターン順位が 656位 → 630位（26位変動）。",
+      "detail": "GC後リターン順位が 656位 → 631位（25位変動）。",
       "before": {
         "rank": 656
       },
       "after": {
-        "rank": 630,
-        "move": 26
+        "rank": 631,
+        "move": 25
       }
     },
     {
@@ -3949,7 +4017,7 @@
       }
     },
     {
-      "event_id": "2026-12-17:RANK_MOVE:2813:a8c6e8cb4bd5",
+      "event_id": "2026-12-17:RANK_MOVE:2813:ad111ceb3569",
       "date": "2026-12-17",
       "type": "RANK_MOVE",
       "category": "ranking",
@@ -3961,13 +4029,13 @@
       "market": "スタンダード",
       "sector": "食料品",
       "title": "順位が上昇",
-      "detail": "GC後リターン順位が 554位 → 548位（6位変動）。",
+      "detail": "GC後リターン順位が 554位 → 547位（7位変動）。",
       "before": {
         "rank": 554
       },
       "after": {
-        "rank": 548,
-        "move": 6
+        "rank": 547,
+        "move": 7
       }
     },
     {
@@ -4015,7 +4083,7 @@
       }
     },
     {
-      "event_id": "2026-12-17:RANK_MOVE:281A:cd2be1c461c0",
+      "event_id": "2026-12-17:RANK_MOVE:281A:fb871d9508dd",
       "date": "2026-12-17",
       "type": "RANK_MOVE",
       "category": "ranking",
@@ -4027,13 +4095,13 @@
       "market": "グロース",
       "sector": "情報・通信業",
       "title": "順位が上昇",
-      "detail": "GC後リターン順位が 636位 → 564位（72位変動）。",
+      "detail": "GC後リターン順位が 636位 → 563位（73位変動）。",
       "before": {
         "rank": 636
       },
       "after": {
-        "rank": 564,
-        "move": 72
+        "rank": 563,
+        "move": 73
       }
     },
     {
@@ -4169,7 +4237,7 @@
       }
     },
     {
-      "event_id": "2026-12-17:RANK_MOVE:2924:b08bcf31ec1d",
+      "event_id": "2026-12-17:RANK_MOVE:2924:74576d2a9160",
       "date": "2026-12-17",
       "type": "RANK_MOVE",
       "category": "ranking",
@@ -4181,13 +4249,13 @@
       "market": "スタンダード",
       "sector": "食料品",
       "title": "順位が低下",
-      "detail": "GC後リターン順位が 561位 → 624位（63位変動）。",
+      "detail": "GC後リターン順位が 561位 → 625位（64位変動）。",
       "before": {
         "rank": 561
       },
       "after": {
-        "rank": 624,
-        "move": -63
+        "rank": 625,
+        "move": -64
       }
     },
     {
@@ -4301,7 +4369,7 @@
       }
     },
     {
-      "event_id": "2026-12-17:RANK_MOVE:3030:f76da5485d01",
+      "event_id": "2026-12-17:RANK_MOVE:3030:0ae921884813",
       "date": "2026-12-17",
       "type": "RANK_MOVE",
       "category": "ranking",
@@ -4313,13 +4381,13 @@
       "market": "スタンダード",
       "sector": "小売業",
       "title": "順位が上昇",
-      "detail": "GC後リターン順位が 635位 → 623位（12位変動）。",
+      "detail": "GC後リターン順位が 635位 → 624位（11位変動）。",
       "before": {
         "rank": 635
       },
       "after": {
-        "rank": 623,
-        "move": 12
+        "rank": 624,
+        "move": 11
       }
     },
     {
@@ -4499,7 +4567,7 @@
       }
     },
     {
-      "event_id": "2026-12-17:RANK_MOVE:3092:9a9537482be1",
+      "event_id": "2026-12-17:RANK_MOVE:3092:deb1a71b9918",
       "date": "2026-12-17",
       "type": "RANK_MOVE",
       "category": "ranking",
@@ -4511,13 +4579,13 @@
       "market": "プライム",
       "sector": "小売業",
       "title": "順位が低下",
-      "detail": "GC後リターン順位が 507位 → 533位（26位変動）。",
+      "detail": "GC後リターン順位が 507位 → 532位（25位変動）。",
       "before": {
         "rank": 507
       },
       "after": {
-        "rank": 533,
-        "move": -26
+        "rank": 532,
+        "move": -25
       }
     },
     {
@@ -4587,7 +4655,7 @@
       }
     },
     {
-      "event_id": "2026-12-17:RANK_MOVE:3161:6e5169200d8d",
+      "event_id": "2026-12-17:RANK_MOVE:3161:a8740b4959f6",
       "date": "2026-12-17",
       "type": "RANK_MOVE",
       "category": "ranking",
@@ -4599,13 +4667,13 @@
       "market": "スタンダード",
       "sector": "卸売業",
       "title": "順位が低下",
-      "detail": "GC後リターン順位が 640位 → 656位（16位変動）。",
+      "detail": "GC後リターン順位が 640位 → 657位（17位変動）。",
       "before": {
         "rank": 640
       },
       "after": {
-        "rank": 656,
-        "move": -16
+        "rank": 657,
+        "move": -17
       }
     },
     {
@@ -4697,7 +4765,7 @@
       }
     },
     {
-      "event_id": "2026-12-17:RANK_MOVE:3252:7e43f8772db7",
+      "event_id": "2026-12-17:RANK_MOVE:3252:def695152afd",
       "date": "2026-12-17",
       "type": "RANK_MOVE",
       "category": "ranking",
@@ -4709,13 +4777,13 @@
       "market": "プライム",
       "sector": "不動産業",
       "title": "順位が上昇",
-      "detail": "GC後リターン順位が 668位 → 633位（35位変動）。",
+      "detail": "GC後リターン順位が 668位 → 634位（34位変動）。",
       "before": {
         "rank": 668
       },
       "after": {
-        "rank": 633,
-        "move": 35
+        "rank": 634,
+        "move": 34
       }
     },
     {
@@ -5599,7 +5667,7 @@
       }
     },
     {
-      "event_id": "2026-12-17:RANK_MOVE:3840:f9aaf501e77a",
+      "event_id": "2026-12-17:RANK_MOVE:3840:9b830a931a96",
       "date": "2026-12-17",
       "type": "RANK_MOVE",
       "category": "ranking",
@@ -5611,13 +5679,13 @@
       "market": "スタンダード",
       "sector": "情報・通信業",
       "title": "順位が低下",
-      "detail": "GC後リターン順位が 591位 → 649位（58位変動）。",
+      "detail": "GC後リターン順位が 591位 → 650位（59位変動）。",
       "before": {
         "rank": 591
       },
       "after": {
-        "rank": 649,
-        "move": -58
+        "rank": 650,
+        "move": -59
       }
     },
     {
@@ -6127,7 +6195,7 @@
       }
     },
     {
-      "event_id": "2026-12-17:RANK_MOVE:4046:090d6b0d41fc",
+      "event_id": "2026-12-17:RANK_MOVE:4046:1264b78ce703",
       "date": "2026-12-17",
       "type": "RANK_MOVE",
       "category": "ranking",
@@ -6139,13 +6207,13 @@
       "market": "プライム",
       "sector": "化学",
       "title": "順位が上昇",
-      "detail": "GC後リターン順位が 566位 → 559位（7位変動）。",
+      "detail": "GC後リターン順位が 566位 → 558位（8位変動）。",
       "before": {
         "rank": 566
       },
       "after": {
-        "rank": 559,
-        "move": 7
+        "rank": 558,
+        "move": 8
       }
     },
     {
@@ -6171,7 +6239,7 @@
       }
     },
     {
-      "event_id": "2026-12-17:RANK_MOVE:4057:045998b9c894",
+      "event_id": "2026-12-17:RANK_MOVE:4057:289dfe2b22ad",
       "date": "2026-12-17",
       "type": "RANK_MOVE",
       "category": "ranking",
@@ -6183,13 +6251,13 @@
       "market": "グロース",
       "sector": "情報・通信業",
       "title": "順位が低下",
-      "detail": "GC後リターン順位が 574位 → 634位（60位変動）。",
+      "detail": "GC後リターン順位が 574位 → 635位（61位変動）。",
       "before": {
         "rank": 574
       },
       "after": {
-        "rank": 634,
-        "move": -60
+        "rank": 635,
+        "move": -61
       }
     },
     {
@@ -6545,7 +6613,7 @@
       }
     },
     {
-      "event_id": "2026-12-17:RANK_MOVE:4218:448da38a0d59",
+      "event_id": "2026-12-17:RANK_MOVE:4218:aec49395db86",
       "date": "2026-12-17",
       "type": "RANK_MOVE",
       "category": "ranking",
@@ -6557,13 +6625,13 @@
       "market": "プライム",
       "sector": "化学",
       "title": "順位が低下",
-      "detail": "GC後リターン順位が 605位 → 625位（20位変動）。",
+      "detail": "GC後リターン順位が 605位 → 626位（21位変動）。",
       "before": {
         "rank": 605
       },
       "after": {
-        "rank": 625,
-        "move": -20
+        "rank": 626,
+        "move": -21
       }
     },
     {
@@ -6677,7 +6745,7 @@
       }
     },
     {
-      "event_id": "2026-12-17:RANK_MOVE:4255:5a8350ff158d",
+      "event_id": "2026-12-17:RANK_MOVE:4255:feba161d4e66",
       "date": "2026-12-17",
       "type": "RANK_MOVE",
       "category": "ranking",
@@ -6689,13 +6757,13 @@
       "market": "グロース",
       "sector": "情報・通信業",
       "title": "順位が上昇",
-      "detail": "GC後リターン順位が 693位 → 652位（41位変動）。",
+      "detail": "GC後リターン順位が 693位 → 653位（40位変動）。",
       "before": {
         "rank": 693
       },
       "after": {
-        "rank": 652,
-        "move": 41
+        "rank": 653,
+        "move": 40
       }
     },
     {
@@ -6787,7 +6855,7 @@
       }
     },
     {
-      "event_id": "2026-12-17:RANK_MOVE:4406:c7c316897dc4",
+      "event_id": "2026-12-17:RANK_MOVE:4406:7cede2367cf2",
       "date": "2026-12-17",
       "type": "RANK_MOVE",
       "category": "ranking",
@@ -6799,13 +6867,13 @@
       "market": "スタンダード",
       "sector": "化学",
       "title": "順位が上昇",
-      "detail": "GC後リターン順位が 660位 → 645位（15位変動）。",
+      "detail": "GC後リターン順位が 660位 → 646位（14位変動）。",
       "before": {
         "rank": 660
       },
       "after": {
-        "rank": 645,
-        "move": 15
+        "rank": 646,
+        "move": 14
       }
     },
     {
@@ -7095,7 +7163,7 @@
       }
     },
     {
-      "event_id": "2026-12-17:RANK_MOVE:4536:d1cfa39d35b5",
+      "event_id": "2026-12-17:RANK_MOVE:4536:cd3b54287a75",
       "date": "2026-12-17",
       "type": "RANK_MOVE",
       "category": "ranking",
@@ -7107,17 +7175,17 @@
       "market": "プライム",
       "sector": "医薬品",
       "title": "順位が低下",
-      "detail": "GC後リターン順位が 628位 → 635位（7位変動）。",
+      "detail": "GC後リターン順位が 628位 → 636位（8位変動）。",
       "before": {
         "rank": 628
       },
       "after": {
-        "rank": 635,
-        "move": -7
+        "rank": 636,
+        "move": -8
       }
     },
     {
-      "event_id": "2026-12-17:RANK_MOVE:4538:8d3a3217fce4",
+      "event_id": "2026-12-17:RANK_MOVE:4538:2f2364d0c364",
       "date": "2026-12-17",
       "type": "RANK_MOVE",
       "category": "ranking",
@@ -7129,13 +7197,13 @@
       "market": "プライム",
       "sector": "医薬品",
       "title": "順位が上昇",
-      "detail": "GC後リターン順位が 557位 → 525位（32位変動）。",
+      "detail": "GC後リターン順位が 557位 → 524位（33位変動）。",
       "before": {
         "rank": 557
       },
       "after": {
-        "rank": 525,
-        "move": 32
+        "rank": 524,
+        "move": 33
       }
     },
     {
@@ -7271,7 +7339,7 @@
       }
     },
     {
-      "event_id": "2026-12-17:RANK_MOVE:4568:4468b3f68583",
+      "event_id": "2026-12-17:RANK_MOVE:4568:6ee6b1dbedff",
       "date": "2026-12-17",
       "type": "RANK_MOVE",
       "category": "ranking",
@@ -7283,13 +7351,13 @@
       "market": "プライム",
       "sector": "医薬品",
       "title": "順位が上昇",
-      "detail": "GC後リターン順位が 589位 → 557位（32位変動）。",
+      "detail": "GC後リターン順位が 589位 → 556位（33位変動）。",
       "before": {
         "rank": 589
       },
       "after": {
-        "rank": 557,
-        "move": 32
+        "rank": 556,
+        "move": 33
       }
     },
     {
@@ -7843,7 +7911,7 @@
       }
     },
     {
-      "event_id": "2026-12-17:RANK_MOVE:4838:469c0ea59727",
+      "event_id": "2026-12-17:RANK_MOVE:4838:b772f2227ffa",
       "date": "2026-12-17",
       "type": "RANK_MOVE",
       "category": "ranking",
@@ -7855,13 +7923,13 @@
       "market": "スタンダード",
       "sector": "情報・通信業",
       "title": "順位が低下",
-      "detail": "GC後リターン順位が 624位 → 646位（22位変動）。",
+      "detail": "GC後リターン順位が 624位 → 647位（23位変動）。",
       "before": {
         "rank": 624
       },
       "after": {
-        "rank": 646,
-        "move": -22
+        "rank": 647,
+        "move": -23
       }
     },
     {
@@ -8173,7 +8241,7 @@
       }
     },
     {
-      "event_id": "2026-12-17:RANK_MOVE:4994:7c7c7e77e63a",
+      "event_id": "2026-12-17:RANK_MOVE:4994:4a054d7fecd5",
       "date": "2026-12-17",
       "type": "RANK_MOVE",
       "category": "ranking",
@@ -8185,13 +8253,13 @@
       "market": "スタンダード",
       "sector": "化学",
       "title": "順位が上昇",
-      "detail": "GC後リターン順位が 643位 → 534位（109位変動）。",
+      "detail": "GC後リターン順位が 643位 → 533位（110位変動）。",
       "before": {
         "rank": 643
       },
       "after": {
-        "rank": 534,
-        "move": 109
+        "rank": 533,
+        "move": 110
       }
     },
     {
@@ -8349,7 +8417,7 @@
       }
     },
     {
-      "event_id": "2026-12-17:RANK_MOVE:5192:6b7707b49c9f",
+      "event_id": "2026-12-17:RANK_MOVE:5192:6614d2f0baef",
       "date": "2026-12-17",
       "type": "RANK_MOVE",
       "category": "ranking",
@@ -8361,13 +8429,13 @@
       "market": "プライム",
       "sector": "ゴム製品",
       "title": "順位が低下",
-      "detail": "GC後リターン順位が 542位 → 553位（11位変動）。",
+      "detail": "GC後リターン順位が 542位 → 552位（10位変動）。",
       "before": {
         "rank": 542
       },
       "after": {
-        "rank": 553,
-        "move": -11
+        "rank": 552,
+        "move": -10
       }
     },
     {
@@ -8437,7 +8505,7 @@
       }
     },
     {
-      "event_id": "2026-12-17:RANK_MOVE:5380:d25114c36ad9",
+      "event_id": "2026-12-17:RANK_MOVE:5380:2bf41cf80efd",
       "date": "2026-12-17",
       "type": "RANK_MOVE",
       "category": "ranking",
@@ -8449,13 +8517,13 @@
       "market": "スタンダード",
       "sector": "ガラス・土石製品",
       "title": "順位が上昇",
-      "detail": "GC後リターン順位が 707位 → 654位（53位変動）。",
+      "detail": "GC後リターン順位が 707位 → 655位（52位変動）。",
       "before": {
         "rank": 707
       },
       "after": {
-        "rank": 654,
-        "move": 53
+        "rank": 655,
+        "move": 52
       }
     },
     {
@@ -8701,7 +8769,7 @@
       }
     },
     {
-      "event_id": "2026-12-17:RANK_MOVE:5929:8d0a0b25eb04",
+      "event_id": "2026-12-17:RANK_MOVE:5929:809ef9205566",
       "date": "2026-12-17",
       "type": "RANK_MOVE",
       "category": "ranking",
@@ -8713,13 +8781,13 @@
       "market": "プライム",
       "sector": "金属製品",
       "title": "順位が上昇",
-      "detail": "GC後リターン順位が 611位 → 556位（55位変動）。",
+      "detail": "GC後リターン順位が 611位 → 555位（56位変動）。",
       "before": {
         "rank": 611
       },
       "after": {
-        "rank": 556,
-        "move": 55
+        "rank": 555,
+        "move": 56
       }
     },
     {
@@ -9075,7 +9143,7 @@
       }
     },
     {
-      "event_id": "2026-12-17:RANK_MOVE:6228:2c4d4c739ba2",
+      "event_id": "2026-12-17:RANK_MOVE:6228:c40dce84ecd8",
       "date": "2026-12-17",
       "type": "RANK_MOVE",
       "category": "ranking",
@@ -9087,13 +9155,13 @@
       "market": "スタンダード",
       "sector": "機械",
       "title": "順位が上昇",
-      "detail": "GC後リターン順位が 725位 → 657位（68位変動）。",
+      "detail": "GC後リターン順位が 725位 → 658位（67位変動）。",
       "before": {
         "rank": 725
       },
       "after": {
-        "rank": 657,
-        "move": 68
+        "rank": 658,
+        "move": 67
       }
     },
     {
@@ -9141,7 +9209,7 @@
       }
     },
     {
-      "event_id": "2026-12-17:RANK_MOVE:6315:fe8e917cfbff",
+      "event_id": "2026-12-17:RANK_MOVE:6315:928ecacec537",
       "date": "2026-12-17",
       "type": "RANK_MOVE",
       "category": "ranking",
@@ -9153,13 +9221,13 @@
       "market": "プライム",
       "sector": "機械",
       "title": "順位が上昇",
-      "detail": "GC後リターン順位が 664位 → 628位（36位変動）。",
+      "detail": "GC後リターン順位が 664位 → 629位（35位変動）。",
       "before": {
         "rank": 664
       },
       "after": {
-        "rank": 628,
-        "move": 36
+        "rank": 629,
+        "move": 35
       }
     },
     {
@@ -9537,7 +9605,7 @@
       }
     },
     {
-      "event_id": "2026-12-17:RANK_MOVE:6555:012a1da4e142",
+      "event_id": "2026-12-17:RANK_MOVE:6555:fd0828ca85a5",
       "date": "2026-12-17",
       "type": "RANK_MOVE",
       "category": "ranking",
@@ -9549,13 +9617,13 @@
       "market": "スタンダード",
       "sector": "サービス業",
       "title": "順位が上昇",
-      "detail": "GC後リターン順位が 726位 → 642位（84位変動）。",
+      "detail": "GC後リターン順位が 726位 → 643位（83位変動）。",
       "before": {
         "rank": 726
       },
       "after": {
-        "rank": 642,
-        "move": 84
+        "rank": 643,
+        "move": 83
       }
     },
     {
@@ -9999,7 +10067,7 @@
       }
     },
     {
-      "event_id": "2026-12-17:RANK_MOVE:6902:75055ecb92ab",
+      "event_id": "2026-12-17:RANK_MOVE:6902:b10ff0779f98",
       "date": "2026-12-17",
       "type": "RANK_MOVE",
       "category": "ranking",
@@ -10011,13 +10079,13 @@
       "market": "プライム",
       "sector": "輸送用機器",
       "title": "順位が低下",
-      "detail": "GC後リターン順位が 607位 → 627位（20位変動）。",
+      "detail": "GC後リターン順位が 607位 → 628位（21位変動）。",
       "before": {
         "rank": 607
       },
       "after": {
-        "rank": 627,
-        "move": -20
+        "rank": 628,
+        "move": -21
       }
     },
     {
@@ -10549,7 +10617,7 @@
       }
     },
     {
-      "event_id": "2026-12-17:RANK_MOVE:7235:b03e191f94c0",
+      "event_id": "2026-12-17:RANK_MOVE:7235:2011815ccbd1",
       "date": "2026-12-17",
       "type": "RANK_MOVE",
       "category": "ranking",
@@ -10561,13 +10629,13 @@
       "market": "スタンダード",
       "sector": "輸送用機器",
       "title": "順位が上昇",
-      "detail": "GC後リターン順位が 553位 → 527位（26位変動）。",
+      "detail": "GC後リターン順位が 553位 → 526位（27位変動）。",
       "before": {
         "rank": 553
       },
       "after": {
-        "rank": 527,
-        "move": 26
+        "rank": 526,
+        "move": 27
       }
     },
     {
@@ -10615,7 +10683,7 @@
       }
     },
     {
-      "event_id": "2026-12-17:RANK_MOVE:7270:80d041496743",
+      "event_id": "2026-12-17:RANK_MOVE:7270:90f06607f4f7",
       "date": "2026-12-17",
       "type": "RANK_MOVE",
       "category": "ranking",
@@ -10627,13 +10695,13 @@
       "market": "プライム",
       "sector": "輸送用機器",
       "title": "順位が低下",
-      "detail": "GC後リターン順位が 615位 → 640位（25位変動）。",
+      "detail": "GC後リターン順位が 615位 → 641位（26位変動）。",
       "before": {
         "rank": 615
       },
       "after": {
-        "rank": 640,
-        "move": -25
+        "rank": 641,
+        "move": -26
       }
     },
     {
@@ -10659,7 +10727,7 @@
       }
     },
     {
-      "event_id": "2026-12-17:RANK_MOVE:7296:3a6ed64284aa",
+      "event_id": "2026-12-17:RANK_MOVE:7296:4f40032a576c",
       "date": "2026-12-17",
       "type": "RANK_MOVE",
       "category": "ranking",
@@ -10671,13 +10739,13 @@
       "market": "プライム",
       "sector": "輸送用機器",
       "title": "順位が低下",
-      "detail": "GC後リターン順位が 514位 → 530位（16位変動）。",
+      "detail": "GC後リターン順位が 514位 → 529位（15位変動）。",
       "before": {
         "rank": 514
       },
       "after": {
-        "rank": 530,
-        "move": -16
+        "rank": 529,
+        "move": -15
       }
     },
     {
@@ -10725,7 +10793,7 @@
       }
     },
     {
-      "event_id": "2026-12-17:RANK_MOVE:7347:b19462ac5b41",
+      "event_id": "2026-12-17:RANK_MOVE:7347:74d479d69c80",
       "date": "2026-12-17",
       "type": "RANK_MOVE",
       "category": "ranking",
@@ -10737,13 +10805,13 @@
       "market": "プライム",
       "sector": "証券・商品先物取引業",
       "title": "順位が低下",
-      "detail": "GC後リターン順位が 547位 → 555位（8位変動）。",
+      "detail": "GC後リターン順位が 547位 → 554位（7位変動）。",
       "before": {
         "rank": 547
       },
       "after": {
-        "rank": 555,
-        "move": -8
+        "rank": 554,
+        "move": -7
       }
     },
     {
@@ -10813,7 +10881,7 @@
       }
     },
     {
-      "event_id": "2026-12-17:RANK_MOVE:7368:e82e4850d3a8",
+      "event_id": "2026-12-17:RANK_MOVE:7368:eb6c36dc4156",
       "date": "2026-12-17",
       "type": "RANK_MOVE",
       "category": "ranking",
@@ -10825,13 +10893,13 @@
       "market": "スタンダード",
       "sector": "サービス業",
       "title": "順位が低下",
-      "detail": "GC後リターン順位が 457位 → 531位（74位変動）。",
+      "detail": "GC後リターン順位が 457位 → 530位（73位変動）。",
       "before": {
         "rank": 457
       },
       "after": {
-        "rank": 531,
-        "move": -74
+        "rank": 530,
+        "move": -73
       }
     },
     {
@@ -11143,7 +11211,7 @@
       }
     },
     {
-      "event_id": "2026-12-17:RANK_MOVE:7581:9e3d0369780a",
+      "event_id": "2026-12-17:RANK_MOVE:7581:96eb34778616",
       "date": "2026-12-17",
       "type": "RANK_MOVE",
       "category": "ranking",
@@ -11155,13 +11223,13 @@
       "market": "プライム",
       "sector": "小売業",
       "title": "順位が上昇",
-      "detail": "GC後リターン順位が 596位 → 552位（44位変動）。",
+      "detail": "GC後リターン順位が 596位 → 551位（45位変動）。",
       "before": {
         "rank": 596
       },
       "after": {
-        "rank": 552,
-        "move": 44
+        "rank": 551,
+        "move": 45
       }
     },
     {
@@ -11495,7 +11563,7 @@
       }
     },
     {
-      "event_id": "2026-12-17:RANK_MOVE:7730:64f9f67e1886",
+      "event_id": "2026-12-17:RANK_MOVE:7730:4f584db57a0d",
       "date": "2026-12-17",
       "type": "RANK_MOVE",
       "category": "ranking",
@@ -11507,17 +11575,17 @@
       "market": "プライム",
       "sector": "精密機器",
       "title": "順位が低下",
-      "detail": "GC後リターン順位が 630位 → 639位（9位変動）。",
+      "detail": "GC後リターン順位が 630位 → 640位（10位変動）。",
       "before": {
         "rank": 630
       },
       "after": {
-        "rank": 639,
-        "move": -9
+        "rank": 640,
+        "move": -10
       }
     },
     {
-      "event_id": "2026-12-17:RANK_MOVE:7733:af113897fd9b",
+      "event_id": "2026-12-17:RANK_MOVE:7733:81b074d4d2f9",
       "date": "2026-12-17",
       "type": "RANK_MOVE",
       "category": "ranking",
@@ -11529,13 +11597,13 @@
       "market": "プライム",
       "sector": "精密機器",
       "title": "順位が低下",
-      "detail": "GC後リターン順位が 495位 → 526位（31位変動）。",
+      "detail": "GC後リターン順位が 495位 → 525位（30位変動）。",
       "before": {
         "rank": 495
       },
       "after": {
-        "rank": 526,
-        "move": -31
+        "rank": 525,
+        "move": -30
       }
     },
     {
@@ -11561,7 +11629,7 @@
       }
     },
     {
-      "event_id": "2026-12-17:RANK_MOVE:7747:562d7e4ca161",
+      "event_id": "2026-12-17:RANK_MOVE:7747:ad2667300a18",
       "date": "2026-12-17",
       "type": "RANK_MOVE",
       "category": "ranking",
@@ -11573,13 +11641,13 @@
       "market": "プライム",
       "sector": "精密機器",
       "title": "順位が低下",
-      "detail": "GC後リターン順位が 619位 → 648位（29位変動）。",
+      "detail": "GC後リターン順位が 619位 → 649位（30位変動）。",
       "before": {
         "rank": 619
       },
       "after": {
-        "rank": 648,
-        "move": -29
+        "rank": 649,
+        "move": -30
       }
     },
     {
@@ -11847,7 +11915,7 @@
       }
     },
     {
-      "event_id": "2026-12-17:RANK_MOVE:7944:da0cde81b065",
+      "event_id": "2026-12-17:RANK_MOVE:7944:a6d12c23c10a",
       "date": "2026-12-17",
       "type": "RANK_MOVE",
       "category": "ranking",
@@ -11859,13 +11927,13 @@
       "market": "プライム",
       "sector": "その他製品",
       "title": "順位が上昇",
-      "detail": "GC後リターン順位が 581位 → 549位（32位変動）。",
+      "detail": "GC後リターン順位が 581位 → 548位（33位変動）。",
       "before": {
         "rank": 581
       },
       "after": {
-        "rank": 549,
-        "move": 32
+        "rank": 548,
+        "move": 33
       }
     },
     {
@@ -11891,7 +11959,7 @@
       }
     },
     {
-      "event_id": "2026-12-17:RANK_MOVE:7951:42b86c4437e8",
+      "event_id": "2026-12-17:RANK_MOVE:7951:36a9feff902b",
       "date": "2026-12-17",
       "type": "RANK_MOVE",
       "category": "ranking",
@@ -11903,17 +11971,17 @@
       "market": "プライム",
       "sector": "その他製品",
       "title": "順位が上昇",
-      "detail": "GC後リターン順位が 672位 → 638位（34位変動）。",
+      "detail": "GC後リターン順位が 672位 → 639位（33位変動）。",
       "before": {
         "rank": 672
       },
       "after": {
-        "rank": 638,
-        "move": 34
+        "rank": 639,
+        "move": 33
       }
     },
     {
-      "event_id": "2026-12-17:RANK_MOVE:7953:667fb18a46ad",
+      "event_id": "2026-12-17:RANK_MOVE:7953:56d5c1689721",
       "date": "2026-12-17",
       "type": "RANK_MOVE",
       "category": "ranking",
@@ -11925,13 +11993,13 @@
       "market": "スタンダード",
       "sector": "その他製品",
       "title": "順位が低下",
-      "detail": "GC後リターン順位が 519位 → 554位（35位変動）。",
+      "detail": "GC後リターン順位が 519位 → 553位（34位変動）。",
       "before": {
         "rank": 519
       },
       "after": {
-        "rank": 554,
-        "move": -35
+        "rank": 553,
+        "move": -34
       }
     },
     {
@@ -12441,7 +12509,7 @@
       }
     },
     {
-      "event_id": "2026-12-17:RANK_MOVE:8194:d217784ccc62",
+      "event_id": "2026-12-17:RANK_MOVE:8194:ec4e2ac46814",
       "date": "2026-12-17",
       "type": "RANK_MOVE",
       "category": "ranking",
@@ -12453,13 +12521,13 @@
       "market": "プライム",
       "sector": "小売業",
       "title": "順位が低下",
-      "detail": "GC後リターン順位が 608位 → 647位（39位変動）。",
+      "detail": "GC後リターン順位が 608位 → 648位（40位変動）。",
       "before": {
         "rank": 608
       },
       "after": {
-        "rank": 647,
-        "move": -39
+        "rank": 648,
+        "move": -40
       }
     },
     {
@@ -12529,7 +12597,29 @@
       }
     },
     {
-      "event_id": "2026-12-17:RANK_MOVE:8227:13c7fbb491d6",
+      "event_id": "2026-12-17:RANK_MOVE:8225:5da81c24643b",
+      "date": "2026-12-17",
+      "type": "RANK_MOVE",
+      "category": "ranking",
+      "severity": "low",
+      "priority": 55,
+      "code": "8225",
+      "ticker": "8225.T",
+      "name": "タカチホ",
+      "market": "スタンダード",
+      "sector": "卸売業",
+      "title": "順位が上昇",
+      "detail": "GC後リターン順位が 658位 → 619位（39位変動）。",
+      "before": {
+        "rank": 658
+      },
+      "after": {
+        "rank": 619,
+        "move": 39
+      }
+    },
+    {
+      "event_id": "2026-12-17:RANK_MOVE:8227:5b350d61b7eb",
       "date": "2026-12-17",
       "type": "RANK_MOVE",
       "category": "ranking",
@@ -12541,13 +12631,13 @@
       "market": "プライム",
       "sector": "小売業",
       "title": "順位が低下",
-      "detail": "GC後リターン順位が 577位 → 632位（55位変動）。",
+      "detail": "GC後リターン順位が 577位 → 633位（56位変動）。",
       "before": {
         "rank": 577
       },
       "after": {
-        "rank": 632,
-        "move": -55
+        "rank": 633,
+        "move": -56
       }
     },
     {
@@ -12661,7 +12751,7 @@
       }
     },
     {
-      "event_id": "2026-12-17:RANK_MOVE:8275:39d393d03e25",
+      "event_id": "2026-12-17:RANK_MOVE:8275:0351a7e6eded",
       "date": "2026-12-17",
       "type": "RANK_MOVE",
       "category": "ranking",
@@ -12673,13 +12763,13 @@
       "market": "スタンダード",
       "sector": "卸売業",
       "title": "順位が上昇",
-      "detail": "GC後リターン順位が 564位 → 550位（14位変動）。",
+      "detail": "GC後リターン順位が 564位 → 549位（15位変動）。",
       "before": {
         "rank": 564
       },
       "after": {
-        "rank": 550,
-        "move": 14
+        "rank": 549,
+        "move": 15
       }
     },
     {
@@ -12705,7 +12795,7 @@
       }
     },
     {
-      "event_id": "2026-12-17:RANK_MOVE:8281:f930b8309d63",
+      "event_id": "2026-12-17:RANK_MOVE:8281:b43a20ac055b",
       "date": "2026-12-17",
       "type": "RANK_MOVE",
       "category": "ranking",
@@ -12717,13 +12807,13 @@
       "market": "プライム",
       "sector": "小売業",
       "title": "順位が低下",
-      "detail": "GC後リターン順位が 585位 → 626位（41位変動）。",
+      "detail": "GC後リターン順位が 585位 → 627位（42位変動）。",
       "before": {
         "rank": 585
       },
       "after": {
-        "rank": 626,
-        "move": -41
+        "rank": 627,
+        "move": -42
       }
     },
     {
@@ -12749,7 +12839,7 @@
       }
     },
     {
-      "event_id": "2026-12-17:RANK_MOVE:8425:743d1c5ccd8c",
+      "event_id": "2026-12-17:RANK_MOVE:8425:02448e9d9671",
       "date": "2026-12-17",
       "type": "RANK_MOVE",
       "category": "ranking",
@@ -12761,13 +12851,13 @@
       "market": "プライム",
       "sector": "その他金融業",
       "title": "順位が上昇",
-      "detail": "GC後リターン順位が 652位 → 644位（8位変動）。",
+      "detail": "GC後リターン順位が 652位 → 645位（7位変動）。",
       "before": {
         "rank": 652
       },
       "after": {
-        "rank": 644,
-        "move": 8
+        "rank": 645,
+        "move": 7
       }
     },
     {
@@ -12881,7 +12971,7 @@
       }
     },
     {
-      "event_id": "2026-12-17:RANK_MOVE:8912:aad75e727b40",
+      "event_id": "2026-12-17:RANK_MOVE:8912:b3ed4685bc23",
       "date": "2026-12-17",
       "type": "RANK_MOVE",
       "category": "ranking",
@@ -12893,13 +12983,13 @@
       "market": "スタンダード",
       "sector": "不動産業",
       "title": "順位が低下",
-      "detail": "GC後リターン順位が 499位 → 532位（33位変動）。",
+      "detail": "GC後リターン順位が 499位 → 531位（32位変動）。",
       "before": {
         "rank": 499
       },
       "after": {
-        "rank": 532,
-        "move": -33
+        "rank": 531,
+        "move": -32
       }
     },
     {
@@ -13057,7 +13147,7 @@
       }
     },
     {
-      "event_id": "2026-12-17:RANK_MOVE:9048:7a91034f9aa4",
+      "event_id": "2026-12-17:RANK_MOVE:9048:2c07c1011a84",
       "date": "2026-12-17",
       "type": "RANK_MOVE",
       "category": "ranking",
@@ -13069,17 +13159,17 @@
       "market": "プライム",
       "sector": "陸運業",
       "title": "順位が低下",
-      "detail": "GC後リターン順位が 563位 → 622位（59位変動）。",
+      "detail": "GC後リターン順位が 563位 → 623位（60位変動）。",
       "before": {
         "rank": 563
       },
       "after": {
-        "rank": 622,
-        "move": -59
+        "rank": 623,
+        "move": -60
       }
     },
     {
-      "event_id": "2026-12-17:RANK_MOVE:9110:cc5901f0dab3",
+      "event_id": "2026-12-17:RANK_MOVE:9110:472852215933",
       "date": "2026-12-17",
       "type": "RANK_MOVE",
       "category": "ranking",
@@ -13091,13 +13181,13 @@
       "market": "プライム",
       "sector": "海運業",
       "title": "順位が上昇",
-      "detail": "GC後リターン順位が 565位 → 560位（5位変動）。",
+      "detail": "GC後リターン順位が 565位 → 559位（6位変動）。",
       "before": {
         "rank": 565
       },
       "after": {
-        "rank": 560,
-        "move": 5
+        "rank": 559,
+        "move": 6
       }
     },
     {
@@ -13277,7 +13367,7 @@
       }
     },
     {
-      "event_id": "2026-12-17:RANK_MOVE:9220:d18d86835f4e",
+      "event_id": "2026-12-17:RANK_MOVE:9220:1b08e0c5af52",
       "date": "2026-12-17",
       "type": "RANK_MOVE",
       "category": "ranking",
@@ -13289,13 +13379,13 @@
       "market": "スタンダード",
       "sector": "サービス業",
       "title": "順位が低下",
-      "detail": "GC後リターン順位が 622位 → 643位（21位変動）。",
+      "detail": "GC後リターン順位が 622位 → 644位（22位変動）。",
       "before": {
         "rank": 622
       },
       "after": {
-        "rank": 643,
-        "move": -21
+        "rank": 644,
+        "move": -22
       }
     },
     {
@@ -13409,7 +13499,7 @@
       }
     },
     {
-      "event_id": "2026-12-17:RANK_MOVE:9273:1669f3a4b3f8",
+      "event_id": "2026-12-17:RANK_MOVE:9273:ec040177ae76",
       "date": "2026-12-17",
       "type": "RANK_MOVE",
       "category": "ranking",
@@ -13421,13 +13511,13 @@
       "market": "プライム",
       "sector": "卸売業",
       "title": "順位が上昇",
-      "detail": "GC後リターン順位が 659位 → 636位（23位変動）。",
+      "detail": "GC後リターン順位が 659位 → 637位（22位変動）。",
       "before": {
         "rank": 659
       },
       "after": {
-        "rank": 636,
-        "move": 23
+        "rank": 637,
+        "move": 22
       }
     },
     {
@@ -13519,7 +13609,7 @@
       }
     },
     {
-      "event_id": "2026-12-17:RANK_MOVE:9351:9917659a7ea2",
+      "event_id": "2026-12-17:RANK_MOVE:9351:95590d434f21",
       "date": "2026-12-17",
       "type": "RANK_MOVE",
       "category": "ranking",
@@ -13531,13 +13621,13 @@
       "market": "スタンダード",
       "sector": "倉庫・運輸関連業",
       "title": "順位が上昇",
-      "detail": "GC後リターン順位が 588位 → 563位（25位変動）。",
+      "detail": "GC後リターン順位が 588位 → 562位（26位変動）。",
       "before": {
         "rank": 588
       },
       "after": {
-        "rank": 563,
-        "move": 25
+        "rank": 562,
+        "move": 26
       }
     },
     {
@@ -13673,7 +13763,7 @@
       }
     },
     {
-      "event_id": "2026-12-17:RANK_MOVE:9421:cc1fb98e41b3",
+      "event_id": "2026-12-17:RANK_MOVE:9421:d50654a700d1",
       "date": "2026-12-17",
       "type": "RANK_MOVE",
       "category": "ranking",
@@ -13685,13 +13775,13 @@
       "market": "スタンダード",
       "sector": "情報・通信業",
       "title": "順位が低下",
-      "detail": "GC後リターン順位が 502位 → 546位（44位変動）。",
+      "detail": "GC後リターン順位が 502位 → 545位（43位変動）。",
       "before": {
         "rank": 502
       },
       "after": {
-        "rank": 546,
-        "move": -44
+        "rank": 545,
+        "move": -43
       }
     },
     {
@@ -14157,7 +14247,7 @@
       }
     },
     {
-      "event_id": "2026-12-17:RANK_MOVE:9743:d7c111f8f35b",
+      "event_id": "2026-12-17:RANK_MOVE:9743:fd359a998662",
       "date": "2026-12-17",
       "type": "RANK_MOVE",
       "category": "ranking",
@@ -14169,13 +14259,13 @@
       "market": "プライム",
       "sector": "サービス業",
       "title": "順位が上昇",
-      "detail": "GC後リターン順位が 678位 → 650位（28位変動）。",
+      "detail": "GC後リターン順位が 678位 → 651位（27位変動）。",
       "before": {
         "rank": 678
       },
       "after": {
-        "rank": 650,
-        "move": 28
+        "rank": 651,
+        "move": 27
       }
     },
     {
@@ -14311,7 +14401,7 @@
       }
     },
     {
-      "event_id": "2026-12-17:RANK_MOVE:9887:b0ef693cc2b5",
+      "event_id": "2026-12-17:RANK_MOVE:9887:5c4d55294ba2",
       "date": "2026-12-17",
       "type": "RANK_MOVE",
       "category": "ranking",
@@ -14323,13 +14413,13 @@
       "market": "プライム",
       "sector": "小売業",
       "title": "順位が低下",
-      "detail": "GC後リターン順位が 623位 → 658位（35位変動）。",
+      "detail": "GC後リターン順位が 623位 → 659位（36位変動）。",
       "before": {
         "rank": 623
       },
       "after": {
-        "rank": 658,
-        "move": -35
+        "rank": 659,
+        "move": -36
       }
     },
     {
@@ -14377,7 +14467,7 @@
       }
     },
     {
-      "event_id": "2026-12-17:RANK_MOVE:9913:dd2c30392a5b",
+      "event_id": "2026-12-17:RANK_MOVE:9913:f7e0ddcbcb55",
       "date": "2026-12-17",
       "type": "RANK_MOVE",
       "category": "ranking",
@@ -14389,17 +14479,17 @@
       "market": "スタンダード",
       "sector": "卸売業",
       "title": "順位が低下",
-      "detail": "GC後リターン順位が 610位 → 641位（31位変動）。",
+      "detail": "GC後リターン順位が 610位 → 642位（32位変動）。",
       "before": {
         "rank": 610
       },
       "after": {
-        "rank": 641,
-        "move": -31
+        "rank": 642,
+        "move": -32
       }
     },
     {
-      "event_id": "2026-12-17:RANK_MOVE:9936:6116b472a44b",
+      "event_id": "2026-12-17:RANK_MOVE:9936:4bc7798872fc",
       "date": "2026-12-17",
       "type": "RANK_MOVE",
       "category": "ranking",
@@ -14411,13 +14501,13 @@
       "market": "プライム",
       "sector": "小売業",
       "title": "順位が低下",
-      "detail": "GC後リターン順位が 621位 → 629位（8位変動）。",
+      "detail": "GC後リターン順位が 621位 → 630位（9位変動）。",
       "before": {
         "rank": 621
       },
       "after": {
-        "rank": 629,
-        "move": -8
+        "rank": 630,
+        "move": -9
       }
     },
     {
