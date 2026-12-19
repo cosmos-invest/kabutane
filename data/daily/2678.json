@@ -2,12 +2,12 @@
   "code": "2678",
   "ticker": "2678.T",
   "name": "アスクル",
-  "generated_at": "2026-12-18T17:15:34.501744+00:00",
-  "price_date": "2026-12-17",
+  "generated_at": "2026-12-19T03:23:58.884357+00:00",
+  "price_date": "2026-12-18",
   "record": {
-    "current_price": 1163.0,
-    "change_from_signal_month_pct": -2.84,
-    "return_since_gc_pct": -2.84
+    "current_price": 1242.0,
+    "change_from_signal_month_pct": 3.76,
+    "return_since_gc_pct": 3.76
   },
   "daily": [
     {
@@ -22,22 +22,35 @@
       "sma200": 1218.53,
       "rsi14": 35.72,
       "rsi5": 35.87
+    },
+    {
+      "date": "2026-12-18",
+      "open": 1205.0,
+      "high": 1252.0,
+      "low": 1204.0,
+      "close": 1242.0,
+      "volume": 1154600.0,
+      "sma25": 1227.48,
+      "sma75": 1223.28,
+      "sma200": 1218.37,
+      "rsi14": 35.72,
+      "rsi5": 35.87
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-17",
-    "monthly_rsi14": 32.62,
-    "monthly_rsi_ma5": 33.35,
-    "spread": -0.73,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "price_date": "2026-12-18",
+    "monthly_rsi14": 37.26,
+    "monthly_rsi_ma5": 34.28,
+    "spread": 2.99,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-11",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-18T17:15:51.586740+00:00"
+  "provisional_generated_at": "2026-12-19T03:24:24.519526+00:00"
 }

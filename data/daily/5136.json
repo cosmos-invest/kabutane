@@ -2,12 +2,12 @@
   "code": "5136",
   "ticker": "5136.T",
   "name": "ｔｒｉｐｌａ",
-  "generated_at": "2026-12-18T17:15:34.501744+00:00",
-  "price_date": "2026-12-17",
+  "generated_at": "2026-12-19T03:23:58.884357+00:00",
+  "price_date": "2026-12-18",
   "record": {
-    "current_price": 2445.0,
-    "change_from_signal_month_pct": 0.2,
-    "return_since_gc_pct": 38.92
+    "current_price": 2592.0,
+    "change_from_signal_month_pct": 6.23,
+    "return_since_gc_pct": 47.27
   },
   "daily": [
     {
@@ -22,22 +22,35 @@
       "sma200": 1922.06,
       "rsi14": 59.33,
       "rsi5": 61.2
+    },
+    {
+      "date": "2026-12-18",
+      "open": 2469.0,
+      "high": 2613.0,
+      "low": 2458.0,
+      "close": 2592.0,
+      "volume": 105300.0,
+      "sma25": 2562.8,
+      "sma75": 2456.51,
+      "sma200": 1927.6,
+      "rsi14": 59.33,
+      "rsi5": 61.2
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-17",
-    "monthly_rsi14": 61.49,
-    "monthly_rsi_ma5": 61.6,
-    "spread": -0.11,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "price_date": "2026-12-18",
+    "monthly_rsi14": 63.78,
+    "monthly_rsi_ma5": 62.06,
+    "spread": 1.72,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-11",
     "confirmed_status": "CONTINUE",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-18T17:15:51.586740+00:00"
+  "provisional_generated_at": "2026-12-19T03:24:24.519526+00:00"
 }

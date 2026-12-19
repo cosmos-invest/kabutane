@@ -2,12 +2,12 @@
   "code": "3252",
   "ticker": "3252.T",
   "name": "地主",
-  "generated_at": "2026-12-18T17:15:34.501744+00:00",
-  "price_date": "2026-12-17",
+  "generated_at": "2026-12-19T03:23:58.884357+00:00",
+  "price_date": "2026-12-18",
   "record": {
-    "current_price": 2848.0,
-    "change_from_signal_month_pct": -1.28,
-    "return_since_gc_pct": -1.28
+    "current_price": 2884.0,
+    "change_from_signal_month_pct": -0.03,
+    "return_since_gc_pct": -0.03
   },
   "daily": [
     {
@@ -22,15 +22,28 @@
       "sma200": 2991.64,
       "rsi14": 53.43,
       "rsi5": 54.13
+    },
+    {
+      "date": "2026-12-18",
+      "open": 2870.0,
+      "high": 2889.0,
+      "low": 2839.0,
+      "close": 2884.0,
+      "volume": 234700.0,
+      "sma25": 2855.6,
+      "sma75": 2802.99,
+      "sma200": 2989.38,
+      "rsi14": 53.43,
+      "rsi5": 54.13
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-17",
-    "monthly_rsi14": 52.71,
-    "monthly_rsi_ma5": 52.38,
-    "spread": 0.33,
+    "price_date": "2026-12-18",
+    "monthly_rsi14": 53.62,
+    "monthly_rsi_ma5": 52.56,
+    "spread": 1.06,
     "active": true,
     "status": "CONTINUE",
     "changed_from_confirmed": false,
@@ -39,5 +52,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-18T17:15:51.586740+00:00"
+  "provisional_generated_at": "2026-12-19T03:24:24.519526+00:00"
 }

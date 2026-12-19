@@ -2,12 +2,12 @@
   "code": "7581",
   "ticker": "7581.T",
   "name": "サイゼリヤ",
-  "generated_at": "2026-12-18T17:15:34.501744+00:00",
-  "price_date": "2026-12-17",
+  "generated_at": "2026-12-19T03:23:58.884357+00:00",
+  "price_date": "2026-12-18",
   "record": {
-    "current_price": 8280.0,
-    "change_from_signal_month_pct": -3.04,
-    "return_since_gc_pct": 0.85
+    "current_price": 8110.0,
+    "change_from_signal_month_pct": -5.04,
+    "return_since_gc_pct": -1.22
   },
   "daily": [
     {
@@ -22,15 +22,28 @@
       "sma200": 6733.95,
       "rsi14": 62.37,
       "rsi5": 65.31
+    },
+    {
+      "date": "2026-12-18",
+      "open": 8140.0,
+      "high": 8270.0,
+      "low": 8000.0,
+      "close": 8110.0,
+      "volume": 473800.0,
+      "sma25": 8608.0,
+      "sma75": 7703.73,
+      "sma200": 6739.35,
+      "rsi14": 62.37,
+      "rsi5": 65.31
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-17",
-    "monthly_rsi14": 62.99,
-    "monthly_rsi_ma5": 61.29,
-    "spread": 1.7,
+    "price_date": "2026-12-18",
+    "monthly_rsi14": 61.76,
+    "monthly_rsi_ma5": 61.05,
+    "spread": 0.71,
     "active": true,
     "status": "CONTINUE",
     "changed_from_confirmed": false,
@@ -39,5 +52,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-18T17:15:51.586740+00:00"
+  "provisional_generated_at": "2026-12-19T03:24:24.519526+00:00"
 }
