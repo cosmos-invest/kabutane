@@ -2,14 +2,15 @@
 No paid API. Only completed sessions. No partial-cohort average.
 """
 import json
-import math
+import sys
+from quote_quality import valid_bar
 from pathlib import Path
 from datetime import datetime, time, timedelta
 from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parent
 MANIFEST = ROOT / "data/curated/shikiho-2027-spring.json"
-OUT = ROOT / "_site/data/curated/shikiho-2027-spring-performance.json"
+OUT = ROOT / "data/curated/shikiho-2027-spring-performance.json"
 JST = ZoneInfo("Asia/Tokyo")
 
 def series_metrics(prices, start):
@@ -27,43 +28,82 @@ def series_metrics(prices, start):
     return {"baseline_price":base,"latest_price":prices[end],"latest_date":end,
             "return_pct":path[end],"max_drawdown_pct":round(dd,4),"path":path}
 
-def main():
-    m=json.loads(MANIFEST.read_text(encoding="utf-8"))
-    codes=[r["code"] for r in m["stocks"]]
-    assert len(codes)==len(set(codes))==29
-    start=m["baseline_date"]
-    now=datetime.now(JST)
-    cutoff=(now.date() if now.time()>=time(16,0) else now.date()-timedelta(days=1)).isoformat()
-    result={"baseline_date":start,"generated_at":now.isoformat(),"records":{},
-            "benchmark":None,"basket":[],"status":"waiting","source":"Yahoo Finance / yfinance; split-adjusted Close, no dividends"}
-    if cutoff >= start:
-        try:
-            import yfinance as yf
-            import pandas as pd
-            tickers=[c+".T" for c in codes]+["1306.T"]
-            data=yf.download(tickers,start=start,end=(datetime.fromisoformat(cutoff).date()+timedelta(days=1)).isoformat(),
-                             auto_adjust=False,progress=False,threads=4,timeout=20)
-            closes=data["Close"]
-            for ticker in tickers:
-                if ticker not in closes: continue
-                prices={d.date().isoformat():float(p) for d,p in closes[ticker].items()
-                        if pd.notna(p) and math.isfinite(float(p)) and float(p)>0 and d.date().isoformat()<=cutoff}
-                r=series_metrics(prices,start)
-                if ticker=="1306.T": result["benchmark"]=r
-                elif r: result["records"][ticker[:-2]]=r
-            bench=result["benchmark"]
-            if len(result["records"])==29 and bench:
-                common=set(bench["path"])
-                for r in result["records"].values(): common.intersection_update(r["path"])
-                for d in sorted(common):
-                    avg=sum(r["path"][d] for r in result["records"].values())/29
-                    result["basket"].append({"date":d,"return_pct":round(avg,4),"benchmark_pct":bench["path"][d]})
-            result["status"]="ok" if len(result["records"])==29 and bench else "partial"
-        except Exception as exc:
-            result["status"]="error"
-            print("Shikiho performance unavailable:",type(exc).__name__,str(exc)[:300])
-    OUT.parent.mkdir(parents=True,exist_ok=True)
-    OUT.write_text(json.dumps(result,ensure_ascii=False,allow_nan=False),encoding="utf-8")
 
-if __name__=="__main__":
+def session(now):
+    import jpholiday
+    local = now.astimezone(JST)
+    day = local.date() - timedelta(days=int(local.time() < time(16)))
+    while (day.weekday() >= 5 or jpholiday.is_holiday(day)
+           or (day.month == 1 and day.day <= 3) or (day.month, day.day) == (12, 31)):
+        day -= timedelta(days=1)
+    return day.isoformat()
+
+
+def fetch(tickers, start, end, attempt):
+    import yfinance as yf
+    first = datetime.fromisoformat(start).date() - timedelta(days=7 * attempt)
+    until = datetime.fromisoformat(end).date() + timedelta(days=1)
+    frame = yf.download(tickers, start=first.isoformat(), end=until.isoformat(),
+                        group_by="ticker", auto_adjust=False, progress=False,
+                        threads=4 if attempt == 0 else False, timeout=20,
+                        multi_level_index=True)
+    for symbol in tickers:
+        if symbol not in frame.columns.get_level_values(0):
+            continue
+        prices = {}
+        for stamp, row in frame[symbol].iterrows():
+            day = stamp.date().isoformat()
+            if start <= day <= end and valid_bar(row):
+                prices[day] = float(row["Close"])
+        yield symbol, prices
+
+
+def calculate(manifest, now, previous, load=fetch):
+    start = manifest["baseline_date"]
+    end = session(now)
+    codes = [r["code"] for r in manifest["stocks"]]
+    if len(codes) != 29 or len(set(codes)) != 29 or "1306" in codes:
+        raise ValueError("Expected 29 distinct companies and one separate benchmark")
+    tickers = [c + ".T" for c in codes] + ["1306.T"]
+    required = {start, end, *(row["date"] for row in previous.get("basket", []))}
+    series = {}
+    for attempt in range(3):
+        pending = [s for s in tickers if s not in series]
+        if not pending:
+            break
+        try:
+            for ticker, prices in load(pending, start, end, attempt):
+                if required.issubset(prices):
+                    series[ticker] = series_metrics(prices, start)
+        except Exception as exc:
+            print(f"Attempt {attempt + 1} failed: {type(exc).__name__}", file=sys.stderr)
+    missing = sorted(set(tickers) - series.keys())
+    if missing:
+        raise RuntimeError(f"Missing required closes through {end}: {missing}. Keeping previous results.")
+    benchmark = series["1306.T"]
+    records = {c: series[c + ".T"] for c in codes}
+    common = set(benchmark["path"])
+    for row in records.values():
+        common.intersection_update(row["path"])
+    basket = [{"date": day,
+               "return_pct": round(sum(row["path"][day] for row in records.values()) / len(codes), 4),
+               "benchmark_pct": benchmark["path"][day]} for day in sorted(common)]
+    return {"baseline_date": start, "generated_at": now.isoformat(), "records": records,
+            "benchmark": benchmark, "basket": basket, "status": "ok",
+            "source": "Yahoo Finance / yfinance; split-adjusted Close, no dividends"}
+
+
+def main():
+    manifest = json.loads(MANIFEST.read_text(encoding="utf-8"))
+    previous = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else {}
+    result = calculate(manifest, datetime.now(JST), previous)
+    print("Shikiho: 29/29 + 1306", result["basket"][-1])
+    if dict(previous, generated_at=result["generated_at"]) == result:
+        return
+    tmp = OUT.with_suffix(".tmp")
+    tmp.write_text(json.dumps(result, ensure_ascii=False, allow_nan=False) + "\n", encoding="utf-8")
+    tmp.replace(OUT)
+
+
+if __name__ == "__main__":
     main()

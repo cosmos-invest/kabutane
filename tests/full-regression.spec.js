@@ -116,7 +116,23 @@ async function checkReplaySetup(page) {
   done();
 }
 
+async function checkSpring(page) {
+  const saved = require("../data/curated/shikiho-2027-spring-performance.json");
+  const expected = saved.basket.at(-1).date.replaceAll("-", "/");
+  const done = await openPage(page, "shikiho-spring-2027.html");
+  await expect(page.locator("#shikihoPhaseBadge")).toContainText("29/29社", { timeout: 15000 });
+  const date = (await page.locator("#shikihoDataDate").innerText()).replace("評価日 ", "");
+  expect(date >= expected, "Published evaluation predates saved result " + expected).toBeTruthy();
+  await expect(page.locator("#shikihoBasketChart svg")).toBeVisible();
+  await expect(page.locator(".shikiho-stock-chart svg")).toHaveCount(29);
+  const dates = await page.locator(".shikiho-stock-chart small").allTextContents();
+  expect(dates).toHaveLength(29);
+  expect(dates.every(d => d.endsWith(date))).toBeTruthy();
+  done();
+}
+
 const criticalChecks = [
+  ["spring Shikiho", checkSpring],
   ["home search", checkIndex],
   ["stock detail", checkDetail],
   ["ranking", checkRanking],

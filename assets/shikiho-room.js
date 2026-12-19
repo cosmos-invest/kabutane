@@ -186,6 +186,36 @@
       }
     }
   }
+  // The global Pages quality gate can hold back unrelated market data.
+  // Only accept a complete newer observation from this repository.
+  async function springPerformance() {
+    const local = await fetchJson(PERFORMANCE_URL).catch(() => null);
+    const day = local?.basket?.at(-1)?.date || "";
+    const session = new Date(Date.now() + 9 * 3600000);
+    if (session.getUTCHours() < 16) session.setUTCDate(session.getUTCDate() - 1);
+    while ([0,6].includes(session.getUTCDay())) session.setUTCDate(session.getUTCDate() - 1);
+    const cutoff = session.toISOString().slice(0,10);
+    if (day >= cutoff || location.hostname !== "cosmos-invest.github.io") return local;
+    try {
+      const response = await fetch("https://raw.githubusercontent.com/cosmos-invest/kabutane/main/" + PERFORMANCE_URL,
+        {cache:"no-store", referrerPolicy:"no-referrer", signal:AbortSignal.timeout(3500)});
+      if (!response.ok) return local;
+      const data = await response.json();
+      const date = data?.basket?.at(-1)?.date;
+      const validDate = d => /^\d{4}-\d{2}-\d{2}$/.test(d) && d <= cutoff;
+      if (data.status === "ok" && data.baseline_date === state.manifest.baseline_date &&
+          validDate(date) && date > day && data.basket.every(p => validDate(p.date) &&
+            Number.isFinite(p.return_pct) && Number.isFinite(p.benchmark_pct)) &&
+          Number.isFinite(data.benchmark?.path?.[date]) &&
+          state.manifest.stocks.every(({code}) => {
+            const r = data.records?.[code];
+            return r?.latest_date === date && Number.isFinite(r.path?.[date]) &&
+              r.path[data.baseline_date] === 0 && Object.keys(r.path).every(validDate);
+          })) return data;
+    } catch { /* Offline or no newer complete result. Keep the Pages copy. */ }
+    return local;
+  }
+
   function springPayload(data) {
     const manifest = state.manifest;
     if (data?.baseline_date !== manifest.baseline_date) data = null;
@@ -256,7 +286,7 @@
     $("#shikihoRoom").hidden = false;
     $("#shikihoRoomStatus").textContent = "成績を集計しています…";
     try {
-      state.payload = spring ? springPayload(await get(PERFORMANCE_URL)) : await fetchJson(PERFORMANCE_URL);
+      state.payload = spring ? springPayload(await springPerformance()) : await fetchJson(PERFORMANCE_URL);
       if (!state.payload.records?.length) {
         $("#shikihoRoomStatus").innerHTML = "初回の価格集計待ちです。日次更新後に20社の成績が表示されます。";
         $("#shikihoRoomContent").hidden = true;

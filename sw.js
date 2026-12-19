@@ -1,4 +1,4 @@
-const CACHE_VERSION = "kabutane-pwa-v41";
+const CACHE_VERSION = "kabutane-pwa-v42";
 const STATIC_CACHE = `${CACHE_VERSION}-static`;
 
 // These files are required for the detail page to boot. If even one cannot be
@@ -37,6 +37,8 @@ const OPTIONAL_ASSETS = [
   "./practice.html",
   "./shikiho.html",
   "./shikiho-spring-2027.html",
+  "./data/curated/shikiho-2027-spring.json",
+  "./data/curated/shikiho-2027-spring-performance.json",
   "./premium-supply-beta.html",
   "./premium-etf-pcf.html",
   "./assets/free-learning.css?v=1",

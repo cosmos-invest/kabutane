@@ -1,0 +1,40 @@
+name: Update spring Shikiho
+on:
+  workflow_dispatch:
+  schedule:
+    # 17:37 and 22:37 JST. Recheck late closes and corrections.
+    - cron: "37 8,13 * * 1-5"
+    # 10:07 JST Tue-Sat. Recover late previous-session bars, never intraday prices.
+    - cron: "7 1 * * 2-6"
+permissions:
+  contents: write
+concurrency:
+  group: spring-shikiho
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout: |
+            data/curated
+            tests
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install yfinance jpholiday
+      - run: python -m unittest discover -s tests -p 'test_spring_daily.py' -v
+      - name: Require all 29 closes and benchmark through the last trading day
+        run: python build_shikiho_spring_2027.py
+      - name: Save complete observations
+        run: |
+          git add data/curated/shikiho-2027-spring-performance.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "data: refresh spring Shikiho closing prices"
+          git pull --rebase origin main
+          git push origin HEAD:main
