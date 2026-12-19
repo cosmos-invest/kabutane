@@ -13,6 +13,7 @@ from typing import Any, Iterable
 import numpy as np
 import pandas as pd
 import yfinance as yf
+from market_window import daily_end
 
 from tradingview_signal import SIGNAL_VERSION, tradingview_rsi
 
@@ -122,6 +123,7 @@ def _download_batch(tickers: list[str], period: str, interval: str) -> pd.DataFr
             return yf.download(
                 tickers=tickers,
                 period=period,
+                end=daily_end(period, interval),
                 interval=interval,
                 group_by="ticker",
                 auto_adjust=False,
