@@ -38,28 +38,8 @@ BENCHMARK_URL = "https://finance.yahoo.co.jp/quote/1306.T/history"
 
 
 def japan_closes(html):
-    from bs4 import BeautifulSoup
-    page = BeautifulSoup(html, "html.parser")
-    result = {}
-    if not page.title or "1306" not in page.title.get_text():
-        return result
-    for table in page.select("table"):
-        rows = table.select("tr")
-        if not rows or [c.get_text(strip=True) for c in rows[0].select("th")] != [
-                "日付", "始値", "高値", "安値", "終値", "出来高", "調整後終値"]:
-            continue
-        for row in rows[1:]:
-            cells = [c.get_text(strip=True).replace(",", "") for c in row.select("td,th")]
-            if len(cells) != 7:
-                continue
-            try:
-                day = datetime.strptime(cells[0], "%Y/%m/%d").date().isoformat()
-                bar = dict(zip(["Open", "High", "Low", "Close"], map(float, cells[1:5])))
-                if valid_bar(bar) and float(cells[5]) > 0 and float(cells[6]) == bar["Close"]:
-                    result[day] = bar["Close"]
-            except ValueError:
-                continue
-    return result
+    from jp_history import parse_bars
+    return {d: bar["Close"] for d, bar in parse_bars(html, "1306").items()}
 
 
 def benchmark_supplement(prices, start, end):

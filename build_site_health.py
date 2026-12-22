@@ -29,7 +29,7 @@ def main():
     expired = dates.get("delisted", {})
     # Do not hide a relisted security or a security with a newer verified trade.
     excluded = {r["code"] for r in public.get("records", []) if r.get("code") in expired
-                and (r.get("price_date") or "") < expired[r["code"]] <= (radar.get("price_date") or "")}
+                and (r.get("price_date") or "") <= expired[r["code"]] <= (radar.get("price_date") or "")}
     if radar:
         radar["records"] = [r for r in radar["records"] if r["code"] not in excluded]
         for rank, row in enumerate(radar["records"], 1):
@@ -42,7 +42,7 @@ def main():
     etf=read("premium/etf-pcf/latest.json")
     summer=read("curated/shikiho-2026-summer-performance.json"); spring=read("curated/shikiho-2027-spring-performance.json")
     quality=read("quality/live-quarantine.json"); cq=read("core/quality/quote-quarantine.json"); ext=read("extended/latest.json")
-    records=public.get("records") or []
+    records=[r for r in public.get("records", []) if r["code"] not in excluded]
     ext_month=max((r.get("latest_month") for r in ext.get("records",[]) if r.get("latest_month")), default=ext.get("signal_month"))
     ext_count=sum(bool(ext_month) and r.get("latest_month")==ext_month for r in ext.get("records",[]))
     price_date=radar.get("price_date")

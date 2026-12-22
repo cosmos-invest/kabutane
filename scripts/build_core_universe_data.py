@@ -183,6 +183,24 @@ def download_frames(tickers: list[str], period: str, interval: str, stage: str) 
                 errors.append({"ticker": ticker, "stage": stage, "message": "価格データなし"})
             else:
                 result[ticker] = frame
+    # Small, targeted retry only. Never issue thousands of per-stock requests
+    # during a bulk outage. Keep an existing valid history on provider failure.
+    if interval == "1d" and stage in ("core-daily", "daily_incremental") and 0 < len(errors) <= 12:
+        from jp_history import history
+        end = completed_session().isoformat()
+        for error in list(errors):
+            ticker = error["ticker"]
+            try:
+                bars = {d: bar for d, bar in history(ticker.removesuffix(".T")).items() if d <= end}
+                if end not in bars:
+                    continue
+                frame = pd.DataFrame.from_dict(bars, orient="index").sort_index()
+                frame.index = pd.to_datetime(frame.index)
+                result[ticker] = frame
+                errors.remove(error)
+                print(f"{ticker} recovered from Yahoo Japan history through {end}")
+            except Exception as exc:
+                print(f"Fallback unavailable for {ticker}: {type(exc).__name__}")
     return result, errors
 
 
