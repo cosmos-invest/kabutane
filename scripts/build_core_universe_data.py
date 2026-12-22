@@ -13,7 +13,7 @@ from typing import Any, Iterable
 import numpy as np
 import pandas as pd
 import yfinance as yf
-from market_window import daily_end
+from market_window import daily_end, completed_session, require_closes
 
 from tradingview_signal import SIGNAL_VERSION, tradingview_rsi
 
@@ -413,6 +413,8 @@ def build_core_data(stocks: list[dict[str, str]], *, output: Path, refresh_base:
     stock_by_ticker = {stock["ticker"]: stock for stock in stocks}
 
     daily_frames, daily_errors = download_frames(tickers, DAILY_PERIOD, "1d", "core-daily")
+    if len(tickers) >= 3000:
+        require_closes(daily_frames, len(tickers), completed_session())
     monthly_frames, monthly_errors = download_frames(tickers, MONTHLY_PERIOD, "1mo", "core-monthly")
     fundamentals_cache, fundamental_errors = refresh_fundamentals(stocks, fundamentals_limit)
 
