@@ -751,6 +751,15 @@ def download_sp_pcf(code: str) -> tuple[bytes, str]:
     raise ValueError(f"{code}: no matching S&P daily PCF")
 
 
+def archive_pair(rows, minimum_day):
+    """Use ICE's dated bulk file even outside individual CSV service hours."""
+    by_day = {r["fund_date"]: r for r in rows if r.get("fund_date")}
+    days = sorted(by_day)
+    if not days or days[-1] < minimum_day:
+        return None, None
+    return by_day[days[-1]], by_day[days[-2]] if len(days) > 1 else None
+
+
 def run_update(root: Path = ROOT, issues_bytes: bytes | None = None, database_bytes: bytes | None = None) -> dict[str, Any]:
     output_root = root / "data" / "premium" / "etf-pcf"
     issues_content = issues_bytes if issues_bytes is not None else download(JPX_ISSUES_URL)
@@ -795,13 +804,21 @@ def run_update(root: Path = ROOT, issues_bytes: bytes | None = None, database_by
     except Exception as exc:
         archive_error = str(exc)[:240]
 
+    from market_window import completed_session
+    floor = completed_session().isoformat()
+    # The timezone of the runner can differ from Tokyo. Prefer the newest
+    # listed archive, never silently use an older member of a partial ZIP.
+    if archive_names:
+        stamp = ICE_ZIP_RE.search(archive_names[0]).group(1)
+        floor = max(floor, datetime.strptime(stamp, "%Y%m%d").date().isoformat())
+    bulk = {c: archive_pair(rows, floor) for c, rows in archived_by_code.items()}
     download_results: dict[str, bytes | Exception] = {}
     # Keep the provider load small while avoiding one closed/time-limited
     # endpoint blocking the complete daily update.
     with concurrent.futures.ThreadPoolExecutor(max_workers=4) as executor:
         future_map = {
             executor.submit(download, url, 18, 0): record["code"]
-            for record, url, _provider in resolved if _provider != "S&P Global"
+            for record, url, _provider in resolved if _provider != "S&P Global" and not (_provider == "ICE" and bulk.get(record["code"], (None,))[0])
         }
         for future in concurrent.futures.as_completed(future_map):
             code = future_map[future]
@@ -815,15 +832,19 @@ def run_update(root: Path = ROOT, issues_bytes: bytes | None = None, database_by
         fund_path = output_root / "funds" / f"{code}.json"
         previous = load_json(fund_path, None)
         try:
-            if provider == "S&P Global":
-                content, url = download_sp_pcf(code)
-            else:
-                content = download_results.get(code)
-            if isinstance(content, Exception):
-                raise content
-            if not isinstance(content, bytes):
-                raise RuntimeError("PCF response was not received")
-            snapshot = enrich_snapshot(parse_pcf(content, url, provider), stock_names)
+            snapshot, prior = bulk.get(code, (None, None)) if provider == "ICE" else (None, None)
+            if snapshot is None:
+                if provider == "S&P Global":
+                    content, url = download_sp_pcf(code)
+                else:
+                    content = download_results.get(code)
+                if isinstance(content, Exception):
+                    raise content
+                if not isinstance(content, bytes):
+                    raise RuntimeError("PCF response was not received")
+                snapshot = enrich_snapshot(parse_pcf(content, url, provider), stock_names)
+            if snapshot["fund_date"] < floor and provider == "ICE":
+                raise ValueError("ICE PCF predates latest available archive or completed session")
             if snapshot.get("etf_code") and snapshot["etf_code"] != code:
                 raise ValueError("PCF code mismatch")
             if previous and (snapshot.get("fund_date") or "") < (previous.get("fund_date") or ""):
@@ -839,8 +860,10 @@ def run_update(root: Path = ROOT, issues_bytes: bytes | None = None, database_by
                 changes = list(previous.get("changes") or [])
                 baseline = previous.get("baseline") is True
             else:
-                changes = compare_snapshots(snapshot, previous)
-                baseline = previous is None
+                comparison = prior if prior and (not previous or previous["fund_date"] <= prior["fund_date"]
+                                         or previous["fund_date"] == snapshot["fund_date"]) else previous
+                changes = compare_snapshots(snapshot, comparison)
+                baseline = comparison is None
                 snapshot["changes"] = changes
                 snapshot["baseline"] = baseline
                 write_json_if_changed(fund_path, snapshot)

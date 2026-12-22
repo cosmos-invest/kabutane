@@ -205,8 +205,7 @@
       const validDate = d => /^\d{4}-\d{2}-\d{2}$/.test(d) && d <= cutoff;
       if (data.status === "ok" && data.baseline_date === state.manifest.baseline_date &&
           validDate(date) && date > day && data.basket.every(p => validDate(p.date) &&
-            Number.isFinite(p.return_pct) && Number.isFinite(p.benchmark_pct)) &&
-          Number.isFinite(data.benchmark?.path?.[date]) &&
+            Number.isFinite(p.return_pct) && (p.benchmark_pct === null || Number.isFinite(p.benchmark_pct))) &&
           state.manifest.stocks.every(({code}) => {
             const r = data.records?.[code];
             return r?.latest_date === date && Number.isFinite(r.path?.[date]) &&
@@ -254,9 +253,11 @@
     }).join("");
     editionUI.chart($("#shikihoBasketChart"), basket, true);
     $("#shikihoBasketCaption").textContent = last ?
-      "緑は29社の平均、紫はTOPIX連動ETF "+pct(last.benchmark_pct)+"。差は "+pct(last.return_pct-last.benchmark_pct)+"ポイント。"+
+      (Number.isFinite(last.benchmark_pct)
+        ? "緑は29社の平均、紫はTOPIX連動ETF "+pct(last.benchmark_pct)+"。差は "+pct(last.return_pct-last.benchmark_pct)+"ポイント。"
+        : "緑は29社の平均です。比較用ETFの終値は確認中です。")+
       (basket.length===1 ? "基準日のみのため、次の終値から線が伸びます。" : "") :
-      "29社とTOPIX連動ETFが揃った日だけ集計します。";
+      "29社の終値がそろった日だけ集計します。";
     $("#revisions").replaceChildren(...state.manifest.revisions.map(r=>{const p=document.createElement("p");p.textContent=r.date+"｜"+r.note;return p;}));
     const counts = $("#shikihoCurrentTiers");
     if (counts) counts.textContent = ["S","A+","A","B+"].map(t=>t+" "+records.filter(r=>r.tier===t).length+"社").join(" ／ ");

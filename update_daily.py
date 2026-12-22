@@ -10,6 +10,9 @@ from typing import Any
 import pandas as pd
 
 import test as pipeline
+from scripts import build_core_universe_data as core
+from market_window import completed_session, require_closes
+from scripts.session_status import metadata
 from quote_quality import valid_price, valid_bar
 
 ROOT = Path(__file__).resolve().parent
@@ -206,18 +209,11 @@ def main() -> None:
     tickers = [str(record["ticker"]) for record in target_records]
     errors: list[dict[str, Any]] = []
 
-    previous_batch_size = pipeline.BATCH_SIZE
-    pipeline.BATCH_SIZE = BATCH_SIZE
-    try:
-        downloaded = pipeline.download_frames(
-            tickers,
-            period=DOWNLOAD_PERIOD,
-            interval="1d",
-            errors=errors,
-            stage="daily_incremental",
-        )
-    finally:
-        pipeline.BATCH_SIZE = previous_batch_size
+    # Use the same date-bounded request and OHLC checks as the full universe.
+    day = completed_session()
+    downloaded, daily_errors = core.download_frames(tickers, DOWNLOAD_PERIOD, "1d", "daily_incremental")
+    errors.extend(daily_errors)
+    require_closes(downloaded, len(tickers), day)
 
     now = datetime.now(timezone.utc).isoformat()
     updated_records: list[dict[str, Any]] = []
@@ -300,6 +296,7 @@ def main() -> None:
         "source": "Yahoo Finance via yfinance",
         "cost_policy": "paid_api_disabled",
     }
+    status.update(metadata(day, read_json(STATUS_FILE, {})))
     write_json_if_changed(STATUS_FILE, status)
     print(
         f"Daily update complete: targets={len(target_records)}, downloaded={len(downloaded)}, "

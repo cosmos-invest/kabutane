@@ -5,7 +5,8 @@ import json
 import sys
 from quote_quality import valid_bar
 from pathlib import Path
-from datetime import datetime, time, timedelta
+from datetime import datetime, timedelta
+from market_window import completed_session
 from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parent
@@ -30,13 +31,47 @@ def series_metrics(prices, start):
 
 
 def session(now):
-    import jpholiday
-    local = now.astimezone(JST)
-    day = local.date() - timedelta(days=int(local.time() < time(16)))
-    while (day.weekday() >= 5 or jpholiday.is_holiday(day)
-           or (day.month == 1 and day.day <= 3) or (day.month, day.day) == (12, 31)):
-        day -= timedelta(days=1)
-    return day.isoformat()
+    return completed_session(now).isoformat()
+
+
+BENCHMARK_URL = "https://finance.yahoo.co.jp/quote/1306.T/history"
+
+
+def japan_closes(html):
+    from bs4 import BeautifulSoup
+    page = BeautifulSoup(html, "html.parser")
+    result = {}
+    if not page.title or "1306" not in page.title.get_text():
+        return result
+    for table in page.select("table"):
+        rows = table.select("tr")
+        if not rows or [c.get_text(strip=True) for c in rows[0].select("th")] != [
+                "日付", "始値", "高値", "安値", "終値", "出来高", "調整後終値"]:
+            continue
+        for row in rows[1:]:
+            cells = [c.get_text(strip=True).replace(",", "") for c in row.select("td,th")]
+            if len(cells) != 7:
+                continue
+            try:
+                day = datetime.strptime(cells[0], "%Y/%m/%d").date().isoformat()
+                bar = dict(zip(["Open", "High", "Low", "Close"], map(float, cells[1:5])))
+                if valid_bar(bar) and float(cells[5]) > 0 and float(cells[6]) == bar["Close"]:
+                    result[day] = bar["Close"]
+            except ValueError:
+                continue
+    return result
+
+
+def benchmark_supplement(prices, start, end):
+    import requests
+    response = requests.get(BENCHMARK_URL, timeout=15)
+    response.raise_for_status()
+    verified = japan_closes(response.content)
+    # Never splice series across different split bases.
+    overlaps = prices.keys() & verified.keys()
+    if not overlaps or any(abs(prices[d] - verified[d]) > 0.01 for d in overlaps):
+        return {}
+    return {d: p for d, p in verified.items() if start <= d <= end and d not in prices}
 
 
 def fetch(tickers, start, end, attempt):
@@ -58,7 +93,7 @@ def fetch(tickers, start, end, attempt):
         yield symbol, prices
 
 
-def calculate(manifest, now, previous, load=fetch):
+def calculate(manifest, now, previous, load=fetch, supplement=benchmark_supplement):
     start = manifest["baseline_date"]
     end = session(now)
     codes = [r["code"] for r in manifest["stocks"]]
@@ -67,29 +102,50 @@ def calculate(manifest, now, previous, load=fetch):
     tickers = [c + ".T" for c in codes] + ["1306.T"]
     required = {start, end, *(row["date"] for row in previous.get("basket", []))}
     series = {}
+    etf = {}
     for attempt in range(3):
         pending = [s for s in tickers if s not in series]
         if not pending:
             break
         try:
             for ticker, prices in load(pending, start, end, attempt):
+                if ticker == "1306.T":
+                    if len(prices) > len(etf):
+                        etf = prices
+                    if start in prices and end in prices:
+                        series[ticker] = series_metrics(prices, start)
+                    continue
                 if required.issubset(prices):
                     series[ticker] = series_metrics(prices, start)
         except Exception as exc:
             print(f"Attempt {attempt + 1} failed: {type(exc).__name__}", file=sys.stderr)
-    missing = sorted(set(tickers) - series.keys())
+    missing = sorted(set(tickers[:-1]) - series.keys())
     if missing:
         raise RuntimeError(f"Missing required closes through {end}: {missing}. Keeping previous results.")
-    benchmark = series["1306.T"]
+    supplemented = {}
+    if not required.issubset(etf):
+        try:
+            supplemented = supplement(etf, start, end)
+            etf.update(supplemented)
+        except Exception as exc:
+            print("Benchmark unavailable:", type(exc).__name__)
+    benchmark = series_metrics(etf, start)
+    old = previous.get("benchmark") or {}
+    if old and (not benchmark or not old["path"].keys() <= benchmark["path"].keys()):
+        benchmark = old
+        supplemented = {}
+    benchmark_path = (benchmark or {}).get("path", {})
     records = {c: series[c + ".T"] for c in codes}
-    common = set(benchmark["path"])
+    common = set(records[codes[0]]["path"])
     for row in records.values():
         common.intersection_update(row["path"])
     basket = [{"date": day,
                "return_pct": round(sum(row["path"][day] for row in records.values()) / len(codes), 4),
-               "benchmark_pct": benchmark["path"][day]} for day in sorted(common)]
+               "benchmark_pct": benchmark_path.get(day)} for day in sorted(common)]
     return {"baseline_date": start, "generated_at": now.isoformat(), "records": records,
             "benchmark": benchmark, "basket": basket, "status": "ok",
+            "benchmark_supplement": {"url": BENCHMARK_URL, "dates": sorted(supplemented)}
+            if supplemented else previous.get("benchmark_supplement") if benchmark is old else None,
             "source": "Yahoo Finance / yfinance; split-adjusted Close, no dividends"}
 
 

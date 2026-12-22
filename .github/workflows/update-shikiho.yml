@@ -25,9 +25,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: python -m pip install yfinance jpholiday
+      - run: python -m pip install yfinance jpholiday beautifulsoup4 requests
       - run: python -m unittest discover -s tests -p 'test_spring_daily.py' -v
-      - name: Require all 29 closes and benchmark through the last trading day
+      - name: Require all 29 closes and check benchmark through the last trading day
         run: python build_shikiho_spring_2027.py
       - name: Save complete observations
         run: |

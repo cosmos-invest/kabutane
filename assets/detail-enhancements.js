@@ -193,7 +193,6 @@ const DetailEnhancements = (() => {
     decorateTakeaway("#volumeProfilePanel .beginner-takeaway", "cosmos", "コスモス");
     decorateTakeaway("#monthlyRsiPanel .beginner-takeaway", "lumo", "ルーモ");
     decorateTakeaway("#fundamentalsPanel .beginner-takeaway", "aile", "エール");
-    decorateTakeaway("#detailLargeHoldingsPanel .beginner-takeaway", "cosmos", "コスモス");
   }
 
   function organizePrimaryFlow(payload) {

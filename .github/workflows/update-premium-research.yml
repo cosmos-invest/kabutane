@@ -74,8 +74,16 @@ jobs:
               raise SystemExit('premium research snapshot was not recorded')
           if research.get('engine_version') != premium.get('engine_version'):
               raise SystemExit(f"engine version mismatch: {research.get('engine_version')} != {premium.get('engine_version')}")
+          # A later-day retry can be archived but is ineligible for backtesting.
+          # Preserve such generations without treating them as dated cohorts.
           if not research.get('latest_snapshot'):
-              raise SystemExit('latest_snapshot is missing')
+              from scripts.premium_research import load_snapshots, snapshot_recorded_date
+              snapshots = load_snapshots(Path("data/premium/research/history") / research["engine_version"], research["engine_version"])
+              if not snapshots or research.get("snapshot_day_count") != 0 or not all(
+                  s.get("price_date") and (snapshot_recorded_date(s) or "") > s["price_date"] for s in snapshots
+              ):
+                  raise SystemExit('expected an eligible dated snapshot')
+              print("Archive only: awaiting a same-session generation")
           engine_dir = Path('data/premium/research/history') / str(research['engine_version'])
           if not engine_dir.exists():
               raise SystemExit(f'engine-version history directory missing: {engine_dir}')

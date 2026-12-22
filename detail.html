@@ -10,7 +10,6 @@
   <link rel="stylesheet" href="assets/detail-chart-viewport.css?v=14">
   <link rel="stylesheet" href="assets/detail-volume-profile.css?v=3">
   <link rel="stylesheet" href="assets/detail-margin-balance.css?v=2">
-  <link rel="stylesheet" href="assets/detail-large-holdings.css?v=1">
   <link rel="stylesheet" href="assets/detail-fundamentals.css?v=1">
   <link rel="stylesheet" href="assets/detail-dividends.css?v=1">
   <link rel="stylesheet" href="assets/watchlist.css?v=1">
@@ -41,9 +40,8 @@
       <a href="#volumeProfilePanel"><span>STEP 1</span><strong>値動き</strong><small>日足・出来高・月足RSI</small></a>
       <a href="#fundamentalsPanel"><span>STEP 2</span><strong>会社</strong><small>成長・体力・還元</small></a>
       <a href="#marginBalancePanel"><span>STEP 3</span><strong>需給</strong><small>信用買い残・売り残</small></a>
-      <a href="#detailLargeHoldingsPanel"><span>STEP 4</span><strong>大口</strong><small>提出者・目的・保有割合</small></a>
     </nav>
-    <p class="journey-rule"><span>🌸</span><span><strong>上から順番に1つずつ。</strong> 大口保有やRSIだけで結論を出さず、4つの材料が同じ方向かを確認します。</span></p>
+    <p class="journey-rule"><span>🌸</span><span><strong>上から順番に1つずつ。</strong> 値動き、会社の体力、信用需給の順に確認します。</span></p>
 
     <section class="panel chart-panel analysis-stage" id="volumeProfilePanel" data-stage="STEP 1 — 値動き">
       <div class="section-heading">
@@ -112,14 +110,6 @@
       <p class="beginner-takeaway"><strong>ここで決めること</strong><span>株価の追い風を需給が支えているか、それとも買い残の重さが逆風になりそうか。</span></p>
     </section>
 
-    <section class="panel detail-large-holdings analysis-stage" id="detailLargeHoldingsPanel" data-stage="STEP 4 — 大口">
-      <div class="section-heading"><div><h2>大口保有の変化（EDINET）</h2><p>最後に、<strong>誰が・何の目的で・どれだけ保有割合を変えたか</strong>を確認します。割合の増減だけを市場での買付・売却と断定しません。</p></div><span id="detailLargeHoldingsStatus" class="badge neutral">読込中…</span></div>
-      <div id="detailLargeHoldingsSummary" class="detail-large-holdings-summary"></div>
-      <div id="detailLargeHoldingsList" class="detail-large-holdings-list"></div>
-      <p class="detail-large-holdings-note"><a href="large-holdings.html">全銘柄の大口保有一覧を見る</a> / 重要な判断はEDINET原本で確認してください。</p>
-      <p class="beginner-takeaway"><strong>コスモス🌸</strong><span>大口情報は結論ではなく補強材料。値動き・会社・需給と同じ方向か、保有目的まで読んでつなげよう。</span></p>
-    </section>
-
     <details class="panel advanced-panel">
       <summary>過去のゴールデンクロス実績を見る</summary>
       <div class="advanced-panel-body">
@@ -129,7 +119,7 @@
     </details>
 
     <section class="quickstart-banner panel" aria-label="売買練習">
-      <div><span class="quickstart-label">4つの確認が終わったら</span><strong>未来を隠して、資金管理と出口判断を練習</strong><p>エントリーより先に損切り・利確・株数を決めます。材料が良くても、損失を許容できなければ見送る練習もできます。</p></div>
+      <div><span class="quickstart-label">3つの確認が終わったら</span><strong>未来を隠して、資金管理と出口判断を練習</strong><p>エントリーより先に損切り・利確・株数を決めます。材料が良くても、損失を許容できなければ見送る練習もできます。</p></div>
       <a id="replayCardLink" class="button quickstart-button" href="replay.html">この銘柄で練習する</a>
     </section>
   </main>
@@ -171,7 +161,6 @@
   <script src="assets/detail-signal-chart-fix.js?v=13" defer></script>
   <script src="assets/detail-volume-profile.js?v=3" defer></script>
   <script src="assets/detail-margin-balance.js?v=2" defer></script>
-  <script src="assets/detail-large-holdings.js?v=1" defer></script>
   <script src="assets/watchlist.js?v=2" defer></script>
   <script src="assets/characters.js?v=13" defer></script>
 </body>

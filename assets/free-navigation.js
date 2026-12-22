@@ -19,7 +19,7 @@
     const base=nested&&!document.querySelector("base[href]")?"../":"";
     const name=location.pathname.split("/").filter(Boolean).at(-1)||"";
     const groups={
-      home:["index.html","today.html"],find:["find.html","all-stocks.html","extended-universe.html","detail.html"],watch:["watchlist.html","large-holdings.html"],
+      home:["index.html","today.html"],find:["find.html","all-stocks.html","extended-universe.html","detail.html"],watch:["watchlist.html"],
       practice:["practice.html","replay.html","replay-select.html","history.html","howto.html","learn.html","signal-method.html"],
       observe:["data-health.html","ranking.html","ranking","shikiho.html","shikiho-spring-2027.html","shikiho-summer-2026.html","premium-supply-beta.html","premium-etf-pcf.html"]
     };
@@ -37,7 +37,7 @@
     const icons = {"find.html":"find","watchlist.html":"watch","practice.html":"practice",
       "learn.html":"research","premium-supply-beta.html":"observe","shikiho.html":"research",
       "replay-select.html":"practice","howto.html":"research",
-      "premium-etf-pcf.html":"find","large-holdings.html":"observe",
+      "premium-etf-pcf.html":"find",
       "ranking.html":"chart","history.html":"history","signal-method.html":"find"};
     document.querySelectorAll(".kt-card .kt-icon").forEach(el => {
       const key = icons[el.closest("a")?.getAttribute("href")?.split("#")[0]];

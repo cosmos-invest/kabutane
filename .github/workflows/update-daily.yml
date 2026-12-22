@@ -3,8 +3,9 @@ name: Update daily candidate prices
 on:
   workflow_dispatch:
   schedule:
-    # 平日21:00 JST。市場終了後だけ本番データを更新する。
-    - cron: "0 12 * * 1-5"
+    # JST 18:43 and next morning 10:23. Both use completed sessions only.
+    - cron: "43 9 * * 1-5"
+    - cron: "23 1 * * 2-6"
 
 permissions:
   contents: write
@@ -22,7 +23,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           ref: main
-          fetch-depth: 0
+          fetch-depth: 2
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -52,10 +53,15 @@ jobs:
           node --check assets/core-detail-fallback.js
           node --check assets/premium-etf-pcf.js
 
+      - name: Check completed trading session
+        id: due
+        run: python -m scripts.refresh_due
+
       - name: Preserve previous daily date
         run: cp data/daily-update-status.json /tmp/daily-status-before.json
 
       - name: Download incremental daily prices
+        if: github.event_name == 'workflow_dispatch' || steps.due.outputs.daily == 'true'
         env:
           DAILY_YF_BATCH_SIZE: "80"
           DAILY_DOWNLOAD_PERIOD: "1mo"
@@ -66,7 +72,10 @@ jobs:
           python provisional_signal.py
           python build_market_reports.py
           python build_shikiho_room_v2.py
-          python -m scripts.update_etf_pcf
+
+      - name: Refresh ETF files independently of stock price changes
+        if: github.event_name == 'workflow_dispatch' || steps.due.outputs.etf == 'true' || github.event.schedule == '23 1 * * 2-6'
+        run: python -m scripts.update_etf_pcf
 
       - name: Reject date regression
         run: python scripts/validate_market_freshness.py --daily-only --baseline-daily /tmp/daily-status-before.json
@@ -75,6 +84,7 @@ jobs:
         run: python validate_data_contract.py
 
       - name: Build compact daily snapshot and events
+        if: github.event_name == 'workflow_dispatch' || steps.due.outputs.daily == 'true'
         run: |
           python build_daily_snapshot.py
           python build_daily_events.py

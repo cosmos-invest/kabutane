@@ -1,4 +1,4 @@
-const CACHE_VERSION = "kabutane-pwa-v42";
+const CACHE_VERSION = "kabutane-pwa-v43";
 const STATIC_CACHE = `${CACHE_VERSION}-static`;
 
 // These files are required for the detail page to boot. If even one cannot be
@@ -51,7 +51,6 @@ const OPTIONAL_ASSETS = [
   "./howto.html",
   "./learn.html",
   "./watchlist.html",
-  "./large-holdings.html",
   "./signal-method.html",
   "./ranking.html",
   "./ranking/",
@@ -87,16 +86,9 @@ const OPTIONAL_ASSETS = [
   "./assets/all-stocks.js",
   "./assets/monthly-dc.css",
   "./assets/monthly-dc.js",
-  "./assets/large-holdings.css?v=2",
-  "./assets/large-holdings.js?v=2",
-  "./assets/large-holdings.css",
-  "./assets/large-holdings.js",
   "./assets/beginner-journey.css",
   "./assets/beginner-journey.css?v=1",
-  "./assets/detail-large-holdings.css",
-  "./assets/detail-large-holdings.js",
   "./assets/detail-fundamentals.css",
-  "./assets/watchlist-large-holdings.css",
   "./assets/watchlist.css",
   "./assets/watchlist-notes.css?v=1",
   "./assets/watchlist.js?v=2",
@@ -199,9 +191,6 @@ function routeAlternatives(url) {
   }
   if (pathname.endsWith("/monthly-dc") || pathname.endsWith("/monthly-dc.html")) {
     return ["./monthly-dc.html"];
-  }
-  if (pathname.endsWith("/large-holdings") || pathname.endsWith("/large-holdings.html")) {
-    return ["./large-holdings.html"];
   }
   return [];
 }

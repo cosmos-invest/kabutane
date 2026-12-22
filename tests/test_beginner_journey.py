@@ -20,9 +20,9 @@ class BeginnerJourneyTests(unittest.TestCase):
         self.assertIn('id="candidateGrid"', read("find.html"))
         self.assertIn("assets/free-learning.css", html)
 
-    def test_detail_follows_four_stage_order(self):
+    def test_detail_follows_three_stage_order(self):
         html = read("detail.html")
-        positions = [html.index(f'id="{marker}"') for marker in ("priceChart", "fundamentalsPanel", "marginBalancePanel", "detailLargeHoldingsPanel")]
+        positions = [html.index(f'id="{marker}"') for marker in ("priceChart", "fundamentalsPanel", "marginBalancePanel")]
         self.assertEqual(positions, sorted(positions))
         self.assertIn("GCは上昇の予言ではなく", html)
         self.assertIn("機関投資家の空売り残高とは別", html)
@@ -40,11 +40,11 @@ class BeginnerJourneyTests(unittest.TestCase):
     def test_learning_and_howto_repeat_same_route(self):
         learn = read("learn.html")
         howto = read("howto.html")
-        self.assertIn("1社を、4つの問いで見る", learn)
+        self.assertIn("1社を、3つの問いで見る", learn)
         self.assertIn("信用売り残と機関空売りは別", learn)
         self.assertIn("具体例：大口の増加があっても、すぐ買わない", learn)
-        self.assertIn("4つの問いを上から読む", howto)
-        for marker in ("① 値動きはどう？", "② 会社の体力は？", "③ 需給は重くない？", "④ 大口はなぜ動いた？"):
+        self.assertIn("3つの問いを上から読む", howto)
+        for marker in ("① 値動きはどう？", "② 会社の体力は？", "③ 需給は重くない？"):
             self.assertIn(marker, howto)
 
     def test_core_pages_share_journey_styles(self):

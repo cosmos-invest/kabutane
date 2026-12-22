@@ -289,7 +289,8 @@ def build_payload(today: date | None = None) -> dict[str, Any]:
         raise RuntimeError(f"固定銘柄数が不一致です: {len(stocks)} != {expected}")
     baseline_target = date.fromisoformat(manifest["baseline_date"])
     answer_target = date.fromisoformat(manifest["answer_target_date"])
-    today = today or datetime.now(JST).date()
+    from market_window import completed_session
+    today = today or completed_session()
     start = baseline_target - timedelta(days=14)
     metadata = load_stock_metadata()
     signals = load_signal_metadata()

@@ -2,12 +2,12 @@
   "code": "3092",
   "ticker": "3092.T",
   "name": "ＺＯＺＯ",
-  "generated_at": "2026-12-21T20:41:34.863182+00:00",
-  "price_date": "2026-12-18",
+  "generated_at": "2026-12-22T02:08:09.383338+00:00",
+  "price_date": "2026-12-21",
   "record": {
-    "current_price": 1172.0,
-    "change_from_signal_month_pct": -3.14,
-    "return_since_gc_pct": 0.99
+    "current_price": 1152.5,
+    "change_from_signal_month_pct": -4.75,
+    "return_since_gc_pct": -0.69
   },
   "daily": [
     {
@@ -35,15 +35,28 @@
       "sma200": 1130.37,
       "rsi14": 44.12,
       "rsi5": 48.49
+    },
+    {
+      "date": "2026-12-21",
+      "open": 1173.0,
+      "high": 1177.5,
+      "low": 1152.5,
+      "close": 1152.5,
+      "volume": 3241300.0,
+      "sma25": 1190.18,
+      "sma75": 1166.47,
+      "sma200": 1130.72,
+      "rsi14": 44.12,
+      "rsi5": 48.49
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-18",
-    "monthly_rsi14": 49.11,
-    "monthly_rsi_ma5": 47.95,
-    "spread": 1.16,
+    "price_date": "2026-12-21",
+    "monthly_rsi14": 48.08,
+    "monthly_rsi_ma5": 47.74,
+    "spread": 0.34,
     "active": true,
     "status": "CONTINUE",
     "changed_from_confirmed": false,
@@ -52,5 +65,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-21T20:41:55.306240+00:00"
+  "provisional_generated_at": "2026-12-22T02:08:49.626979+00:00"
 }

@@ -2,12 +2,12 @@
   "code": "4418",
   "ticker": "4418.T",
   "name": "ＪＤＳＣ",
-  "generated_at": "2026-12-21T20:41:34.863182+00:00",
-  "price_date": "2026-12-18",
+  "generated_at": "2026-12-22T02:08:09.383338+00:00",
+  "price_date": "2026-12-21",
   "record": {
-    "current_price": 1092.0,
-    "change_from_signal_month_pct": -11.94,
-    "return_since_gc_pct": 35.65
+    "current_price": 1209.0,
+    "change_from_signal_month_pct": -2.5,
+    "return_since_gc_pct": 50.19
   },
   "daily": [
     {
@@ -35,22 +35,35 @@
       "sma200": 916.1,
       "rsi14": 51.78,
       "rsi5": 56.09
+    },
+    {
+      "date": "2026-12-21",
+      "open": 1130.0,
+      "high": 1231.0,
+      "low": 1130.0,
+      "close": 1209.0,
+      "volume": 352700.0,
+      "sma25": 1152.04,
+      "sma75": 1103.28,
+      "sma200": 917.77,
+      "rsi14": 51.78,
+      "rsi5": 56.09
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-18",
-    "monthly_rsi14": 53.55,
-    "monthly_rsi_ma5": 55.36,
-    "spread": -1.81,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "price_date": "2026-12-21",
+    "monthly_rsi14": 57.24,
+    "monthly_rsi_ma5": 56.1,
+    "spread": 1.15,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-11",
     "confirmed_status": "CONTINUE",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-21T20:41:55.306240+00:00"
+  "provisional_generated_at": "2026-12-22T02:08:49.626979+00:00"
 }

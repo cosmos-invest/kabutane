@@ -24,9 +24,9 @@ class LargeHoldingsUiTests(unittest.TestCase):
         self.assertIn("/^S[0-9A-Z]{6,39}$/", script)
         self.assertIn("encodeURIComponent(item.security_code", script)
 
-    def test_detail_watchlist_and_premium_are_connected(self):
-        self.assertIn("detail-large-holdings.js", self.text("detail.html"))
-        self.assertIn("loadLargeHoldings", self.text("assets/watchlist-page.js"))
+    def test_archived_holdings_stay_out_of_public_ui(self):
+        self.assertNotIn("detail-large-holdings.js", self.text("detail.html"))
+        self.assertNotIn("loadLargeHoldings", self.text("assets/watchlist-page.js"))
         self.assertIn("large_holding", self.text("scripts/build_premium_lab.py"))
         self.assertIn("観察優先度へ加点しません", self.text("scripts/build_premium_lab.py"))
 
