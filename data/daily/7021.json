@@ -2,12 +2,12 @@
   "code": "7021",
   "ticker": "7021.T",
   "name": "ニッチツ",
-  "generated_at": "2026-12-22T02:08:09.383338+00:00",
-  "price_date": "2026-12-21",
+  "generated_at": "2026-12-23T07:26:53.729692+00:00",
+  "price_date": "2026-12-23",
   "record": {
-    "current_price": 2456.0,
-    "change_from_signal_month_pct": -0.97,
-    "return_since_gc_pct": 11.23
+    "current_price": 2429.0,
+    "change_from_signal_month_pct": -2.06,
+    "return_since_gc_pct": 10.01
   },
   "daily": [
     {
@@ -48,22 +48,48 @@
       "sma200": 2191.84,
       "rsi14": 60.88,
       "rsi5": 64.35
+    },
+    {
+      "date": "2026-12-22",
+      "open": 2456.0,
+      "high": 2456.0,
+      "low": 2411.0,
+      "close": 2414.0,
+      "volume": 1500.0,
+      "sma25": 2472.68,
+      "sma75": 2421.85,
+      "sma200": 2192.07,
+      "rsi14": 60.88,
+      "rsi5": 64.35
+    },
+    {
+      "date": "2026-12-23",
+      "open": 2464.0,
+      "high": 2464.0,
+      "low": 2382.0,
+      "close": 2429.0,
+      "volume": 600.0,
+      "sma25": 2470.48,
+      "sma75": 2424.8,
+      "sma200": 2192.43,
+      "rsi14": 60.88,
+      "rsi5": 64.35
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-21",
-    "monthly_rsi14": 61.53,
-    "monthly_rsi_ma5": 61.09,
-    "spread": 0.44,
-    "active": true,
-    "status": "CONTINUE",
-    "changed_from_confirmed": false,
+    "price_date": "2026-12-23",
+    "monthly_rsi14": 60.44,
+    "monthly_rsi_ma5": 60.87,
+    "spread": -0.43,
+    "active": false,
+    "status": "DC",
+    "changed_from_confirmed": true,
     "confirmed_month": "2026-11",
     "confirmed_status": "CONTINUE",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-22T02:08:49.626979+00:00"
+  "provisional_generated_at": "2026-12-23T07:27:22.379695+00:00"
 }

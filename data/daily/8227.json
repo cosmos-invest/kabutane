@@ -2,12 +2,12 @@
   "code": "8227",
   "ticker": "8227.T",
   "name": "しまむら",
-  "generated_at": "2026-12-22T02:08:09.383338+00:00",
-  "price_date": "2026-12-21",
+  "generated_at": "2026-12-23T07:26:53.729692+00:00",
+  "price_date": "2026-12-23",
   "record": {
-    "current_price": 3326.0,
-    "change_from_signal_month_pct": -3.37,
-    "return_since_gc_pct": -0.98
+    "current_price": 3323.0,
+    "change_from_signal_month_pct": -3.46,
+    "return_since_gc_pct": -1.07
   },
   "daily": [
     {
@@ -48,15 +48,41 @@
       "sma200": 3342.47,
       "rsi14": 28.38,
       "rsi5": 29.51
+    },
+    {
+      "date": "2026-12-22",
+      "open": 3330.0,
+      "high": 3355.0,
+      "low": 3326.0,
+      "close": 3355.0,
+      "volume": 428300.0,
+      "sma25": 3455.2,
+      "sma75": 3354.32,
+      "sma200": 3341.45,
+      "rsi14": 28.38,
+      "rsi5": 29.51
+    },
+    {
+      "date": "2026-12-23",
+      "open": 3363.0,
+      "high": 3376.0,
+      "low": 3317.0,
+      "close": 3323.0,
+      "volume": 561200.0,
+      "sma25": 3441.72,
+      "sma75": 3354.79,
+      "sma200": 3340.08,
+      "rsi14": 28.38,
+      "rsi5": 29.51
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-21",
-    "monthly_rsi14": 28.4,
+    "price_date": "2026-12-23",
+    "monthly_rsi14": 28.39,
     "monthly_rsi_ma5": 27.96,
-    "spread": 0.44,
+    "spread": 0.43,
     "active": true,
     "status": "CONTINUE",
     "changed_from_confirmed": false,
@@ -65,5 +91,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-22T02:08:49.626979+00:00"
+  "provisional_generated_at": "2026-12-23T07:27:22.379695+00:00"
 }

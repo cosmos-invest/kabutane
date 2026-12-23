@@ -2,12 +2,12 @@
   "code": "6736",
   "ticker": "6736.T",
   "name": "サン電子",
-  "generated_at": "2026-12-22T02:08:09.383338+00:00",
-  "price_date": "2026-12-21",
+  "generated_at": "2026-12-23T07:26:53.729692+00:00",
+  "price_date": "2026-12-23",
   "record": {
-    "current_price": 10860.0,
-    "change_from_signal_month_pct": -3.81,
-    "return_since_gc_pct": 7.63
+    "current_price": 10430.0,
+    "change_from_signal_month_pct": -7.62,
+    "return_since_gc_pct": 3.37
   },
   "daily": [
     {
@@ -48,22 +48,48 @@
       "sma200": 9223.3,
       "rsi14": 61.81,
       "rsi5": 65.89
+    },
+    {
+      "date": "2026-12-22",
+      "open": 10910.0,
+      "high": 11050.0,
+      "low": 10510.0,
+      "close": 10720.0,
+      "volume": 17400.0,
+      "sma25": 10712.0,
+      "sma75": 10157.2,
+      "sma200": 9239.15,
+      "rsi14": 61.81,
+      "rsi5": 65.89
+    },
+    {
+      "date": "2026-12-23",
+      "open": 10980.0,
+      "high": 10980.0,
+      "low": 10260.0,
+      "close": 10430.0,
+      "volume": 16200.0,
+      "sma25": 10712.4,
+      "sma75": 10171.2,
+      "sma200": 9256.1,
+      "rsi14": 61.81,
+      "rsi5": 65.89
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-21",
-    "monthly_rsi14": 65.13,
-    "monthly_rsi_ma5": 63.99,
-    "spread": 1.14,
-    "active": true,
-    "status": "CONTINUE",
-    "changed_from_confirmed": false,
+    "price_date": "2026-12-23",
+    "monthly_rsi14": 62.71,
+    "monthly_rsi_ma5": 63.51,
+    "spread": -0.8,
+    "active": false,
+    "status": "DC",
+    "changed_from_confirmed": true,
     "confirmed_month": "2026-11",
     "confirmed_status": "CONTINUE",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-22T02:08:49.626979+00:00"
+  "provisional_generated_at": "2026-12-23T07:27:22.379695+00:00"
 }

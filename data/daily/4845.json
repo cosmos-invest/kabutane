@@ -2,12 +2,12 @@
   "code": "4845",
   "ticker": "4845.T",
   "name": "スカラ",
-  "generated_at": "2026-12-22T02:08:09.383338+00:00",
-  "price_date": "2026-12-21",
+  "generated_at": "2026-12-23T07:26:53.729692+00:00",
+  "price_date": "2026-12-23",
   "record": {
-    "current_price": 330.0,
-    "change_from_signal_month_pct": 0.61,
-    "return_since_gc_pct": 0.61
+    "current_price": 328.0,
+    "change_from_signal_month_pct": 0.0,
+    "return_since_gc_pct": 0.0
   },
   "daily": [
     {
@@ -48,15 +48,41 @@
       "sma200": 339.46,
       "rsi14": 30.28,
       "rsi5": 30.97
+    },
+    {
+      "date": "2026-12-22",
+      "open": 329.0,
+      "high": 330.0,
+      "low": 328.0,
+      "close": 330.0,
+      "volume": 58000.0,
+      "sma25": 328.32,
+      "sma75": 332.52,
+      "sma200": 339.28,
+      "rsi14": 30.28,
+      "rsi5": 30.97
+    },
+    {
+      "date": "2026-12-23",
+      "open": 329.0,
+      "high": 331.0,
+      "low": 327.0,
+      "close": 328.0,
+      "volume": 82500.0,
+      "sma25": 328.44,
+      "sma75": 332.12,
+      "sma200": 339.07,
+      "rsi14": 30.28,
+      "rsi5": 30.97
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-21",
-    "monthly_rsi14": 27.14,
-    "monthly_rsi_ma5": 26.53,
-    "spread": 0.62,
+    "price_date": "2026-12-23",
+    "monthly_rsi14": 26.5,
+    "monthly_rsi_ma5": 26.4,
+    "spread": 0.1,
     "active": true,
     "status": "CONTINUE",
     "changed_from_confirmed": false,
@@ -65,5 +91,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-22T02:08:49.626979+00:00"
+  "provisional_generated_at": "2026-12-23T07:27:22.379695+00:00"
 }

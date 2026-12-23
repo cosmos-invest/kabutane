@@ -2,12 +2,12 @@
   "code": "7434",
   "ticker": "7434.T",
   "name": "オータケ",
-  "generated_at": "2026-12-22T02:08:09.383338+00:00",
-  "price_date": "2026-12-21",
+  "generated_at": "2026-12-23T07:26:53.729692+00:00",
+  "price_date": "2026-12-23",
   "record": {
-    "current_price": 1781.0,
-    "change_from_signal_month_pct": 0.23,
-    "return_since_gc_pct": 0.23
+    "current_price": 1800.0,
+    "change_from_signal_month_pct": 1.29,
+    "return_since_gc_pct": 1.29
   },
   "daily": [
     {
@@ -48,15 +48,41 @@
       "sma200": 1811.07,
       "rsi14": 47.08,
       "rsi5": 47.1
+    },
+    {
+      "date": "2026-12-22",
+      "open": 1790.0,
+      "high": 1798.0,
+      "low": 1790.0,
+      "close": 1798.0,
+      "volume": 300.0,
+      "sma25": 1753.0,
+      "sma75": 1764.37,
+      "sma200": 1810.14,
+      "rsi14": 47.08,
+      "rsi5": 47.1
+    },
+    {
+      "date": "2026-12-23",
+      "open": 1798.0,
+      "high": 1800.0,
+      "low": 1798.0,
+      "close": 1800.0,
+      "volume": 1300.0,
+      "sma25": 1756.52,
+      "sma75": 1763.97,
+      "sma200": 1809.26,
+      "rsi14": 47.08,
+      "rsi5": 47.1
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-21",
-    "monthly_rsi14": 45.84,
-    "monthly_rsi_ma5": 45.48,
-    "spread": 0.37,
+    "price_date": "2026-12-23",
+    "monthly_rsi14": 47.29,
+    "monthly_rsi_ma5": 45.77,
+    "spread": 1.53,
     "active": true,
     "status": "CONTINUE",
     "changed_from_confirmed": false,
@@ -65,5 +91,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-22T02:08:49.626979+00:00"
+  "provisional_generated_at": "2026-12-23T07:27:22.379695+00:00"
 }

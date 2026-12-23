@@ -2,12 +2,12 @@
   "code": "2003",
   "ticker": "2003.T",
   "name": "日東富士製粉",
-  "generated_at": "2026-12-22T02:08:09.383338+00:00",
-  "price_date": "2026-12-21",
+  "generated_at": "2026-12-23T07:26:53.729692+00:00",
+  "price_date": "2026-12-23",
   "record": {
-    "current_price": 1933.0,
-    "change_from_signal_month_pct": -1.58,
-    "return_since_gc_pct": 5.23
+    "current_price": 1946.0,
+    "change_from_signal_month_pct": -0.92,
+    "return_since_gc_pct": 5.93
   },
   "daily": [
     {
@@ -48,22 +48,48 @@
       "sma200": 1837.74,
       "rsi14": 64.63,
       "rsi5": 68.29
+    },
+    {
+      "date": "2026-12-22",
+      "open": 1944.0,
+      "high": 1947.0,
+      "low": 1931.0,
+      "close": 1936.0,
+      "volume": 10700.0,
+      "sma25": 1999.68,
+      "sma75": 1943.92,
+      "sma200": 1838.64,
+      "rsi14": 64.63,
+      "rsi5": 68.29
+    },
+    {
+      "date": "2026-12-23",
+      "open": 1940.0,
+      "high": 1960.0,
+      "low": 1940.0,
+      "close": 1946.0,
+      "volume": 12500.0,
+      "sma25": 1990.16,
+      "sma75": 1945.83,
+      "sma200": 1839.44,
+      "rsi14": 64.63,
+      "rsi5": 68.29
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-21",
-    "monthly_rsi14": 66.67,
-    "monthly_rsi_ma5": 66.83,
-    "spread": -0.16,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "price_date": "2026-12-23",
+    "monthly_rsi14": 67.88,
+    "monthly_rsi_ma5": 67.07,
+    "spread": 0.81,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-11",
     "confirmed_status": "CONTINUE",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-22T02:08:49.626979+00:00"
+  "provisional_generated_at": "2026-12-23T07:27:22.379695+00:00"
 }

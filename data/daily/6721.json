@@ -2,12 +2,12 @@
   "code": "6721",
   "ticker": "6721.T",
   "name": "ウインテスト",
-  "generated_at": "2026-12-22T02:08:09.383338+00:00",
-  "price_date": "2026-12-21",
+  "generated_at": "2026-12-23T07:26:53.729692+00:00",
+  "price_date": "2026-12-23",
   "record": {
-    "current_price": 216.0,
-    "change_from_signal_month_pct": 109.71,
-    "return_since_gc_pct": 75.61
+    "current_price": 180.0,
+    "change_from_signal_month_pct": 74.76,
+    "return_since_gc_pct": 46.34
   },
   "daily": [
     {
@@ -48,15 +48,41 @@
       "sma200": 97.29,
       "rsi14": 45.87,
       "rsi5": 50.02
+    },
+    {
+      "date": "2026-12-22",
+      "open": 216.0,
+      "high": 222.0,
+      "low": 170.0,
+      "close": 171.0,
+      "volume": 30800400.0,
+      "sma25": 113.4,
+      "sma75": 107.79,
+      "sma200": 97.52,
+      "rsi14": 45.87,
+      "rsi5": 50.02
+    },
+    {
+      "date": "2026-12-23",
+      "open": 166.0,
+      "high": 189.0,
+      "low": 166.0,
+      "close": 180.0,
+      "volume": 17979300.0,
+      "sma25": 116.48,
+      "sma75": 109.21,
+      "sma200": 97.79,
+      "rsi14": 45.87,
+      "rsi5": 50.02
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-21",
-    "monthly_rsi14": 68.96,
-    "monthly_rsi_ma5": 52.2,
-    "spread": 16.77,
+    "price_date": "2026-12-23",
+    "monthly_rsi14": 64.87,
+    "monthly_rsi_ma5": 51.38,
+    "spread": 13.49,
     "active": true,
     "status": "CONTINUE",
     "changed_from_confirmed": false,
@@ -65,5 +91,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-22T02:08:49.626979+00:00"
+  "provisional_generated_at": "2026-12-23T07:27:22.379695+00:00"
 }

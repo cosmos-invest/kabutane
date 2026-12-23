@@ -2,12 +2,12 @@
   "code": "6730",
   "ticker": "6730.T",
   "name": "アクセル",
-  "generated_at": "2026-12-22T02:08:09.383338+00:00",
-  "price_date": "2026-12-21",
+  "generated_at": "2026-12-23T07:26:53.729692+00:00",
+  "price_date": "2026-12-23",
   "record": {
-    "current_price": 1562.0,
-    "change_from_signal_month_pct": -0.95,
-    "return_since_gc_pct": 26.99
+    "current_price": 1522.0,
+    "change_from_signal_month_pct": -3.49,
+    "return_since_gc_pct": 23.74
   },
   "daily": [
     {
@@ -48,15 +48,41 @@
       "sma200": 1269.03,
       "rsi14": 54.85,
       "rsi5": 59.87
+    },
+    {
+      "date": "2026-12-22",
+      "open": 1550.0,
+      "high": 1592.0,
+      "low": 1533.0,
+      "close": 1533.0,
+      "volume": 74100.0,
+      "sma25": 1518.12,
+      "sma75": 1484.85,
+      "sma200": 1270.42,
+      "rsi14": 54.85,
+      "rsi5": 59.87
+    },
+    {
+      "date": "2026-12-23",
+      "open": 1530.0,
+      "high": 1540.0,
+      "low": 1515.0,
+      "close": 1522.0,
+      "volume": 34200.0,
+      "sma25": 1516.64,
+      "sma75": 1489.05,
+      "sma200": 1271.63,
+      "rsi14": 54.85,
+      "rsi5": 59.87
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-21",
-    "monthly_rsi14": 54.27,
-    "monthly_rsi_ma5": 52.47,
-    "spread": 1.8,
+    "price_date": "2026-12-23",
+    "monthly_rsi14": 52.76,
+    "monthly_rsi_ma5": 52.17,
+    "spread": 0.59,
     "active": true,
     "status": "CONTINUE",
     "changed_from_confirmed": false,
@@ -65,5 +91,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-22T02:08:49.626979+00:00"
+  "provisional_generated_at": "2026-12-23T07:27:22.379695+00:00"
 }

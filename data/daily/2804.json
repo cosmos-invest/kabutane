@@ -2,12 +2,12 @@
   "code": "2804",
   "ticker": "2804.T",
   "name": "ブルドックソース",
-  "generated_at": "2026-12-22T02:08:09.383338+00:00",
-  "price_date": "2026-12-21",
+  "generated_at": "2026-12-23T07:26:53.729692+00:00",
+  "price_date": "2026-12-23",
   "record": {
-    "current_price": 1953.0,
-    "change_from_signal_month_pct": 2.04,
-    "return_since_gc_pct": 2.04
+    "current_price": 1995.0,
+    "change_from_signal_month_pct": 4.23,
+    "return_since_gc_pct": 4.23
   },
   "daily": [
     {
@@ -48,15 +48,41 @@
       "sma200": 1837.74,
       "rsi14": 48.71,
       "rsi5": 53.19
+    },
+    {
+      "date": "2026-12-22",
+      "open": 1960.0,
+      "high": 1989.0,
+      "low": 1959.0,
+      "close": 1968.0,
+      "volume": 15400.0,
+      "sma25": 1953.2,
+      "sma75": 1881.53,
+      "sma200": 1838.08,
+      "rsi14": 48.71,
+      "rsi5": 53.19
+    },
+    {
+      "date": "2026-12-23",
+      "open": 1978.0,
+      "high": 1999.0,
+      "low": 1978.0,
+      "close": 1995.0,
+      "volume": 10000.0,
+      "sma25": 1957.4,
+      "sma75": 1883.2,
+      "sma200": 1838.51,
+      "rsi14": 48.71,
+      "rsi5": 53.19
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-21",
-    "monthly_rsi14": 52.76,
-    "monthly_rsi_ma5": 47.12,
-    "spread": 5.64,
+    "price_date": "2026-12-23",
+    "monthly_rsi14": 55.12,
+    "monthly_rsi_ma5": 47.59,
+    "spread": 7.53,
     "active": true,
     "status": "CONTINUE",
     "changed_from_confirmed": false,
@@ -65,5 +91,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-22T02:08:49.626979+00:00"
+  "provisional_generated_at": "2026-12-23T07:27:22.379695+00:00"
 }
