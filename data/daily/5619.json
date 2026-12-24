@@ -2,12 +2,12 @@
   "code": "5619",
   "ticker": "5619.T",
   "name": "マーソ",
-  "generated_at": "2026-12-23T07:26:53.729692+00:00",
-  "price_date": "2026-12-23",
+  "generated_at": "2026-12-24T07:33:33.227151+00:00",
+  "price_date": "2026-12-24",
   "record": {
-    "current_price": 840.0,
-    "change_from_signal_month_pct": -3.23,
-    "return_since_gc_pct": -0.71
+    "current_price": 826.0,
+    "change_from_signal_month_pct": -4.84,
+    "return_since_gc_pct": -2.36
   },
   "daily": [
     {
@@ -74,22 +74,35 @@
       "sma200": 849.1,
       "rsi14": 26.54,
       "rsi5": 28.38
+    },
+    {
+      "date": "2026-12-24",
+      "open": 834.0,
+      "high": 834.0,
+      "low": 826.0,
+      "close": 826.0,
+      "volume": 1700.0,
+      "sma25": 844.04,
+      "sma75": 846.16,
+      "sma200": 848.77,
+      "rsi14": 26.54,
+      "rsi5": 28.38
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-23",
-    "monthly_rsi14": 27.1,
-    "monthly_rsi_ma5": 27.04,
-    "spread": 0.06,
-    "active": true,
-    "status": "CONTINUE",
-    "changed_from_confirmed": false,
+    "price_date": "2026-12-24",
+    "monthly_rsi14": 26.5,
+    "monthly_rsi_ma5": 26.92,
+    "spread": -0.42,
+    "active": false,
+    "status": "DC",
+    "changed_from_confirmed": true,
     "confirmed_month": "2026-11",
     "confirmed_status": "CONTINUE",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-23T07:27:22.379695+00:00"
+  "provisional_generated_at": "2026-12-24T07:34:02.207910+00:00"
 }

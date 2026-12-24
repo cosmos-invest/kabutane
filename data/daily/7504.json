@@ -2,12 +2,12 @@
   "code": "7504",
   "ticker": "7504.T",
   "name": "高速",
-  "generated_at": "2026-12-23T07:26:53.729692+00:00",
-  "price_date": "2026-12-23",
+  "generated_at": "2026-12-24T07:33:33.227151+00:00",
+  "price_date": "2026-12-24",
   "record": {
-    "current_price": 5670.0,
-    "change_from_signal_month_pct": -0.87,
-    "return_since_gc_pct": 67.01
+    "current_price": 5530.0,
+    "change_from_signal_month_pct": -3.32,
+    "return_since_gc_pct": 62.89
   },
   "daily": [
     {
@@ -74,22 +74,35 @@
       "sma200": 4070.82,
       "rsi14": 76.33,
       "rsi5": 79.87
+    },
+    {
+      "date": "2026-12-24",
+      "open": 5670.0,
+      "high": 5700.0,
+      "low": 5470.0,
+      "close": 5530.0,
+      "volume": 44200.0,
+      "sma25": 5745.6,
+      "sma75": 5104.93,
+      "sma200": 4081.38,
+      "rsi14": 76.33,
+      "rsi5": 79.87
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-23",
-    "monthly_rsi14": 78.69,
-    "monthly_rsi_ma5": 77.21,
-    "spread": 1.48,
-    "active": true,
-    "status": "CONTINUE",
-    "changed_from_confirmed": false,
+    "price_date": "2026-12-24",
+    "monthly_rsi14": 76.02,
+    "monthly_rsi_ma5": 76.68,
+    "spread": -0.66,
+    "active": false,
+    "status": "DC",
+    "changed_from_confirmed": true,
     "confirmed_month": "2026-11",
     "confirmed_status": "CONTINUE",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-23T07:27:22.379695+00:00"
+  "provisional_generated_at": "2026-12-24T07:34:02.207910+00:00"
 }

@@ -2,12 +2,12 @@
   "code": "6328",
   "ticker": "6328.T",
   "name": "荏原実業",
-  "generated_at": "2026-12-23T07:26:53.729692+00:00",
-  "price_date": "2026-12-23",
+  "generated_at": "2026-12-24T07:33:33.227151+00:00",
+  "price_date": "2026-12-24",
   "record": {
-    "current_price": 2436.0,
-    "change_from_signal_month_pct": -1.26,
-    "return_since_gc_pct": -1.26
+    "current_price": 2475.0,
+    "change_from_signal_month_pct": 0.32,
+    "return_since_gc_pct": 0.32
   },
   "daily": [
     {
@@ -74,22 +74,35 @@
       "sma200": 2427.59,
       "rsi14": 58.29,
       "rsi5": 59.02
+    },
+    {
+      "date": "2026-12-24",
+      "open": 2440.0,
+      "high": 2479.0,
+      "low": 2440.0,
+      "close": 2475.0,
+      "volume": 29600.0,
+      "sma25": 2407.6,
+      "sma75": 2402.71,
+      "sma200": 2425.26,
+      "rsi14": 58.29,
+      "rsi5": 59.02
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-23",
-    "monthly_rsi14": 58.9,
-    "monthly_rsi_ma5": 59.36,
-    "spread": -0.47,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "price_date": "2026-12-24",
+    "monthly_rsi14": 60.25,
+    "monthly_rsi_ma5": 59.63,
+    "spread": 0.62,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-11",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-23T07:27:22.379695+00:00"
+  "provisional_generated_at": "2026-12-24T07:34:02.207910+00:00"
 }

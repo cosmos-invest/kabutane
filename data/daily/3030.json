@@ -2,12 +2,12 @@
   "code": "3030",
   "ticker": "3030.T",
   "name": "ハブ",
-  "generated_at": "2026-12-23T07:26:53.729692+00:00",
-  "price_date": "2026-12-23",
+  "generated_at": "2026-12-24T07:33:33.227151+00:00",
+  "price_date": "2026-12-24",
   "record": {
-    "current_price": 889.0,
-    "change_from_signal_month_pct": 2.3,
-    "return_since_gc_pct": -0.22
+    "current_price": 890.0,
+    "change_from_signal_month_pct": 2.42,
+    "return_since_gc_pct": -0.11
   },
   "daily": [
     {
@@ -74,15 +74,28 @@
       "sma200": 881.77,
       "rsi14": 53.15,
       "rsi5": 53.52
+    },
+    {
+      "date": "2026-12-24",
+      "open": 890.0,
+      "high": 890.0,
+      "low": 888.0,
+      "close": 890.0,
+      "volume": 12300.0,
+      "sma25": 877.04,
+      "sma75": 875.73,
+      "sma200": 881.53,
+      "rsi14": 53.15,
+      "rsi5": 53.52
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-23",
-    "monthly_rsi14": 56.66,
-    "monthly_rsi_ma5": 55.55,
-    "spread": 1.11,
+    "price_date": "2026-12-24",
+    "monthly_rsi14": 56.76,
+    "monthly_rsi_ma5": 55.57,
+    "spread": 1.19,
     "active": true,
     "status": "CONTINUE",
     "changed_from_confirmed": false,
@@ -91,5 +104,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-23T07:27:22.379695+00:00"
+  "provisional_generated_at": "2026-12-24T07:34:02.207910+00:00"
 }

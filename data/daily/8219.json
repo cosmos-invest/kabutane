@@ -2,12 +2,12 @@
   "code": "8219",
   "ticker": "8219.T",
   "name": "青山商事",
-  "generated_at": "2026-12-23T07:26:53.729692+00:00",
-  "price_date": "2026-12-23",
+  "generated_at": "2026-12-24T07:33:33.227151+00:00",
+  "price_date": "2026-12-24",
   "record": {
-    "current_price": 756.0,
-    "change_from_signal_month_pct": -2.83,
-    "return_since_gc_pct": 1.61
+    "current_price": 761.0,
+    "change_from_signal_month_pct": -2.19,
+    "return_since_gc_pct": 2.28
   },
   "daily": [
     {
@@ -74,22 +74,35 @@
       "sma200": 755.85,
       "rsi14": 54.31,
       "rsi5": 56.2
+    },
+    {
+      "date": "2026-12-24",
+      "open": 756.0,
+      "high": 764.0,
+      "low": 755.0,
+      "close": 761.0,
+      "volume": 410100.0,
+      "sma25": 769.32,
+      "sma75": 756.81,
+      "sma200": 755.3,
+      "rsi14": 54.31,
+      "rsi5": 56.2
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-23",
-    "monthly_rsi14": 54.0,
-    "monthly_rsi_ma5": 54.35,
-    "spread": -0.35,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "price_date": "2026-12-24",
+    "monthly_rsi14": 54.51,
+    "monthly_rsi_ma5": 54.45,
+    "spread": 0.05,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-11",
     "confirmed_status": "CONTINUE",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-23T07:27:22.379695+00:00"
+  "provisional_generated_at": "2026-12-24T07:34:02.207910+00:00"
 }

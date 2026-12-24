@@ -2,12 +2,12 @@
   "code": "2300",
   "ticker": "2300.T",
   "name": "きょくとう",
-  "generated_at": "2026-12-23T07:26:53.729692+00:00",
-  "price_date": "2026-12-23",
+  "generated_at": "2026-12-24T07:33:33.227151+00:00",
+  "price_date": "2026-12-24",
   "record": {
-    "current_price": 506.0,
-    "change_from_signal_month_pct": -0.39,
-    "return_since_gc_pct": 1.0
+    "current_price": 505.0,
+    "change_from_signal_month_pct": -0.59,
+    "return_since_gc_pct": 0.8
   },
   "daily": [
     {
@@ -74,15 +74,28 @@
       "sma200": 500.65,
       "rsi14": 49.85,
       "rsi5": 51.89
+    },
+    {
+      "date": "2026-12-24",
+      "open": 508.0,
+      "high": 508.0,
+      "low": 505.0,
+      "close": 505.0,
+      "volume": 1100.0,
+      "sma25": 507.2,
+      "sma75": 504.29,
+      "sma200": 500.69,
+      "rsi14": 49.85,
+      "rsi5": 51.89
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-23",
-    "monthly_rsi14": 51.18,
-    "monthly_rsi_ma5": 50.43,
-    "spread": 0.74,
+    "price_date": "2026-12-24",
+    "monthly_rsi14": 50.77,
+    "monthly_rsi_ma5": 50.35,
+    "spread": 0.41,
     "active": true,
     "status": "CONTINUE",
     "changed_from_confirmed": false,
@@ -91,5 +104,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-23T07:27:22.379695+00:00"
+  "provisional_generated_at": "2026-12-24T07:34:02.207910+00:00"
 }

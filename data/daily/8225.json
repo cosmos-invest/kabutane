@@ -2,12 +2,12 @@
   "code": "8225",
   "ticker": "8225.T",
   "name": "タカチホ",
-  "generated_at": "2026-12-23T07:26:53.729692+00:00",
-  "price_date": "2026-12-23",
+  "generated_at": "2026-12-24T07:33:33.227151+00:00",
+  "price_date": "2026-12-24",
   "record": {
-    "current_price": 3635.0,
-    "change_from_signal_month_pct": -1.76,
-    "return_since_gc_pct": -2.55
+    "current_price": 3670.0,
+    "change_from_signal_month_pct": -0.81,
+    "return_since_gc_pct": -1.61
   },
   "daily": [
     {
@@ -87,22 +87,35 @@
       "sma200": 3545.22,
       "rsi14": 57.2,
       "rsi5": 57.67
+    },
+    {
+      "date": "2026-12-24",
+      "open": 3670.0,
+      "high": 3670.0,
+      "low": 3670.0,
+      "close": 3670.0,
+      "volume": 300.0,
+      "sma25": 3701.2,
+      "sma75": 3656.8,
+      "sma200": 3543.9,
+      "rsi14": 57.2,
+      "rsi5": 57.67
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-23",
-    "monthly_rsi14": 56.76,
-    "monthly_rsi_ma5": 57.32,
-    "spread": -0.56,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "price_date": "2026-12-24",
+    "monthly_rsi14": 57.56,
+    "monthly_rsi_ma5": 57.48,
+    "spread": 0.09,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-11",
     "confirmed_status": "CONTINUE",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-23T07:27:22.379695+00:00"
+  "provisional_generated_at": "2026-12-24T07:34:02.207910+00:00"
 }

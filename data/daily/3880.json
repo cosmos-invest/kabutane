@@ -2,12 +2,12 @@
   "code": "3880",
   "ticker": "3880.T",
   "name": "大王製紙",
-  "generated_at": "2026-12-23T07:26:53.729692+00:00",
-  "price_date": "2026-12-23",
+  "generated_at": "2026-12-24T07:33:33.227151+00:00",
+  "price_date": "2026-12-24",
   "record": {
-    "current_price": 995.0,
-    "change_from_signal_month_pct": -4.6,
-    "return_since_gc_pct": 0.3
+    "current_price": 1005.0,
+    "change_from_signal_month_pct": -3.64,
+    "return_since_gc_pct": 1.31
   },
   "daily": [
     {
@@ -74,22 +74,35 @@
       "sma200": 988.25,
       "rsi14": 51.6,
       "rsi5": 54.81
+    },
+    {
+      "date": "2026-12-24",
+      "open": 1002.0,
+      "high": 1005.0,
+      "low": 994.0,
+      "close": 1005.0,
+      "volume": 188900.0,
+      "sma25": 1021.8,
+      "sma75": 994.32,
+      "sma200": 987.47,
+      "rsi14": 51.6,
+      "rsi5": 54.81
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-23",
-    "monthly_rsi14": 50.42,
-    "monthly_rsi_ma5": 50.65,
-    "spread": -0.23,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "price_date": "2026-12-24",
+    "monthly_rsi14": 51.14,
+    "monthly_rsi_ma5": 50.8,
+    "spread": 0.34,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-11",
     "confirmed_status": "CONTINUE",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-23T07:27:22.379695+00:00"
+  "provisional_generated_at": "2026-12-24T07:34:02.207910+00:00"
 }
