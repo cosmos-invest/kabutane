@@ -2,12 +2,12 @@
   "code": "4180",
   "ticker": "4180.T",
   "name": "Ａｐｐｉｅｒ　Ｇｒｏｕｐ",
-  "generated_at": "2026-12-24T07:33:33.227151+00:00",
-  "price_date": "2026-12-24",
+  "generated_at": "2026-12-25T07:47:47.730389+00:00",
+  "price_date": "2026-12-25",
   "record": {
-    "current_price": 1415.0,
-    "change_from_signal_month_pct": 1.07,
-    "return_since_gc_pct": 59.71
+    "current_price": 1453.0,
+    "change_from_signal_month_pct": 3.79,
+    "return_since_gc_pct": 64.0
   },
   "daily": [
     {
@@ -87,22 +87,35 @@
       "sma200": 1107.68,
       "rsi14": 51.99,
       "rsi5": 53.78
+    },
+    {
+      "date": "2026-12-25",
+      "open": 1415.0,
+      "high": 1457.0,
+      "low": 1411.0,
+      "close": 1453.0,
+      "volume": 719700.0,
+      "sma25": 1361.04,
+      "sma75": 1411.48,
+      "sma200": 1111.12,
+      "rsi14": 51.99,
+      "rsi5": 53.78
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-24",
-    "monthly_rsi14": 52.44,
-    "monthly_rsi_ma5": 52.63,
-    "spread": -0.19,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "price_date": "2026-12-25",
+    "monthly_rsi14": 53.49,
+    "monthly_rsi_ma5": 52.84,
+    "spread": 0.65,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-11",
     "confirmed_status": "CONTINUE",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-24T07:34:02.207910+00:00"
+  "provisional_generated_at": "2026-12-25T07:48:10.458554+00:00"
 }

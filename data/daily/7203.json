@@ -2,12 +2,12 @@
   "code": "7203",
   "ticker": "7203.T",
   "name": "トヨタ自動車",
-  "generated_at": "2026-12-24T07:33:33.227151+00:00",
-  "price_date": "2026-12-24",
+  "generated_at": "2026-12-25T07:47:47.730389+00:00",
+  "price_date": "2026-12-25",
   "record": {
-    "current_price": 3551.0,
-    "change_from_signal_month_pct": 4.17,
-    "return_since_gc_pct": 15.67
+    "current_price": 3540.0,
+    "change_from_signal_month_pct": 3.84,
+    "return_since_gc_pct": 15.31
   },
   "daily": [
     {
@@ -87,15 +87,28 @@
       "sma200": 3113.28,
       "rsi14": 52.77,
       "rsi5": 57.25
+    },
+    {
+      "date": "2026-12-25",
+      "open": 3572.0,
+      "high": 3595.0,
+      "low": 3540.0,
+      "close": 3540.0,
+      "volume": 8306100.0,
+      "sma25": 3418.6,
+      "sma75": 3207.22,
+      "sma200": 3112.47,
+      "rsi14": 52.77,
+      "rsi5": 57.25
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-24",
-    "monthly_rsi14": 59.19,
-    "monthly_rsi_ma5": 54.41,
-    "spread": 4.79,
+    "price_date": "2026-12-25",
+    "monthly_rsi14": 59.05,
+    "monthly_rsi_ma5": 54.38,
+    "spread": 4.67,
     "active": true,
     "status": "CONTINUE",
     "changed_from_confirmed": false,
@@ -104,5 +117,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-24T07:34:02.207910+00:00"
+  "provisional_generated_at": "2026-12-25T07:48:10.458554+00:00"
 }

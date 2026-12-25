@@ -2,12 +2,12 @@
   "code": "9701",
   "ticker": "9701.T",
   "name": "東京會舘",
-  "generated_at": "2026-12-24T07:33:33.227151+00:00",
-  "price_date": "2026-12-24",
+  "generated_at": "2026-12-25T07:47:47.730389+00:00",
+  "price_date": "2026-12-25",
   "record": {
-    "current_price": 5020.0,
-    "change_from_signal_month_pct": 1.83,
-    "return_since_gc_pct": 17.98
+    "current_price": 4950.0,
+    "change_from_signal_month_pct": 0.41,
+    "return_since_gc_pct": 16.33
   },
   "daily": [
     {
@@ -87,15 +87,28 @@
       "sma200": 4494.1,
       "rsi14": 62.69,
       "rsi5": 70.09
+    },
+    {
+      "date": "2026-12-25",
+      "open": 5020.0,
+      "high": 5020.0,
+      "low": 4925.0,
+      "close": 4950.0,
+      "volume": 1700.0,
+      "sma25": 5008.6,
+      "sma75": 4779.73,
+      "sma200": 4496.18,
+      "rsi14": 62.69,
+      "rsi5": 70.09
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-24",
-    "monthly_rsi14": 71.08,
-    "monthly_rsi_ma5": 65.63,
-    "spread": 5.45,
+    "price_date": "2026-12-25",
+    "monthly_rsi14": 70.02,
+    "monthly_rsi_ma5": 65.42,
+    "spread": 4.6,
     "active": true,
     "status": "CONTINUE",
     "changed_from_confirmed": false,
@@ -104,5 +117,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-24T07:34:02.207910+00:00"
+  "provisional_generated_at": "2026-12-25T07:48:10.458554+00:00"
 }

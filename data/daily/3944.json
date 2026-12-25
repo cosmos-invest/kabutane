@@ -2,12 +2,12 @@
   "code": "3944",
   "ticker": "3944.T",
   "name": "古林紙工",
-  "generated_at": "2026-12-24T07:33:33.227151+00:00",
-  "price_date": "2026-12-23",
+  "generated_at": "2026-12-25T07:47:47.730389+00:00",
+  "price_date": "2026-12-25",
   "record": {
-    "current_price": 3100.0,
-    "change_from_signal_month_pct": -2.67,
-    "return_since_gc_pct": 14.39
+    "current_price": 3250.0,
+    "change_from_signal_month_pct": 2.04,
+    "return_since_gc_pct": 19.93
   },
   "daily": [
     {
@@ -74,22 +74,48 @@
       "sma200": 2748.5,
       "rsi14": 70.54,
       "rsi5": 71.5
+    },
+    {
+      "date": "2026-12-24",
+      "open": 3160.0,
+      "high": 3160.0,
+      "low": 3160.0,
+      "close": 3160.0,
+      "volume": 100.0,
+      "sma25": 3139.2,
+      "sma75": 3096.8,
+      "sma200": 2750.61,
+      "rsi14": 70.54,
+      "rsi5": 71.5
+    },
+    {
+      "date": "2026-12-25",
+      "open": 3160.0,
+      "high": 3250.0,
+      "low": 3160.0,
+      "close": 3250.0,
+      "volume": 200.0,
+      "sma25": 3142.6,
+      "sma75": 3097.0,
+      "sma200": 2753.7,
+      "rsi14": 70.54,
+      "rsi5": 71.5
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-23",
-    "monthly_rsi14": 65.99,
-    "monthly_rsi_ma5": 68.6,
-    "spread": -2.61,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "price_date": "2026-12-25",
+    "monthly_rsi14": 70.54,
+    "monthly_rsi_ma5": 69.51,
+    "spread": 1.03,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-11",
     "confirmed_status": "CONTINUE",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-24T07:34:02.207910+00:00"
+  "provisional_generated_at": "2026-12-25T07:48:10.458554+00:00"
 }

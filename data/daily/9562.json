@@ -2,12 +2,12 @@
   "code": "9562",
   "ticker": "9562.T",
   "name": "ビジネスコーチ",
-  "generated_at": "2026-12-24T07:33:33.227151+00:00",
-  "price_date": "2026-12-24",
+  "generated_at": "2026-12-25T07:47:47.730389+00:00",
+  "price_date": "2026-12-25",
   "record": {
-    "current_price": 571.0,
-    "change_from_signal_month_pct": -9.65,
-    "return_since_gc_pct": -9.65
+    "current_price": 591.0,
+    "change_from_signal_month_pct": -6.49,
+    "return_since_gc_pct": -6.49
   },
   "daily": [
     {
@@ -87,22 +87,35 @@
       "sma200": 599.24,
       "rsi14": 44.33,
       "rsi5": 49.98
+    },
+    {
+      "date": "2026-12-25",
+      "open": 590.0,
+      "high": 591.0,
+      "low": 575.0,
+      "close": 591.0,
+      "volume": 4600.0,
+      "sma25": 589.48,
+      "sma75": 595.67,
+      "sma200": 598.2,
+      "rsi14": 44.33,
+      "rsi5": 49.98
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-24",
-    "monthly_rsi14": 47.57,
-    "monthly_rsi_ma5": 48.03,
-    "spread": -0.47,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "price_date": "2026-12-25",
+    "monthly_rsi14": 48.94,
+    "monthly_rsi_ma5": 48.31,
+    "spread": 0.63,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-11",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-24T07:34:02.207910+00:00"
+  "provisional_generated_at": "2026-12-25T07:48:10.458554+00:00"
 }

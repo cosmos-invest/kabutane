@@ -2,12 +2,12 @@
   "code": "8225",
   "ticker": "8225.T",
   "name": "タカチホ",
-  "generated_at": "2026-12-24T07:33:33.227151+00:00",
-  "price_date": "2026-12-24",
+  "generated_at": "2026-12-25T07:47:47.730389+00:00",
+  "price_date": "2026-12-25",
   "record": {
-    "current_price": 3670.0,
-    "change_from_signal_month_pct": -0.81,
-    "return_since_gc_pct": -1.61
+    "current_price": 3615.0,
+    "change_from_signal_month_pct": -2.3,
+    "return_since_gc_pct": -3.08
   },
   "daily": [
     {
@@ -100,22 +100,35 @@
       "sma200": 3543.9,
       "rsi14": 57.2,
       "rsi5": 57.67
+    },
+    {
+      "date": "2026-12-25",
+      "open": 3670.0,
+      "high": 3700.0,
+      "low": 3615.0,
+      "close": 3615.0,
+      "volume": 1700.0,
+      "sma25": 3697.6,
+      "sma75": 3657.33,
+      "sma200": 3542.72,
+      "rsi14": 57.2,
+      "rsi5": 57.67
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-24",
-    "monthly_rsi14": 57.56,
-    "monthly_rsi_ma5": 57.48,
-    "spread": 0.09,
-    "active": true,
-    "status": "CONTINUE",
-    "changed_from_confirmed": false,
+    "price_date": "2026-12-25",
+    "monthly_rsi14": 56.31,
+    "monthly_rsi_ma5": 57.23,
+    "spread": -0.92,
+    "active": false,
+    "status": "DC",
+    "changed_from_confirmed": true,
     "confirmed_month": "2026-11",
     "confirmed_status": "CONTINUE",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-24T07:34:02.207910+00:00"
+  "provisional_generated_at": "2026-12-25T07:48:10.458554+00:00"
 }

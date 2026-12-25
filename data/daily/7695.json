@@ -2,12 +2,12 @@
   "code": "7695",
   "ticker": "7695.T",
   "name": "リフォームテクノロジー",
-  "generated_at": "2026-12-24T07:33:33.227151+00:00",
-  "price_date": "2026-12-24",
+  "generated_at": "2026-12-25T07:47:47.730389+00:00",
+  "price_date": "2026-12-25",
   "record": {
-    "current_price": 895.0,
-    "change_from_signal_month_pct": 2.29,
-    "return_since_gc_pct": -0.22
+    "current_price": 872.0,
+    "change_from_signal_month_pct": -0.34,
+    "return_since_gc_pct": -2.79
   },
   "daily": [
     {
@@ -87,22 +87,35 @@
       "sma200": 808.84,
       "rsi14": 49.92,
       "rsi5": 51.87
+    },
+    {
+      "date": "2026-12-25",
+      "open": 892.0,
+      "high": 894.0,
+      "low": 860.0,
+      "close": 872.0,
+      "volume": 13200.0,
+      "sma25": 858.4,
+      "sma75": 870.95,
+      "sma200": 809.13,
+      "rsi14": 49.92,
+      "rsi5": 51.87
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-24",
-    "monthly_rsi14": 57.74,
-    "monthly_rsi_ma5": 56.93,
-    "spread": 0.81,
-    "active": true,
-    "status": "CONTINUE",
-    "changed_from_confirmed": false,
+    "price_date": "2026-12-25",
+    "monthly_rsi14": 56.08,
+    "monthly_rsi_ma5": 56.6,
+    "spread": -0.52,
+    "active": false,
+    "status": "DC",
+    "changed_from_confirmed": true,
     "confirmed_month": "2026-11",
     "confirmed_status": "CONTINUE",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-24T07:34:02.207910+00:00"
+  "provisional_generated_at": "2026-12-25T07:48:10.458554+00:00"
 }

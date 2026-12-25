@@ -2,12 +2,12 @@
   "code": "7839",
   "ticker": "7839.T",
   "name": "ＳＨＯＥＩ",
-  "generated_at": "2026-12-24T07:33:33.227151+00:00",
-  "price_date": "2026-12-24",
+  "generated_at": "2026-12-25T07:47:47.730389+00:00",
+  "price_date": "2026-12-25",
   "record": {
-    "current_price": 2343.0,
-    "change_from_signal_month_pct": -4.72,
-    "return_since_gc_pct": 34.04
+    "current_price": 2324.0,
+    "change_from_signal_month_pct": -5.49,
+    "return_since_gc_pct": 32.95
   },
   "daily": [
     {
@@ -87,22 +87,35 @@
       "sma200": 1989.38,
       "rsi14": 58.89,
       "rsi5": 66.52
+    },
+    {
+      "date": "2026-12-25",
+      "open": 2370.0,
+      "high": 2370.0,
+      "low": 2322.0,
+      "close": 2324.0,
+      "volume": 98500.0,
+      "sma25": 2429.12,
+      "sma75": 2288.49,
+      "sma200": 1992.38,
+      "rsi14": 58.89,
+      "rsi5": 66.52
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-24",
-    "monthly_rsi14": 64.04,
-    "monthly_rsi_ma5": 63.82,
-    "spread": 0.21,
-    "active": true,
-    "status": "CONTINUE",
-    "changed_from_confirmed": false,
+    "price_date": "2026-12-25",
+    "monthly_rsi14": 63.27,
+    "monthly_rsi_ma5": 63.67,
+    "spread": -0.4,
+    "active": false,
+    "status": "DC",
+    "changed_from_confirmed": true,
     "confirmed_month": "2026-11",
     "confirmed_status": "CONTINUE",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-24T07:34:02.207910+00:00"
+  "provisional_generated_at": "2026-12-25T07:48:10.458554+00:00"
 }

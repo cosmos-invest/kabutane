@@ -2,12 +2,12 @@
   "code": "3569",
   "ticker": "3569.T",
   "name": "セーレン",
-  "generated_at": "2026-12-24T07:33:33.227151+00:00",
-  "price_date": "2026-12-24",
+  "generated_at": "2026-12-25T07:47:47.730389+00:00",
+  "price_date": "2026-12-25",
   "record": {
-    "current_price": 3580.0,
-    "change_from_signal_month_pct": 0.42,
-    "return_since_gc_pct": 5.6
+    "current_price": 3540.0,
+    "change_from_signal_month_pct": -0.7,
+    "return_since_gc_pct": 4.42
   },
   "daily": [
     {
@@ -87,15 +87,28 @@
       "sma200": 3345.57,
       "rsi14": 59.27,
       "rsi5": 61.75
+    },
+    {
+      "date": "2026-12-25",
+      "open": 3580.0,
+      "high": 3595.0,
+      "low": 3525.0,
+      "close": 3540.0,
+      "volume": 59700.0,
+      "sma25": 3504.6,
+      "sma75": 3424.47,
+      "sma200": 3345.85,
+      "rsi14": 59.27,
+      "rsi5": 61.75
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-24",
-    "monthly_rsi14": 61.91,
-    "monthly_rsi_ma5": 60.26,
-    "spread": 1.65,
+    "price_date": "2026-12-25",
+    "monthly_rsi14": 60.98,
+    "monthly_rsi_ma5": 60.07,
+    "spread": 0.91,
     "active": true,
     "status": "CONTINUE",
     "changed_from_confirmed": false,
@@ -104,5 +117,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-24T07:34:02.207910+00:00"
+  "provisional_generated_at": "2026-12-25T07:48:10.458554+00:00"
 }
