@@ -1,20 +1,20 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-25T07:51:12.309030+00:00",
+  "generated_at": "2026-12-29T08:34:12.378957+00:00",
   "scope": "TSE domestic common stocks: Prime, Standard, Growth",
   "core_count": 3689,
   "daily_coverage": 3689,
-  "monthly_coverage": 3602,
+  "monthly_coverage": 3599,
   "fundamentals_coverage": 3689,
   "chart_base_generated_at": "2026-12-03T14:25:41.744672+00:00",
   "chart_period": "1y",
   "overlay_days": 25,
   "shard_rule": "first two characters of security code",
   "bytes": {
-    "radar": 2897562,
-    "daily_overlay": 7240704,
+    "radar": 2896644,
+    "daily_overlay": 7276322,
     "fundamentals": 3253009,
-    "chart_base": 53076042
+    "chart_base": 53076705
   },
   "errors": {
     "daily": 0,
@@ -22,7 +22,7 @@
     "fundamentals": 0
   },
   "dividend_history_schema_version": 5,
-  "dividend_history_coverage": 2933,
+  "dividend_history_coverage": 2932,
   "dividend_history_basis": "fiscal_year_ex_date_with_calendar_fallback",
   "dividend_history_event_source": "Yahoo Finance corporate actions via yfinance",
   "dividend_history_transport_interval": "1mo",
@@ -37,8 +37,8 @@
   "dividend_history_fallback_count": 0,
   "dividend_verified_streak_count": 15,
   "dividend_streak_lower_bound_count": 401,
-  "dividend_history_gap_record_count": 2683,
-  "dividend_history_unknown_year_count": 18417,
+  "dividend_history_gap_record_count": 2680,
+  "dividend_history_unknown_year_count": 18386,
   "dividend_partial_event_record_count": 1552,
   "dividend_partial_event_period_count": 6352,
   "dividend_streak_review_required_count": 0,
