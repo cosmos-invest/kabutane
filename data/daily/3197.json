@@ -2,12 +2,12 @@
   "code": "3197",
   "ticker": "3197.T",
   "name": "すかいらーくホールディングス",
-  "generated_at": "2026-12-25T07:47:47.730389+00:00",
-  "price_date": "2026-12-25",
+  "generated_at": "2026-12-29T08:30:58.484303+00:00",
+  "price_date": "2026-12-29",
   "record": {
-    "current_price": 3740.0,
-    "change_from_signal_month_pct": 1.03,
-    "return_since_gc_pct": 19.07
+    "current_price": 3727.0,
+    "change_from_signal_month_pct": 0.68,
+    "return_since_gc_pct": 18.66
   },
   "daily": [
     {
@@ -100,15 +100,48 @@
       "sma200": 3253.22,
       "rsi14": 58.37,
       "rsi5": 61.99
+    },
+    {
+      "date": "2026-12-28",
+      "open": 3749.0,
+      "high": 3756.0,
+      "low": 3681.0,
+      "close": 3698.0,
+      "volume": 5983100.0,
+      "sma25": 3705.92,
+      "sma75": 3530.99,
+      "sma200": 3254.21,
+      "rsi14": 58.37,
+      "rsi5": 61.99
+    },
+    {
+      "date": "2026-12-29",
+      "open": 3680.0,
+      "high": 3759.0,
+      "low": 3630.0,
+      "close": 3727.0,
+      "volume": 4365600.0,
+      "sma25": 3705.36,
+      "sma75": 3536.45,
+      "sma200": 3255.33,
+      "rsi14": 58.37,
+      "rsi5": 61.99
     }
   ],
-  "corporate_events": [],
+  "corporate_events": [
+    {
+      "date": "2026-12-29",
+      "type": "DIVIDEND",
+      "label": "配当",
+      "detail": "1株 17円"
+    }
+  ],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-25",
-    "monthly_rsi14": 62.24,
-    "monthly_rsi_ma5": 59.64,
-    "spread": 2.6,
+    "price_date": "2026-12-29",
+    "monthly_rsi14": 62.08,
+    "monthly_rsi_ma5": 59.61,
+    "spread": 2.48,
     "active": true,
     "status": "CONTINUE",
     "changed_from_confirmed": false,
@@ -117,5 +150,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-25T07:48:10.458554+00:00"
+  "provisional_generated_at": "2026-12-29T08:31:27.302488+00:00"
 }

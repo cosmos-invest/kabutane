@@ -2,12 +2,12 @@
   "code": "7782",
   "ticker": "7782.T",
   "name": "シンシア",
-  "generated_at": "2026-12-25T07:47:47.730389+00:00",
-  "price_date": "2026-12-25",
+  "generated_at": "2026-12-29T08:30:58.484303+00:00",
+  "price_date": "2026-12-29",
   "record": {
-    "current_price": 544.0,
-    "change_from_signal_month_pct": 1.12,
-    "return_since_gc_pct": 15.74
+    "current_price": 518.0,
+    "change_from_signal_month_pct": -3.72,
+    "return_since_gc_pct": 10.21
   },
   "daily": [
     {
@@ -100,15 +100,48 @@
       "sma200": 478.93,
       "rsi14": 49.18,
       "rsi5": 54.88
+    },
+    {
+      "date": "2026-12-28",
+      "open": 544.0,
+      "high": 546.0,
+      "low": 544.0,
+      "close": 545.0,
+      "volume": 87100.0,
+      "sma25": 542.24,
+      "sma75": 515.32,
+      "sma200": 479.38,
+      "rsi14": 49.18,
+      "rsi5": 54.88
+    },
+    {
+      "date": "2026-12-29",
+      "open": 518.0,
+      "high": 527.0,
+      "low": 517.0,
+      "close": 518.0,
+      "volume": 43800.0,
+      "sma25": 541.8,
+      "sma75": 515.67,
+      "sma200": 479.64,
+      "rsi14": 49.18,
+      "rsi5": 54.88
     }
   ],
-  "corporate_events": [],
+  "corporate_events": [
+    {
+      "date": "2026-12-29",
+      "type": "DIVIDEND",
+      "label": "配当",
+      "detail": "1株 18円"
+    }
+  ],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-25",
-    "monthly_rsi14": 54.77,
-    "monthly_rsi_ma5": 50.21,
-    "spread": 4.56,
+    "price_date": "2026-12-29",
+    "monthly_rsi14": 50.6,
+    "monthly_rsi_ma5": 49.38,
+    "spread": 1.23,
     "active": true,
     "status": "CONTINUE",
     "changed_from_confirmed": false,
@@ -117,5 +150,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-25T07:48:10.458554+00:00"
+  "provisional_generated_at": "2026-12-29T08:31:27.302488+00:00"
 }

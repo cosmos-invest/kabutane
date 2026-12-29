@@ -2,12 +2,12 @@
   "code": "9346",
   "ticker": "9346.T",
   "name": "ココルポート",
-  "generated_at": "2026-12-25T07:47:47.730389+00:00",
-  "price_date": "2026-12-25",
+  "generated_at": "2026-12-29T08:30:58.484303+00:00",
+  "price_date": "2026-12-29",
   "record": {
-    "current_price": 1894.0,
-    "change_from_signal_month_pct": 3.78,
-    "return_since_gc_pct": 1.88
+    "current_price": 1865.0,
+    "change_from_signal_month_pct": 2.19,
+    "return_since_gc_pct": 0.32
   },
   "daily": [
     {
@@ -100,15 +100,48 @@
       "sma200": 1737.71,
       "rsi14": 42.24,
       "rsi5": 43.5
+    },
+    {
+      "date": "2026-12-28",
+      "open": 1894.0,
+      "high": 1895.0,
+      "low": 1868.0,
+      "close": 1880.0,
+      "volume": 5100.0,
+      "sma25": 1845.44,
+      "sma75": 1847.04,
+      "sma200": 1738.95,
+      "rsi14": 42.24,
+      "rsi5": 43.5
+    },
+    {
+      "date": "2026-12-29",
+      "open": 1851.0,
+      "high": 1874.0,
+      "low": 1845.0,
+      "close": 1865.0,
+      "volume": 5800.0,
+      "sma25": 1847.8,
+      "sma75": 1846.57,
+      "sma200": 1740.06,
+      "rsi14": 42.24,
+      "rsi5": 43.5
     }
   ],
-  "corporate_events": [],
+  "corporate_events": [
+    {
+      "date": "2026-12-29",
+      "type": "DIVIDEND",
+      "label": "配当",
+      "detail": "1株 43円"
+    }
+  ],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-25",
-    "monthly_rsi14": 54.19,
-    "monthly_rsi_ma5": 52.29,
-    "spread": 1.9,
+    "price_date": "2026-12-29",
+    "monthly_rsi14": 52.81,
+    "monthly_rsi_ma5": 52.01,
+    "spread": 0.8,
     "active": true,
     "status": "CONTINUE",
     "changed_from_confirmed": false,
@@ -117,5 +150,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-25T07:48:10.458554+00:00"
+  "provisional_generated_at": "2026-12-29T08:31:27.302488+00:00"
 }

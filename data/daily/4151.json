@@ -2,12 +2,12 @@
   "code": "4151",
   "ticker": "4151.T",
   "name": "協和キリン",
-  "generated_at": "2026-12-25T07:47:47.730389+00:00",
-  "price_date": "2026-12-25",
+  "generated_at": "2026-12-29T08:30:58.484303+00:00",
+  "price_date": "2026-12-29",
   "record": {
-    "current_price": 2603.0,
-    "change_from_signal_month_pct": -2.67,
-    "return_since_gc_pct": -2.67
+    "current_price": 2526.0,
+    "change_from_signal_month_pct": -5.55,
+    "return_since_gc_pct": -5.55
   },
   "daily": [
     {
@@ -100,15 +100,48 @@
       "sma200": 2478.16,
       "rsi14": 49.4,
       "rsi5": 52.99
+    },
+    {
+      "date": "2026-12-28",
+      "open": 2603.0,
+      "high": 2607.0,
+      "low": 2584.5,
+      "close": 2595.5,
+      "volume": 660100.0,
+      "sma25": 2646.82,
+      "sma75": 2458.67,
+      "sma200": 2479.98,
+      "rsi14": 49.4,
+      "rsi5": 52.99
+    },
+    {
+      "date": "2026-12-29",
+      "open": 2561.0,
+      "high": 2569.5,
+      "low": 2513.0,
+      "close": 2526.0,
+      "volume": 832900.0,
+      "sma25": 2645.06,
+      "sma75": 2460.49,
+      "sma200": 2481.79,
+      "rsi14": 49.4,
+      "rsi5": 52.99
     }
   ],
-  "corporate_events": [],
+  "corporate_events": [
+    {
+      "date": "2026-12-29",
+      "type": "DIVIDEND",
+      "label": "配当",
+      "detail": "1株 35円"
+    }
+  ],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-25",
-    "monthly_rsi14": 52.69,
-    "monthly_rsi_ma5": 51.34,
-    "spread": 1.35,
+    "price_date": "2026-12-29",
+    "monthly_rsi14": 51.0,
+    "monthly_rsi_ma5": 51.0,
+    "spread": 0.0,
     "active": true,
     "status": "CONTINUE",
     "changed_from_confirmed": false,
@@ -117,5 +150,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-25T07:48:10.458554+00:00"
+  "provisional_generated_at": "2026-12-29T08:31:27.302488+00:00"
 }

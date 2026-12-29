@@ -2,12 +2,12 @@
   "code": "4258",
   "ticker": "4258.T",
   "name": "網屋",
-  "generated_at": "2026-12-25T07:47:47.730389+00:00",
-  "price_date": "2026-12-25",
+  "generated_at": "2026-12-29T08:30:58.484303+00:00",
+  "price_date": "2026-12-29",
   "record": {
-    "current_price": 9580.0,
-    "change_from_signal_month_pct": 59.4,
-    "return_since_gc_pct": 184.27
+    "current_price": 9950.0,
+    "change_from_signal_month_pct": 65.56,
+    "return_since_gc_pct": 195.25
   },
   "daily": [
     {
@@ -100,15 +100,48 @@
       "sma200": 4580.88,
       "rsi14": 77.89,
       "rsi5": 79.15
+    },
+    {
+      "date": "2026-12-28",
+      "open": 9730.0,
+      "high": 9790.0,
+      "low": 9080.0,
+      "close": 9310.0,
+      "volume": 337200.0,
+      "sma25": 7644.4,
+      "sma75": 6331.33,
+      "sma200": 4613.16,
+      "rsi14": 77.89,
+      "rsi5": 79.15
+    },
+    {
+      "date": "2026-12-29",
+      "open": 9360.0,
+      "high": 10020.0,
+      "low": 9360.0,
+      "close": 9950.0,
+      "volume": 379300.0,
+      "sma25": 7827.6,
+      "sma75": 6404.0,
+      "sma200": 4648.07,
+      "rsi14": 77.89,
+      "rsi5": 79.15
     }
   ],
-  "corporate_events": [],
+  "corporate_events": [
+    {
+      "date": "2026-12-29",
+      "type": "DIVIDEND",
+      "label": "配当",
+      "detail": "1株 20円"
+    }
+  ],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-25",
-    "monthly_rsi14": 88.27,
-    "monthly_rsi_ma5": 80.69,
-    "spread": 7.58,
+    "price_date": "2026-12-29",
+    "monthly_rsi14": 88.78,
+    "monthly_rsi_ma5": 80.79,
+    "spread": 7.99,
     "active": true,
     "status": "CONTINUE",
     "changed_from_confirmed": false,
@@ -117,5 +150,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-25T07:48:10.458554+00:00"
+  "provisional_generated_at": "2026-12-29T08:31:27.302488+00:00"
 }

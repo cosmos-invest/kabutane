@@ -2,12 +2,12 @@
   "code": "6592",
   "ticker": "6592.T",
   "name": "マブチモーター",
-  "generated_at": "2026-12-25T07:47:47.730389+00:00",
-  "price_date": "2026-12-25",
+  "generated_at": "2026-12-29T08:30:58.484303+00:00",
+  "price_date": "2026-12-29",
   "record": {
-    "current_price": 1880.0,
-    "change_from_signal_month_pct": 6.55,
-    "return_since_gc_pct": 6.55
+    "current_price": 1857.0,
+    "change_from_signal_month_pct": 5.24,
+    "return_since_gc_pct": 5.24
   },
   "daily": [
     {
@@ -100,15 +100,48 @@
       "sma200": 1678.03,
       "rsi14": 65.85,
       "rsi5": 66.38
+    },
+    {
+      "date": "2026-12-28",
+      "open": 1887.5,
+      "high": 1888.0,
+      "low": 1870.5,
+      "close": 1879.0,
+      "volume": 1269900.0,
+      "sma25": 1820.3,
+      "sma75": 1766.18,
+      "sma200": 1678.94,
+      "rsi14": 65.85,
+      "rsi5": 66.38
+    },
+    {
+      "date": "2026-12-29",
+      "open": 1867.0,
+      "high": 1867.0,
+      "low": 1844.5,
+      "close": 1857.0,
+      "volume": 1103400.0,
+      "sma25": 1825.16,
+      "sma75": 1767.59,
+      "sma200": 1679.54,
+      "rsi14": 65.85,
+      "rsi5": 66.38
     }
   ],
-  "corporate_events": [],
+  "corporate_events": [
+    {
+      "date": "2026-12-29",
+      "type": "DIVIDEND",
+      "label": "配当",
+      "detail": "1株 35円"
+    }
+  ],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-25",
-    "monthly_rsi14": 69.15,
-    "monthly_rsi_ma5": 65.99,
-    "spread": 3.17,
+    "price_date": "2026-12-29",
+    "monthly_rsi14": 68.49,
+    "monthly_rsi_ma5": 65.85,
+    "spread": 2.64,
     "active": true,
     "status": "CONTINUE",
     "changed_from_confirmed": false,
@@ -117,5 +150,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-25T07:48:10.458554+00:00"
+  "provisional_generated_at": "2026-12-29T08:31:27.302488+00:00"
 }

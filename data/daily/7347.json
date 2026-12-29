@@ -2,12 +2,12 @@
   "code": "7347",
   "ticker": "7347.T",
   "name": "マーキュリアホールディングス",
-  "generated_at": "2026-12-25T07:47:47.730389+00:00",
-  "price_date": "2026-12-25",
+  "generated_at": "2026-12-29T08:30:58.484303+00:00",
+  "price_date": "2026-12-29",
   "record": {
-    "current_price": 835.0,
-    "change_from_signal_month_pct": 0.85,
-    "return_since_gc_pct": 0.85
+    "current_price": 790.0,
+    "change_from_signal_month_pct": -4.59,
+    "return_since_gc_pct": -4.59
   },
   "daily": [
     {
@@ -100,22 +100,55 @@
       "sma200": 776.15,
       "rsi14": 50.36,
       "rsi5": 52.98
+    },
+    {
+      "date": "2026-12-28",
+      "open": 835.0,
+      "high": 841.0,
+      "low": 830.0,
+      "close": 830.0,
+      "volume": 218600.0,
+      "sma25": 830.04,
+      "sma75": 808.39,
+      "sma200": 776.69,
+      "rsi14": 50.36,
+      "rsi5": 52.98
+    },
+    {
+      "date": "2026-12-29",
+      "open": 793.0,
+      "high": 807.0,
+      "low": 785.0,
+      "close": 790.0,
+      "volume": 128700.0,
+      "sma25": 829.16,
+      "sma75": 808.32,
+      "sma200": 776.75,
+      "rsi14": 50.36,
+      "rsi5": 52.98
     }
   ],
-  "corporate_events": [],
+  "corporate_events": [
+    {
+      "date": "2026-12-29",
+      "type": "DIVIDEND",
+      "label": "配当",
+      "detail": "1株 22円"
+    }
+  ],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-25",
-    "monthly_rsi14": 55.52,
-    "monthly_rsi_ma5": 53.67,
-    "spread": 1.85,
-    "active": true,
-    "status": "CONTINUE",
-    "changed_from_confirmed": false,
+    "price_date": "2026-12-29",
+    "monthly_rsi14": 51.3,
+    "monthly_rsi_ma5": 52.83,
+    "spread": -1.52,
+    "active": false,
+    "status": "DC",
+    "changed_from_confirmed": true,
     "confirmed_month": "2026-11",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-25T07:48:10.458554+00:00"
+  "provisional_generated_at": "2026-12-29T08:31:27.302488+00:00"
 }

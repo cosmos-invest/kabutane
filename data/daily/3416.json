@@ -2,12 +2,12 @@
   "code": "3416",
   "ticker": "3416.T",
   "name": "ピクスタ",
-  "generated_at": "2026-12-25T07:47:47.730389+00:00",
-  "price_date": "2026-12-25",
+  "generated_at": "2026-12-29T08:30:58.484303+00:00",
+  "price_date": "2026-12-29",
   "record": {
-    "current_price": 1024.0,
-    "change_from_signal_month_pct": 10.7,
-    "return_since_gc_pct": 12.53
+    "current_price": 903.0,
+    "change_from_signal_month_pct": -2.38,
+    "return_since_gc_pct": -0.77
   },
   "daily": [
     {
@@ -100,22 +100,55 @@
       "sma200": 883.88,
       "rsi14": 46.7,
       "rsi5": 49.16
+    },
+    {
+      "date": "2026-12-28",
+      "open": 1024.0,
+      "high": 1050.0,
+      "low": 1000.0,
+      "close": 1035.0,
+      "volume": 50200.0,
+      "sma25": 953.04,
+      "sma75": 917.03,
+      "sma200": 884.47,
+      "rsi14": 46.7,
+      "rsi5": 49.16
+    },
+    {
+      "date": "2026-12-29",
+      "open": 900.0,
+      "high": 911.0,
+      "low": 877.0,
+      "close": 903.0,
+      "volume": 49600.0,
+      "sma25": 952.76,
+      "sma75": 916.75,
+      "sma200": 884.27,
+      "rsi14": 46.7,
+      "rsi5": 49.16
     }
   ],
-  "corporate_events": [],
+  "corporate_events": [
+    {
+      "date": "2026-12-29",
+      "type": "DIVIDEND",
+      "label": "配当",
+      "detail": "1株 15円"
+    }
+  ],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-25",
-    "monthly_rsi14": 57.45,
-    "monthly_rsi_ma5": 51.97,
-    "spread": 5.48,
-    "active": true,
-    "status": "CONTINUE",
-    "changed_from_confirmed": false,
+    "price_date": "2026-12-29",
+    "monthly_rsi14": 50.31,
+    "monthly_rsi_ma5": 50.54,
+    "spread": -0.23,
+    "active": false,
+    "status": "DC",
+    "changed_from_confirmed": true,
     "confirmed_month": "2026-11",
     "confirmed_status": "CONTINUE",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-25T07:48:10.458554+00:00"
+  "provisional_generated_at": "2026-12-29T08:31:27.302488+00:00"
 }

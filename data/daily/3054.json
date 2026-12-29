@@ -2,12 +2,12 @@
   "code": "3054",
   "ticker": "3054.T",
   "name": "ハイパー",
-  "generated_at": "2026-12-25T07:47:47.730389+00:00",
-  "price_date": "2026-12-25",
+  "generated_at": "2026-12-29T08:30:58.484303+00:00",
+  "price_date": "2026-12-29",
   "record": {
-    "current_price": 415.0,
-    "change_from_signal_month_pct": 4.27,
-    "return_since_gc_pct": 72.2
+    "current_price": 372.0,
+    "change_from_signal_month_pct": -6.53,
+    "return_since_gc_pct": 54.36
   },
   "daily": [
     {
@@ -100,22 +100,55 @@
       "sma200": 307.83,
       "rsi14": 57.66,
       "rsi5": 64.76
+    },
+    {
+      "date": "2026-12-28",
+      "open": 415.0,
+      "high": 433.0,
+      "low": 415.0,
+      "close": 432.0,
+      "volume": 84100.0,
+      "sma25": 404.48,
+      "sma75": 390.13,
+      "sma200": 308.75,
+      "rsi14": 57.66,
+      "rsi5": 64.76
+    },
+    {
+      "date": "2026-12-29",
+      "open": 357.0,
+      "high": 376.0,
+      "low": 356.0,
+      "close": 372.0,
+      "volume": 194300.0,
+      "sma25": 403.32,
+      "sma75": 390.15,
+      "sma200": 309.34,
+      "rsi14": 57.66,
+      "rsi5": 64.76
     }
   ],
-  "corporate_events": [],
+  "corporate_events": [
+    {
+      "date": "2026-12-29",
+      "type": "DIVIDEND",
+      "label": "配当",
+      "detail": "1株 3.5円"
+    }
+  ],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-25",
-    "monthly_rsi14": 69.2,
-    "monthly_rsi_ma5": 66.47,
-    "spread": 2.73,
-    "active": true,
-    "status": "CONTINUE",
-    "changed_from_confirmed": false,
+    "price_date": "2026-12-29",
+    "monthly_rsi14": 60.91,
+    "monthly_rsi_ma5": 64.81,
+    "spread": -3.9,
+    "active": false,
+    "status": "DC",
+    "changed_from_confirmed": true,
     "confirmed_month": "2026-11",
     "confirmed_status": "CONTINUE",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-25T07:48:10.458554+00:00"
+  "provisional_generated_at": "2026-12-29T08:31:27.302488+00:00"
 }

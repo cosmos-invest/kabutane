@@ -2,12 +2,12 @@
   "code": "4119",
   "ticker": "4119.T",
   "name": "日本ピグメントホールディングス",
-  "generated_at": "2026-12-25T07:47:47.730389+00:00",
-  "price_date": "2026-12-25",
+  "generated_at": "2026-12-29T08:30:58.484303+00:00",
+  "price_date": "2026-12-29",
   "record": {
-    "current_price": 6500.0,
-    "change_from_signal_month_pct": -2.99,
-    "return_since_gc_pct": -2.99
+    "current_price": 6780.0,
+    "change_from_signal_month_pct": 1.19,
+    "return_since_gc_pct": 1.19
   },
   "daily": [
     {
@@ -100,22 +100,48 @@
       "sma200": 5822.27,
       "rsi14": 77.97,
       "rsi5": 79.57
+    },
+    {
+      "date": "2026-12-28",
+      "open": 6500.0,
+      "high": 6660.0,
+      "low": 6460.0,
+      "close": 6560.0,
+      "volume": 1800.0,
+      "sma25": 6540.0,
+      "sma75": 6317.2,
+      "sma200": 5833.0,
+      "rsi14": 77.97,
+      "rsi5": 79.57
+    },
+    {
+      "date": "2026-12-29",
+      "open": 6540.0,
+      "high": 6780.0,
+      "low": 6540.0,
+      "close": 6780.0,
+      "volume": 800.0,
+      "sma25": 6552.8,
+      "sma75": 6327.73,
+      "sma200": 5843.38,
+      "rsi14": 77.97,
+      "rsi5": 79.57
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-25",
-    "monthly_rsi14": 75.29,
-    "monthly_rsi_ma5": 77.65,
-    "spread": -2.36,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "price_date": "2026-12-29",
+    "monthly_rsi14": 79.82,
+    "monthly_rsi_ma5": 78.55,
+    "spread": 1.26,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-11",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-25T07:48:10.458554+00:00"
+  "provisional_generated_at": "2026-12-29T08:31:27.302488+00:00"
 }

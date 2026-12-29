@@ -2,12 +2,12 @@
   "code": "2702",
   "ticker": "2702.T",
   "name": "日本マクドナルドホールディングス",
-  "generated_at": "2026-12-25T07:47:47.730389+00:00",
-  "price_date": "2026-12-25",
+  "generated_at": "2026-12-29T08:30:58.484303+00:00",
+  "price_date": "2026-12-29",
   "record": {
-    "current_price": 9994.0,
-    "change_from_signal_month_pct": -1.63,
-    "return_since_gc_pct": 15.01
+    "current_price": 10100.0,
+    "change_from_signal_month_pct": -0.59,
+    "return_since_gc_pct": 16.23
   },
   "daily": [
     {
@@ -100,15 +100,48 @@
       "sma200": 8245.68,
       "rsi14": 66.65,
       "rsi5": 75.14
+    },
+    {
+      "date": "2026-12-28",
+      "open": 10045.0,
+      "high": 10045.0,
+      "low": 9748.0,
+      "close": 9923.0,
+      "volume": 2485700.0,
+      "sma25": 9976.04,
+      "sma75": 8880.92,
+      "sma200": 8256.69,
+      "rsi14": 66.65,
+      "rsi5": 75.14
+    },
+    {
+      "date": "2026-12-29",
+      "open": 9870.0,
+      "high": 10100.0,
+      "low": 9781.0,
+      "close": 10100.0,
+      "volume": 1796400.0,
+      "sma25": 9982.44,
+      "sma75": 8907.59,
+      "sma200": 8268.3,
+      "rsi14": 66.65,
+      "rsi5": 75.14
     }
   ],
-  "corporate_events": [],
+  "corporate_events": [
+    {
+      "date": "2026-12-29",
+      "type": "DIVIDEND",
+      "label": "配当",
+      "detail": "1株 64円"
+    }
+  ],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-25",
-    "monthly_rsi14": 72.5,
-    "monthly_rsi_ma5": 67.42,
-    "spread": 5.08,
+    "price_date": "2026-12-29",
+    "monthly_rsi14": 73.79,
+    "monthly_rsi_ma5": 67.68,
+    "spread": 6.11,
     "active": true,
     "status": "CONTINUE",
     "changed_from_confirmed": false,
@@ -117,5 +150,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-25T07:48:10.458554+00:00"
+  "provisional_generated_at": "2026-12-29T08:31:27.302488+00:00"
 }

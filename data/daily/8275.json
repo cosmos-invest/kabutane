@@ -2,12 +2,12 @@
   "code": "8275",
   "ticker": "8275.T",
   "name": "フォーバル",
-  "generated_at": "2026-12-25T07:47:47.730389+00:00",
-  "price_date": "2026-12-25",
+  "generated_at": "2026-12-29T08:30:58.484303+00:00",
+  "price_date": "2026-12-29",
   "record": {
-    "current_price": 1066.0,
-    "change_from_signal_month_pct": 0.09,
-    "return_since_gc_pct": 2.6
+    "current_price": 1045.0,
+    "change_from_signal_month_pct": -1.88,
+    "return_since_gc_pct": 0.58
   },
   "daily": [
     {
@@ -100,15 +100,41 @@
       "sma200": 1042.93,
       "rsi14": 37.41,
       "rsi5": 40.03
+    },
+    {
+      "date": "2026-12-28",
+      "open": 1072.0,
+      "high": 1079.0,
+      "low": 1066.0,
+      "close": 1079.0,
+      "volume": 10200.0,
+      "sma25": 1057.08,
+      "sma75": 1044.89,
+      "sma200": 1042.82,
+      "rsi14": 37.41,
+      "rsi5": 40.03
+    },
+    {
+      "date": "2026-12-29",
+      "open": 1091.0,
+      "high": 1091.0,
+      "low": 1045.0,
+      "close": 1045.0,
+      "volume": 18500.0,
+      "sma25": 1057.0,
+      "sma75": 1045.31,
+      "sma200": 1042.53,
+      "rsi14": 37.41,
+      "rsi5": 40.03
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-25",
-    "monthly_rsi14": 37.3,
-    "monthly_rsi_ma5": 35.45,
-    "spread": 1.85,
+    "price_date": "2026-12-29",
+    "monthly_rsi14": 35.85,
+    "monthly_rsi_ma5": 35.16,
+    "spread": 0.69,
     "active": true,
     "status": "CONTINUE",
     "changed_from_confirmed": false,
@@ -117,5 +143,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-25T07:48:10.458554+00:00"
+  "provisional_generated_at": "2026-12-29T08:31:27.302488+00:00"
 }

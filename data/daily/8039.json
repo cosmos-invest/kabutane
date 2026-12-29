@@ -2,12 +2,12 @@
   "code": "8039",
   "ticker": "8039.T",
   "name": "築地魚市場",
-  "generated_at": "2026-12-25T07:47:47.730389+00:00",
-  "price_date": "2026-12-25",
+  "generated_at": "2026-12-29T08:30:58.484303+00:00",
+  "price_date": "2026-12-29",
   "record": {
-    "current_price": 3580.0,
-    "change_from_signal_month_pct": 0.0,
-    "return_since_gc_pct": -2.45
+    "current_price": 3575.0,
+    "change_from_signal_month_pct": -0.14,
+    "return_since_gc_pct": -2.59
   },
   "daily": [
     {
@@ -100,15 +100,41 @@
       "sma200": 3697.32,
       "rsi14": 50.33,
       "rsi5": 50.67
+    },
+    {
+      "date": "2026-12-28",
+      "open": 3560.0,
+      "high": 3570.0,
+      "low": 3530.0,
+      "close": 3565.0,
+      "volume": 4000.0,
+      "sma25": 3631.4,
+      "sma75": 3577.53,
+      "sma200": 3695.07,
+      "rsi14": 50.33,
+      "rsi5": 50.67
+    },
+    {
+      "date": "2026-12-29",
+      "open": 3575.0,
+      "high": 3590.0,
+      "low": 3560.0,
+      "close": 3575.0,
+      "volume": 1900.0,
+      "sma25": 3629.0,
+      "sma75": 3578.33,
+      "sma200": 3692.72,
+      "rsi14": 50.33,
+      "rsi5": 50.67
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-25",
-    "monthly_rsi14": 50.97,
-    "monthly_rsi_ma5": 51.01,
-    "spread": -0.04,
+    "price_date": "2026-12-29",
+    "monthly_rsi14": 50.83,
+    "monthly_rsi_ma5": 50.98,
+    "spread": -0.15,
     "active": false,
     "status": "DC",
     "changed_from_confirmed": true,
@@ -117,5 +143,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-25T07:48:10.458554+00:00"
+  "provisional_generated_at": "2026-12-29T08:31:27.302488+00:00"
 }

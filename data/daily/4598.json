@@ -2,12 +2,12 @@
   "code": "4598",
   "ticker": "4598.T",
   "name": "Ｄｅｌｔａ－Ｆｌｙ　Ｐｈａｒｍａ",
-  "generated_at": "2026-12-25T07:47:47.730389+00:00",
-  "price_date": "2026-12-25",
+  "generated_at": "2026-12-29T08:30:58.484303+00:00",
+  "price_date": "2026-12-29",
   "record": {
-    "current_price": 68.0,
-    "change_from_signal_month_pct": -15.0,
-    "return_since_gc_pct": -15.0
+    "current_price": 74.0,
+    "change_from_signal_month_pct": -7.5,
+    "return_since_gc_pct": -7.5
   },
   "daily": [
     {
@@ -100,22 +100,48 @@
       "sma200": 132.4,
       "rsi14": 32.74,
       "rsi5": 32.77
+    },
+    {
+      "date": "2026-12-28",
+      "open": 68.0,
+      "high": 68.0,
+      "low": 65.0,
+      "close": 67.0,
+      "volume": 1976900.0,
+      "sma25": 94.08,
+      "sma75": 90.85,
+      "sma200": 131.59,
+      "rsi14": 32.74,
+      "rsi5": 32.77
+    },
+    {
+      "date": "2026-12-29",
+      "open": 67.0,
+      "high": 76.0,
+      "low": 66.0,
+      "close": 74.0,
+      "volume": 2553500.0,
+      "sma25": 94.48,
+      "sma75": 90.23,
+      "sma200": 130.81,
+      "rsi14": 32.74,
+      "rsi5": 32.77
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-25",
-    "monthly_rsi14": 27.22,
-    "monthly_rsi_ma5": 27.39,
-    "spread": -0.17,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "price_date": "2026-12-29",
+    "monthly_rsi14": 27.44,
+    "monthly_rsi_ma5": 27.43,
+    "spread": 0.01,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-11",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-25T07:48:10.458554+00:00"
+  "provisional_generated_at": "2026-12-29T08:31:27.302488+00:00"
 }

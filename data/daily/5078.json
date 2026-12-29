@@ -2,12 +2,12 @@
   "code": "5078",
   "ticker": "5078.T",
   "name": "セレコーポレーション",
-  "generated_at": "2026-12-25T07:47:47.730389+00:00",
-  "price_date": "2026-12-25",
+  "generated_at": "2026-12-29T08:30:58.484303+00:00",
+  "price_date": "2026-12-29",
   "record": {
-    "current_price": 2310.0,
-    "change_from_signal_month_pct": -2.53,
-    "return_since_gc_pct": -2.53
+    "current_price": 2359.0,
+    "change_from_signal_month_pct": -0.46,
+    "return_since_gc_pct": -0.46
   },
   "daily": [
     {
@@ -100,22 +100,48 @@
       "sma200": 2372.95,
       "rsi14": 50.94,
       "rsi5": 51.98
+    },
+    {
+      "date": "2026-12-28",
+      "open": 2311.0,
+      "high": 2315.0,
+      "low": 2310.0,
+      "close": 2310.0,
+      "volume": 800.0,
+      "sma25": 2322.94,
+      "sma75": 2292.68,
+      "sma200": 2372.02,
+      "rsi14": 50.94,
+      "rsi5": 51.98
+    },
+    {
+      "date": "2026-12-29",
+      "open": 2359.0,
+      "high": 2359.0,
+      "low": 2359.0,
+      "close": 2359.0,
+      "volume": 200.0,
+      "sma25": 2325.3,
+      "sma75": 2292.6,
+      "sma200": 2371.32,
+      "rsi14": 50.94,
+      "rsi5": 51.98
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-25",
-    "monthly_rsi14": 50.29,
-    "monthly_rsi_ma5": 51.15,
-    "spread": -0.86,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "price_date": "2026-12-29",
+    "monthly_rsi14": 52.13,
+    "monthly_rsi_ma5": 51.51,
+    "spread": 0.61,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-11",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-25T07:48:10.458554+00:00"
+  "provisional_generated_at": "2026-12-29T08:31:27.302488+00:00"
 }

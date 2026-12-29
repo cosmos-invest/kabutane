@@ -2,12 +2,12 @@
   "code": "4452",
   "ticker": "4452.T",
   "name": "花王",
-  "generated_at": "2026-12-25T07:47:47.730389+00:00",
-  "price_date": "2026-12-25",
+  "generated_at": "2026-12-29T08:30:58.484303+00:00",
+  "price_date": "2026-12-29",
   "record": {
-    "current_price": 4099.0,
-    "change_from_signal_month_pct": -0.07,
-    "return_since_gc_pct": 27.18
+    "current_price": 4024.0,
+    "change_from_signal_month_pct": -1.9,
+    "return_since_gc_pct": 24.85
   },
   "daily": [
     {
@@ -100,15 +100,48 @@
       "sma200": 3413.66,
       "rsi14": 60.73,
       "rsi5": 68.29
+    },
+    {
+      "date": "2026-12-28",
+      "open": 4107.0,
+      "high": 4129.0,
+      "low": 4084.0,
+      "close": 4090.0,
+      "volume": 2021700.0,
+      "sma25": 4131.28,
+      "sma75": 3823.0,
+      "sma200": 3418.24,
+      "rsi14": 60.73,
+      "rsi5": 68.29
+    },
+    {
+      "date": "2026-12-29",
+      "open": 4050.0,
+      "high": 4059.0,
+      "low": 4002.0,
+      "close": 4024.0,
+      "volume": 2028700.0,
+      "sma25": 4132.04,
+      "sma75": 3830.59,
+      "sma200": 3422.8,
+      "rsi14": 60.73,
+      "rsi5": 68.29
     }
   ],
-  "corporate_events": [],
+  "corporate_events": [
+    {
+      "date": "2026-12-29",
+      "type": "DIVIDEND",
+      "label": "配当",
+      "detail": "1株 39円"
+    }
+  ],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-25",
-    "monthly_rsi14": 68.85,
-    "monthly_rsi_ma5": 64.56,
-    "spread": 4.28,
+    "price_date": "2026-12-29",
+    "monthly_rsi14": 66.56,
+    "monthly_rsi_ma5": 64.1,
+    "spread": 2.45,
     "active": true,
     "status": "CONTINUE",
     "changed_from_confirmed": false,
@@ -117,5 +150,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-25T07:48:10.458554+00:00"
+  "provisional_generated_at": "2026-12-29T08:31:27.302488+00:00"
 }

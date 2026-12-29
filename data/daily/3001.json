@@ -2,12 +2,12 @@
   "code": "3001",
   "ticker": "3001.T",
   "name": "片倉工業",
-  "generated_at": "2026-12-25T07:47:47.730389+00:00",
-  "price_date": "2026-12-25",
+  "generated_at": "2026-12-29T08:30:58.484303+00:00",
+  "price_date": "2026-12-29",
   "record": {
-    "current_price": 3415.0,
-    "change_from_signal_month_pct": -3.39,
-    "return_since_gc_pct": 21.06
+    "current_price": 3390.0,
+    "change_from_signal_month_pct": -4.1,
+    "return_since_gc_pct": 20.17
   },
   "daily": [
     {
@@ -100,15 +100,48 @@
       "sma200": 2948.17,
       "rsi14": 64.4,
       "rsi5": 67.69
+    },
+    {
+      "date": "2026-12-28",
+      "open": 3435.0,
+      "high": 3435.0,
+      "low": 3360.0,
+      "close": 3425.0,
+      "volume": 401000.0,
+      "sma25": 3493.4,
+      "sma75": 3374.87,
+      "sma200": 2950.35,
+      "rsi14": 64.4,
+      "rsi5": 67.69
+    },
+    {
+      "date": "2026-12-29",
+      "open": 3335.0,
+      "high": 3435.0,
+      "low": 3320.0,
+      "close": 3390.0,
+      "volume": 126600.0,
+      "sma25": 3493.0,
+      "sma75": 3381.13,
+      "sma200": 2951.95,
+      "rsi14": 64.4,
+      "rsi5": 67.69
     }
   ],
-  "corporate_events": [],
+  "corporate_events": [
+    {
+      "date": "2026-12-29",
+      "type": "DIVIDEND",
+      "label": "配当",
+      "detail": "1株 70円"
+    }
+  ],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-25",
-    "monthly_rsi14": 65.55,
-    "monthly_rsi_ma5": 66.95,
-    "spread": -1.41,
+    "price_date": "2026-12-29",
+    "monthly_rsi14": 64.9,
+    "monthly_rsi_ma5": 66.82,
+    "spread": -1.93,
     "active": false,
     "status": "DC",
     "changed_from_confirmed": true,
@@ -117,5 +150,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-25T07:48:10.458554+00:00"
+  "provisional_generated_at": "2026-12-29T08:31:27.302488+00:00"
 }

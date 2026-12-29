@@ -2,8 +2,8 @@
   "code": "3911",
   "ticker": "3911.T",
   "name": "Ａｉｍｉｎｇ",
-  "generated_at": "2026-12-25T07:47:47.730389+00:00",
-  "price_date": "2026-12-25",
+  "generated_at": "2026-12-29T08:30:58.484303+00:00",
+  "price_date": "2026-12-29",
   "record": {
     "current_price": 193.0,
     "change_from_signal_month_pct": 6.04,
@@ -100,12 +100,45 @@
       "sma200": 190.26,
       "rsi14": 41.48,
       "rsi5": 42.19
+    },
+    {
+      "date": "2026-12-28",
+      "open": 193.0,
+      "high": 193.0,
+      "low": 188.0,
+      "close": 192.0,
+      "volume": 451500.0,
+      "sma25": 189.08,
+      "sma75": 194.33,
+      "sma200": 190.21,
+      "rsi14": 41.48,
+      "rsi5": 42.19
+    },
+    {
+      "date": "2026-12-29",
+      "open": 189.0,
+      "high": 195.0,
+      "low": 189.0,
+      "close": 193.0,
+      "volume": 232100.0,
+      "sma25": 188.64,
+      "sma75": 194.48,
+      "sma200": 190.12,
+      "rsi14": 41.48,
+      "rsi5": 42.19
     }
   ],
-  "corporate_events": [],
+  "corporate_events": [
+    {
+      "date": "2026-12-29",
+      "type": "DIVIDEND",
+      "label": "配当",
+      "detail": "1株 2.5円"
+    }
+  ],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-25",
+    "price_date": "2026-12-29",
     "monthly_rsi14": 45.12,
     "monthly_rsi_ma5": 43.04,
     "spread": 2.08,
@@ -117,5 +150,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-25T07:48:10.458554+00:00"
+  "provisional_generated_at": "2026-12-29T08:31:27.302488+00:00"
 }

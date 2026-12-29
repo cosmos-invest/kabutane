@@ -2,12 +2,12 @@
   "code": "8060",
   "ticker": "8060.T",
   "name": "キヤノンマーケティングジャパン",
-  "generated_at": "2026-12-25T07:47:47.730389+00:00",
-  "price_date": "2026-12-25",
+  "generated_at": "2026-12-29T08:30:58.484303+00:00",
+  "price_date": "2026-12-29",
   "record": {
-    "current_price": 4562.0,
-    "change_from_signal_month_pct": 9.01,
-    "return_since_gc_pct": 13.45
+    "current_price": 4532.0,
+    "change_from_signal_month_pct": 8.29,
+    "return_since_gc_pct": 12.71
   },
   "daily": [
     {
@@ -66,7 +66,7 @@
       "date": "2026-12-23",
       "open": 4432.0,
       "high": 4450.0,
-      "low": 4379.0,
+      "low": 4375.0,
       "close": 4409.0,
       "volume": 187000.0,
       "sma25": 4239.4,
@@ -100,15 +100,48 @@
       "sma200": 3718.63,
       "rsi14": 79.9,
       "rsi5": 83.68
+    },
+    {
+      "date": "2026-12-28",
+      "open": 4543.0,
+      "high": 4557.0,
+      "low": 4492.0,
+      "close": 4531.0,
+      "volume": 386100.0,
+      "sma25": 4304.56,
+      "sma75": 4009.4,
+      "sma200": 3724.38,
+      "rsi14": 79.9,
+      "rsi5": 83.68
+    },
+    {
+      "date": "2026-12-29",
+      "open": 4486.0,
+      "high": 4545.0,
+      "low": 4472.0,
+      "close": 4532.0,
+      "volume": 365300.0,
+      "sma25": 4325.68,
+      "sma75": 4021.67,
+      "sma200": 3729.91,
+      "rsi14": 79.9,
+      "rsi5": 83.68
     }
   ],
-  "corporate_events": [],
+  "corporate_events": [
+    {
+      "date": "2026-12-29",
+      "type": "DIVIDEND",
+      "label": "配当",
+      "detail": "1株 55円"
+    }
+  ],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-25",
-    "monthly_rsi14": 87.04,
-    "monthly_rsi_ma5": 81.76,
-    "spread": 5.28,
+    "price_date": "2026-12-29",
+    "monthly_rsi14": 86.83,
+    "monthly_rsi_ma5": 81.72,
+    "spread": 5.11,
     "active": true,
     "status": "CONTINUE",
     "changed_from_confirmed": false,
@@ -117,5 +150,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-25T07:48:10.458554+00:00"
+  "provisional_generated_at": "2026-12-29T08:31:27.302488+00:00"
 }

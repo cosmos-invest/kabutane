@@ -2,12 +2,12 @@
   "code": "8225",
   "ticker": "8225.T",
   "name": "タカチホ",
-  "generated_at": "2026-12-25T07:47:47.730389+00:00",
-  "price_date": "2026-12-25",
+  "generated_at": "2026-12-29T08:30:58.484303+00:00",
+  "price_date": "2026-12-29",
   "record": {
-    "current_price": 3615.0,
-    "change_from_signal_month_pct": -2.3,
-    "return_since_gc_pct": -3.08
+    "current_price": 3725.0,
+    "change_from_signal_month_pct": 0.68,
+    "return_since_gc_pct": -0.13
   },
   "daily": [
     {
@@ -113,22 +113,48 @@
       "sma200": 3542.72,
       "rsi14": 57.2,
       "rsi5": 57.67
+    },
+    {
+      "date": "2026-12-28",
+      "open": 3755.0,
+      "high": 3755.0,
+      "low": 3590.0,
+      "close": 3645.0,
+      "volume": 1200.0,
+      "sma25": 3697.0,
+      "sma75": 3658.27,
+      "sma200": 3541.95,
+      "rsi14": 57.2,
+      "rsi5": 57.67
+    },
+    {
+      "date": "2026-12-29",
+      "open": 3715.0,
+      "high": 3725.0,
+      "low": 3715.0,
+      "close": 3725.0,
+      "volume": 400.0,
+      "sma25": 3696.0,
+      "sma75": 3659.93,
+      "sma200": 3541.85,
+      "rsi14": 57.2,
+      "rsi5": 57.67
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-25",
-    "monthly_rsi14": 56.31,
-    "monthly_rsi_ma5": 57.23,
-    "spread": -0.92,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "price_date": "2026-12-29",
+    "monthly_rsi14": 58.69,
+    "monthly_rsi_ma5": 57.7,
+    "spread": 0.99,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-11",
     "confirmed_status": "CONTINUE",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-25T07:48:10.458554+00:00"
+  "provisional_generated_at": "2026-12-29T08:31:27.302488+00:00"
 }

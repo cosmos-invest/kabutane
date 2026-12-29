@@ -2,12 +2,12 @@
   "code": "6533",
   "ticker": "6533.T",
   "name": "Ｏｒｃｈｅｓｔｒａ　Ｈｏｌｄｉｎｇｓ",
-  "generated_at": "2026-12-25T07:47:47.730389+00:00",
-  "price_date": "2026-12-25",
+  "generated_at": "2026-12-29T08:30:58.484303+00:00",
+  "price_date": "2026-12-29",
   "record": {
-    "current_price": 2127.0,
-    "change_from_signal_month_pct": 3.65,
-    "return_since_gc_pct": 83.05
+    "current_price": 1858.0,
+    "change_from_signal_month_pct": -9.45,
+    "return_since_gc_pct": 59.9
   },
   "daily": [
     {
@@ -100,22 +100,55 @@
       "sma200": 1420.49,
       "rsi14": 65.4,
       "rsi5": 72.57
+    },
+    {
+      "date": "2026-12-28",
+      "open": 2145.0,
+      "high": 2167.0,
+      "low": 2139.0,
+      "close": 2144.0,
+      "volume": 217700.0,
+      "sma25": 2126.08,
+      "sma75": 1980.93,
+      "sma200": 1425.98,
+      "rsi14": 65.4,
+      "rsi5": 72.57
+    },
+    {
+      "date": "2026-12-29",
+      "open": 1823.0,
+      "high": 1878.0,
+      "low": 1820.0,
+      "close": 1858.0,
+      "volume": 362500.0,
+      "sma25": 2117.16,
+      "sma75": 1990.51,
+      "sma200": 1429.87,
+      "rsi14": 65.4,
+      "rsi5": 72.57
     }
   ],
-  "corporate_events": [],
+  "corporate_events": [
+    {
+      "date": "2026-12-29",
+      "type": "DIVIDEND",
+      "label": "配当",
+      "detail": "1株 50円"
+    }
+  ],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-25",
-    "monthly_rsi14": 76.39,
-    "monthly_rsi_ma5": 72.23,
-    "spread": 4.16,
-    "active": true,
-    "status": "CONTINUE",
-    "changed_from_confirmed": false,
+    "price_date": "2026-12-29",
+    "monthly_rsi14": 67.2,
+    "monthly_rsi_ma5": 70.39,
+    "spread": -3.19,
+    "active": false,
+    "status": "DC",
+    "changed_from_confirmed": true,
     "confirmed_month": "2026-11",
     "confirmed_status": "CONTINUE",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-25T07:48:10.458554+00:00"
+  "provisional_generated_at": "2026-12-29T08:31:27.302488+00:00"
 }

@@ -2,12 +2,12 @@
   "code": "4912",
   "ticker": "4912.T",
   "name": "ライオン",
-  "generated_at": "2026-12-25T07:47:47.730389+00:00",
-  "price_date": "2026-12-25",
+  "generated_at": "2026-12-29T08:30:58.484303+00:00",
+  "price_date": "2026-12-29",
   "record": {
-    "current_price": 2365.0,
-    "change_from_signal_month_pct": 5.32,
-    "return_since_gc_pct": 29.27
+    "current_price": 2311.5,
+    "change_from_signal_month_pct": 2.94,
+    "return_since_gc_pct": 26.35
   },
   "daily": [
     {
@@ -100,15 +100,48 @@
       "sma200": 1813.3,
       "rsi14": 59.18,
       "rsi5": 68.23
+    },
+    {
+      "date": "2026-12-28",
+      "open": 2377.0,
+      "high": 2383.0,
+      "low": 2326.0,
+      "close": 2342.5,
+      "volume": 1103200.0,
+      "sma25": 2355.32,
+      "sma75": 2033.05,
+      "sma200": 1816.27,
+      "rsi14": 59.18,
+      "rsi5": 68.23
+    },
+    {
+      "date": "2026-12-29",
+      "open": 2330.0,
+      "high": 2330.5,
+      "low": 2296.0,
+      "close": 2311.5,
+      "volume": 1320400.0,
+      "sma25": 2356.72,
+      "sma75": 2039.87,
+      "sma200": 1819.21,
+      "rsi14": 59.18,
+      "rsi5": 68.23
     }
   ],
-  "corporate_events": [],
+  "corporate_events": [
+    {
+      "date": "2026-12-29",
+      "type": "DIVIDEND",
+      "label": "配当",
+      "detail": "1株 17円"
+    }
+  ],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-25",
-    "monthly_rsi14": 72.14,
-    "monthly_rsi_ma5": 64.39,
-    "spread": 7.75,
+    "price_date": "2026-12-29",
+    "monthly_rsi14": 71.18,
+    "monthly_rsi_ma5": 64.2,
+    "spread": 6.98,
     "active": true,
     "status": "CONTINUE",
     "changed_from_confirmed": false,
@@ -117,5 +150,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-25T07:48:10.458554+00:00"
+  "provisional_generated_at": "2026-12-29T08:31:27.302488+00:00"
 }

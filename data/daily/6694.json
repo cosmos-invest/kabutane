@@ -2,12 +2,12 @@
   "code": "6694",
   "ticker": "6694.T",
   "name": "ズーム",
-  "generated_at": "2026-12-25T07:47:47.730389+00:00",
-  "price_date": "2026-12-25",
+  "generated_at": "2026-12-29T08:30:58.484303+00:00",
+  "price_date": "2026-12-29",
   "record": {
-    "current_price": 780.0,
-    "change_from_signal_month_pct": -3.35,
-    "return_since_gc_pct": 22.07
+    "current_price": 748.0,
+    "change_from_signal_month_pct": -7.31,
+    "return_since_gc_pct": 17.06
   },
   "daily": [
     {
@@ -100,15 +100,48 @@
       "sma200": 708.29,
       "rsi14": 51.86,
       "rsi5": 56.23
+    },
+    {
+      "date": "2026-12-28",
+      "open": 777.0,
+      "high": 779.0,
+      "low": 771.0,
+      "close": 771.0,
+      "volume": 7000.0,
+      "sma25": 794.56,
+      "sma75": 802.92,
+      "sma200": 708.99,
+      "rsi14": 51.86,
+      "rsi5": 56.23
+    },
+    {
+      "date": "2026-12-29",
+      "open": 769.0,
+      "high": 769.0,
+      "low": 740.0,
+      "close": 748.0,
+      "volume": 9700.0,
+      "sma25": 793.12,
+      "sma75": 802.65,
+      "sma200": 709.56,
+      "rsi14": 51.86,
+      "rsi5": 56.23
     }
   ],
-  "corporate_events": [],
+  "corporate_events": [
+    {
+      "date": "2026-12-29",
+      "type": "DIVIDEND",
+      "label": "配当",
+      "detail": "1株 32円"
+    }
+  ],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-25",
-    "monthly_rsi14": 53.89,
-    "monthly_rsi_ma5": 55.61,
-    "spread": -1.72,
+    "price_date": "2026-12-29",
+    "monthly_rsi14": 50.7,
+    "monthly_rsi_ma5": 54.97,
+    "spread": -4.27,
     "active": false,
     "status": "DC",
     "changed_from_confirmed": true,
@@ -117,5 +150,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-25T07:48:10.458554+00:00"
+  "provisional_generated_at": "2026-12-29T08:31:27.302488+00:00"
 }

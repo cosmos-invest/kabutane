@@ -2,12 +2,12 @@
   "code": "1379",
   "ticker": "1379.T",
   "name": "ホクト",
-  "generated_at": "2026-12-25T07:47:47.730389+00:00",
-  "price_date": "2026-12-25",
+  "generated_at": "2026-12-29T08:30:58.484303+00:00",
+  "price_date": "2026-12-29",
   "record": {
-    "current_price": 2151.0,
-    "change_from_signal_month_pct": -0.51,
-    "return_since_gc_pct": 10.19
+    "current_price": 2168.0,
+    "change_from_signal_month_pct": 0.28,
+    "return_since_gc_pct": 11.07
   },
   "daily": [
     {
@@ -100,15 +100,41 @@
       "sma200": 1992.01,
       "rsi14": 59.09,
       "rsi5": 61.47
+    },
+    {
+      "date": "2026-12-28",
+      "open": 2155.0,
+      "high": 2165.0,
+      "low": 2151.0,
+      "close": 2163.0,
+      "volume": 64100.0,
+      "sma25": 2163.44,
+      "sma75": 2109.0,
+      "sma200": 1993.18,
+      "rsi14": 59.09,
+      "rsi5": 61.47
+    },
+    {
+      "date": "2026-12-29",
+      "open": 2164.0,
+      "high": 2179.0,
+      "low": 2155.0,
+      "close": 2168.0,
+      "volume": 55400.0,
+      "sma25": 2164.84,
+      "sma75": 2110.21,
+      "sma200": 1994.19,
+      "rsi14": 59.09,
+      "rsi5": 61.47
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-25",
-    "monthly_rsi14": 61.78,
-    "monthly_rsi_ma5": 61.51,
-    "spread": 0.28,
+    "price_date": "2026-12-29",
+    "monthly_rsi14": 62.73,
+    "monthly_rsi_ma5": 61.7,
+    "spread": 1.03,
     "active": true,
     "status": "CONTINUE",
     "changed_from_confirmed": false,
@@ -117,5 +143,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-25T07:48:10.458554+00:00"
+  "provisional_generated_at": "2026-12-29T08:31:27.302488+00:00"
 }

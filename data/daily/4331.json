@@ -2,12 +2,12 @@
   "code": "4331",
   "ticker": "4331.T",
   "name": "テイクアンドギヴ・ニーズ",
-  "generated_at": "2026-12-25T07:47:47.730389+00:00",
-  "price_date": "2026-12-25",
+  "generated_at": "2026-12-29T08:30:58.484303+00:00",
+  "price_date": "2026-12-29",
   "record": {
-    "current_price": 811.0,
-    "change_from_signal_month_pct": 2.53,
-    "return_since_gc_pct": 19.26
+    "current_price": 777.0,
+    "change_from_signal_month_pct": -1.77,
+    "return_since_gc_pct": 14.26
   },
   "daily": [
     {
@@ -100,22 +100,55 @@
       "sma200": 733.97,
       "rsi14": 44.92,
       "rsi5": 46.32
+    },
+    {
+      "date": "2026-12-28",
+      "open": 811.0,
+      "high": 815.0,
+      "low": 807.0,
+      "close": 807.0,
+      "volume": 282700.0,
+      "sma25": 798.64,
+      "sma75": 802.51,
+      "sma200": 734.45,
+      "rsi14": 44.92,
+      "rsi5": 46.32
+    },
+    {
+      "date": "2026-12-29",
+      "open": 782.0,
+      "high": 787.0,
+      "low": 771.0,
+      "close": 777.0,
+      "volume": 365700.0,
+      "sma25": 798.52,
+      "sma75": 802.93,
+      "sma200": 734.7,
+      "rsi14": 44.92,
+      "rsi5": 46.32
     }
   ],
-  "corporate_events": [],
+  "corporate_events": [
+    {
+      "date": "2026-12-29",
+      "type": "DIVIDEND",
+      "label": "配当",
+      "detail": "1株 20円"
+    }
+  ],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-25",
-    "monthly_rsi14": 45.48,
-    "monthly_rsi_ma5": 44.64,
-    "spread": 0.84,
-    "active": true,
-    "status": "CONTINUE",
-    "changed_from_confirmed": false,
+    "price_date": "2026-12-29",
+    "monthly_rsi14": 42.31,
+    "monthly_rsi_ma5": 44.01,
+    "spread": -1.7,
+    "active": false,
+    "status": "DC",
+    "changed_from_confirmed": true,
     "confirmed_month": "2026-11",
     "confirmed_status": "CONTINUE",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-25T07:48:10.458554+00:00"
+  "provisional_generated_at": "2026-12-29T08:31:27.302488+00:00"
 }

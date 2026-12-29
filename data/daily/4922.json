@@ -2,12 +2,12 @@
   "code": "4922",
   "ticker": "4922.T",
   "name": "コーセーホールディングス",
-  "generated_at": "2026-12-25T07:47:47.730389+00:00",
-  "price_date": "2026-12-25",
+  "generated_at": "2026-12-29T08:30:58.484303+00:00",
+  "price_date": "2026-12-29",
   "record": {
-    "current_price": 5687.0,
-    "change_from_signal_month_pct": -1.97,
-    "return_since_gc_pct": 0.04
+    "current_price": 5495.0,
+    "change_from_signal_month_pct": -5.27,
+    "return_since_gc_pct": -3.34
   },
   "daily": [
     {
@@ -100,15 +100,48 @@
       "sma200": 5674.01,
       "rsi14": 41.53,
       "rsi5": 42.64
+    },
+    {
+      "date": "2026-12-28",
+      "open": 5742.0,
+      "high": 5742.0,
+      "low": 5649.0,
+      "close": 5677.0,
+      "volume": 567200.0,
+      "sma25": 5872.44,
+      "sma75": 5811.61,
+      "sma200": 5673.89,
+      "rsi14": 41.53,
+      "rsi5": 42.64
+    },
+    {
+      "date": "2026-12-29",
+      "open": 5598.0,
+      "high": 5612.0,
+      "low": 5495.0,
+      "close": 5495.0,
+      "volume": 594800.0,
+      "sma25": 5853.68,
+      "sma75": 5809.2,
+      "sma200": 5672.8,
+      "rsi14": 41.53,
+      "rsi5": 42.64
     }
   ],
-  "corporate_events": [],
+  "corporate_events": [
+    {
+      "date": "2026-12-29",
+      "type": "DIVIDEND",
+      "label": "配当",
+      "detail": "1株 80円"
+    }
+  ],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-25",
-    "monthly_rsi14": 41.22,
-    "monthly_rsi_ma5": 41.29,
-    "spread": -0.08,
+    "price_date": "2026-12-29",
+    "monthly_rsi14": 39.85,
+    "monthly_rsi_ma5": 41.02,
+    "spread": -1.17,
     "active": false,
     "status": "DC",
     "changed_from_confirmed": true,
@@ -117,5 +150,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-25T07:48:10.458554+00:00"
+  "provisional_generated_at": "2026-12-29T08:31:27.302488+00:00"
 }

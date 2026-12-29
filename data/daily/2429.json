@@ -2,12 +2,12 @@
   "code": "2429",
   "ticker": "2429.T",
   "name": "ワールドホールディングス",
-  "generated_at": "2026-12-25T07:47:47.730389+00:00",
-  "price_date": "2026-12-25",
+  "generated_at": "2026-12-29T08:30:58.484303+00:00",
+  "price_date": "2026-12-29",
   "record": {
-    "current_price": 3065.0,
-    "change_from_signal_month_pct": 2.0,
-    "return_since_gc_pct": 15.36
+    "current_price": 2974.0,
+    "change_from_signal_month_pct": -1.03,
+    "return_since_gc_pct": 11.93
   },
   "daily": [
     {
@@ -100,15 +100,48 @@
       "sma200": 2702.78,
       "rsi14": 59.84,
       "rsi5": 63.1
+    },
+    {
+      "date": "2026-12-28",
+      "open": 3065.0,
+      "high": 3065.0,
+      "low": 3035.0,
+      "close": 3065.0,
+      "volume": 148900.0,
+      "sma25": 3000.36,
+      "sma75": 2892.52,
+      "sma200": 2705.04,
+      "rsi14": 59.84,
+      "rsi5": 63.1
+    },
+    {
+      "date": "2026-12-29",
+      "open": 2938.0,
+      "high": 2999.0,
+      "low": 2898.0,
+      "close": 2974.0,
+      "volume": 145900.0,
+      "sma25": 3004.12,
+      "sma75": 2894.97,
+      "sma200": 2706.3,
+      "rsi14": 59.84,
+      "rsi5": 63.1
     }
   ],
-  "corporate_events": [],
+  "corporate_events": [
+    {
+      "date": "2026-12-29",
+      "type": "DIVIDEND",
+      "label": "配当",
+      "detail": "1株 141.6円"
+    }
+  ],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-25",
-    "monthly_rsi14": 62.07,
-    "monthly_rsi_ma5": 58.99,
-    "spread": 3.08,
+    "price_date": "2026-12-29",
+    "monthly_rsi14": 59.62,
+    "monthly_rsi_ma5": 58.5,
+    "spread": 1.12,
     "active": true,
     "status": "CONTINUE",
     "changed_from_confirmed": false,
@@ -117,5 +150,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-25T07:48:10.458554+00:00"
+  "provisional_generated_at": "2026-12-29T08:31:27.302488+00:00"
 }

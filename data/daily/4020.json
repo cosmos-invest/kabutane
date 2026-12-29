@@ -2,12 +2,12 @@
   "code": "4020",
   "ticker": "4020.T",
   "name": "ビートレンド",
-  "generated_at": "2026-12-25T07:47:47.730389+00:00",
-  "price_date": "2026-12-25",
+  "generated_at": "2026-12-29T08:30:58.484303+00:00",
+  "price_date": "2026-12-29",
   "record": {
-    "current_price": 964.0,
-    "change_from_signal_month_pct": 2.99,
-    "return_since_gc_pct": 38.9
+    "current_price": 818.0,
+    "change_from_signal_month_pct": -12.61,
+    "return_since_gc_pct": 17.87
   },
   "daily": [
     {
@@ -100,22 +100,48 @@
       "sma200": 778.7,
       "rsi14": 54.78,
       "rsi5": 60.3
+    },
+    {
+      "date": "2026-12-28",
+      "open": 979.0,
+      "high": 989.0,
+      "low": 967.0,
+      "close": 967.0,
+      "volume": 23300.0,
+      "sma25": 953.24,
+      "sma75": 913.13,
+      "sma200": 780.22,
+      "rsi14": 54.78,
+      "rsi5": 60.3
+    },
+    {
+      "date": "2026-12-29",
+      "open": 817.0,
+      "high": 829.0,
+      "low": 817.0,
+      "close": 818.0,
+      "volume": 68900.0,
+      "sma25": 949.6,
+      "sma75": 912.91,
+      "sma200": 780.96,
+      "rsi14": 54.78,
+      "rsi5": 60.3
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-25",
-    "monthly_rsi14": 66.7,
-    "monthly_rsi_ma5": 63.45,
-    "spread": 3.25,
-    "active": true,
-    "status": "CONTINUE",
-    "changed_from_confirmed": false,
+    "price_date": "2026-12-29",
+    "monthly_rsi14": 54.01,
+    "monthly_rsi_ma5": 60.91,
+    "spread": -6.9,
+    "active": false,
+    "status": "DC",
+    "changed_from_confirmed": true,
     "confirmed_month": "2026-11",
     "confirmed_status": "CONTINUE",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-25T07:48:10.458554+00:00"
+  "provisional_generated_at": "2026-12-29T08:31:27.302488+00:00"
 }

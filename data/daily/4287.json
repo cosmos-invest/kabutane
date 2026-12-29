@@ -2,12 +2,12 @@
   "code": "4287",
   "ticker": "4287.T",
   "name": "ジャストプランニング",
-  "generated_at": "2026-12-25T07:47:47.730389+00:00",
-  "price_date": "2026-12-25",
+  "generated_at": "2026-12-29T08:30:58.484303+00:00",
+  "price_date": "2026-12-29",
   "record": {
-    "current_price": 503.0,
-    "change_from_signal_month_pct": -0.98,
-    "return_since_gc_pct": 4.36
+    "current_price": 514.0,
+    "change_from_signal_month_pct": 1.18,
+    "return_since_gc_pct": 6.64
   },
   "daily": [
     {
@@ -100,22 +100,48 @@
       "sma200": 486.81,
       "rsi14": 60.95,
       "rsi5": 62.56
+    },
+    {
+      "date": "2026-12-28",
+      "open": 503.0,
+      "high": 519.0,
+      "low": 498.0,
+      "close": 513.0,
+      "volume": 19300.0,
+      "sma25": 509.12,
+      "sma75": 504.28,
+      "sma200": 486.99,
+      "rsi14": 60.95,
+      "rsi5": 62.56
+    },
+    {
+      "date": "2026-12-29",
+      "open": 511.0,
+      "high": 515.0,
+      "low": 510.0,
+      "close": 514.0,
+      "volume": 3500.0,
+      "sma25": 508.48,
+      "sma75": 504.71,
+      "sma200": 487.11,
+      "rsi14": 60.95,
+      "rsi5": 62.56
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-25",
-    "monthly_rsi14": 61.84,
-    "monthly_rsi_ma5": 61.88,
-    "spread": -0.04,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "price_date": "2026-12-29",
+    "monthly_rsi14": 64.06,
+    "monthly_rsi_ma5": 62.33,
+    "spread": 1.74,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-11",
     "confirmed_status": "CONTINUE",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-25T07:48:10.458554+00:00"
+  "provisional_generated_at": "2026-12-29T08:31:27.302488+00:00"
 }

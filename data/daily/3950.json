@@ -2,12 +2,12 @@
   "code": "3950",
   "ticker": "3950.T",
   "name": "ザ・パック",
-  "generated_at": "2026-12-25T07:47:47.730389+00:00",
-  "price_date": "2026-12-25",
+  "generated_at": "2026-12-29T08:30:58.484303+00:00",
+  "price_date": "2026-12-29",
   "record": {
-    "current_price": 1530.0,
-    "change_from_signal_month_pct": -4.37,
-    "return_since_gc_pct": -4.37
+    "current_price": 1463.0,
+    "change_from_signal_month_pct": -8.56,
+    "return_since_gc_pct": -8.56
   },
   "daily": [
     {
@@ -100,15 +100,48 @@
       "sma200": 1418.48,
       "rsi14": 69.38,
       "rsi5": 71.33
+    },
+    {
+      "date": "2026-12-28",
+      "open": 1531.0,
+      "high": 1535.0,
+      "low": 1508.0,
+      "close": 1527.0,
+      "volume": 373600.0,
+      "sma25": 1563.88,
+      "sma75": 1505.79,
+      "sma200": 1419.66,
+      "rsi14": 69.38,
+      "rsi5": 71.33
+    },
+    {
+      "date": "2026-12-29",
+      "open": 1462.0,
+      "high": 1482.0,
+      "low": 1435.0,
+      "close": 1463.0,
+      "volume": 391900.0,
+      "sma25": 1560.36,
+      "sma75": 1506.05,
+      "sma200": 1420.32,
+      "rsi14": 69.38,
+      "rsi5": 71.33
     }
   ],
-  "corporate_events": [],
+  "corporate_events": [
+    {
+      "date": "2026-12-29",
+      "type": "DIVIDEND",
+      "label": "配当",
+      "detail": "1株 25円"
+    }
+  ],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-25",
-    "monthly_rsi14": 64.82,
-    "monthly_rsi_ma5": 68.43,
-    "spread": -3.61,
+    "price_date": "2026-12-29",
+    "monthly_rsi14": 59.54,
+    "monthly_rsi_ma5": 67.38,
+    "spread": -7.84,
     "active": false,
     "status": "DC",
     "changed_from_confirmed": true,
@@ -117,5 +150,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-25T07:48:10.458554+00:00"
+  "provisional_generated_at": "2026-12-29T08:31:27.302488+00:00"
 }

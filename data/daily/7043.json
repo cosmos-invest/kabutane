@@ -2,12 +2,12 @@
   "code": "7043",
   "ticker": "7043.T",
   "name": "アルー",
-  "generated_at": "2026-12-25T07:47:47.730389+00:00",
-  "price_date": "2026-12-25",
+  "generated_at": "2026-12-29T08:30:58.484303+00:00",
+  "price_date": "2026-12-29",
   "record": {
-    "current_price": 913.0,
-    "change_from_signal_month_pct": -4.6,
-    "return_since_gc_pct": -2.77
+    "current_price": 905.0,
+    "change_from_signal_month_pct": -5.43,
+    "return_since_gc_pct": -3.62
   },
   "daily": [
     {
@@ -100,15 +100,48 @@
       "sma200": 907.14,
       "rsi14": 53.37,
       "rsi5": 54.92
+    },
+    {
+      "date": "2026-12-28",
+      "open": 913.0,
+      "high": 913.0,
+      "low": 898.0,
+      "close": 907.0,
+      "volume": 15200.0,
+      "sma25": 922.24,
+      "sma75": 929.83,
+      "sma200": 907.15,
+      "rsi14": 53.37,
+      "rsi5": 54.92
+    },
+    {
+      "date": "2026-12-29",
+      "open": 907.0,
+      "high": 910.0,
+      "low": 905.0,
+      "close": 905.0,
+      "volume": 1500.0,
+      "sma25": 921.88,
+      "sma75": 929.29,
+      "sma200": 907.25,
+      "rsi14": 53.37,
+      "rsi5": 54.92
     }
   ],
-  "corporate_events": [],
+  "corporate_events": [
+    {
+      "date": "2026-12-29",
+      "type": "DIVIDEND",
+      "label": "配当",
+      "detail": "1株 11円"
+    }
+  ],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-25",
-    "monthly_rsi14": 53.74,
-    "monthly_rsi_ma5": 56.26,
-    "spread": -2.52,
+    "price_date": "2026-12-29",
+    "monthly_rsi14": 53.06,
+    "monthly_rsi_ma5": 56.12,
+    "spread": -3.06,
     "active": false,
     "status": "DC",
     "changed_from_confirmed": true,
@@ -117,5 +150,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-25T07:48:10.458554+00:00"
+  "provisional_generated_at": "2026-12-29T08:31:27.302488+00:00"
 }

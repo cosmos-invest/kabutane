@@ -2,12 +2,12 @@
   "code": "5380",
   "ticker": "5380.T",
   "name": "新東",
-  "generated_at": "2026-12-25T07:47:47.730389+00:00",
-  "price_date": "2026-12-25",
+  "generated_at": "2026-12-29T08:30:58.484303+00:00",
+  "price_date": "2026-12-29",
   "record": {
-    "current_price": 1203.0,
-    "change_from_signal_month_pct": 0.67,
-    "return_since_gc_pct": -0.33
+    "current_price": 1270.0,
+    "change_from_signal_month_pct": 6.28,
+    "return_since_gc_pct": 5.22
   },
   "daily": [
     {
@@ -100,15 +100,41 @@
       "sma200": 1251.97,
       "rsi14": 40.98,
       "rsi5": 42.74
+    },
+    {
+      "date": "2026-12-28",
+      "open": 1190.0,
+      "high": 1389.0,
+      "low": 1190.0,
+      "close": 1241.0,
+      "volume": 9400.0,
+      "sma25": 1177.32,
+      "sma75": 1211.57,
+      "sma200": 1250.35,
+      "rsi14": 40.98,
+      "rsi5": 42.74
+    },
+    {
+      "date": "2026-12-29",
+      "open": 1234.0,
+      "high": 1361.0,
+      "low": 1234.0,
+      "close": 1270.0,
+      "volume": 3100.0,
+      "sma25": 1181.92,
+      "sma75": 1212.11,
+      "sma200": 1248.68,
+      "rsi14": 40.98,
+      "rsi5": 42.74
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-25",
-    "monthly_rsi14": 43.98,
-    "monthly_rsi_ma5": 43.67,
-    "spread": 0.31,
+    "price_date": "2026-12-29",
+    "monthly_rsi14": 46.34,
+    "monthly_rsi_ma5": 44.14,
+    "spread": 2.2,
     "active": true,
     "status": "CONTINUE",
     "changed_from_confirmed": false,
@@ -117,5 +143,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-25T07:48:10.458554+00:00"
+  "provisional_generated_at": "2026-12-29T08:31:27.302488+00:00"
 }

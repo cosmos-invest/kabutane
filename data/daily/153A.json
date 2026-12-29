@@ -2,12 +2,12 @@
   "code": "153A",
   "ticker": "153A.T",
   "name": "カウリス",
-  "generated_at": "2026-12-25T07:47:47.730389+00:00",
-  "price_date": "2026-12-25",
+  "generated_at": "2026-12-29T08:30:58.484303+00:00",
+  "price_date": "2026-12-29",
   "record": {
-    "current_price": 2914.0,
-    "change_from_signal_month_pct": 37.45,
-    "return_since_gc_pct": 79.32
+    "current_price": 3035.0,
+    "change_from_signal_month_pct": 43.16,
+    "return_since_gc_pct": 86.77
   },
   "daily": [
     {
@@ -100,15 +100,48 @@
       "sma200": 1687.62,
       "rsi14": 47.41,
       "rsi5": 52.03
+    },
+    {
+      "date": "2026-12-28",
+      "open": 2964.0,
+      "high": 3035.0,
+      "low": 2765.0,
+      "close": 2853.0,
+      "volume": 246200.0,
+      "sma25": 2436.88,
+      "sma75": 2230.41,
+      "sma200": 1697.04,
+      "rsi14": 47.41,
+      "rsi5": 52.03
+    },
+    {
+      "date": "2026-12-29",
+      "open": 2846.0,
+      "high": 3090.0,
+      "low": 2846.0,
+      "close": 3035.0,
+      "volume": 255400.0,
+      "sma25": 2468.4,
+      "sma75": 2249.96,
+      "sma200": 1707.09,
+      "rsi14": 47.41,
+      "rsi5": 52.03
     }
   ],
-  "corporate_events": [],
+  "corporate_events": [
+    {
+      "date": "2026-12-29",
+      "type": "DIVIDEND",
+      "label": "配当",
+      "detail": "1株 6.2円"
+    }
+  ],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-25",
-    "monthly_rsi14": 59.88,
-    "monthly_rsi_ma5": 51.36,
-    "spread": 8.52,
+    "price_date": "2026-12-29",
+    "monthly_rsi14": 60.86,
+    "monthly_rsi_ma5": 51.56,
+    "spread": 9.3,
     "active": true,
     "status": "CONTINUE",
     "changed_from_confirmed": false,
@@ -117,5 +150,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-25T07:48:10.458554+00:00"
+  "provisional_generated_at": "2026-12-29T08:31:27.302488+00:00"
 }

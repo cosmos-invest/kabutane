@@ -2,12 +2,12 @@
   "code": "9435",
   "ticker": "9435.T",
   "name": "光通信",
-  "generated_at": "2026-12-25T07:47:47.730389+00:00",
-  "price_date": "2026-12-25",
+  "generated_at": "2026-12-29T08:30:58.484303+00:00",
+  "price_date": "2026-12-29",
   "record": {
-    "current_price": 43420.0,
-    "change_from_signal_month_pct": 10.26,
-    "return_since_gc_pct": 10.26
+    "current_price": 43300.0,
+    "change_from_signal_month_pct": 9.95,
+    "return_since_gc_pct": 9.95
   },
   "daily": [
     {
@@ -100,15 +100,48 @@
       "sma200": 38760.15,
       "rsi14": 54.11,
       "rsi5": 55.18
+    },
+    {
+      "date": "2026-12-28",
+      "open": 43070.0,
+      "high": 43400.0,
+      "low": 42890.0,
+      "close": 43050.0,
+      "volume": 57400.0,
+      "sma25": 41092.0,
+      "sma75": 38926.0,
+      "sma200": 38763.55,
+      "rsi14": 54.11,
+      "rsi5": 55.18
+    },
+    {
+      "date": "2026-12-29",
+      "open": 43290.0,
+      "high": 43380.0,
+      "low": 42990.0,
+      "close": 43300.0,
+      "volume": 57800.0,
+      "sma25": 41242.8,
+      "sma75": 38985.87,
+      "sma200": 38767.05,
+      "rsi14": 54.11,
+      "rsi5": 55.18
     }
   ],
-  "corporate_events": [],
+  "corporate_events": [
+    {
+      "date": "2026-12-29",
+      "type": "DIVIDEND",
+      "label": "配当",
+      "detail": "1株 205円"
+    }
+  ],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-25",
-    "monthly_rsi14": 62.59,
-    "monthly_rsi_ma5": 56.51,
-    "spread": 6.09,
+    "price_date": "2026-12-29",
+    "monthly_rsi14": 62.43,
+    "monthly_rsi_ma5": 56.48,
+    "spread": 5.96,
     "active": true,
     "status": "CONTINUE",
     "changed_from_confirmed": false,
@@ -117,5 +150,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-25T07:48:10.458554+00:00"
+  "provisional_generated_at": "2026-12-29T08:31:27.302488+00:00"
 }

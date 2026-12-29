@@ -2,12 +2,12 @@
   "code": "4578",
   "ticker": "4578.T",
   "name": "大塚ホールディングス",
-  "generated_at": "2026-12-25T07:47:47.730389+00:00",
-  "price_date": "2026-12-25",
+  "generated_at": "2026-12-29T08:30:58.484303+00:00",
+  "price_date": "2026-12-29",
   "record": {
-    "current_price": 12280.0,
-    "change_from_signal_month_pct": -4.06,
-    "return_since_gc_pct": -4.06
+    "current_price": 12130.0,
+    "change_from_signal_month_pct": -5.23,
+    "return_since_gc_pct": -5.23
   },
   "daily": [
     {
@@ -100,15 +100,48 @@
       "sma200": 11524.77,
       "rsi14": 70.61,
       "rsi5": 72.62
+    },
+    {
+      "date": "2026-12-28",
+      "open": 12315.0,
+      "high": 12345.0,
+      "low": 12185.0,
+      "close": 12270.0,
+      "volume": 841800.0,
+      "sma25": 12667.6,
+      "sma75": 12108.53,
+      "sma200": 11535.7,
+      "rsi14": 70.61,
+      "rsi5": 72.62
+    },
+    {
+      "date": "2026-12-29",
+      "open": 12200.0,
+      "high": 12210.0,
+      "low": 12040.0,
+      "close": 12130.0,
+      "volume": 636800.0,
+      "sma25": 12659.0,
+      "sma75": 12113.87,
+      "sma200": 11545.5,
+      "rsi14": 70.61,
+      "rsi5": 72.62
     }
   ],
-  "corporate_events": [],
+  "corporate_events": [
+    {
+      "date": "2026-12-29",
+      "type": "DIVIDEND",
+      "label": "配当",
+      "detail": "1株 100円"
+    }
+  ],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-25",
-    "monthly_rsi14": 68.79,
-    "monthly_rsi_ma5": 71.62,
-    "spread": -2.83,
+    "price_date": "2026-12-29",
+    "monthly_rsi14": 67.47,
+    "monthly_rsi_ma5": 71.36,
+    "spread": -3.89,
     "active": false,
     "status": "DC",
     "changed_from_confirmed": true,
@@ -117,5 +150,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-25T07:48:10.458554+00:00"
+  "provisional_generated_at": "2026-12-29T08:31:27.302488+00:00"
 }

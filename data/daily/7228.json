@@ -2,12 +2,12 @@
   "code": "7228",
   "ticker": "7228.T",
   "name": "デイトナ",
-  "generated_at": "2026-12-25T07:47:47.730389+00:00",
-  "price_date": "2026-12-25",
+  "generated_at": "2026-12-29T08:30:58.484303+00:00",
+  "price_date": "2026-12-29",
   "record": {
-    "current_price": 4725.0,
-    "change_from_signal_month_pct": 8.0,
-    "return_since_gc_pct": 8.0
+    "current_price": 4610.0,
+    "change_from_signal_month_pct": 5.37,
+    "return_since_gc_pct": 5.37
   },
   "daily": [
     {
@@ -100,15 +100,48 @@
       "sma200": 3949.93,
       "rsi14": 59.4,
       "rsi5": 65.88
+    },
+    {
+      "date": "2026-12-28",
+      "open": 4735.0,
+      "high": 4990.0,
+      "low": 4735.0,
+      "close": 4855.0,
+      "volume": 16000.0,
+      "sma25": 4483.2,
+      "sma75": 4197.93,
+      "sma200": 3955.1,
+      "rsi14": 59.4,
+      "rsi5": 65.88
+    },
+    {
+      "date": "2026-12-29",
+      "open": 4615.0,
+      "high": 4720.0,
+      "low": 4500.0,
+      "close": 4610.0,
+      "volume": 22600.0,
+      "sma25": 4496.0,
+      "sma75": 4205.67,
+      "sma200": 3958.7,
+      "rsi14": 59.4,
+      "rsi5": 65.88
     }
   ],
-  "corporate_events": [],
+  "corporate_events": [
+    {
+      "date": "2026-12-29",
+      "type": "DIVIDEND",
+      "label": "配当",
+      "detail": "1株 170円"
+    }
+  ],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-25",
-    "monthly_rsi14": 72.98,
-    "monthly_rsi_ma5": 64.95,
-    "spread": 8.03,
+    "price_date": "2026-12-29",
+    "monthly_rsi14": 71.47,
+    "monthly_rsi_ma5": 64.65,
+    "spread": 6.82,
     "active": true,
     "status": "CONTINUE",
     "changed_from_confirmed": false,
@@ -117,5 +150,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-25T07:48:10.458554+00:00"
+  "provisional_generated_at": "2026-12-29T08:31:27.302488+00:00"
 }

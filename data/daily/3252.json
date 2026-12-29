@@ -2,12 +2,12 @@
   "code": "3252",
   "ticker": "3252.T",
   "name": "地主",
-  "generated_at": "2026-12-25T07:47:47.730389+00:00",
-  "price_date": "2026-12-25",
+  "generated_at": "2026-12-29T08:30:58.484303+00:00",
+  "price_date": "2026-12-29",
   "record": {
-    "current_price": 3005.0,
-    "change_from_signal_month_pct": 4.16,
-    "return_since_gc_pct": 4.16
+    "current_price": 2961.0,
+    "change_from_signal_month_pct": 2.63,
+    "return_since_gc_pct": 2.63
   },
   "daily": [
     {
@@ -100,15 +100,48 @@
       "sma200": 2979.66,
       "rsi14": 53.43,
       "rsi5": 54.13
+    },
+    {
+      "date": "2026-12-28",
+      "open": 3010.0,
+      "high": 3065.0,
+      "low": 3005.0,
+      "close": 3035.0,
+      "volume": 360400.0,
+      "sma25": 2882.32,
+      "sma75": 2805.51,
+      "sma200": 2979.01,
+      "rsi14": 53.43,
+      "rsi5": 54.13
+    },
+    {
+      "date": "2026-12-29",
+      "open": 2965.0,
+      "high": 2978.0,
+      "low": 2930.0,
+      "close": 2961.0,
+      "volume": 258800.0,
+      "sma25": 2889.72,
+      "sma75": 2806.85,
+      "sma200": 2977.74,
+      "rsi14": 53.43,
+      "rsi5": 54.13
     }
   ],
-  "corporate_events": [],
+  "corporate_events": [
+    {
+      "date": "2026-12-29",
+      "type": "DIVIDEND",
+      "label": "配当",
+      "detail": "1株 70円"
+    }
+  ],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-25",
-    "monthly_rsi14": 56.18,
-    "monthly_rsi_ma5": 53.07,
-    "spread": 3.1,
+    "price_date": "2026-12-29",
+    "monthly_rsi14": 55.28,
+    "monthly_rsi_ma5": 52.89,
+    "spread": 2.39,
     "active": true,
     "status": "CONTINUE",
     "changed_from_confirmed": false,
@@ -117,5 +150,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-25T07:48:10.458554+00:00"
+  "provisional_generated_at": "2026-12-29T08:31:27.302488+00:00"
 }

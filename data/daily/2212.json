@@ -2,12 +2,12 @@
   "code": "2212",
   "ticker": "2212.T",
   "name": "山崎製パン",
-  "generated_at": "2026-12-25T07:47:47.730389+00:00",
-  "price_date": "2026-12-25",
+  "generated_at": "2026-12-29T08:30:58.484303+00:00",
+  "price_date": "2026-12-29",
   "record": {
-    "current_price": 4351.0,
-    "change_from_signal_month_pct": -2.49,
-    "return_since_gc_pct": 29.53
+    "current_price": 4307.0,
+    "change_from_signal_month_pct": -3.47,
+    "return_since_gc_pct": 28.22
   },
   "daily": [
     {
@@ -100,15 +100,48 @@
       "sma200": 3585.61,
       "rsi14": 61.66,
       "rsi5": 70.26
+    },
+    {
+      "date": "2026-12-28",
+      "open": 4361.0,
+      "high": 4380.0,
+      "low": 4304.0,
+      "close": 4356.0,
+      "volume": 632900.0,
+      "sma25": 4427.4,
+      "sma75": 4045.13,
+      "sma200": 3590.36,
+      "rsi14": 61.66,
+      "rsi5": 70.26
+    },
+    {
+      "date": "2026-12-29",
+      "open": 4262.0,
+      "high": 4313.0,
+      "low": 4244.0,
+      "close": 4307.0,
+      "volume": 404300.0,
+      "sma25": 4428.76,
+      "sma75": 4052.57,
+      "sma200": 3594.99,
+      "rsi14": 61.66,
+      "rsi5": 70.26
     }
   ],
-  "corporate_events": [],
+  "corporate_events": [
+    {
+      "date": "2026-12-29",
+      "type": "DIVIDEND",
+      "label": "配当",
+      "detail": "1株 60円"
+    }
+  ],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-25",
-    "monthly_rsi14": 65.24,
-    "monthly_rsi_ma5": 61.6,
-    "spread": 3.64,
+    "price_date": "2026-12-29",
+    "monthly_rsi14": 64.3,
+    "monthly_rsi_ma5": 61.41,
+    "spread": 2.89,
     "active": true,
     "status": "CONTINUE",
     "changed_from_confirmed": false,
@@ -117,5 +150,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-25T07:48:10.458554+00:00"
+  "provisional_generated_at": "2026-12-29T08:31:27.302488+00:00"
 }

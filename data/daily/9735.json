@@ -2,12 +2,12 @@
   "code": "9735",
   "ticker": "9735.T",
   "name": "セコム",
-  "generated_at": "2026-12-25T07:47:47.730389+00:00",
-  "price_date": "2026-12-25",
+  "generated_at": "2026-12-29T08:30:58.484303+00:00",
+  "price_date": "2026-12-29",
   "record": {
-    "current_price": 7637.0,
-    "change_from_signal_month_pct": 0.89,
-    "return_since_gc_pct": 0.89
+    "current_price": 7523.0,
+    "change_from_signal_month_pct": -0.62,
+    "return_since_gc_pct": -0.62
   },
   "daily": [
     {
@@ -100,15 +100,41 @@
       "sma200": 6541.59,
       "rsi14": 67.21,
       "rsi5": 72.37
+    },
+    {
+      "date": "2026-12-28",
+      "open": 7637.0,
+      "high": 7638.0,
+      "low": 7527.0,
+      "close": 7540.0,
+      "volume": 667500.0,
+      "sma25": 7629.2,
+      "sma75": 6946.13,
+      "sma200": 6549.6,
+      "rsi14": 67.21,
+      "rsi5": 72.37
+    },
+    {
+      "date": "2026-12-29",
+      "open": 7541.0,
+      "high": 7565.0,
+      "low": 7504.0,
+      "close": 7523.0,
+      "volume": 854200.0,
+      "sma25": 7637.84,
+      "sma75": 6962.49,
+      "sma200": 6557.39,
+      "rsi14": 67.21,
+      "rsi5": 72.37
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-25",
-    "monthly_rsi14": 72.48,
-    "monthly_rsi_ma5": 66.46,
-    "spread": 6.02,
+    "price_date": "2026-12-29",
+    "monthly_rsi14": 71.1,
+    "monthly_rsi_ma5": 66.18,
+    "spread": 4.91,
     "active": true,
     "status": "CONTINUE",
     "changed_from_confirmed": false,
@@ -117,5 +143,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-25T07:48:10.458554+00:00"
+  "provisional_generated_at": "2026-12-29T08:31:27.302488+00:00"
 }

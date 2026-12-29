@@ -2,12 +2,12 @@
   "code": "3958",
   "ticker": "3958.T",
   "name": "笹徳印刷",
-  "generated_at": "2026-12-25T07:47:47.730389+00:00",
-  "price_date": "2026-12-25",
+  "generated_at": "2026-12-29T08:30:58.484303+00:00",
+  "price_date": "2026-12-29",
   "record": {
-    "current_price": 565.0,
-    "change_from_signal_month_pct": 3.1,
-    "return_since_gc_pct": 2.36
+    "current_price": 560.0,
+    "change_from_signal_month_pct": 2.19,
+    "return_since_gc_pct": 1.45
   },
   "daily": [
     {
@@ -100,15 +100,48 @@
       "sma200": 554.05,
       "rsi14": 43.09,
       "rsi5": 44.41
+    },
+    {
+      "date": "2026-12-28",
+      "open": 565.0,
+      "high": 565.0,
+      "low": 545.0,
+      "close": 559.0,
+      "volume": 5200.0,
+      "sma25": 557.96,
+      "sma75": 548.81,
+      "sma200": 553.99,
+      "rsi14": 43.09,
+      "rsi5": 44.41
+    },
+    {
+      "date": "2026-12-29",
+      "open": 546.0,
+      "high": 560.0,
+      "low": 546.0,
+      "close": 560.0,
+      "volume": 1600.0,
+      "sma25": 558.76,
+      "sma75": 548.93,
+      "sma200": 553.92,
+      "rsi14": 43.09,
+      "rsi5": 44.41
     }
   ],
-  "corporate_events": [],
+  "corporate_events": [
+    {
+      "date": "2026-12-29",
+      "type": "DIVIDEND",
+      "label": "配当",
+      "detail": "1株 10円"
+    }
+  ],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-25",
-    "monthly_rsi14": 52.65,
-    "monthly_rsi_ma5": 46.94,
-    "spread": 5.71,
+    "price_date": "2026-12-29",
+    "monthly_rsi14": 51.01,
+    "monthly_rsi_ma5": 46.61,
+    "spread": 4.4,
     "active": true,
     "status": "CONTINUE",
     "changed_from_confirmed": false,
@@ -117,5 +150,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-25T07:48:10.458554+00:00"
+  "provisional_generated_at": "2026-12-29T08:31:27.302488+00:00"
 }

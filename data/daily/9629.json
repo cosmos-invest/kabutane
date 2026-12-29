@@ -2,12 +2,12 @@
   "code": "9629",
   "ticker": "9629.T",
   "name": "ピー・シー・エー",
-  "generated_at": "2026-12-25T07:47:47.730389+00:00",
-  "price_date": "2026-12-25",
+  "generated_at": "2026-12-29T08:30:58.484303+00:00",
+  "price_date": "2026-12-29",
   "record": {
-    "current_price": 1622.0,
-    "change_from_signal_month_pct": 0.31,
-    "return_since_gc_pct": 13.43
+    "current_price": 1595.0,
+    "change_from_signal_month_pct": -1.36,
+    "return_since_gc_pct": 11.54
   },
   "daily": [
     {
@@ -100,22 +100,48 @@
       "sma200": 1517.0,
       "rsi14": 46.86,
       "rsi5": 48.52
+    },
+    {
+      "date": "2026-12-28",
+      "open": 1618.0,
+      "high": 1653.0,
+      "low": 1609.0,
+      "close": 1638.0,
+      "volume": 30100.0,
+      "sma25": 1593.28,
+      "sma75": 1572.43,
+      "sma200": 1515.9,
+      "rsi14": 46.86,
+      "rsi5": 48.52
+    },
+    {
+      "date": "2026-12-29",
+      "open": 1631.0,
+      "high": 1644.0,
+      "low": 1595.0,
+      "close": 1595.0,
+      "volume": 27800.0,
+      "sma25": 1591.8,
+      "sma75": 1573.35,
+      "sma200": 1514.4,
+      "rsi14": 46.86,
+      "rsi5": 48.52
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-25",
-    "monthly_rsi14": 52.4,
-    "monthly_rsi_ma5": 52.05,
-    "spread": 0.35,
-    "active": true,
-    "status": "CONTINUE",
-    "changed_from_confirmed": false,
+    "price_date": "2026-12-29",
+    "monthly_rsi14": 51.54,
+    "monthly_rsi_ma5": 51.88,
+    "spread": -0.34,
+    "active": false,
+    "status": "DC",
+    "changed_from_confirmed": true,
     "confirmed_month": "2026-11",
     "confirmed_status": "CONTINUE",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-25T07:48:10.458554+00:00"
+  "provisional_generated_at": "2026-12-29T08:31:27.302488+00:00"
 }

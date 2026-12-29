@@ -2,12 +2,12 @@
   "code": "6408",
   "ticker": "6408.T",
   "name": "小倉クラッチ",
-  "generated_at": "2026-12-25T07:47:47.730389+00:00",
-  "price_date": "2026-12-24",
+  "generated_at": "2026-12-29T08:30:58.484303+00:00",
+  "price_date": "2026-12-29",
   "record": {
-    "current_price": 4345.0,
-    "change_from_signal_month_pct": -3.01,
-    "return_since_gc_pct": 1.52
+    "current_price": 4410.0,
+    "change_from_signal_month_pct": -1.56,
+    "return_since_gc_pct": 3.04
   },
   "daily": [
     {
@@ -100,22 +100,61 @@
       "sma200": 4384.68,
       "rsi14": 60.62,
       "rsi5": 63.3
+    },
+    {
+      "date": "2026-12-25",
+      "open": 4345.0,
+      "high": 4345.0,
+      "low": 4345.0,
+      "close": 4345.0,
+      "volume": 0.0,
+      "sma25": 4388.6,
+      "sma75": 4362.6,
+      "sma200": 4386.65,
+      "rsi14": 60.62,
+      "rsi5": 63.3
+    },
+    {
+      "date": "2026-12-28",
+      "open": 4400.0,
+      "high": 4400.0,
+      "low": 4400.0,
+      "close": 4400.0,
+      "volume": 300.0,
+      "sma25": 4398.2,
+      "sma75": 4364.0,
+      "sma200": 4389.5,
+      "rsi14": 60.62,
+      "rsi5": 63.3
+    },
+    {
+      "date": "2026-12-29",
+      "open": 4400.0,
+      "high": 4410.0,
+      "low": 4400.0,
+      "close": 4410.0,
+      "volume": 800.0,
+      "sma25": 4400.4,
+      "sma75": 4366.27,
+      "sma200": 4391.4,
+      "rsi14": 60.62,
+      "rsi5": 63.3
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-24",
-    "monthly_rsi14": 58.37,
-    "monthly_rsi_ma5": 59.56,
-    "spread": -1.19,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "price_date": "2026-12-29",
+    "monthly_rsi14": 60.12,
+    "monthly_rsi_ma5": 59.91,
+    "spread": 0.21,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-11",
     "confirmed_status": "CONTINUE",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-25T07:48:10.458554+00:00"
+  "provisional_generated_at": "2026-12-29T08:31:27.302488+00:00"
 }

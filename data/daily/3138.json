@@ -2,12 +2,12 @@
   "code": "3138",
   "ticker": "3138.T",
   "name": "富士山マガジンサービス",
-  "generated_at": "2026-12-25T07:47:47.730389+00:00",
-  "price_date": "2026-12-25",
+  "generated_at": "2026-12-29T08:30:58.484303+00:00",
+  "price_date": "2026-12-29",
   "record": {
-    "current_price": 1229.0,
-    "change_from_signal_month_pct": 4.06,
-    "return_since_gc_pct": 8.0
+    "current_price": 1050.0,
+    "change_from_signal_month_pct": -11.09,
+    "return_since_gc_pct": -7.73
   },
   "daily": [
     {
@@ -100,22 +100,55 @@
       "sma200": 1138.73,
       "rsi14": 66.55,
       "rsi5": 67.58
+    },
+    {
+      "date": "2026-12-28",
+      "open": 1259.0,
+      "high": 1259.0,
+      "low": 1226.0,
+      "close": 1241.0,
+      "volume": 27400.0,
+      "sma25": 1183.84,
+      "sma75": 1166.95,
+      "sma200": 1139.91,
+      "rsi14": 66.55,
+      "rsi5": 67.58
+    },
+    {
+      "date": "2026-12-29",
+      "open": 1045.0,
+      "high": 1088.0,
+      "low": 1045.0,
+      "close": 1050.0,
+      "volume": 51900.0,
+      "sma25": 1180.24,
+      "sma75": 1165.85,
+      "sma200": 1140.0,
+      "rsi14": 66.55,
+      "rsi5": 67.58
     }
   ],
-  "corporate_events": [],
+  "corporate_events": [
+    {
+      "date": "2026-12-29",
+      "type": "DIVIDEND",
+      "label": "配当",
+      "detail": "1株 16円"
+    }
+  ],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-25",
-    "monthly_rsi14": 71.78,
-    "monthly_rsi_ma5": 69.03,
-    "spread": 2.75,
-    "active": true,
-    "status": "CONTINUE",
-    "changed_from_confirmed": false,
+    "price_date": "2026-12-29",
+    "monthly_rsi14": 54.7,
+    "monthly_rsi_ma5": 65.61,
+    "spread": -10.92,
+    "active": false,
+    "status": "DC",
+    "changed_from_confirmed": true,
     "confirmed_month": "2026-11",
     "confirmed_status": "CONTINUE",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-25T07:48:10.458554+00:00"
+  "provisional_generated_at": "2026-12-29T08:31:27.302488+00:00"
 }

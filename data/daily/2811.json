@@ -2,12 +2,12 @@
   "code": "2811",
   "ticker": "2811.T",
   "name": "カゴメ",
-  "generated_at": "2026-12-25T07:47:47.730389+00:00",
-  "price_date": "2026-12-25",
+  "generated_at": "2026-12-29T08:30:58.484303+00:00",
+  "price_date": "2026-12-29",
   "record": {
-    "current_price": 2830.0,
-    "change_from_signal_month_pct": 1.78,
-    "return_since_gc_pct": 3.13
+    "current_price": 2768.5,
+    "change_from_signal_month_pct": -0.43,
+    "return_since_gc_pct": 0.89
   },
   "daily": [
     {
@@ -100,15 +100,48 @@
       "sma200": 2718.23,
       "rsi14": 43.81,
       "rsi5": 47.57
+    },
+    {
+      "date": "2026-12-28",
+      "open": 2835.5,
+      "high": 2842.0,
+      "low": 2811.0,
+      "close": 2821.5,
+      "volume": 316000.0,
+      "sma25": 2840.24,
+      "sma75": 2780.46,
+      "sma200": 2718.64,
+      "rsi14": 43.81,
+      "rsi5": 47.57
+    },
+    {
+      "date": "2026-12-29",
+      "open": 2763.0,
+      "high": 2788.0,
+      "low": 2755.5,
+      "close": 2768.5,
+      "volume": 438300.0,
+      "sma25": 2838.18,
+      "sma75": 2781.13,
+      "sma200": 2718.53,
+      "rsi14": 43.81,
+      "rsi5": 47.57
     }
   ],
-  "corporate_events": [],
+  "corporate_events": [
+    {
+      "date": "2026-12-29",
+      "type": "DIVIDEND",
+      "label": "配当",
+      "detail": "1株 58円"
+    }
+  ],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-25",
-    "monthly_rsi14": 50.22,
-    "monthly_rsi_ma5": 47.07,
-    "spread": 3.15,
+    "price_date": "2026-12-29",
+    "monthly_rsi14": 48.02,
+    "monthly_rsi_ma5": 46.63,
+    "spread": 1.39,
     "active": true,
     "status": "CONTINUE",
     "changed_from_confirmed": false,
@@ -117,5 +150,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-25T07:48:10.458554+00:00"
+  "provisional_generated_at": "2026-12-29T08:31:27.302488+00:00"
 }
