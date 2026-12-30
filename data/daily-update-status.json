@@ -1,15 +1,21 @@
 {
-  "generated_at": "2026-12-29T08:30:58.484303+00:00",
-  "price_date": "2026-12-29",
+  "generated_at": "2026-12-30T08:05:15.029817+00:00",
+  "price_date": "2026-12-30",
   "target_count": 768,
-  "downloaded_count": 768,
+  "downloaded_count": 767,
   "overlay_updated_count": 768,
   "result_csv_updated": true,
-  "error_count": 0,
-  "errors": [],
+  "error_count": 1,
+  "errors": [
+    {
+      "ticker": "4307.T",
+      "stage": "daily_incremental",
+      "message": "価格データなし"
+    }
+  ],
   "source": "Yahoo Finance via yfinance",
   "cost_policy": "paid_api_disabled",
-  "next_session": "2026-12-30",
+  "next_session": "2027-01-04",
   "delisting_source": "https://www.jpx.co.jp/listing/stocks/delisted/index.html",
   "delisted": {
     "7743": "2026-12-21",
@@ -24,6 +30,7 @@
     "3544": "2026-11-25",
     "7523": "2026-11-11",
     "4722": "2026-12-23",
-    "3276": "2026-12-29"
+    "3276": "2026-12-29",
+    "3297": "2026-12-30"
   }
 }

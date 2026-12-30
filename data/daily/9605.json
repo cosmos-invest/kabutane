@@ -2,12 +2,12 @@
   "code": "9605",
   "ticker": "9605.T",
   "name": "東映",
-  "generated_at": "2026-12-29T08:30:58.484303+00:00",
-  "price_date": "2026-12-29",
+  "generated_at": "2026-12-30T08:05:15.029817+00:00",
+  "price_date": "2026-12-30",
   "record": {
-    "current_price": 6060.0,
-    "change_from_signal_month_pct": -1.46,
-    "return_since_gc_pct": -1.46
+    "current_price": 6100.0,
+    "change_from_signal_month_pct": -0.81,
+    "return_since_gc_pct": -0.81
   },
   "daily": [
     {
@@ -126,22 +126,35 @@
       "sma200": 5928.05,
       "rsi14": 61.9,
       "rsi5": 63.42
+    },
+    {
+      "date": "2026-12-30",
+      "open": 6040.0,
+      "high": 6200.0,
+      "low": 6040.0,
+      "close": 6100.0,
+      "volume": 47600.0,
+      "sma25": 6227.6,
+      "sma75": 6088.8,
+      "sma200": 5930.7,
+      "rsi14": 61.9,
+      "rsi5": 63.42
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-29",
-    "monthly_rsi14": 62.0,
-    "monthly_rsi_ma5": 62.34,
-    "spread": -0.34,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "price_date": "2026-12-30",
+    "monthly_rsi14": 62.9,
+    "monthly_rsi_ma5": 62.52,
+    "spread": 0.38,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-11",
     "confirmed_status": "NEW",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-29T08:31:27.302488+00:00"
+  "provisional_generated_at": "2026-12-30T08:05:31.137961+00:00"
 }

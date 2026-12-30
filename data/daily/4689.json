@@ -2,12 +2,12 @@
   "code": "4689",
   "ticker": "4689.T",
   "name": "ＬＩＮＥヤフー",
-  "generated_at": "2026-12-29T08:30:58.484303+00:00",
-  "price_date": "2026-12-29",
+  "generated_at": "2026-12-30T08:05:15.029817+00:00",
+  "price_date": "2026-12-30",
   "record": {
-    "current_price": 523.2,
-    "change_from_signal_month_pct": 1.79,
-    "return_since_gc_pct": 26.9
+    "current_price": 528.5,
+    "change_from_signal_month_pct": 2.82,
+    "return_since_gc_pct": 28.18
   },
   "daily": [
     {
@@ -126,22 +126,35 @@
       "sma200": 468.29,
       "rsi14": 57.99,
       "rsi5": 58.07
+    },
+    {
+      "date": "2026-12-30",
+      "open": 526.1,
+      "high": 532.0,
+      "low": 524.6,
+      "close": 528.5,
+      "volume": 9053600.0,
+      "sma25": 521.61,
+      "sma75": 521.21,
+      "sma200": 468.96,
+      "rsi14": 57.99,
+      "rsi5": 58.07
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-29",
-    "monthly_rsi14": 57.25,
-    "monthly_rsi_ma5": 57.45,
-    "spread": -0.2,
-    "active": false,
-    "status": "DC",
-    "changed_from_confirmed": true,
+    "price_date": "2026-12-30",
+    "monthly_rsi14": 57.92,
+    "monthly_rsi_ma5": 57.59,
+    "spread": 0.34,
+    "active": true,
+    "status": "CONTINUE",
+    "changed_from_confirmed": false,
     "confirmed_month": "2026-11",
     "confirmed_status": "CONTINUE",
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-29T08:31:27.302488+00:00"
+  "provisional_generated_at": "2026-12-30T08:05:31.137961+00:00"
 }

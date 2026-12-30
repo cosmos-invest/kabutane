@@ -2,12 +2,12 @@
   "code": "8410",
   "ticker": "8410.T",
   "name": "セブン銀行",
-  "generated_at": "2026-12-29T08:30:58.484303+00:00",
-  "price_date": "2026-12-29",
+  "generated_at": "2026-12-30T08:05:15.029817+00:00",
+  "price_date": "2026-12-30",
   "record": {
-    "current_price": 348.0,
-    "change_from_signal_month_pct": 0.0,
-    "return_since_gc_pct": 23.67
+    "current_price": 346.6,
+    "change_from_signal_month_pct": -0.4,
+    "return_since_gc_pct": 23.17
   },
   "daily": [
     {
@@ -126,15 +126,28 @@
       "sma200": 310.23,
       "rsi14": 63.27,
       "rsi5": 64.9
+    },
+    {
+      "date": "2026-12-30",
+      "open": 348.0,
+      "high": 349.5,
+      "low": 346.6,
+      "close": 346.6,
+      "volume": 2493600.0,
+      "sma25": 343.05,
+      "sma75": 342.53,
+      "sma200": 310.55,
+      "rsi14": 63.27,
+      "rsi5": 64.9
     }
   ],
   "corporate_events": [],
   "provisional_signal": {
     "month": "2026-12",
-    "price_date": "2026-12-29",
-    "monthly_rsi14": 64.09,
-    "monthly_rsi_ma5": 63.52,
-    "spread": 0.58,
+    "price_date": "2026-12-30",
+    "monthly_rsi14": 63.54,
+    "monthly_rsi_ma5": 63.4,
+    "spread": 0.13,
     "active": true,
     "status": "CONTINUE",
     "changed_from_confirmed": false,
@@ -143,5 +156,5 @@
     "source": "latest_daily_close",
     "is_provisional": true
   },
-  "provisional_generated_at": "2026-12-29T08:31:27.302488+00:00"
+  "provisional_generated_at": "2026-12-30T08:05:31.137961+00:00"
 }
