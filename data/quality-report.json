@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-17T08:08:12.530208+00:00",
-  "source_generated_at": "2026-12-17T08:04:53.802343+00:00",
-  "signal_month": "2026-11",
+  "generated_at": "2027-01-02T10:40:45.533450+00:00",
+  "source_generated_at": "2027-01-02T10:38:54.283682+00:00",
+  "signal_month": "2026-12",
   "summary": {
-    "raw_error_count": 74,
-    "unique_error_tickers": 74,
-    "current_active_records": 768,
-    "active_zero_fundamentals": 1
+    "raw_error_count": 70,
+    "unique_error_tickers": 70,
+    "current_active_records": 1517,
+    "active_zero_fundamentals": 2
   },
   "by_stage": [
     {
       "stage": "monthly",
-      "count": 72
+      "count": 68
     },
     {
       "stage": "daily",
@@ -22,62 +22,20 @@
     {
       "reason": "history_short",
       "label": "上場期間・履歴が短く計算期間不足",
-      "error_count": 72,
-      "unique_tickers": 72,
+      "error_count": 68,
+      "unique_tickers": 68,
       "samples": [
         {
-          "ticker": "414A.T",
-          "code": "414A",
-          "name": "オーバーラップホールディングス",
+          "ticker": "2997.T",
+          "code": "2997",
+          "name": "ストレージ王",
           "stage": "monthly",
           "message": "RSI計算に必要な月足が不足"
         },
         {
-          "ticker": "421A.T",
-          "code": "421A",
-          "name": "ムービン・ストラテジック・キャリア",
-          "stage": "monthly",
-          "message": "RSI計算に必要な月足が不足"
-        },
-        {
-          "ticker": "423A.T",
-          "code": "423A",
-          "name": "ライオン事務器",
-          "stage": "monthly",
-          "message": "RSI計算に必要な月足が不足"
-        },
-        {
-          "ticker": "428A.T",
-          "code": "428A",
-          "name": "サイプレス・ホールディングス",
-          "stage": "monthly",
-          "message": "RSI計算に必要な月足が不足"
-        },
-        {
-          "ticker": "429A.T",
-          "code": "429A",
-          "name": "テクセンドフォトマスク",
-          "stage": "monthly",
-          "message": "RSI計算に必要な月足が不足"
-        },
-        {
-          "ticker": "431A.T",
-          "code": "431A",
-          "name": "ユーソナー",
-          "stage": "monthly",
-          "message": "RSI計算に必要な月足が不足"
-        },
-        {
-          "ticker": "436A.T",
-          "code": "436A",
-          "name": "サイバーソリューションズ",
-          "stage": "monthly",
-          "message": "RSI計算に必要な月足が不足"
-        },
-        {
-          "ticker": "438A.T",
-          "code": "438A",
-          "name": "インフキュリオン",
+          "ticker": "3676.T",
+          "code": "3676",
+          "name": "デジタルハーツホールディングス",
           "stage": "monthly",
           "message": "RSI計算に必要な月足が不足"
         },
@@ -234,6 +192,48 @@
           "name": "ジェイファーマ",
           "stage": "monthly",
           "message": "RSI計算に必要な月足が不足"
+        },
+        {
+          "ticker": "523A.T",
+          "code": "523A",
+          "name": "セイワホールディングス",
+          "stage": "monthly",
+          "message": "RSI計算に必要な月足が不足"
+        },
+        {
+          "ticker": "542A.T",
+          "code": "542A",
+          "name": "ビタブリッドジャパン",
+          "stage": "monthly",
+          "message": "RSI計算に必要な月足が不足"
+        },
+        {
+          "ticker": "544A.T",
+          "code": "544A",
+          "name": "ＧＭＳグループ",
+          "stage": "monthly",
+          "message": "RSI計算に必要な月足が不足"
+        },
+        {
+          "ticker": "545A.T",
+          "code": "545A",
+          "name": "トランヴィア",
+          "stage": "monthly",
+          "message": "RSI計算に必要な月足が不足"
+        },
+        {
+          "ticker": "546A.T",
+          "code": "546A",
+          "name": "ＭＩＲＡＩＮＩホールディングス",
+          "stage": "monthly",
+          "message": "RSI計算に必要な月足が不足"
+        },
+        {
+          "ticker": "548A.T",
+          "code": "548A",
+          "name": "システムエグゼ",
+          "stage": "monthly",
+          "message": "RSI計算に必要な月足が不足"
         }
       ]
     },
@@ -263,7 +263,7 @@
   "top_messages": [
     {
       "message": "RSI計算に必要な月足が不足",
-      "count": 72
+      "count": 68
     },
     {
       "message": "価格データなし",
@@ -274,6 +274,10 @@
     {
       "code": "4151",
       "name": "協和キリン"
+    },
+    {
+      "code": "7893",
+      "name": "プロネクサス"
     }
   ]
 }
